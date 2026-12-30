@@ -1,0 +1,4 @@
+{
+  "parent": "advancedrocketry:block/liquidtank_base",
+  "render_type": "minecraft:cutout"
+}

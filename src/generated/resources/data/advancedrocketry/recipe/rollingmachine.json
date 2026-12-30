@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "i": {
+      "item": "minecraft:iron_block"
+    },
+    "p": {
+      "tag": "c:gears/steel"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    },
+    "t": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    }
+  },
+  "pattern": [
+    "psp",
+    "abc",
+    "iti"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:rollingmachine"
+  }
+}

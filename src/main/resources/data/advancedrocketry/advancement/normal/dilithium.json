@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:dilithium_gem"
+    },
+    "title": {
+      "translate": "advancement.dilithium"
+    },
+    "description": {
+      "translate": "advancement.dilithium.desc"
+    }
+  },
+  "parent": "advancedrocketry:normal/root",
+  "criteria": {
+    "dilithium": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/dilithium"
+          }
+        ]
+      }
+    }
+  }
+}

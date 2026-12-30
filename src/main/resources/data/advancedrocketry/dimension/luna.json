@@ -1,0 +1,18 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "surface": "advancedrocketry:moonturf",
+    "generation": {
+      "seed_offset": 0,
+      "sea_level": 63,
+      "ocean": "minecraft:air",
+      "stone": "minecraft:stone",
+      "craters": true,
+      "volcanoes": false,
+      "geodes": false,
+      "structures": false,
+      "biomes": { "advancedrocketry:moon": 1 }
+    }
+  }
+}

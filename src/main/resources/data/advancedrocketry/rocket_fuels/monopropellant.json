@@ -1,0 +1,6 @@
+{
+  "kind": "monopropellant",
+  "fluid": "advancedrocketry:rocket_fuel",
+  "multiplier": 2,
+  "primary": true
+}

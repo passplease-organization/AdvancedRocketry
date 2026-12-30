@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "item": "minecraft:stone"
+  },
+  "result": {
+    "id": "minecraft:iron_block",
+    "count": 1
+  }
+}

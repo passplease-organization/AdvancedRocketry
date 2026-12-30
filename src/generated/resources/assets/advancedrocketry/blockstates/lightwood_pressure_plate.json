@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "advancedrocketry:block/lightwood_pressure_plate"
+    },
+    "powered=true": {
+      "model": "advancedrocketry:block/lightwood_pressure_plate_down"
+    }
+  }
+}

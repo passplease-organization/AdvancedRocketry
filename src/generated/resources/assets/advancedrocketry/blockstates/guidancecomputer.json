@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/guidancecomputer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/guidancecomputer"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/guidancecomputer",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/guidancecomputer",
+      "y": 270
+    }
+  }
+}

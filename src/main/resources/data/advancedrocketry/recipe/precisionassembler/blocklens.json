@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:rods/iron"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:lens"
+      },
+      "count": 3
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:glass"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:blocklens",
+    "count": 1
+  },
+  "ticks": 100,
+  "energy_per_tick": 1
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:fluid_output_port"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:fluid_input_port"
+  }
+}

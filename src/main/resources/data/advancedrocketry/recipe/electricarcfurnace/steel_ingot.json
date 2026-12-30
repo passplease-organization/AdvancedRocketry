@@ -1,0 +1,23 @@
+{
+  "type": "advancedrocketry:electricarcfurnace",
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:charcoal"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:steel_ingot",
+    "count": 1
+  },
+  "ticks": 6000,
+  "energy_per_tick": 1
+}

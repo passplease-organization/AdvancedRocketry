@@ -1,0 +1,6 @@
+{
+  "kind": "bipropellant",
+  "fluid": "advancedrocketry:hydrogen",
+  "multiplier": 1,
+  "primary": true
+}

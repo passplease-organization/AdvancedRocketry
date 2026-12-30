@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    "f": {
+      "tag": "c:fans/steel"
+    },
+    "g": {
+      "item": "minecraft:iron_bars"
+    },
+    "i": {
+      "item": "advancedrocketry:user_interface"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "pip",
+    "gbf",
+    "pcp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:oxygendetection"
+  }
+}

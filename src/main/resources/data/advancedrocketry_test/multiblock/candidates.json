@@ -1,0 +1,13 @@
+{
+  "controller": "advancedrocketry:precisionassemblingmachine",
+  "cells": [
+    {"offset": [0, 0, 1], "structure_type": "advancedrocketry:energy_input", "role": "advancedrocketry:energy_input"},
+    {"offset": [0, 1, 0], "structure_type": "advancedrocketry:item_input", "role": "advancedrocketry:item_input"},
+    {"offset": [0, 1, 1], "structure_type": "advancedrocketry:item_output", "role": "advancedrocketry:item_output"},
+    {"offset": [1, 0, 0], "any_of": [
+      {"block": "minecraft:glass", "role": "advancedrocketry:item_input"},
+      {"tag": "minecraft:planks", "role": "advancedrocketry:item_output"},
+      {"structure_type": "advancedrocketry:structure_block", "role": "advancedrocketry:energy_input"}
+    ]}
+  ]
+}

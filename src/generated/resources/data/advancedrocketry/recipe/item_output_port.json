@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "s": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "x": {
+      "item": "minecraft:chest"
+    }
+  },
+  "pattern": [
+    "s",
+    "x"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:item_output_port"
+  }
+}

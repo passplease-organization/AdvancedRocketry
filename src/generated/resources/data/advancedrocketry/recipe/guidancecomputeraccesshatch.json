@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/copper"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "m": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "x": {
+      "tag": "c:rods/copper"
+    },
+    "z": {
+      "item": "advancedrocketry:control_io_circuit"
+    }
+  },
+  "pattern": [
+    " z ",
+    "xmx",
+    " z "
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:guidancecomputeraccesshatch"
+  }
+}

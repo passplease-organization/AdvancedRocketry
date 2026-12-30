@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/gravitycontroller",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/gravitycontroller"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/gravitycontroller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/gravitycontroller",
+      "y": 270
+    }
+  }
+}

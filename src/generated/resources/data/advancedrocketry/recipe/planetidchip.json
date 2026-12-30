@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    {
+      "item": "advancedrocketry:satelliteidchip"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:planetidchip"
+  }
+}

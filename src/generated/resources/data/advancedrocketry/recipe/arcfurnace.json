@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:nether_bricks"
+    },
+    "b": {
+      "tag": "c:ingots/copper"
+    },
+    "c": {
+      "item": "advancedrocketry:blastbrick"
+    },
+    "e": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "g": {
+      "item": "advancedrocketry:user_interface"
+    },
+    "i": {
+      "item": "advancedrocketry:item_io_circuit"
+    }
+  },
+  "pattern": [
+    "aga",
+    "ice",
+    "aba"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:arcfurnace"
+  }
+}

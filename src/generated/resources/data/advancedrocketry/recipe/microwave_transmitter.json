@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "o": {
+      "item": "advancedrocketry:lens"
+    },
+    "p": {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    "r": {
+      "item": "advancedrocketry:wafer"
+    },
+    "w": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    "owo",
+    "rpr"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:microwave_transmitter"
+  }
+}

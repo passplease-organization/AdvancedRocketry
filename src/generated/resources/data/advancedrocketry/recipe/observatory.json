@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/iron"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "g": {
+      "tag": "c:glass_panes/colorless"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    },
+    "u": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "gug",
+    " b ",
+    "rrr"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:observatory"
+  }
+}

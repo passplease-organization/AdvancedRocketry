@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:fans/steel"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/tin"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "f": {
+      "tag": "c:fans/steel"
+    },
+    "g": {
+      "tag": "c:user_interfaces"
+    },
+    "l": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    },
+    "p": {
+      "tag": "c:plates/tin"
+    }
+  },
+  "pattern": [
+    "bgb",
+    "lbf",
+    "ppp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:fuelingstation"
+  }
+}

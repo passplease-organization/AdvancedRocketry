@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "advancedrocketry:block/lightwood_slab"
+    },
+    "type=double": {
+      "model": "advancedrocketry:block/planks"
+    },
+    "type=top": {
+      "model": "advancedrocketry:block/lightwood_slab_top"
+    }
+  }
+}

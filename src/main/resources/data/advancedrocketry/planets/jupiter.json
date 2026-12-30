@@ -1,0 +1,20 @@
+{
+  "name": "Jupiter",
+  "custom_icon": "gasgiantred",
+  "star": "advancedrocketry:sol",
+  "gravity": 2.53,
+  "atmosphere_density": 1600,
+  "has_oxygen": false,
+  "orbital_distance": 390,
+  "rotational_period": 9920,
+  "orbital_theta": 3.69,
+  "sky_color": [
+    0.86,
+    0.72,
+    0.54
+  ],
+  "gas_giant": true,
+  "harvestable_gases": [
+    "advancedrocketry:hydrogen"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "advancedrocketry:chemicalreactor",
+  "energy_per_tick": 20,
+  "item": {
+    "damage": 32766,
+    "ingredient": {
+      "item": "advancedrocketry:carbonscrubbercartridge"
+    }
+  },
+  "results": [
+    {
+      "count": 1,
+      "id": "advancedrocketry:carbonscrubbercartridge"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:charcoal"
+    }
+  ],
+  "ticks": 40
+}

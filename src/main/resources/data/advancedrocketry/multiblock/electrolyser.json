@@ -1,0 +1,12 @@
+{
+  "cells": [
+    {"offset": [1, 1, -1], "structure_type": "advancedrocketry:energy_input", "role": "advancedrocketry:energy_input"},
+    {"offset": [0, 1, -1], "tag": "advancedrocketry:coils"},
+    {"offset": [-1, 1, -1], "structure_type": "advancedrocketry:energy_input", "role": "advancedrocketry:energy_input"},
+    {"offset": [1, 0, 0], "structure_type": "advancedrocketry:fluid_output", "role": "advancedrocketry:fluid_output"},
+    {"offset": [-1, 0, 0], "structure_type": "advancedrocketry:fluid_output", "role": "advancedrocketry:fluid_output_2"},
+    {"offset": [1, 0, -1], "structure_type": "advancedrocketry:structure_block"},
+    {"offset": [0, 0, -1], "structure_type": "advancedrocketry:fluid_input", "role": "advancedrocketry:fluid_input"},
+    {"offset": [-1, 0, -1], "structure_type": "advancedrocketry:structure_block"}
+  ]
+}

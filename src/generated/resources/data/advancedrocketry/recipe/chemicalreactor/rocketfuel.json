@@ -1,0 +1,21 @@
+{
+  "type": "advancedrocketry:chemicalreactor",
+  "energy_per_tick": 10,
+  "fluids": [
+    {
+      "amount": 10,
+      "fluid": "oxygen"
+    },
+    {
+      "amount": 10,
+      "fluid": "hydrogen"
+    }
+  ],
+  "products": [
+    {
+      "amount": 20,
+      "fluid": "rocket_fuel"
+    }
+  ],
+  "ticks": 100
+}

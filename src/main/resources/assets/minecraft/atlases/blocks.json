@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:blocks/fluid/oxygen_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:blocks/fluid/oxygen_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:blocks/fluid/lava_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:blocks/fluid/lava_flow"
+    }
+  ]
+}

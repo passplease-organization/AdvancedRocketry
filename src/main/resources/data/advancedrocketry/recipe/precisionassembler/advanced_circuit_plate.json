@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:ingots/gold"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:wafer"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:advanced_circuit_plate",
+    "count": 1
+  },
+  "ticks": 900,
+  "energy_per_tick": 100
+}

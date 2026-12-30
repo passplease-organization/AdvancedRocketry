@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "connections=0": {
+      "model": "advancedrocketry:block/launchpad_all"
+    },
+    "connections=1": {
+      "model": "advancedrocketry:block/launchpad_nredge"
+    },
+    "connections=10": {
+      "model": "advancedrocketry:block/launchpad_ycross"
+    },
+    "connections=11": {
+      "model": "advancedrocketry:block/launchpad_leftedge"
+    },
+    "connections=12": {
+      "model": "advancedrocketry:block/launchpad_blcorner"
+    },
+    "connections=13": {
+      "model": "advancedrocketry:block/launchpad_topedge"
+    },
+    "connections=14": {
+      "model": "advancedrocketry:block/launchpad_rightedge"
+    },
+    "connections=15": {
+      "model": "advancedrocketry:block/launchpad_noedge"
+    },
+    "connections=2": {
+      "model": "advancedrocketry:block/launchpad_ntedge"
+    },
+    "connections=3": {
+      "model": "advancedrocketry:block/launchpad_trcorner"
+    },
+    "connections=4": {
+      "model": "advancedrocketry:block/launchpad_nledge"
+    },
+    "connections=5": {
+      "model": "advancedrocketry:block/launchpad_xcross"
+    },
+    "connections=6": {
+      "model": "advancedrocketry:block/launchpad_tlcorner"
+    },
+    "connections=7": {
+      "model": "advancedrocketry:block/launchpad_bottomedge"
+    },
+    "connections=8": {
+      "model": "advancedrocketry:block/launchpad_nbedge"
+    },
+    "connections=9": {
+      "model": "advancedrocketry:block/launchpad_brcorner"
+    }
+  }
+}

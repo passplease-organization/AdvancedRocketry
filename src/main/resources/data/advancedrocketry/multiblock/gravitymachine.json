@@ -1,0 +1,9 @@
+{
+  "cells": [
+    {"offset":[0,-1,0],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[1,-1,0],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[-1,-1,0],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,-1,1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,-1,-1],"structure_type":"advancedrocketry:advanced_structure_block"}
+  ]
+}

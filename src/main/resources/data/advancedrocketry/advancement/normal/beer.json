@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tnt"
+    },
+    "title": {
+      "translate": "advancement.beerOnTheSun"
+    },
+    "description": {
+      "translate": "advancement.beerOnTheSun.desc"
+    },
+    "hidden": true
+  },
+  "parent": "advancedrocketry:normal/root",
+  "criteria": {
+    "beer": {
+      "trigger": "advancedrocketry:beer"
+    }
+  }
+}

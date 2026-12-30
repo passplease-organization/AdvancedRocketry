@@ -1,0 +1,9 @@
+{
+  "values": [
+    "advancedrocketry:jetpack",
+    "advancedrocketry:low_pressure_tank",
+    "advancedrocketry:pressure_tank",
+    "advancedrocketry:high_pressure_tank",
+    "advancedrocketry:super_high_pressure_tank"
+  ]
+}

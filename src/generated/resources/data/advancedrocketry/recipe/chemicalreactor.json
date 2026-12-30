@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "d": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    },
+    "p": {
+      "tag": "c:plates/gold"
+    },
+    "r": {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "psp",
+    "abc",
+    "rdr"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:chemicalreactor"
+  }
+}

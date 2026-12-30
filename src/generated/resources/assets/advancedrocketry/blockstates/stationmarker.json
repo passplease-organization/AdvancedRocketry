@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "advancedrocketry:block/stationmarker",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "advancedrocketry:block/stationmarker",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/stationmarker",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/stationmarker",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "advancedrocketry:block/stationmarker"
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/stationmarker",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

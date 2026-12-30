@@ -1,0 +1,17 @@
+{
+  "type": "advancedrocketry:crystallizer",
+  "ingredients": [
+    {
+      "tag": "c:ingots/silicon"
+    },
+    {
+      "tag": "c:nuggets/silicon"
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:silicon_boule",
+    "count": 1
+  },
+  "ticks": 300,
+  "energy_per_tick": 20
+}

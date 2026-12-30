@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:warpcore"
+    },
+    "title": {
+      "translate": "advancement.givingItAllShesGot"
+    },
+    "description": {
+      "translate": "advancement.givingItAllShesGot.desc"
+    }
+  },
+  "parent": "advancedrocketry:normal/warp",
+  "criteria": {
+    "givingitallshesgot": {
+      "trigger": "advancedrocketry:givingitallshesgot"
+    }
+  }
+}

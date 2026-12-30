@@ -1,0 +1,228 @@
+plugins {
+    id "idea"
+    id "java-library"
+    id "net.neoforged.gradle.userdev" version "7.0.170"
+    id "maven-publish"
+}
+
+version = mod_version
+group = mod_group_id
+
+tasks.named('wrapper', Wrapper).configure {
+    distributionType = Wrapper.DistributionType.BIN
+}
+
+repositories{
+    maven { url = "https://www.cursemaven.com" }
+    maven {
+        url = "https://maven.ryanhcode.dev/releases"
+        content { includeGroup("dev.ryanhcode.sable-companion") }
+    }
+    mavenLocal()
+    mavenCentral()
+}
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+
+runs{
+    configureEach {
+        systemProperty 'neoforge.logging.markers', 'REGISTRIES'
+        systemProperty 'neoforge.logging.console.level', 'debug'
+
+        modSource project.sourceSets.main
+    }
+
+    client {
+        systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+    }
+
+    server {
+        systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        argument '--nogui'
+    }
+
+    gameTestServer {
+        systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+    }
+
+    data {
+        arguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+    }
+}
+
+// 航空学发布包仅包含 jarjar；编译父子轴承适配器需要暴露内嵌 Simulated 与 Create 的 Ponder 类型。
+configurations {
+    createCompileBundle {
+        canBeConsumed = false
+        canBeResolved = true
+        transitive = false
+    }
+    aeronauticsCompileBundle {
+        canBeConsumed = false
+        canBeResolved = true
+        transitive = false
+    }
+}
+def aeronauticsCompileDir = layout.buildDirectory.dir('aeronautics-compile-deps')
+def extractAeronauticsCompileDependency = tasks.register('extractAeronauticsCompileDependency', Sync) {
+    from({ zipTree(configurations.aeronauticsCompileBundle.singleFile) })
+    from({ zipTree(configurations.createCompileBundle.singleFile) })
+    include 'META-INF/jarjar/dev.simulated_team.simulated.simulated-*.jar', 'META-INF/jarjar/ponder-neoforge-*.jar'
+    eachFile { details -> details.path = details.name }
+    includeEmptyDirs = false
+    into aeronauticsCompileDir
+}
+
+dependencies{
+    implementation "net.neoforged:neoforge:${neo_version}"
+    implementation "curse.maven:jei-238222:9882346"
+    runtimeOnly "curse.maven:mezzconfig-1689768:9374030"
+    implementation "curse.maven:emi-580555:8081408"
+
+    runtimeOnly("curse.maven:anvilcraft-986251:9556690")
+    def createArtifact = "curse.maven:create-328085:7963363"
+    implementation createArtifact
+    createCompileBundle createArtifact
+    implementation "curse.maven:sable-1312371:9043865"
+    // Sable 2.0.6 内嵌 Companion 1.6.0；开发编译需要单独暴露其坐标变换类型。
+    compileOnly "dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:1.6.0"
+    implementation "curse.maven:create-aeronautics-676721:9711672"
+    aeronauticsCompileBundle "curse.maven:create-aeronautics-676721:9711672"
+    compileOnly files(provider {
+        fileTree(aeronauticsCompileDir) { include '*.jar' }
+    }).builtBy(extractAeronauticsCompileDependency)
+    runtimeOnly("curse.maven:mekanism-268560:7904058")
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    // 仅让本模组已生成的模型和方块状态覆盖同路径的旧资源。其他重复文件仍由 Gradle 报错。
+    def legacy = file('src/main/resources')
+    def generated = file('src/generated/resources')
+    exclude { entry ->
+        !entry.directory && entry.file.toPath().startsWith(legacy.toPath()) &&
+                (entry.path.startsWith("assets/${project.mod_id}/models/") ||
+                 entry.path.startsWith("assets/${project.mod_id}/blockstates/")) &&
+                new File(generated, entry.path).isFile()
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+minecraft{
+    accessTransformers{
+        file(ATFile)
+    }
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
+
+// Inspect the finished jar without running the mod or adding the verifier to the distribution.
+def compileGameTestVerifier = tasks.register('compileGameTestVerifier', JavaCompile) {
+    source = fileTree('tools/gametest') { include '*.java' }
+    classpath = sourceSets.main.compileClasspath
+    destinationDirectory = layout.buildDirectory.dir('gametest-verifier')
+    options.compilerArgs.add('-proc:none')
+}
+
+def verifyGameTestTemplates = tasks.register('verifyGameTestTemplates', JavaExec) {
+    group = 'verification'
+    description = 'Validate GameTest template references and structure NBT in the mod jar.'
+    def artifact = tasks.named('jar', Jar).flatMap { it.archiveFile }
+    inputs.file(artifact)
+    classpath = files(compileGameTestVerifier) + sourceSets.main.compileClasspath
+    mainClass = 'CheckGameTestTemplates'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    args artifact.get().asFile.absolutePath
+}
+
+tasks.named('check') { dependsOn verifyGameTestTemplates }
+
+// GameTestServer builds worlds from minecraft:flat and ignores standalone LevelStems.
+// Keep the override in the test save only, outside all mod resource directories.
+tasks.configureEach { task ->
+    if (task.name == 'runGameTestServer') {
+        task.doFirst {
+            def pack = new File(task.workingDir, 'world/datapacks/ar_gametest_dimensions')
+            def path = 'data/minecraft/worldgen/world_preset/flat.json'
+            def vanilla = task.classpath.files.find { it.name.endsWith('client-extra.jar') }
+            if (!vanilla) throw new GradleException('Missing vanilla client-extra.jar for GameTest preset')
+            def json = new groovy.json.JsonSlurper()
+            def preset = new java.util.zip.ZipFile(vanilla).withCloseable { zip ->
+                json.parse(zip.getInputStream(zip.getEntry(path)))
+            }
+            def resources = sourceSets.main.output.resourcesDir
+            ['test', project.mod_id].each { namespace ->
+                def root = new File(resources, "data/${namespace}/dimension")
+                fileTree(root).matching { include '**/*.json' }.each { dimension ->
+                    def name = root.toPath().relativize(dimension.toPath()).toString()
+                            .replace(File.separator, '/').replaceFirst(/\.json$/, '')
+                    preset.dimensions["${namespace}:${name}".toString()] = json.parse(dimension)
+                }
+            }
+            // A separate flat world for the drill. Solar tests require sky_plain to stay unbound.
+            preset.dimensions['test:laser_empty'] = preset.dimensions['test:sky_plain']
+            // Satellite scans need empty columns in ore_a/b. Only the drill fixtures enable decoration.
+            ['ore_a', 'ore_b'].each { name ->
+                def drill = json.parse(new File(resources, "data/test/dimension/${name}.json"))
+                drill.generator.settings.layers = [[height: 1, block: 'minecraft:stone']]
+                drill.generator.settings.features = true
+                preset.dimensions["test:laser_${name}".toString()] = drill
+            }
+            def output = new File(pack, path)
+            output.parentFile.mkdirs()
+            output.setText(groovy.json.JsonOutput.toJson(preset), 'UTF-8')
+            new File(pack, 'pack.mcmeta').setText('{"pack":{"pack_format":48,"description":"AR GameTest dimensions"}}', 'UTF-8')
+        }
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "tag": "c:gears/steel"
+    },
+    "b": {
+      "tag": "c:user_interfaces"
+    },
+    "c": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "d": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "e": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "aba",
+    "cde",
+    "opo"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:cuttingmachine"
+  }
+}

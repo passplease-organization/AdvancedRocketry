@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/biomescanner",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/biomescanner"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/biomescanner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/biomescanner",
+      "y": 270
+    }
+  }
+}

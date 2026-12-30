@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:structure_block"
+    },
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "tag": "c:user_interfaces"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:orientationcontroller"
+  }
+}

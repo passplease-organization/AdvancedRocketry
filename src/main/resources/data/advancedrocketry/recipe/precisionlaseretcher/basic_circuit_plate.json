@@ -1,0 +1,30 @@
+{
+  "type": "advancedrocketry:precisionlaseretcher",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:plates/gold"
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "c:dusts/redstone"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:wafer"
+      },
+      "count": 4
+    }
+  ],
+  "catalyst": {
+    "tag": "advancedrocketry:precision_laser_etcher_lenses"
+  },
+  "result": {
+    "id": "advancedrocketry:basic_circuit_plate",
+    "count": 2
+  },
+  "ticks": 1200,
+  "energy_per_tick": 400
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:aluminum_coil"
+    },
+    "d": {
+      "item": "advancedrocketry:control_io_circuit"
+    }
+  },
+  "pattern": [
+    " d ",
+    "aba",
+    "ccc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:spaceelevatorcontroller"
+  }
+}

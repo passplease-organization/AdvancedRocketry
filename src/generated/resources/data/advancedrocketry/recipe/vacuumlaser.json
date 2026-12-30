@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "type": "neoforge:components",
+      "components": {
+        "minecraft:block_state": {
+          "type": "ruby"
+        }
+      },
+      "items": "advancedrocketry:crystal"
+    },
+    "l": {
+      "item": "advancedrocketry:blocklens"
+    },
+    "p": {
+      "tag": "c:plates/aluminum"
+    },
+    "s": {
+      "item": "advancedrocketry:structure_block"
+    }
+  },
+  "pattern": [
+    " l ",
+    "pcp",
+    "psp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:vacuumlaser"
+  }
+}

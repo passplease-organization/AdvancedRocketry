@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:rollingmachine"
+    },
+    "title": {
+      "translate": "advancement.rollin"
+    },
+    "description": {
+      "translate": "advancement.rollin.desc"
+    }
+  },
+  "parent": "advancedrocketry:normal/holographic",
+  "criteria": {
+    "warp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advancedrocketry:rollingmachine"
+          }
+        ]
+      }
+    }
+  }
+}

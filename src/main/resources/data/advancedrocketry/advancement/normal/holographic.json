@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:holoprojector"
+    },
+    "title": {
+      "translate": "advancement.holographic"
+    },
+    "description": {
+      "translate": "advancement.holographic.desc"
+    },
+    "hidden": true
+  },
+  "parent": "advancedrocketry:normal/blockpresser",
+  "criteria": {
+    "projector": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advancedrocketry:holoprojector"
+          }
+        ]
+      }
+    }
+  }
+}

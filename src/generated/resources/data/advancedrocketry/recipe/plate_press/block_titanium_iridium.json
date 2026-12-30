@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/titanium_iridium"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:titanium_iridium_plate"
+  }
+}

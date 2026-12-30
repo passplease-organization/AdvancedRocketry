@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "advancedrocketry:dataunit"
+    },
+    "m": {
+      "item": "advancedrocketry:structure_block"
+    }
+  },
+  "pattern": [
+    "m",
+    "c"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:databus"
+  }
+}

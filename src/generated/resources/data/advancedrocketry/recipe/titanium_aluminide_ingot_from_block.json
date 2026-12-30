@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:titanium_aluminide_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "advancedrocketry:titanium_aluminide_ingot"
+  }
+}

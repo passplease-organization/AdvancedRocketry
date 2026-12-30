@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:advanced_battery"
+    },
+    "c": {
+      "tag": "c:gems/dilithium"
+    },
+    "e": {
+      "item": "advancedrocketry:rocketmotor"
+    },
+    "i": {
+      "tag": "c:user_interfaces"
+    },
+    "s": {
+      "item": "advancedrocketry:structuretower"
+    }
+  },
+  "pattern": [
+    "bib",
+    "csc",
+    "e e"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:hovercraft"
+  }
+}

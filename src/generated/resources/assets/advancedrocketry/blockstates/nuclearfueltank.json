@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "tankstates=bottom": {
+      "model": "advancedrocketry:block/fueltank_bottom"
+    },
+    "tankstates=middle": {
+      "model": "advancedrocketry:block/fueltank_middle"
+    },
+    "tankstates=top": {
+      "model": "advancedrocketry:block/fueltank_top"
+    }
+  }
+}

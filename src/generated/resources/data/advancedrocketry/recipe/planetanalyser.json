@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/tin"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:planetidchip"
+    },
+    "p": {
+      "tag": "c:plates/tin"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    },
+    "t": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    "tst",
+    "pbp",
+    "cpc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:planetanalyser"
+  }
+}

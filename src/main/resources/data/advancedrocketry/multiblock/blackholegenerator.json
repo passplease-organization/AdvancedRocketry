@@ -1,0 +1,13 @@
+{
+  "cells": [
+    {"offset":[0,-3,-1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,-2,-1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,-1,-1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,0,-1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,1,-1],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[0,-1,0],"structure_type":"advancedrocketry:advanced_structure_block"},
+    {"offset":[-1,0,-1],"any_of":[{"structure_type":"advancedrocketry:advanced_structure_block"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[1,0,-1],"any_of":[{"structure_type":"advancedrocketry:advanced_structure_block"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[0,0,-2],"any_of":[{"structure_type":"advancedrocketry:advanced_structure_block"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]}
+  ]
+}

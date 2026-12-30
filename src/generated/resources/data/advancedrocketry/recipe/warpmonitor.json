@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "i": {
+      "tag": "c:user_interfaces"
+    },
+    "o": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "pip",
+    "obo",
+    "pcp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:warpmonitor"
+  }
+}

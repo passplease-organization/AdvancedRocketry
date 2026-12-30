@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:cuttingmachine",
+  "ingredient": {
+    "tag": "c:boules/silicon"
+  },
+  "result": {
+    "id": "advancedrocketry:wafer",
+    "count": 4
+  },
+  "ticks": 300,
+  "energy_per_tick": 100,
+  "vanilla_wood": false
+}

@@ -1,0 +1,59 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/titanium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:anvil"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    "d": {
+      "item": "advancedrocketry:dataunit"
+    },
+    "h": {
+      "item": "minecraft:hopper"
+    },
+    "m": [
+      {
+        "item": "advancedrocketry:motor"
+      },
+      {
+        "item": "advancedrocketry:advancedmotor"
+      },
+      {
+        "item": "advancedrocketry:enhancedmotor"
+      },
+      {
+        "item": "advancedrocketry:elitemotor"
+      }
+    ],
+    "s": {
+      "item": "advancedrocketry:sawblade"
+    },
+    "t": {
+      "tag": "c:plates/titanium"
+    }
+  },
+  "pattern": [
+    "dht",
+    "cbc",
+    "mas"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:satellitebuilder"
+  }
+}

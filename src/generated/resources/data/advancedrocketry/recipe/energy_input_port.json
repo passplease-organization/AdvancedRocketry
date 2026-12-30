@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:batteries/basic"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "s": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "x": {
+      "tag": "c:batteries/basic"
+    }
+  },
+  "pattern": [
+    " x ",
+    "xsx",
+    " x "
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:energy_input_port"
+  }
+}

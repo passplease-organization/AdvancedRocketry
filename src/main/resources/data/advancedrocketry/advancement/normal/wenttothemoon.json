@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:spaceboots"
+    },
+    "title": {
+      "translate": "advancement.weReallyWentToTheMoon"
+    },
+    "description": {
+      "translate": "advancement.weReallyWentToTheMoon.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "advancedrocketry:normal/moonlanding",
+  "criteria": {
+    "wenttothemoon": {
+      "trigger": "advancedrocketry:wenttothemoon"
+    }
+  }
+}

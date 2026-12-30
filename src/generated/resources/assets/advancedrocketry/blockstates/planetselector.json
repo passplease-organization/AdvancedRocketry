@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/planetselector",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/planetselector"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/planetselector",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/planetselector",
+      "y": 270
+    }
+  }
+}

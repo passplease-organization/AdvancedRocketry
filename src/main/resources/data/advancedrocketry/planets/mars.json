@@ -1,0 +1,17 @@
+{
+  "name": "Mars",
+  "custom_icon": "marslike",
+  "star": "advancedrocketry:sol",
+  "gravity": 0.38,
+  "atmosphere_density": 1,
+  "has_oxygen": false,
+  "orbital_distance": 152,
+  "rotational_period": 24600,
+  "orbital_theta": 2.14,
+  "sky_color": [
+    0.87,
+    0.46,
+    0.32
+  ],
+  "dimension": "advancedrocketry:mars"
+}

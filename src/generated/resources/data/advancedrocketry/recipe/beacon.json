@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:copper_coil"
+    },
+    "d": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "s": {
+      "tag": "c:sheets/iron"
+    },
+    "t": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    " c ",
+    "dbt",
+    "scs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:beacon"
+  }
+}

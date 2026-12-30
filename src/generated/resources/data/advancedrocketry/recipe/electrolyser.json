@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "d": {
+      "item": "advancedrocketry:basic_circuit"
+    },
+    "e": {
+      "item": "minecraft:redstone_torch"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "psp",
+    "abc",
+    "ded"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:electrolyser"
+  }
+}

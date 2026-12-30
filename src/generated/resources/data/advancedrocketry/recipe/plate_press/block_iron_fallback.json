@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:item_exists",
+        "item": "create:iron_sheet"
+      }
+    }
+  ],
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/iron"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:iron_plate"
+  }
+}

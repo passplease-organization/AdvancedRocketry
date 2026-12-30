@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "advancedrocketry:blocks/leaves_alien"
+  },
+  "render_type": "minecraft:cutout_mipped"
+}

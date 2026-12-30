@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "surface": "minecraft:grass_block",
+    "generation": {
+      "seed_offset": 11,
+      "sea_level": 74,
+      "ocean": "minecraft:water",
+      "stone": "minecraft:stone",
+      "craters": false,
+      "volcanoes": false,
+      "geodes": false,
+      "structures": false,
+      "biomes": { "minecraft:plains": 1 },
+      "pressure": 100,
+      "rivers": false,
+      "caves": true,
+      "cave_world": false
+    }
+  }
+}

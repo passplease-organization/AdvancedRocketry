@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:item_input_port"
+    },
+    {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:rocketloader"
+  }
+}

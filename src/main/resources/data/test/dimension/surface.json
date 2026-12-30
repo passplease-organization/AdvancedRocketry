@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:plains",
+      "structure_overrides": [],
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "height": 2
+        }
+      ],
+      "lakes": false,
+      "features": false
+    }
+  }
+}

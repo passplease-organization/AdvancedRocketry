@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "generation": {
+      "seed_offset": 74232,
+      "sea_level": 52,
+      "ocean": "minecraft:lava",
+      "stone": "minecraft:stone",
+      "pressure": 1600,
+      "craters": false,
+      "volcanoes": true,
+      "geodes": true,
+      "structures": false,
+      "caves": true,
+      "biomes": {
+        "advancedrocketry:volcanicbarren": 3,
+        "advancedrocketry:volcanic": 1
+      }
+    }
+  }
+}

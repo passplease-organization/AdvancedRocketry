@@ -1,0 +1,7 @@
+{
+  "name": "Sol",
+  "random_gas_giants": 1,
+  "random_moons": 10,
+  "random_planets": 9,
+  "temperature": 100
+}

@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:glass_panes/colorless"
+      }
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "advancedrocketry:wirelesstransciever"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_unit": {
+      "conditions": {
+        "items": [
+          {
+            "items": "advancedrocketry:dataunit"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_unit"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "advancedrocketry:wirelesstransciever"
+    ]
+  }
+}

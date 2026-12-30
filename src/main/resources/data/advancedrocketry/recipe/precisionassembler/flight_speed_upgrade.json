@@ -1,0 +1,35 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:gems/diamond"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:advanced_circuit"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:control_io_circuit"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:fire_charge"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:flight_speed_upgrade",
+    "count": 1
+  },
+  "ticks": 200,
+  "energy_per_tick": 1
+}

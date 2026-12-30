@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/solararray",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/solararray"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/solararray",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/solararray",
+      "y": 270
+    }
+  }
+}

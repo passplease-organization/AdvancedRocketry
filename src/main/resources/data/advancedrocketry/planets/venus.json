@@ -1,0 +1,17 @@
+{
+  "name": "Venus",
+  "custom_icon": "venusian",
+  "star": "advancedrocketry:sol",
+  "gravity": 0.9,
+  "atmosphere_density": 1600,
+  "has_oxygen": false,
+  "orbital_distance": 72,
+  "rotational_period": 5832000,
+  "orbital_theta": 1.28,
+  "sky_color": [
+    0.92,
+    0.56,
+    0.18
+  ],
+  "dimension": "advancedrocketry:venus"
+}

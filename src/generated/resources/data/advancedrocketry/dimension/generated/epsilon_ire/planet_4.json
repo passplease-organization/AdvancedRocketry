@@ -1,0 +1,7 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "random_dimension": "advancedrocketry:generated/epsilon_ire/planet_4"
+  }
+}

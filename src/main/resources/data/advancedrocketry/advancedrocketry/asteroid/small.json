@@ -1,0 +1,25 @@
+{
+  "distance": 10,
+  "mass": 200,
+  "mass_variability": 0.5,
+  "richness": 0.3,
+  "richness_variability": 0.5,
+  "probability": 20,
+  "ores": [
+    {
+      "id": "minecraft:iron_ore",
+      "tag": false,
+      "chance": 15
+    },
+    {
+      "id": "minecraft:gold_ore",
+      "tag": false,
+      "chance": 10
+    },
+    {
+      "id": "minecraft:redstone_ore",
+      "tag": false,
+      "chance": 10
+    }
+  ]
+}

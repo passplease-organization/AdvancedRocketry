@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "d": {
+      "tag": "c:fans/steel"
+    },
+    "e": {
+      "item": "advancedrocketry:copper_coil"
+    },
+    "t": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    " t ",
+    "abc",
+    "ded"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:railgun"
+  }
+}

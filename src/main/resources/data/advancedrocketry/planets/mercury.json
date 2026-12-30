@@ -1,0 +1,17 @@
+{
+  "name": "Mercury",
+  "custom_icon": "moon",
+  "star": "advancedrocketry:sol",
+  "gravity": 0.38,
+  "atmosphere_density": 0,
+  "has_oxygen": false,
+  "orbital_distance": 39,
+  "rotational_period": 1406400,
+  "orbital_theta": 0.41,
+  "sky_color": [
+    0.1,
+    0.1,
+    0.12
+  ],
+  "dimension": "advancedrocketry:mercury"
+}

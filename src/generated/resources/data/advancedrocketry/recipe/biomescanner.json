@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "tag": "c:batteries/basic"
+    },
+    "l": {
+      "item": "advancedrocketry:biome_changer_satellite"
+    },
+    "p": {
+      "tag": "c:plates/tin"
+    },
+    "s": {
+      "item": "advancedrocketry:structure_block"
+    }
+  },
+  "pattern": [
+    "plp",
+    "bsb",
+    "ppp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:biomescanner"
+  }
+}

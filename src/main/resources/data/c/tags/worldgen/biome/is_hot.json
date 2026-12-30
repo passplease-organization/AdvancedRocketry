@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "advancedrocketry:hotdryrock",
+    "advancedrocketry:volcanic",
+    "advancedrocketry:volcanicbarren",
+    "advancedrocketry:stormland",
+    "advancedrocketry:deepswamp",
+    "advancedrocketry:marsh"
+  ]
+}

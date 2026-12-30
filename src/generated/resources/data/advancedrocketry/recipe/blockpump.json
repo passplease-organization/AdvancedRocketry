@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "i": {
+      "tag": "c:plates/iron"
+    },
+    "p": {
+      "tag": "c:gears/steel"
+    },
+    "s": {
+      "item": "advancedrocketry:user_interface"
+    },
+    "t": {
+      "tag": "c:fans/steel"
+    }
+  },
+  "pattern": [
+    "psp",
+    "aba",
+    "iti"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:blockpump"
+  }
+}

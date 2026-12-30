@@ -1,0 +1,12 @@
+{
+  "type": "advancedrocketry:lathe",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "advancedrocketry:iron_rod",
+    "count": 2
+  },
+  "ticks": 300,
+  "energy_per_tick": 20
+}

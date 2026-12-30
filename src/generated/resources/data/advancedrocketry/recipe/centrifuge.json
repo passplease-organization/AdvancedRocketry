@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "g": {
+      "tag": "c:fans/steel"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "rsr",
+    "abc",
+    "pgp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:centrifuge"
+  }
+}

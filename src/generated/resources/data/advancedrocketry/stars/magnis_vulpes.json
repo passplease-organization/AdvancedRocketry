@@ -1,0 +1,10 @@
+{
+  "name": "Magnis Vulpes",
+  "position": [
+    -150,
+    -250
+  ],
+  "random_moons": 2,
+  "random_planets": 2,
+  "temperature": 70
+}

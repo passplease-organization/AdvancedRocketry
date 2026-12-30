@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:spacehelmet"
+    },
+    "title": {
+      "translate": "advancement.suitedUp"
+    },
+    "description": {
+      "translate": "advancement.suitedUp.desc"
+    }
+  },
+  "parent": "advancedrocketry:normal/root",
+  "criteria": {
+    "suited": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advancedrocketry:spaceboots"
+          },
+          {
+            "items": "advancedrocketry:spaceleggings"
+          },
+          {
+            "items": "advancedrocketry:spacehelmet"
+          },
+          {
+            "items": "advancedrocketry:spacechestplate"
+          }
+        ]
+      }
+    }
+  }
+}

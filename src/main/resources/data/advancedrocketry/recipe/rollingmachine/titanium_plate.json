@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/titanium"
+      }
+    }
+  ],
+  "type": "advancedrocketry:rollingmachine",
+  "ingredient": {
+    "tag": "c:ingots/titanium"
+  },
+  "count": 1,
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 100
+  },
+  "result": {
+    "id": "advancedrocketry:titanium_plate",
+    "count": 1
+  },
+  "ticks": 300,
+  "energy_per_tick": 20
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:iron_bars"
+    },
+    "f": {
+      "tag": "c:fans/steel"
+    },
+    "m": {
+      "tag": "c:motors"
+    },
+    "t": {
+      "item": "advancedrocketry:fueltank"
+    }
+  },
+  "pattern": [
+    "bfb",
+    "bmb",
+    "btb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:oxygenvent"
+  }
+}

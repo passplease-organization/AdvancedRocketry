@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:basic_battery"
+    },
+    "p": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "bpb",
+    "bpb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:advanced_battery"
+  }
+}

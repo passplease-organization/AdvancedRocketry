@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "tag": "c:fans/steel"
+    },
+    "r": {
+      "tag": "c:rods/iron"
+    },
+    "t": {
+      "item": "advancedrocketry:fueltank"
+    },
+    "w": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "wrw",
+    "wtw",
+    "wfw"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:spacechestplate"
+  }
+}

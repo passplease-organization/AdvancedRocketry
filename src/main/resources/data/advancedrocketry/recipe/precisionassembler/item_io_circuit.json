@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:plates/gold"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:plates/steel"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:item_io_circuit",
+    "count": 1
+  },
+  "ticks": 200,
+  "energy_per_tick": 10
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "b": {
+      "tag": "c:batteries/basic"
+    },
+    "g": {
+      "tag": "c:user_interfaces"
+    },
+    "i": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "l": {
+      "item": "minecraft:lever"
+    }
+  },
+  "pattern": [
+    "ial",
+    "bgb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:orescanner"
+  }
+}

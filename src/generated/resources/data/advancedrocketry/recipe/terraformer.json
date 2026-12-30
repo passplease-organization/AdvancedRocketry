@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/titanium_aluminide"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_structure_block"
+    },
+    "b": {
+      "tag": "c:batteries/basic"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "d": {
+      "tag": "c:gems/dilithium"
+    },
+    "g": {
+      "tag": "c:gears/titanium_aluminide"
+    },
+    "l": {
+      "item": "advancedrocketry:liquid_io_circuit"
+    }
+  },
+  "pattern": [
+    "gdg",
+    "lac",
+    "gbg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:terraformer"
+  }
+}

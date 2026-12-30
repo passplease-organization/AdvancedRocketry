@@ -1,0 +1,21 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "energy_per_tick": 1,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "advancedrocketry:tracking_circuit"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:anti_fog_visor"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:beaconfinder"
+  },
+  "ticks": 100
+}

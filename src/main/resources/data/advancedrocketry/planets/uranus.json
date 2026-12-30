@@ -1,0 +1,20 @@
+{
+  "name": "Uranus",
+  "custom_icon": "gasgiantblue",
+  "star": "advancedrocketry:sol",
+  "gravity": 0.89,
+  "atmosphere_density": 1600,
+  "has_oxygen": false,
+  "orbital_distance": 720,
+  "rotational_period": 17240,
+  "orbital_theta": 5.2,
+  "sky_color": [
+    0.52,
+    0.86,
+    0.9
+  ],
+  "gas_giant": true,
+  "harvestable_gases": [
+    "advancedrocketry:hydrogen"
+  ]
+}

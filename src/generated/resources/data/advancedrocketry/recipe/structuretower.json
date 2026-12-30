@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "x": {
+      "tag": "c:rods/steel"
+    }
+  },
+  "pattern": [
+    "xxx",
+    " x ",
+    "xxx"
+  ],
+  "result": {
+    "count": 8,
+    "id": "advancedrocketry:structuretower"
+  }
+}

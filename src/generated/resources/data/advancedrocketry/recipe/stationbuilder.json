@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/titanium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "d": {
+      "item": "advancedrocketry:dilithium_dust"
+    },
+    "g": {
+      "tag": "c:gears/titanium"
+    },
+    "s": {
+      "item": "advancedrocketry:rocketbuilder"
+    },
+    "u": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "udg",
+    "dsd",
+    "ada"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:stationbuilder"
+  }
+}

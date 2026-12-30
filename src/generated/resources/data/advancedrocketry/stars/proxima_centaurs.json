@@ -1,0 +1,10 @@
+{
+  "name": "Proxima Centaurs",
+  "position": [
+    -150,
+    250
+  ],
+  "random_moons": 3,
+  "random_planets": 3,
+  "temperature": 200
+}

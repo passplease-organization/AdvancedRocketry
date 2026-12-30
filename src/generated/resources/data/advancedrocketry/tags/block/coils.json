@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#c:coils/copper",
+    "#c:coils/gold",
+    "#c:coils/aluminum",
+    "#c:coils/titanium",
+    "#c:coils/iridium"
+  ]
+}

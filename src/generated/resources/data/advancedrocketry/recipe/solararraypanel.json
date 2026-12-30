@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "p": {
+      "item": "advancedrocketry:solarpanel"
+    },
+    "s": {
+      "item": "advancedrocketry:structuretower"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "psp",
+    "ppp"
+  ],
+  "result": {
+    "count": 8,
+    "id": "advancedrocketry:solararraypanel"
+  }
+}

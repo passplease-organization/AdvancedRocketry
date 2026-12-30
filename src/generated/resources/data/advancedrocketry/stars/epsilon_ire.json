@@ -1,0 +1,10 @@
+{
+  "name": "Epsilon ire",
+  "position": [
+    -200,
+    80
+  ],
+  "random_moons": 7,
+  "random_planets": 7,
+  "temperature": 170
+}

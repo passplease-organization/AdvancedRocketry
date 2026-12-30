@@ -1,0 +1,6 @@
+{
+  "parent": "advancedrocketry:block/ar_empty",
+  "textures": {
+    "particle": "minecraft:block/fire_0"
+  }
+}

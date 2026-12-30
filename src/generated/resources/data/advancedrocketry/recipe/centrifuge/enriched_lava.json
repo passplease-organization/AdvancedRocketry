@@ -1,0 +1,54 @@
+{
+  "type": "advancedrocketry:centrifuge",
+  "energy_per_tick": 10,
+  "fluid_outputs": [
+    {
+      "amount": 1000,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "input": {
+    "amount": 1000,
+    "fluid": "enriched_lava"
+  },
+  "outputs": [
+    {
+      "tag": "c:nuggets/copper",
+      "weight": 100
+    },
+    {
+      "tag": "c:nuggets/iron",
+      "weight": 100
+    },
+    {
+      "tag": "c:nuggets/tin",
+      "weight": 100
+    },
+    {
+      "tag": "c:nuggets/lead",
+      "weight": 100
+    },
+    {
+      "tag": "c:nuggets/silver",
+      "weight": 100
+    },
+    {
+      "tag": "c:nuggets/gold",
+      "weight": 75
+    },
+    {
+      "tag": "c:nuggets/diamond",
+      "weight": 10
+    },
+    {
+      "tag": "c:nuggets/uranium",
+      "weight": 10
+    },
+    {
+      "tag": "c:nuggets/iridium",
+      "weight": 1
+    }
+  ],
+  "rolls": 4,
+  "ticks": 200
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:piston"
+    },
+    "title": {
+      "translate": "advancement.flattening"
+    },
+    "description": {
+      "translate": "advancement.flattening.desc"
+    }
+  },
+  "parent": "advancedrocketry:normal/root",
+  "criteria": {
+    "warp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "advancedrocketry:platepress"
+          }
+        ]
+      }
+    }
+  }
+}

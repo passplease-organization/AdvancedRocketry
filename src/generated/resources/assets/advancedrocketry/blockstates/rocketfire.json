@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=1": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    },
+    "level=10": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=11": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    },
+    "level=12": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=13": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=14": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=15": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    },
+    "level=2": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=3": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=4": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    },
+    "level=5": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=6": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=7": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    },
+    "level=8": {
+      "model": "advancedrocketry:block/rocketfire_empty"
+    },
+    "level=9": {
+      "model": "advancedrocketry:block/rocketfire_visible"
+    }
+  }
+}

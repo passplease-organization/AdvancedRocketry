@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "g": {
+      "tag": "c:plates/gold"
+    },
+    "o": {
+      "item": "advancedrocketry:optical_sensor"
+    },
+    "t": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    "ggg",
+    "tbc",
+    "aoa"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:microwavereciever"
+  }
+}

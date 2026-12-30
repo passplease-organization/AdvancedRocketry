@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/block",
+  "flip_v": true,
+  "loader": "neoforge:obj",
+  "model": "advancedrocketry:models/block/models/middletank.obj",
+  "textures": {
+    "particle": "advancedrocketry:models/tank"
+  }
+}

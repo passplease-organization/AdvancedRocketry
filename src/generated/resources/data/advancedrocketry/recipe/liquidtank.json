@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "tag": "c:glass_panes/colorless"
+    },
+    "t": {
+      "item": "advancedrocketry:super_high_pressure_tank"
+    }
+  },
+  "pattern": [
+    "tgt",
+    "tgt",
+    "tgt"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:liquidtank"
+  }
+}

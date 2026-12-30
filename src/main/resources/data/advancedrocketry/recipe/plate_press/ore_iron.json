@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekanism:dust_iron"
+    }
+  ],
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:ores/iron"
+  },
+  "result": {
+    "count": 2,
+    "id": "mekanism:dust_iron"
+  }
+}

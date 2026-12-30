@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cauldron",
+  "ambientocclusion": false,
+  "textures": {
+    "bottom": "advancedrocketry:blocks/qcrucible_bottom",
+    "inside": "advancedrocketry:blocks/qcrucible_inner",
+    "particle": "advancedrocketry:blocks/qcrucible_side",
+    "side": "advancedrocketry:blocks/qcrucible_side",
+    "top": "advancedrocketry:blocks/qcrucible_top"
+  }
+}

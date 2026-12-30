@@ -1,0 +1,8 @@
+{
+  "type": "advancedrocketry:electrolyser",
+  "input": {"id": "minecraft:water", "amount": 10},
+  "first": {"fluid": "hydrogen", "amount": 100},
+  "second": {"fluid": "oxygen", "amount": 100},
+  "ticks": 100,
+  "energy_per_tick": 20
+}

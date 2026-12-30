@@ -1,0 +1,13 @@
+{
+  "cells": [
+    {"offset":[1,0,-1],"structure_type":"advancedrocketry:fluid_input","role":"advancedrocketry:fluid_input"},
+    {"offset":[0,0,-1],"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},
+    {"offset":[-1,0,-1],"structure_type":"advancedrocketry:fluid_input","role":"advancedrocketry:fluid_input_2"},
+    {"offset":[1,-1,0],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[0,-1,0],"structure_type":"advancedrocketry:motor"},
+    {"offset":[-1,-1,0],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[1,-1,-1],"structure_type":"advancedrocketry:fluid_output","role":"advancedrocketry:fluid_output"},
+    {"offset":[0,-1,-1],"structure_type":"advancedrocketry:item_output","role":"advancedrocketry:item_output"},
+    {"offset":[-1,-1,-1],"structure_type":"advancedrocketry:fluid_output","role":"advancedrocketry:fluid_output_2"}
+  ]
+}

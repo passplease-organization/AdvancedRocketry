@@ -1,0 +1,7 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "random_dimension": "advancedrocketry:generated/proxima_centaurs/planet_1"
+  }
+}

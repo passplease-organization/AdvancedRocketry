@@ -1,0 +1,6 @@
+{
+  "dimension": "minecraft:overworld",
+  "is_known": true,
+  "name": "Earth",
+  "star": "advancedrocketry:sol"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "surface": "minecraft:sand",
+    "generation": {
+      "seed_offset": 19,
+      "sea_level": 63,
+      "ocean": "minecraft:water",
+      "stone": "minecraft:stone",
+      "craters": false,
+      "volcanoes": false,
+      "geodes": false,
+      "structures": false,
+      "biomes": { "minecraft:desert": 2, "minecraft:savanna": 2 },
+      "pressure": 100,
+      "rivers": false,
+      "caves": false,
+      "cave_world": false
+    }
+  }
+}

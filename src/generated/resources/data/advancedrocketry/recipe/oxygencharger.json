@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "minecraft:heavy_weighted_pressure_plate"
+    },
+    "f": {
+      "tag": "c:fans/steel"
+    },
+    "i": {
+      "tag": "c:user_interfaces"
+    },
+    "p": {
+      "tag": "c:plates/steel"
+    },
+    "t": {
+      "item": "advancedrocketry:fueltank"
+    }
+  },
+  "pattern": [
+    "fif",
+    "tbt",
+    "pcp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:oxygencharger"
+  }
+}

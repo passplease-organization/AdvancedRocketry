@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/rocketunloader",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/rocketunloader"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/rocketunloader",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/rocketunloader",
+      "y": 270
+    }
+  }
+}

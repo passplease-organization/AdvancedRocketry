@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,hidden=false": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 90
+    },
+    "facing=east,hidden=true": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 90
+    },
+    "facing=north,hidden=false": {
+      "model": "advancedrocketry:block/chemicalreactor"
+    },
+    "facing=north,hidden=true": {
+      "model": "advancedrocketry:block/chemicalreactor"
+    },
+    "facing=south,hidden=false": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 180
+    },
+    "facing=south,hidden=true": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 180
+    },
+    "facing=west,hidden=false": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 270
+    },
+    "facing=west,hidden=true": {
+      "model": "advancedrocketry:block/chemicalreactor",
+      "y": 270
+    }
+  }
+}

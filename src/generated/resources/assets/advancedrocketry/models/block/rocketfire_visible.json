@@ -1,0 +1,9 @@
+{
+  "parent": "advancedrocketry:block/fire",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "fire0": "minecraft:block/fire_0",
+    "fire1": "minecraft:block/fire_1",
+    "particle": "minecraft:block/fire_0"
+  }
+}

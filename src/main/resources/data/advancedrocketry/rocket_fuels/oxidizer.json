@@ -1,0 +1,6 @@
+{
+  "kind": "oxidizer",
+  "fluid": "advancedrocketry:oxygen",
+  "multiplier": 1,
+  "primary": true
+}

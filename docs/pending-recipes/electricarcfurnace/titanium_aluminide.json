@@ -1,0 +1,23 @@
+{
+  "type": "advancedrocketry:electricarcfurnace",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:ingots/aluminum"
+      },
+      "count": 7
+    },
+    {
+      "ingredient": {
+        "tag": "c:ingots/titanium"
+      },
+      "count": 3
+    }
+  ],
+  "result": {
+    "tag": "c:ingots/titanium_aluminide",
+    "count": 3
+  },
+  "ticks": 9000,
+  "energy_per_tick": 20
+}

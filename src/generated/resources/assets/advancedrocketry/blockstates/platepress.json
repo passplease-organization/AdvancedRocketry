@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "extended=false,facing=down": {
+      "model": "advancedrocketry:block/platepresser_normal",
+      "x": 180
+    },
+    "extended=false,facing=east": {
+      "model": "advancedrocketry:block/platepresser_normal",
+      "x": 90,
+      "y": 90
+    },
+    "extended=false,facing=north": {
+      "model": "advancedrocketry:block/platepresser_normal",
+      "x": 90
+    },
+    "extended=false,facing=south": {
+      "model": "advancedrocketry:block/platepresser_normal",
+      "x": 90,
+      "y": 180
+    },
+    "extended=false,facing=up": {
+      "model": "advancedrocketry:block/platepresser_normal"
+    },
+    "extended=false,facing=west": {
+      "model": "advancedrocketry:block/platepresser_normal",
+      "x": 90,
+      "y": 270
+    },
+    "extended=true,facing=down": {
+      "model": "advancedrocketry:block/platepresser_extended_normal",
+      "x": 180
+    },
+    "extended=true,facing=east": {
+      "model": "advancedrocketry:block/platepresser_extended_normal",
+      "x": 90,
+      "y": 90
+    },
+    "extended=true,facing=north": {
+      "model": "advancedrocketry:block/platepresser_extended_normal",
+      "x": 90
+    },
+    "extended=true,facing=south": {
+      "model": "advancedrocketry:block/platepresser_extended_normal",
+      "x": 90,
+      "y": 180
+    },
+    "extended=true,facing=up": {
+      "model": "advancedrocketry:block/platepresser_extended_normal"
+    },
+    "extended=true,facing=west": {
+      "model": "advancedrocketry:block/platepresser_extended_normal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

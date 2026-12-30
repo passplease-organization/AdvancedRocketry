@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/spacelaser",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/spacelaser"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/spacelaser",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/spacelaser",
+      "y": 270
+    }
+  }
+}

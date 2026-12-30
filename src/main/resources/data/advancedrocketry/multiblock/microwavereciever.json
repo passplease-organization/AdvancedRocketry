@@ -1,0 +1,28 @@
+{
+  "cells": [
+    {"offset":[-2,0,-2],"block":"advancedrocketry:solarpanel"},
+    {"offset":[-2,0,-1],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[-2,0,0],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[-2,0,1],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[-2,0,2],"block":"advancedrocketry:solarpanel"},
+    {"offset":[-1,0,-2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[-1,0,-1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[-1,0,0],"block":"advancedrocketry:solarpanel"},
+    {"offset":[-1,0,1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[-1,0,2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[0,0,-2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[0,0,-1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[0,0,1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[0,0,2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[1,0,-2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[1,0,-1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[1,0,0],"block":"advancedrocketry:solarpanel"},
+    {"offset":[1,0,1],"block":"advancedrocketry:solarpanel"},
+    {"offset":[1,0,2],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[2,0,-2],"block":"advancedrocketry:solarpanel"},
+    {"offset":[2,0,-1],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[2,0,0],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[2,0,1],"any_of":[{"block":"advancedrocketry:solarpanel"},{"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},{"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_output"}]},
+    {"offset":[2,0,2],"block":"advancedrocketry:solarpanel"}
+  ]
+}

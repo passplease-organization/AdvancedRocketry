@@ -1,0 +1,26 @@
+{
+  "name": "Saturn",
+  "custom_icon": "gasgiantbrown",
+  "star": "advancedrocketry:sol",
+  "gravity": 1.07,
+  "atmosphere_density": 1600,
+  "has_oxygen": false,
+  "orbital_distance": 540,
+  "rotational_period": 10660,
+  "orbital_theta": 4.36,
+  "sky_color": [
+    0.94,
+    0.82,
+    0.57
+  ],
+  "gas_giant": true,
+  "harvestable_gases": [
+    "advancedrocketry:hydrogen"
+  ],
+  "has_rings": true,
+  "ring_color": [
+    0.94,
+    0.83,
+    0.64
+  ]
+}

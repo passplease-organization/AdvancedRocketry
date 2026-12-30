@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:cuttingmachine",
+  "ingredient": {
+    "item": "advancedrocketry:alienwood"
+  },
+  "result": {
+    "id": "advancedrocketry:planks",
+    "count": 6
+  },
+  "ticks": 80,
+  "energy_per_tick": 10,
+  "vanilla_wood": false
+}

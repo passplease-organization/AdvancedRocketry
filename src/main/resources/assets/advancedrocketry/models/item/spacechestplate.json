@@ -1,7 +1,7 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "advancedrocketry:items/spaceChestplate",
-        "layer1": "advancedrocketry:items/spaceChestplate_overlay"
+        "layer0": "advancedrocketry:items/spacechestplate",
+        "layer1": "advancedrocketry:items/spacechestplate_overlay"
     }
 }

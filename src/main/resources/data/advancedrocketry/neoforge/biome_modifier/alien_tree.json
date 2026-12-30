@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "advancedrocketry:alien_forest",
+  "features": "advancedrocketry:alien_tree",
+  "step": "vegetal_decoration"
+}

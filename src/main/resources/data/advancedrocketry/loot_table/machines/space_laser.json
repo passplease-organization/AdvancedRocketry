@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:empty",
+  "pools": [{
+    "rolls": 1,
+    "entries": [
+      {
+        "type": "minecraft:item",
+        "name": "minecraft:cobblestone",
+        "weight": 90,
+        "functions": [{"function":"minecraft:set_count","count":5}]
+      },
+      {"type":"minecraft:dynamic","name":"advancedrocketry:planet_ore","weight":10}
+    ]
+  }]
+}

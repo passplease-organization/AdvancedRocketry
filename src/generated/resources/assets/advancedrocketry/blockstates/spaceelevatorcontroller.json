@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/spaceelevatorcontroller",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/spaceelevatorcontroller"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/spaceelevatorcontroller",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/spaceelevatorcontroller",
+      "y": 270
+    }
+  }
+}

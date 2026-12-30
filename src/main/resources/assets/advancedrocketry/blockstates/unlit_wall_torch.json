@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/unlit_wall_torch",
+      "y": 0
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/unlit_wall_torch",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/unlit_wall_torch",
+      "y": 180
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/unlit_wall_torch",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Ma-Roo",
+  "position": [
+    50,
+    -250
+  ],
+  "random_moons": 6,
+  "random_planets": 6,
+  "temperature": 200
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:item_exists",
+        "item": "create:copper_sheet"
+      }
+    }
+  ],
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/copper"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:copper_plate"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cells": [
+    {"offset":[1,2,0],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,2,0],"tag":"c:storage_blocks/titanium"},
+    {"offset":[-1,2,0],"tag":"c:storage_blocks/titanium"},
+    {"offset":[1,2,-1],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,2,-1],"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},
+    {"offset":[-1,2,-1],"tag":"c:storage_blocks/titanium"},
+    {"offset":[1,2,-2],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,2,-2],"tag":"c:storage_blocks/titanium"},
+    {"offset":[-1,2,-2],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,1,0],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,1,-1],"block":"minecraft:gold_block"},
+    {"offset":[-1,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,0,0],"tag":"c:storage_blocks/titanium"},
+    {"offset":[-1,0,0],"tag":"c:storage_blocks/titanium"},
+    {"offset":[1,0,-1],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,0,-1],"block":"minecraft:gold_block"},
+    {"offset":[-1,0,-1],"tag":"c:storage_blocks/titanium"},
+    {"offset":[1,0,-2],"tag":"c:storage_blocks/titanium"},
+    {"offset":[0,0,-2],"tag":"c:storage_blocks/titanium"},
+    {"offset":[-1,0,-2],"tag":"c:storage_blocks/titanium"}
+  ]
+}

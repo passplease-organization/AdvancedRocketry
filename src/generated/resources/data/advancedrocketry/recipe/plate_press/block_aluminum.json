@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/aluminum"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:aluminum_plate"
+  }
+}

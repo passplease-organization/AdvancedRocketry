@@ -1,0 +1,11 @@
+{
+  "name": "Alykitt",
+  "position": [
+    75,
+    200
+  ],
+  "random_gas_giants": 1,
+  "random_moons": 5,
+  "random_planets": 3,
+  "temperature": 120
+}

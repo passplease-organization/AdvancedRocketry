@@ -1,0 +1,52 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/titanium"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:batteries/basic"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "advancedrocketry:advanced_circuit"
+    },
+    "b": {
+      "tag": "c:batteries/basic"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "e": {
+      "tag": "c:gems/emerald"
+    },
+    "g": {
+      "tag": "c:gears/titanium"
+    },
+    "p": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "t": {
+      "item": "advancedrocketry:tracking_circuit"
+    }
+  },
+  "pattern": [
+    "ata",
+    "bec",
+    "gpg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:spacelaser"
+  }
+}

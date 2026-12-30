@@ -1,0 +1,15 @@
+{
+  "cells": [
+    {"offset":[-1,1,0],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[0,1,0],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[1,1,0],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[-1,1,-1],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[0,1,-1],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[1,1,-1],"block":"advancedrocketry:quartzcrucible"},
+    {"offset":[-1,0,0],"structure_type":"advancedrocketry:item_output","role":"advancedrocketry:item_output"},
+    {"offset":[1,0,0],"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},
+    {"offset":[-1,0,-1],"structure_type":"advancedrocketry:fluid_output","role":"advancedrocketry:fluid_output"},
+    {"offset":[0,0,-1],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[1,0,-1],"structure_type":"advancedrocketry:fluid_input","role":"advancedrocketry:fluid_input"}
+  ]
+}

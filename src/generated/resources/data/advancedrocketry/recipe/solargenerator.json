@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:batteries/basic"
+    },
+    {
+      "item": "advancedrocketry:solarpanel"
+    },
+    {
+      "item": "advancedrocketry:energy_input_port"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:solargenerator"
+  }
+}

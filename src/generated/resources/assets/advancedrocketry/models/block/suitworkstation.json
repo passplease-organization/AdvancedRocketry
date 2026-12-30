@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "advancedrocketry:blocks/machinegeneric",
+    "front": "advancedrocketry:blocks/panelsideworkstation",
+    "side": "advancedrocketry:blocks/panelsideworkstation",
+    "top": "advancedrocketry:blocks/suitworkstation"
+  }
+}

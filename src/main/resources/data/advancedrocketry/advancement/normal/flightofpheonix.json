@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:warpcore"
+    },
+    "title": {
+      "translate": "advancement.flightOfThePhoenix"
+    },
+    "description": {
+      "translate": "advancement.flightOfThePhoenix.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "advancedrocketry:normal/warp",
+  "criteria": {
+    "flightofpheonix": {
+      "trigger": "advancedrocketry:flightofpheonix"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:batteries/basic"
+    },
+    {
+      "item": "advancedrocketry:tracking_circuit"
+    },
+    {
+      "item": "advancedrocketry:satellitebay"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:stationmarker"
+  }
+}

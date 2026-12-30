@@ -1,0 +1,30 @@
+{
+  "type": "advancedrocketry:precisionlaseretcher",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:plates/gold"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:wafer"
+      },
+      "count": 4
+    }
+  ],
+  "catalyst": {
+    "tag": "advancedrocketry:precision_laser_etcher_lenses"
+  },
+  "result": {
+    "id": "advancedrocketry:advanced_circuit_plate",
+    "count": 2
+  },
+  "ticks": 1200,
+  "energy_per_tick": 600
+}

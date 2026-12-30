@@ -1,0 +1,33 @@
+{
+  "cells": [
+    {"offset":[1,1,0],"air":true},
+    {"offset":[0,1,0],"air":true},
+    {"offset":[-1,1,0],"air":true},
+    {"offset":[-2,1,0],"air":true},
+    {"offset":[-3,1,0],"air":true},
+    {"offset":[1,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-1,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-2,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-3,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-1,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-2,1,-2],"tag":"c:storage_blocks/steel"},
+    {"offset":[-3,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,0,0],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[-1,0,0],"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},
+    {"offset":[-2,0,0],"air":true},
+    {"offset":[-3,0,0],"air":true},
+    {"offset":[1,0,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,0,-1],"structure_type":"advancedrocketry:motor"},
+    {"offset":[-1,0,-1],"structure_type":"advancedrocketry:motor"},
+    {"offset":[-2,0,-1],"tag":"c:storage_blocks/steel"},
+    {"offset":[-3,0,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,0,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,0,-2],"structure_type":"advancedrocketry:fluid_input","role":"advancedrocketry:fluid_input"},
+    {"offset":[-1,0,-2],"structure_type":"advancedrocketry:item_output","role":"advancedrocketry:item_output"},
+    {"offset":[-2,0,-2],"tag":"c:storage_blocks/steel"},
+    {"offset":[-3,0,-2],"structure_type":"advancedrocketry:structure_block"}
+  ]
+}

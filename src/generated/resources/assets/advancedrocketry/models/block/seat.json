@@ -1,0 +1,4 @@
+{
+  "parent": "advancedrocketry:block/seat_base",
+  "render_type": "minecraft:cutout"
+}

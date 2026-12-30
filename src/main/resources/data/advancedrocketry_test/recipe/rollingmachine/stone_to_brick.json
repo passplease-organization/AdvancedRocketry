@@ -1,0 +1,9 @@
+{
+  "type": "advancedrocketry:rollingmachine",
+  "ingredient": {"item": "minecraft:stone"},
+  "count": 2,
+  "fluid": {"id": "minecraft:water", "amount": 100},
+  "result": {"id": "minecraft:brick", "count": 1},
+  "ticks": 10,
+  "energy_per_tick": 1
+}

@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:gems/emerald"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:basic_circuit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:dataunit",
+    "count": 1
+  },
+  "ticks": 500,
+  "energy_per_tick": 60
+}

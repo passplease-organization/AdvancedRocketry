@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "ores": [
+    {
+      "tag": "c:ores/iron",
+      "min_y": 16,
+      "max_y": 172,
+      "size": 9,
+      "attempts": 18
+    },
+    {
+      "tag": "c:ores/gold",
+      "min_y": 16,
+      "max_y": 172,
+      "size": 7,
+      "attempts": 7
+    },
+    {
+      "tag": "c:ores/nickel",
+      "min_y": 16,
+      "max_y": 172,
+      "size": 6,
+      "attempts": 8
+    },
+    {
+      "tag": "c:ores/diamond",
+      "min_y": 16,
+      "max_y": 172,
+      "size": 4,
+      "attempts": 2
+    }
+  ]
+}

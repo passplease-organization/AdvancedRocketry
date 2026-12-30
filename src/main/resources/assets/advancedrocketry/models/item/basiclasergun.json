@@ -1,8 +1,7 @@
 {
-    "parent": "item/generated",
-    "model": "model/basicLaserGun",
+    "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "advancedrocketry:items/basicLaserGun"
+        "layer0": "advancedrocketry:items/basiclasergun"
     },
     "display": {
         "thirdperson_righthand": {

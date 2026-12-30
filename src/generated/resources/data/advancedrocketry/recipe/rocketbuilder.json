@@ -1,0 +1,96 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/titanium"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/titanium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "d": [
+      {
+        "item": "minecraft:white_concrete"
+      },
+      {
+        "item": "minecraft:orange_concrete"
+      },
+      {
+        "item": "minecraft:magenta_concrete"
+      },
+      {
+        "item": "minecraft:light_blue_concrete"
+      },
+      {
+        "item": "minecraft:yellow_concrete"
+      },
+      {
+        "item": "minecraft:lime_concrete"
+      },
+      {
+        "item": "minecraft:pink_concrete"
+      },
+      {
+        "item": "minecraft:gray_concrete"
+      },
+      {
+        "item": "minecraft:light_gray_concrete"
+      },
+      {
+        "item": "minecraft:cyan_concrete"
+      },
+      {
+        "item": "minecraft:purple_concrete"
+      },
+      {
+        "item": "minecraft:blue_concrete"
+      },
+      {
+        "item": "minecraft:brown_concrete"
+      },
+      {
+        "item": "minecraft:green_concrete"
+      },
+      {
+        "item": "minecraft:red_concrete"
+      },
+      {
+        "item": "minecraft:black_concrete"
+      }
+    ],
+    "g": {
+      "tag": "c:user_interfaces"
+    },
+    "s": {
+      "tag": "c:rods/titanium"
+    },
+    "t": {
+      "tag": "c:gears/titanium"
+    }
+  },
+  "pattern": [
+    "sgs",
+    "cbc",
+    "tdt"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:rocketbuilder"
+  }
+}

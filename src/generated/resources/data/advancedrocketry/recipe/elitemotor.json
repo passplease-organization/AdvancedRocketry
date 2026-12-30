@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/iridium"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/iridium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "advancedrocketry:titanium_coil"
+    },
+    "p": {
+      "tag": "c:plates/iridium"
+    },
+    "r": {
+      "tag": "c:rods/iridium"
+    }
+  },
+  "pattern": [
+    " cp",
+    "rrp",
+    " cp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:elitemotor"
+  }
+}

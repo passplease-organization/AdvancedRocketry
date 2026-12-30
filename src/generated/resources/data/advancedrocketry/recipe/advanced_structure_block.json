@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/titanium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "p": {
+      "tag": "c:plates/titanium"
+    },
+    "r": {
+      "tag": "c:rods/titanium"
+    }
+  },
+  "pattern": [
+    "rpr",
+    "p p",
+    "rpr"
+  ],
+  "result": {
+    "count": 16,
+    "id": "advancedrocketry:advanced_structure_block"
+  }
+}

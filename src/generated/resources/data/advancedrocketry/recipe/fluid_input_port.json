@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "s": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "x": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "x",
+    "s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:fluid_input_port"
+  }
+}

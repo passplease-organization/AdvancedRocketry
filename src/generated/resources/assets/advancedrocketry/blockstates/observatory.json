@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/observatory",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/observatory"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/observatory",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/observatory",
+      "y": 270
+    }
+  }
+}

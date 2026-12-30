@@ -1,0 +1,23 @@
+{
+  "type": "advancedrocketry:electricarcfurnace",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:ingots/iridium"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:ingots/titanium"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:titanium_iridium_ingot",
+    "count": 2
+  },
+  "ticks": 3000,
+  "energy_per_tick": 20
+}

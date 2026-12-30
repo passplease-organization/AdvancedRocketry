@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/satellitebay",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/satellitebay"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/satellitebay",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/satellitebay",
+      "y": 270
+    }
+  }
+}

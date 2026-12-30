@@ -1,0 +1,11 @@
+{
+  "distance": 10,
+  "mass": 16,
+  "mass_variability": 0.0,
+  "richness": 0.0,
+  "richness_variability": 0.0,
+  "probability": 1,
+  "time_multiplier": 0.0001,
+  "base": "minecraft:iron_ingot",
+  "ores": []
+}

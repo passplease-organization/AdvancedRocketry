@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:cuttingmachine",
+  "ingredient": {
+    "item": "minecraft:warped_stem"
+  },
+  "result": {
+    "id": "minecraft:warped_planks",
+    "count": 6
+  },
+  "ticks": 80,
+  "energy_per_tick": 10,
+  "vanilla_wood": true
+}

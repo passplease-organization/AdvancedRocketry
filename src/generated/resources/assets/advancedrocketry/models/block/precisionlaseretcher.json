@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "advancedrocketry:blocks/machineprecisionlaseretcher",
+    "side": "advancedrocketry:blocks/machinegeneric",
+    "top": "advancedrocketry:blocks/machinegeneric"
+  }
+}

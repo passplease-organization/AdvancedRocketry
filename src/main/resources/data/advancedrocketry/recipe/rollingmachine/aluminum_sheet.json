@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/aluminum"
+      }
+    }
+  ],
+  "type": "advancedrocketry:rollingmachine",
+  "ingredient": {
+    "tag": "c:plates/aluminum"
+  },
+  "count": 1,
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 100
+  },
+  "result": {
+    "id": "advancedrocketry:aluminum_sheet",
+    "count": 1
+  },
+  "ticks": 300,
+  "energy_per_tick": 200
+}

@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:chemicalreactor",
+  "energy_per_tick": 1,
+  "fluids": [
+    {
+      "amount": 10,
+      "fluid": "nitrogen"
+    }
+  ],
+  "item": {
+    "ingredient": {
+      "item": "minecraft:bone"
+    }
+  },
+  "results": [
+    {
+      "count": 8,
+      "id": "minecraft:bone_meal"
+    }
+  ],
+  "ticks": 100
+}

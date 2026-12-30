@@ -1,0 +1,41 @@
+{
+  "parent": "block/cube_column",
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        16,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#end"
+        },
+        "up": {
+          "texture": "#end"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "side": "advancedrocketry:blocks/liquidtank",
+    "end": "advancedrocketry:blocks/qcrucible_top"
+  }
+}

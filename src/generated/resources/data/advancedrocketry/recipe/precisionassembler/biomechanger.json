@@ -1,0 +1,36 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "energy_per_tick": 1,
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:batteries/basic"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:advanced_circuit"
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "c:user_interfaces"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:tracking_circuit"
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "c:plates/tin"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:biomechanger"
+  },
+  "ticks": 1000
+}

@@ -1,0 +1,11 @@
+{
+  "type": "advancedrocketry:crystallizer",
+  "ingredients": [
+    {"item": "minecraft:stone"}
+  ],
+  "fluid_input": {"id": "minecraft:water", "amount": 1000},
+  "fluid_output": {"id": "minecraft:lava", "amount": 500},
+  "result": {"id": "minecraft:diamond", "count": 1},
+  "ticks": 80,
+  "energy_per_tick": 10
+}

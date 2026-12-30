@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:quartz"
+    },
+    "b": {
+      "item": "minecraft:repeater"
+    },
+    "c": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "d": {
+      "tag": "c:user_interfaces"
+    },
+    "e": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "f": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "g": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "ada",
+    "ecf",
+    "bgb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:crystallizer"
+  }
+}

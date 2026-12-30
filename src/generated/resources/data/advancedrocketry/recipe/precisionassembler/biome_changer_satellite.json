@@ -1,0 +1,49 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/copper"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/titanium"
+      }
+    }
+  ],
+  "type": "advancedrocketry:precisionassembler",
+  "energy_per_tick": 1,
+  "ingredients": [
+    {
+      "count": 2,
+      "ingredient": {
+        "tag": "c:rods/copper"
+      }
+    },
+    {
+      "ingredient": {
+        "tag": "c:rods/titanium"
+      }
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:advanced_circuit"
+      }
+    },
+    {
+      "count": 2,
+      "ingredient": {
+        "item": "advancedrocketry:wafer"
+      }
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:biome_changer_satellite"
+  },
+  "ticks": 1000
+}

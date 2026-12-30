@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:lathe",
+  "ingredient": {
+    "tag": "c:ingots/titanium_iridium"
+  },
+  "result": {
+    "count": 2,
+    "id": "advancedrocketry:titanium_iridium_rod"
+  }
+}

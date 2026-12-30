@@ -1,0 +1,15 @@
+{
+  "cells": [
+    {"offset":[1,0,0],"tag":"minecraft:slabs"},
+    {"offset":[1,0,-1],"tag":"minecraft:slabs"},
+    {"offset":[0,0,-1],"tag":"minecraft:slabs"},
+    {"offset":[-1,0,0],"tag":"minecraft:slabs"},
+    {"offset":[-1,0,-1],"tag":"minecraft:slabs"},
+    {"offset":[1,-1,0],"role":"advancedrocketry:energy_input","structure_type":"advancedrocketry:energy_input"},
+    {"offset":[0,-1,0],"role":"advancedrocketry:item_input","structure_type":"advancedrocketry:item_input"},
+    {"offset":[-1,-1,0],"role":"advancedrocketry:item_output","structure_type":"advancedrocketry:item_output"},
+    {"offset":[1,-1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[0,-1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-1,-1,-1],"structure_type":"advancedrocketry:structure_block"}
+  ]
+}

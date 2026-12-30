@@ -1,0 +1,41 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:batteries/basic"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:advanced_circuit"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:user_interfaces"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:lens"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "tag": "c:plates/tin"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:atmanalyser",
+    "count": 1
+  },
+  "ticks": 1000,
+  "energy_per_tick": 1
+}

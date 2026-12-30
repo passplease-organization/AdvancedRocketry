@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/steel"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:steel_plate"
+  }
+}

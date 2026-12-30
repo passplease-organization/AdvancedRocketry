@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/piston_extended",
+  "textures": {
+    "bottom": "advancedrocketry:blocks/platepresser_top",
+    "inside": "advancedrocketry:blocks/platepresser_internal",
+    "side": "advancedrocketry:blocks/platepresser_side"
+  }
+}

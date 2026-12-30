@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "advancedrocketry:block/vacuumlaser",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "advancedrocketry:block/vacuumlaser",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/vacuumlaser",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/vacuumlaser",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "advancedrocketry:block/vacuumlaser"
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/vacuumlaser",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

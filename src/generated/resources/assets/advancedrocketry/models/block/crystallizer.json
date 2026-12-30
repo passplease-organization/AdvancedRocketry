@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "advancedrocketry:blocks/crystallizer",
+    "side": "advancedrocketry:blocks/machinegeneric",
+    "top": "advancedrocketry:blocks/machinegeneric"
+  }
+}

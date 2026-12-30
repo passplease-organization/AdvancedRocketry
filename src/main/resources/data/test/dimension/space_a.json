@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:station_space",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "advancedrocketry:space",
+      "structure_overrides": [],
+      "layers": [],
+      "lakes": false,
+      "features": false
+    }
+  }
+}

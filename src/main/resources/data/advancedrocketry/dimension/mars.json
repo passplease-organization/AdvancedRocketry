@@ -1,0 +1,22 @@
+{
+  "type": "advancedrocketry:planet",
+  "generator": {
+    "type": "advancedrocketry:planet",
+    "generation": {
+      "seed_offset": 156712,
+      "sea_level": 0,
+      "ocean": "minecraft:air",
+      "stone": "minecraft:stone",
+      "pressure": 1,
+      "craters": true,
+      "volcanoes": false,
+      "geodes": false,
+      "structures": false,
+      "caves": true,
+      "biomes": {
+        "advancedrocketry:hotdryrock": 4,
+        "advancedrocketry:moondark": 1
+      }
+    }
+  }
+}

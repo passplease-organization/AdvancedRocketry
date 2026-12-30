@@ -1,0 +1,17 @@
+{
+  "type": "advancedrocketry:rollingmachine",
+  "ingredient": {
+    "tag": "c:sheets/titanium"
+  },
+  "count": 2,
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 100
+  },
+  "result": {
+    "id": "advancedrocketry:super_high_pressure_tank",
+    "count": 1
+  },
+  "ticks": 400,
+  "energy_per_tick": 8
+}

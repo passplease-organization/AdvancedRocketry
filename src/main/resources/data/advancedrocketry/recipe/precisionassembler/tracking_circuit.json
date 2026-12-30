@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:ender_eye"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:basic_circuit_plate"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:tracking_circuit",
+    "count": 1
+  },
+  "ticks": 900,
+  "energy_per_tick": 50
+}

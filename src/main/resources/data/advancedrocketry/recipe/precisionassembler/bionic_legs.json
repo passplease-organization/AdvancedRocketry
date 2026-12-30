@@ -1,0 +1,29 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:motors"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:advanced_circuit"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "advancedrocketry:control_io_circuit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:bionic_legs",
+    "count": 1
+  },
+  "ticks": 200,
+  "energy_per_tick": 1
+}

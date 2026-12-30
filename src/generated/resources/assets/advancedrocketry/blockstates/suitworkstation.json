@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "advancedrocketry:block/suitworkstation",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "advancedrocketry:block/suitworkstation"
+    },
+    "facing=south": {
+      "model": "advancedrocketry:block/suitworkstation",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "advancedrocketry:block/suitworkstation",
+      "y": 270
+    }
+  }
+}

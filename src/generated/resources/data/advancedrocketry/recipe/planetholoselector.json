@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:guidancecomputer"
+    },
+    "c": {
+      "item": "advancedrocketry:tracking_circuit"
+    },
+    "l": {
+      "item": "minecraft:lever"
+    },
+    "o": {
+      "item": "advancedrocketry:composition_sensor"
+    },
+    "p": {
+      "item": "minecraft:stone_button"
+    }
+  },
+  "pattern": [
+    "cpc",
+    "lbl",
+    "coc"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:planetholoselector"
+  }
+}

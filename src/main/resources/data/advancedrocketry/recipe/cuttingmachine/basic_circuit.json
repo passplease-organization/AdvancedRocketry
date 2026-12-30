@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:cuttingmachine",
+  "ingredient": {
+    "item": "advancedrocketry:basic_circuit_plate"
+  },
+  "result": {
+    "id": "advancedrocketry:basic_circuit",
+    "count": 4
+  },
+  "ticks": 300,
+  "energy_per_tick": 100,
+  "vanilla_wood": false
+}

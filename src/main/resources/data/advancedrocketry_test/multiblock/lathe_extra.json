@@ -1,0 +1,9 @@
+{
+  "controller": "advancedrocketry:lathe",
+  "cells": [
+    {"offset": [0, 1, 0], "block": "minecraft:iron_block"},
+    {"offset": [0, 0, 1], "structure_type": "advancedrocketry:item_input", "role": "advancedrocketry:item"},
+    {"offset": [0, 0, -1], "structure_type": "advancedrocketry:item_output", "role": "advancedrocketry:item"},
+    {"offset": [0, -1, 0], "structure_type": "advancedrocketry:energy_input", "role": "advancedrocketry:energy_input"}
+  ]
+}

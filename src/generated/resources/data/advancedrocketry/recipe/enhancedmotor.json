@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:plates/titanium"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/titanium"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "advancedrocketry:aluminum_coil"
+    },
+    "p": {
+      "tag": "c:plates/titanium"
+    },
+    "r": {
+      "tag": "c:rods/titanium"
+    }
+  },
+  "pattern": [
+    " cp",
+    "rrp",
+    " cp"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:enhancedmotor"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/iridium"
+      }
+    }
+  ],
+  "type": "advancedrocketry:rollingmachine",
+  "ingredient": {
+    "tag": "c:ingots/iridium"
+  },
+  "count": 1,
+  "fluid": {
+    "id": "minecraft:water",
+    "amount": 100
+  },
+  "result": {
+    "id": "advancedrocketry:iridium_plate",
+    "count": 1
+  },
+  "ticks": 300,
+  "energy_per_tick": 20
+}

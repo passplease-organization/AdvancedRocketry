@@ -1,0 +1,10 @@
+{
+  "name": "Wolf 12",
+  "position": [
+    300,
+    -200
+  ],
+  "random_moons": 5,
+  "random_planets": 5,
+  "temperature": 10
+}

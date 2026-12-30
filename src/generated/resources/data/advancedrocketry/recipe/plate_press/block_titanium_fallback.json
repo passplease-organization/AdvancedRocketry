@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:item_exists",
+        "item": "anvilcraft:titanium_pressure_plate"
+      }
+    }
+  ],
+  "type": "advancedrocketry:plate_press",
+  "ingredient": {
+    "tag": "c:storage_blocks/titanium"
+  },
+  "result": {
+    "count": 4,
+    "id": "advancedrocketry:titanium_plate"
+  }
+}

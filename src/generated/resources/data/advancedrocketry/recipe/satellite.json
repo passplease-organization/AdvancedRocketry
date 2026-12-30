@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "r": {
+      "tag": "c:rods/titanium"
+    },
+    "s": {
+      "tag": "c:sheets/aluminum"
+    }
+  },
+  "pattern": [
+    "sss",
+    "rcr",
+    "sss"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:satellite"
+  }
+}

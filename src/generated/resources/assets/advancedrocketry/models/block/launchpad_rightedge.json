@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "advancedrocketry:blocks/rocketpad_rightedge",
+    "side": "advancedrocketry:blocks/rocketpad_xcross",
+    "top": "advancedrocketry:blocks/rocketpad_rightedge"
+  }
+}

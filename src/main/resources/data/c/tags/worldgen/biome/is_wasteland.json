@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "advancedrocketry:moon",
+    "advancedrocketry:moondark",
+    "advancedrocketry:hotdryrock",
+    "advancedrocketry:volcanic",
+    "advancedrocketry:volcanicbarren",
+    "advancedrocketry:stormland",
+    "advancedrocketry:crystalchasms"
+  ]
+}

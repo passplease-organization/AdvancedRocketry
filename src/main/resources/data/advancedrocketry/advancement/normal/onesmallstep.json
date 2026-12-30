@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {
+      "id": "advancedrocketry:moonturf"
+    },
+    "title": {
+      "translate": "advancement.oneSmallStep"
+    },
+    "description": {
+      "translate": "advancement.oneSmallStep.desc"
+    },
+    "frame": "challenge"
+  },
+  "parent": "advancedrocketry:normal/moonlanding",
+  "criteria": {
+    "onesmallstep": {
+      "trigger": "advancedrocketry:onesmallstep"
+    }
+  }
+}

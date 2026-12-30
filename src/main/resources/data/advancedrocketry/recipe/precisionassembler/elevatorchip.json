@@ -1,0 +1,10 @@
+{
+  "type": "advancedrocketry:precisionassembler",
+  "ingredients": [
+    {"ingredient": {"item": "advancedrocketry:spacestationchip"}, "count": 1},
+    {"ingredient": {"item": "advancedrocketry:tracking_circuit"}, "count": 1}
+  ],
+  "result": {"id": "advancedrocketry:elevatorchip", "count": 1},
+  "ticks": 100,
+  "energy_per_tick": 1
+}

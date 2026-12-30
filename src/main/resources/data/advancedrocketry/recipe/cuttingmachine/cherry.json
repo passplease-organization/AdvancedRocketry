@@ -1,0 +1,13 @@
+{
+  "type": "advancedrocketry:cuttingmachine",
+  "ingredient": {
+    "item": "minecraft:cherry_log"
+  },
+  "result": {
+    "id": "minecraft:cherry_planks",
+    "count": 6
+  },
+  "ticks": 80,
+  "energy_per_tick": 10,
+  "vanilla_wood": true
+}

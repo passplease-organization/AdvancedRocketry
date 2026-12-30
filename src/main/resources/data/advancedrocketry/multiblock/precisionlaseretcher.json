@@ -1,0 +1,30 @@
+{
+  "cells": [
+    {"offset":[1,0,0],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-1,0,0],"structure_type":"advancedrocketry:item_input","role":"advancedrocketry:item_input"},
+    {"offset":[1,0,-1],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[0,0,-1],"structure_type":"advancedrocketry:motor"},
+    {"offset":[-1,0,-1],"structure_type":"advancedrocketry:item_output","role":"advancedrocketry:item_output"},
+    {"offset":[1,0,-2],"structure_type":"advancedrocketry:energy_input","role":"advancedrocketry:energy_input"},
+    {"offset":[0,0,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[-1,0,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,1,0],"block":"advancedrocketry:structuretower"},
+    {"offset":[0,1,0],"air":true},
+    {"offset":[-1,1,0],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,1,-1],"air":true},
+    {"offset":[0,1,-1],"block":"advancedrocketry:vacuumlaser"},
+    {"offset":[-1,1,-1],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,1,-2],"block":"advancedrocketry:structuretower"},
+    {"offset":[0,1,-2],"air":true},
+    {"offset":[-1,1,-2],"structure_type":"advancedrocketry:structure_block"},
+    {"offset":[1,2,0],"tag":"minecraft:slabs"},
+    {"offset":[0,2,0],"tag":"minecraft:slabs"},
+    {"offset":[-1,2,0],"tag":"minecraft:slabs"},
+    {"offset":[1,2,-1],"air":true},
+    {"offset":[0,2,-1],"tag":"minecraft:slabs"},
+    {"offset":[-1,2,-1],"air":true},
+    {"offset":[1,2,-2],"tag":"minecraft:slabs"},
+    {"offset":[0,2,-2],"tag":"minecraft:slabs"},
+    {"offset":[-1,2,-2],"tag":"minecraft:slabs"}
+  ]
+}

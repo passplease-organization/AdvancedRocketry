@@ -1,0 +1,17 @@
+{
+  "type": "advancedrocketry:electricarcfurnace",
+  "ingredients": [
+    {
+      "ingredient": {
+        "tag": "c:ores/rutile"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "advancedrocketry:titanium_ingot",
+    "count": 1
+  },
+  "ticks": 100,
+  "energy_per_tick": 10
+}

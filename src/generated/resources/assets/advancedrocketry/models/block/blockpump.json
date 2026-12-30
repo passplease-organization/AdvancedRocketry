@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "advancedrocketry:blocks/pumpbottom",
+    "side": "advancedrocketry:blocks/pumpside",
+    "top": "advancedrocketry:blocks/machinegeneric"
+  }
+}

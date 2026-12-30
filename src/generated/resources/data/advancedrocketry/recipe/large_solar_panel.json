@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    },
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    },
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    },
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    },
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    },
+    {
+      "item": "advancedrocketry:basic_solar_panel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:large_solar_panel"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "d": {
+      "item": "advancedrocketry:mass_detector"
+    },
+    "s": {
+      "tag": "c:sheets/titanium"
+    },
+    "w": {
+      "item": "advancedrocketry:warpcore"
+    }
+  },
+  "pattern": [
+    "sds",
+    "sws"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:gravitymachine"
+  }
+}

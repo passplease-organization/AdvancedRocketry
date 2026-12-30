@@ -1,0 +1,9 @@
+{
+  "parent": "advancedrocketry:earth",
+  "atmosphere_density": 0,
+  "dimension": "advancedrocketry:luna",
+  "gravity": 0.166,
+  "name": "Luna",
+  "orbital_distance": 150,
+  "rotational_period": 128000
+}

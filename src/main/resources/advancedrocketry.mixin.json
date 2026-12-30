@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "passplease.advancedRocketry.Mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "create.ProjectorCannonMixin",
+    "create.ProjectorPrinterMixin",
+    "create.ProjectorInventoryMixin",
+    "create.ProjectorSyncMixin",
+    "PlanetGravityMixin",
+    "RespawnAccess",
+    "CelestialShutdownMixin",
+    "MaterialRecipeMixin",
+    "MaterialTagMixin",
+    "EntityCombustionMixin",
+    "DaylightMixin",
+    "LightningMixin",
+    "block.JackOLanternMixin",
+    "block.AtmosphereLightsMixin",
+    "block.FirePlacementMixin",
+    "block.StationLevelChunkMixin",
+    "block.StationLevelMixin",
+    "block.FireSourceMixin",
+    "block.FireSpreadMixin",
+    "block.LavaIgnitionMixin",
+    "block.PistonHeadMixin"
+  ],
+  "client": ["create.ProjectorHandlerMixin", "PlanetLightMixin", "SpaceSuitHudMixin", "block.MultiblockRenderShapeMixin", "block.MachineMemberMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

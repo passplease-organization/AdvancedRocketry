@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gears/steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:repeater"
+    },
+    "b": {
+      "tag": "c:user_interfaces"
+    },
+    "c": {
+      "item": "minecraft:diamond"
+    },
+    "d": {
+      "item": "advancedrocketry:item_io_circuit"
+    },
+    "e": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "f": {
+      "item": "advancedrocketry:control_io_circuit"
+    },
+    "g": {
+      "item": "minecraft:furnace"
+    },
+    "h": {
+      "tag": "c:gears/steel"
+    },
+    "i": {
+      "item": "minecraft:dropper"
+    }
+  },
+  "pattern": [
+    "abc",
+    "def",
+    "ghi"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:precisionassemblingmachine"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rods/copper"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "advancedrocketry:structure_block"
+    },
+    "c": {
+      "tag": "c:rods/copper"
+    },
+    "o": {
+      "item": "advancedrocketry:optical_sensor"
+    },
+    "p": {
+      "tag": "c:batteries/basic"
+    },
+    "r": {
+      "item": "minecraft:repeater"
+    },
+    "s": {
+      "tag": "c:user_interfaces"
+    }
+  },
+  "pattern": [
+    "oso",
+    "cbc",
+    "rpr"
+  ],
+  "result": {
+    "count": 1,
+    "id": "advancedrocketry:satellitecontrolcenter"
+  }
+}

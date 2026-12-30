@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "advancedrocketry:blocks/hololamp",
+    "particle": "advancedrocketry:blocks/machinegeneric",
+    "side": "advancedrocketry:blocks/forcefieldprojector_off",
+    "top": "advancedrocketry:blocks/vacuumlaserfront"
+  }
+}

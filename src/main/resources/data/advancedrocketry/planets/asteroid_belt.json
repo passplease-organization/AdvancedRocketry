@@ -1,0 +1,18 @@
+{
+  "name": "Asteroid Belt",
+  "custom_icon": "asteroid",
+  "star": "advancedrocketry:sol",
+  "gravity": 0.05,
+  "atmosphere_density": 0,
+  "has_oxygen": false,
+  "orbital_distance": 270,
+  "rotational_period": 24000,
+  "orbital_theta": 2.83,
+  "sky_color": [
+    0,
+    0,
+    0
+  ],
+  "dimension": "advancedrocketry:asteroid_belt",
+  "gen_type": 2
+}
