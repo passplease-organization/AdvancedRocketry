@@ -518,12 +518,13 @@
   "tile.electricMushroom.name": "Electric Mushroom",
   "tile.charcoallog.name": "Charcoal Log",
   "tile.vitrifiedSand.name": "Vitrified Sand",
-  "tile.ruby.name": "Red Crystal Block",
-  "tile.emerald.name": "Green Crystal Block",
-  "tile.sapphire.name": "Blue Crystal Block",
-  "tile.citrine.name": "Yellow Crystal Block",
-  "tile.wulfentite.name": "Orange Crystal Block",
-  "tile.amethyst.name": "Violet Crystal Block",
+  "block.advancedrocketry.crystal": "Crystal Block",
+  "block.advancedrocketry.crystal.ruby": "Red Crystal Block",
+  "block.advancedrocketry.crystal.emerald": "Green Crystal Block",
+  "block.advancedrocketry.crystal.sapphire": "Blue Crystal Block",
+  "block.advancedrocketry.crystal.citrine": "Yellow Crystal Block",
+  "block.advancedrocketry.crystal.wulfentite": "Orange Crystal Block",
+  "block.advancedrocketry.crystal.amethyst": "Violet Crystal Block",
   "tile.gravityControl.name": "Station Gravity Controller",
   "tile.drill.name": "Drill",
   "tile.dataPipe.name": "Data Cable(Deprecated)",
@@ -1209,5 +1210,6 @@
   "viewer.advancedrocketry.binding": "Select a satellite you own",
   "viewer.advancedrocketry.chip": "Write the satellite ID onto a chip",
   "viewer.advancedrocketry.scanner": "Requires an ore mapping satellite",
-  "viewer.advancedrocketry.biome": "Requires a biome changer satellite"
+  "viewer.advancedrocketry.biome": "Requires a biome changer satellite",
+  "block.advancedrocketry.enriched_lava": "Enriched Lava"
 }

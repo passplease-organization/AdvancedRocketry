@@ -1,20 +1,46 @@
 {
   "sources": [
     {
-      "type": "minecraft:single",
-      "resource": "advancedrocketry:blocks/fluid/oxygen_still"
+      "type": "minecraft:directory",
+      "source": "blocks",
+      "prefix": "blocks/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "items",
+      "prefix": "items/"
     },
     {
       "type": "minecraft:single",
-      "resource": "advancedrocketry:blocks/fluid/oxygen_flow"
+      "resource": "advancedrocketry:models/advbipropellantcombustion"
     },
     {
       "type": "minecraft:single",
-      "resource": "advancedrocketry:blocks/fluid/lava_still"
+      "resource": "advancedrocketry:models/advcombustion"
     },
     {
       "type": "minecraft:single",
-      "resource": "advancedrocketry:blocks/fluid/lava_flow"
+      "resource": "advancedrocketry:models/basiclasergun"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:models/bipropellantcombustion"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:models/combustion"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:models/cuttingmachine2"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:models/nuclearengine"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "advancedrocketry:models/tank"
     }
   ]
 }

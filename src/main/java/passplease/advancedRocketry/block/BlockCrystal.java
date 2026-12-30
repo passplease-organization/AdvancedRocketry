@@ -49,6 +49,11 @@ public class BlockCrystal extends Block {
                     new BlockItemStateProperties(Map.of("type", EnumCrystal.SAPPHIRE.getSerializedName()))));
         }
 
+        @Override
+        public String getDescriptionId(ItemStack stack) {
+            return getDescriptionId() + "." + getColor(stack).getSerializedName();
+        }
+
         public static EnumCrystal getColor(ItemStack stack) {
             var properties = stack.get(DataComponents.BLOCK_STATE);
             EnumCrystal color = properties == null ? null : properties.get(CRYSTALPROPERTY);

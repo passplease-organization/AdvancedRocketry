@@ -1,6 +1,6 @@
 # Blender v2.78 (sub 0) OBJ File: 'basicLaserGun.blend'
 # www.blender.org
-mtllib basicLaserGun.mtl
+mtllib basiclasergun.mtl
 o Cube_Cube
 v 0.000000 1.200000 2.520000
 v 0.000000 1.200000 2.580000

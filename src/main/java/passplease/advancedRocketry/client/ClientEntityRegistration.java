@@ -10,6 +10,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import passplease.advancedRocketry.api.Constants;
 import passplease.advancedRocketry.item.ItemRegister;
+import passplease.advancedRocketry.block.BlockCrystal;
 import passplease.advancedRocketry.block.BlockRegister;
 import passplease.advancedRocketry.entity.EntityDummy;
 import passplease.advancedRocketry.entity.EntityRegister;
@@ -23,6 +24,9 @@ public final class ClientEntityRegistration {
 
     @SubscribeEvent
     public static void coilColors(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Block event) {
+        event.register((state, level, pos, layer) -> layer == 0
+                ? 0xff000000 | state.getValue(BlockCrystal.CRYSTALPROPERTY).getColor() : -1,
+                BlockRegister.CRYSTAL.get());
         ItemRegister.ROLLED_METALS.forEach(material -> {
             var block = BlockRegister.MATERIAL_BLOCKS.get(material.metal() + "_block");
             if (block != null && material.form().equals("plate"))
@@ -38,6 +42,9 @@ public final class ClientEntityRegistration {
 
     @SubscribeEvent
     public static void materialColors(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Item event) {
+        event.register((stack, layer) -> layer == 0
+                ? 0xff000000 | BlockCrystal.ItemBlockCrystal.getColor(stack).getColor() : -1,
+                BlockRegister.CRYSTAL_ITEM.get());
         var coils = BlockRegister.coils();
         for (int i = 0; i < coils.size(); i++) {
             int color = COIL_COLORS[i];
