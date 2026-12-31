@@ -102,3 +102,13 @@ For a release created with an older workflow, run **Retry CurseForge** on `1.21.
 在 **Sync project description** 中选择 `modrinth`，填写 Modrinth 版本 ID（不是版本号）。此模式仅更新指定版本的标题和旧模板日志，保留手写说明及附件，英文在前、简体中文在后。留空则同步项目长介绍。私有项目需要令牌能读取项目版本，修改日志需要 `VERSION_WRITE`。
 
 Select `modrinth` in **Sync project description** and enter the Modrinth version ID, not the version number. This mode updates only the selected title and legacy changelog, placing English before Simplified Chinese. It preserves manual notes and files. Leave the ID empty to sync the project description. Private projects require access to list versions, and updating notes requires `VERSION_WRITE`.
+
+## 本地验证 / Local verification
+
+在仓库根目录使用 Node.js 24 运行以下命令。默认使用测试数据。设置 `TEST_JAR` 为本地 JAR 路径后，还会逐字节核对收到的文件。测试仅访问本机回环地址，无需令牌，不会发布文件。平台审核与真实 API 校验仍需单独确认。
+
+Run from the repository root with Node.js 24. Set `TEST_JAR` to a local JAR path to check its bytes in place of the fixture. These tests use only loopback HTTP and need no credentials. They do not publish or verify acceptance by the live service.
+
+```sh
+node --test .github/scripts/*.test.mjs
+```

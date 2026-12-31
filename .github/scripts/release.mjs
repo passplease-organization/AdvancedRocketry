@@ -266,7 +266,7 @@ async function publishCurseForge(env, agent, info, changelog, file, digest, gh, 
   if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
   const headers = { 'X-Api-Token': required(env, 'CURSEFORGE_TOKEN'), 'User-Agent': agent };
   const api = 'https://minecraft.curseforge.com/api';
-  const names = [info.mc, 'NeoForge'];
+  const names = [info.mc, 'NeoForge', 'Client', 'Server'];
   const versions = await request(api + '/game/versions', { headers }, true).catch(error => {
     if (!error.challenge) throw error;
     console.warn('CurseForge version lookup received a Cloudflare challenge. Using gameVersionNames.');

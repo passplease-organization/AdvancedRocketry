@@ -9,6 +9,10 @@ import { modInfo, publish, releaseBody, retryCurseForge, syncDescription } from 
 import { prepare, permanentTag, archive, releaseTag } from './rolling.mjs';
 
 const properties = readFileSync('gradle.properties', 'utf8');
+const curseVersions = [
+  {name:'1.21.1',id:11779}, {name:'NeoForge',id:10150},
+  {name:'Server',id:44}, {name:'Client',id:33}
+];
 const jar = Buffer.from('test artifact');
 const env = {
   GITHUB_REPOSITORY: 'example/mod', MOD_VERSION: '1.0.0', GH_TOKEN: 'test-only',
@@ -38,7 +42,7 @@ for (const prerelease of [false, true]) {
     t.mock.method(globalThis, 'fetch', async (url, options) => {
       const { hostname, pathname, searchParams } = new URL(url);
       if (pathname === '/v2/project/myMod/version') return Response.json([]);
-      if (pathname === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+      if (pathname === '/api/game/versions') return Response.json(curseVersions);
       if (pathname === '/repos/example/mod/releases') return Response.json([release]);
       if (hostname === 'api.github.com') {
         if (pathname.endsWith('/generate-notes')) {
@@ -72,7 +76,7 @@ for (const prerelease of [false, true]) {
           assert.deepEqual(data.game_versions, [info.mc]);
         } else {
           assert.equal(pathname, '/api/projects/123/upload-file');
-          assert.deepEqual(data.gameVersions, [11, 22]);
+          assert.deepEqual(data.gameVersions, [11779, 10150, 33, 44]);
           assert.deepEqual(data.relations.projects.map(p => p.slug), ['create','jei','emi','create-aeronautics','mekanism']);
           assert.deepEqual(data.relations.projects.map(p => p.projectID), [328085, 238222, 580555, 676721, 268560]);
           assert.ok(data.relations.projects.every(p => p.type === 'optionalDependency'));
@@ -99,7 +103,7 @@ for (const prerelease of [false, true]) {
       const path = new URL(url).pathname;
       if (path === '/repos/example/mod/releases/42') return Response.json(release);
       if (path === '/repos/example/mod/releases') return Response.json([release]);
-      if (path === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+      if (path === '/api/game/versions') return Response.json(curseVersions);
       assert.equal(path, '/api/projects/123/update-file');
       assert.equal(options.body.has('file'), false);
       update = JSON.parse(options.body.get('metadata'));
@@ -107,6 +111,7 @@ for (const prerelease of [false, true]) {
     });
     await run('curseforge');
     assert.equal(update.fileID,1);
+    assert.deepEqual(update.gameVersions, [11779, 10150, 33, 44]);
     assert.deepEqual(update.relations.projects.map(p => p.projectID), [328085, 238222, 580555, 676721, 268560]);
     assert.doesNotMatch(update.changelog,/ar-curseforge/);
     release.name = 'release 2.0.0';
@@ -374,7 +379,7 @@ test('rolling release pins tag and uploaded bytes across retries and platform jo
     if (u.hostname === 'minecraft.curseforge.com') {
       if (u.pathname.endsWith('/upload-file')) {
         const data = JSON.parse(opts.body.get('metadata'));
-        assert.deepEqual(data.gameVersionNames, ['1.21.1','NeoForge']);
+        assert.deepEqual(data.gameVersionNames, ['1.21.1','NeoForge','Client','Server']);
         assert.ok(!('gameVersions' in data));
         return Response.json({errorMessage:'Upload validation failed'}, {status:400});
       }
@@ -472,7 +477,7 @@ test('retry uses the verified legacy asset and exposes sanitized CurseForge vali
     if (u.hostname === 'api.github.com') return Response.json(u.search ? [live] : live);
     if (u.hostname === 'github.com') return new Response(jar);
     assert.equal(u.hostname,'minecraft.curseforge.com');
-    if (u.pathname === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+    if (u.pathname === '/api/game/versions') return Response.json(curseVersions);
     assert.equal(u.pathname,'/api/projects/123/upload-file');
     assert.equal(opts.body.get('file').name,asset.name);
     return new Response(error,{status:400,headers:{'cf-ray':'trace123'}});
