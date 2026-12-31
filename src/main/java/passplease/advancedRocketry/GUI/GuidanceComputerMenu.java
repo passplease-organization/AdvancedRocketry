@@ -1,6 +1,11 @@
 package passplease.advancedRocketry.GUI;
 
 import java.util.function.Predicate;
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.SimpleMenuProvider;
+import passplease.advancedRocketry.block.BlockRegister;
+import passplease.advancedRocketry.entity.RocketEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
@@ -15,13 +20,30 @@ import passplease.advancedRocketry.rocket.FlightPlan;
 public class GuidanceComputerMenu extends AbstractContainerMenu {
     private final Predicate<Player> validity;
     private passplease.advancedRocketry.tile.RocketComputer source;
+    private Onboard onboard;
+
+    record Onboard(RocketEntity rocket, BlockPos part) {
+        boolean valid(Player player) { return rocket.canEditNavigation(player, part); }
+    }
+
+    public static boolean openOnboard(ServerPlayer player, RocketEntity rocket, BlockPos part) {
+        var computer = new Onboard(rocket, part);
+        if (!computer.valid(player)) return false;
+        return player.openMenu(new SimpleMenuProvider((id, inv, p) -> {
+            var menu = new GuidanceComputerMenu(id, inv, rocket.navigation(), computer::valid);
+            menu.onboard = computer;
+            return menu;
+        }, BlockRegister.GUIDANCE_COMPUTER.get().getName())).isPresent();
+    }
+
     public GuidanceComputerMenu source(passplease.advancedRocketry.tile.RocketComputer source) {
         this.source = source;
         return this;
     }
     @Override public boolean clickMenuButton(Player player, int button) {
         return button == 0 && player instanceof net.minecraft.server.level.ServerPlayer server
-                && player.containerMenu == this && stillValid(player) && ChartMenu.open(server, source);
+                && player.containerMenu == this && stillValid(player)
+                && (onboard == null ? ChartMenu.open(server, source) : ChartMenu.openOnboard(server, onboard));
     }
 
     public GuidanceComputerMenu(int containerId, Inventory inventory) {

@@ -46,7 +46,7 @@ public final class ProjectorPreview {
             cached = data;
             cells.clear();
             layer = 0;
-            var tag = ItemProjector.data(stack);
+            var tag = ItemProjector.previewData(stack);
             if (!tag.contains("anchor")) return false;
             var anchor = BlockPos.of(tag.getLong("anchor"));
             var min = BlockPos.of(tag.getLong("min"));
@@ -95,6 +95,15 @@ public final class ProjectorPreview {
         event.setCanceled(true);
     }
 
+    public static MultiBufferSource ghostBuffer(MultiBufferSource buffers) {
+        return ignored -> new VertexConsumerWrapper(buffers.getBuffer(Sheets.translucentCullBlockSheet())) {
+            @Override public VertexConsumer setColor(int r, int g, int b, int a) {
+                parent.setColor(r/2,g,b,100);
+                return this;
+            }
+        };
+    }
+
     @SubscribeEvent public static void render(RenderLevelStageEvent event) {
         if (event.getStage() != RenderLevelStageEvent.Stage.AFTER_BLOCK_ENTITIES) return;
         var mc = Minecraft.getInstance();
@@ -102,12 +111,7 @@ public final class ProjectorPreview {
         var camera = event.getCamera().getPosition();
         var poses = event.getPoseStack();
         var buffers = mc.renderBuffers().bufferSource();
-        MultiBufferSource ghost = ignored -> new VertexConsumerWrapper(buffers.getBuffer(Sheets.translucentCullBlockSheet())) {
-            @Override public VertexConsumer setColor(int r, int g, int b, int a) {
-                parent.setColor(r/2,g,b,100);
-                return this;
-            }
-        };
+        var ghost = ghostBuffer(buffers);
         for (var cell : cells) {
             if (layer != 0 && cell.layer != layer || !cell.pos.closerToCenterThan(camera,96)
                     || !mc.level.hasChunkAt(cell.pos)) continue;

@@ -39,6 +39,7 @@ public class SpaceStation implements ISpaceObject {
     private final int id;
     private final ResourceKey<Level> level;
     private final StationManager.StationBinding binding;
+    @Nullable private UUID owner;
     private boolean created;
     private boolean anchored;
     private final Set<BlockPos> elevatorAnchors = new LinkedHashSet<>();
@@ -60,6 +61,11 @@ public class SpaceStation implements ISpaceObject {
     private final Set<ResourceLocation> knownPlanets = new LinkedHashSet<>();
 
     public SpaceStation(int id, ResourceKey<Level> level, IOrbitable orbitingBody, BlockPos spawn) {
+        this(id, level, orbitingBody, spawn, null);
+    }
+
+    public SpaceStation(int id, ResourceKey<Level> level, IOrbitable orbitingBody, BlockPos spawn, @Nullable UUID owner) {
+        this.owner = owner;
         if (id <= 0) throw new IllegalArgumentException("Invalid station ID " + id);
         this.id = id;
         this.level = Objects.requireNonNull(level);
@@ -77,6 +83,10 @@ public class SpaceStation implements ISpaceObject {
     @Override public float getGravitationalMultiplier() { return gravity; }
 
     public final StationManager.StationBinding binding() { return binding; }
+    public boolean canBindChip(UUID player) {
+        return created && owner != null && owner.equals(player);
+    }
+
     public boolean isCreated() { return created; }
     public boolean isAnchored() { return anchored; }
     public boolean canChangeOrbit() { return !anchored && !isWarping(); }
@@ -590,6 +600,7 @@ public class SpaceStation implements ISpaceObject {
         for (var planet : knownPlanets) known.putBoolean(planet.toString(), true);
         tag.put("knownPlanets", known);
         tag.putFloat("gravity", gravity);
+        if (owner != null) tag.putUUID("owner", owner);
         tag.putBoolean("created", created);
         tag.putBoolean("anchored", anchored);
         tag.putLongArray("elevatorAnchors", elevatorAnchors.stream().mapToLong(BlockPos::asLong).toArray());
@@ -631,6 +642,7 @@ public class SpaceStation implements ISpaceObject {
         knownPlanets.clear();
         for (var key : data.getCompound("knownPlanets").getAllKeys()) knownPlanets.add(ResourceLocation.parse(key));
         gravity = data.contains("gravity", Tag.TAG_FLOAT) ? data.getFloat("gravity") : .1F;
+        owner = data.hasUUID("owner") ? data.getUUID("owner") : null;
         created = data.getBoolean("created");
         anchored = data.getBoolean("anchored");
         elevatorAnchors.clear();

@@ -3,6 +3,10 @@ package passplease.advancedRocketry.item;
 import java.util.List;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.IntArrayTag;
+import net.minecraft.nbt.IntTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.Tag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
@@ -25,6 +29,23 @@ public final class ItemProjector extends Item {
     public static CompoundTag data(ItemStack stack) {
         return stack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getCompound("ar_projector");
     }
+    // Component codecs can compact integer lists into int arrays. Vanilla templates expect lists.
+    public static CompoundTag previewData(ItemStack stack) {
+        var tag = data(stack);
+        normalizeVector(tag, "size");
+        var blocks = tag.getList("blocks", Tag.TAG_COMPOUND);
+        for (int i = 0; i < blocks.size(); i++) normalizeVector(blocks.getCompound(i), "pos");
+        return tag;
+    }
+
+    private static void normalizeVector(CompoundTag tag, String key) {
+        if (tag.get(key) instanceof IntArrayTag array && array.size() == 3) {
+            var list = new ListTag();
+            for (int value : array.getAsIntArray()) list.add(IntTag.valueOf(value));
+            tag.put(key, list);
+        }
+    }
+
     public static ResourceLocation machine(ItemStack stack) {
         String id = data(stack).getString("machine");
         return id.isEmpty() ? null : ResourceLocation.tryParse(id);

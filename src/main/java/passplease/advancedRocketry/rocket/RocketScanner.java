@@ -19,6 +19,8 @@ import passplease.advancedRocketry.api.IRocketNuclearCore;
 import passplease.advancedRocketry.block.*;
 import passplease.advancedRocketry.dimension.DimensionManager;
 import passplease.advancedRocketry.multiblock.LaunchPad;
+import passplease.advancedRocketry.entity.RocketEntity;
+import net.minecraft.world.phys.AABB;
 import passplease.advancedRocketry.rocket.RocketStats.*;
 
 /** A fresh accumulator per manual scan. Does not remove or modify any blocks. */
@@ -56,7 +58,24 @@ public final class RocketScanner {
         return scan(level, controller, pad, false);
     }
 
+    /** A parked rocket has replaced its blocks. Its stored flight stats must stay unmodified. */
+    public static java.util.Optional<RocketStats> occupied(ServerLevel level, LaunchPad pad) {
+        var bounds = AABB.encapsulatingFullBlocks(pad.min(), pad.max());
+        var center = bounds.getCenter();
+        return level.getEntitiesOfClass(RocketEntity.class, bounds, r -> r.parked() && r.stats() != null)
+                .stream().min(java.util.Comparator.comparingDouble((RocketEntity r) -> r.distanceToSqr(center))
+                        .thenComparingInt(RocketEntity::getId))
+                .map(r -> {
+                    var stats = r.stats();
+                    return new RocketStats(BlockPos.containing(r.getBoundingBox().getMinPosition()), stats.size(),
+                            stats.mass(), stats.thrust(), stats.acceleration(), stats.drillingPower(),
+                            stats.seats(), stats.engines(), stats.supplies(), EnumSet.of(Problem.OCCUPIED), List.of());
+                });
+    }
+
     public static RocketStats scan(ServerLevel level, BlockPos controller, LaunchPad pad, boolean stationCraft) {
+        var occupied = occupied(level, pad);
+        if (occupied.isPresent()) return occupied.get();
         var scanner = new RocketScanner();
         scanner.guidance = stationCraft;
         var config = ARConfiguration.getCurrentConfig();

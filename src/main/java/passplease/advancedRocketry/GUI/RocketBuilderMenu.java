@@ -10,7 +10,7 @@ import net.minecraft.world.item.ItemStack;
 import passplease.advancedRocketry.tile.multiblock.TileRocketBuilder;
 
 public final class RocketBuilderMenu extends AbstractContainerMenu {
-    private static final int COUNT = 12;
+    private static final int COUNT = 13;
     private final TileRocketBuilder builder;
     private final ContainerData data;
 

@@ -28,3 +28,8 @@ lasthash.txt
 libs
 *.bak
 .references
+
+# Local NeoForge runs and data generator bookkeeping
+/runs/
+/logs/
+/src/generated/resources/.cache/

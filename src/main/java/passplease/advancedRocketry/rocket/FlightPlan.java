@@ -66,7 +66,13 @@ public record FlightPlan(ResourceLocation target, int station, int x, int z) {
         return object instanceof SpaceStation s && s.isCreated() ? s : null;
     }
 
+    public enum Range { PLANET, STAR_SYSTEM, UNLIMITED }
+
     public Destination resolve(ServerLevel from, BlockPos origin, boolean nuclear) {
+        return resolve(from, origin, nuclear ? Range.STAR_SYSTEM : Range.PLANET);
+    }
+
+    public Destination resolve(ServerLevel from, BlockPos origin, Range range) {
         var manager = DimensionManager.get(from);
         var source = manager.getEffectiveBody(from.dimension(), origin).orElse(null);
         if (source == null || SpaceStation.at(from, origin).filter(SpaceStation::isWarping).isPresent()) return null;
@@ -85,15 +91,16 @@ public record FlightPlan(ResourceLocation target, int station, int x, int z) {
             body = dimension.planet();
             level = from.getServer().getLevel(dimension.levelKey());
         }
-        if (level == null || !canReach(manager, source, body, nuclear)) return null;
+        if (level == null || !canReach(manager, source, body, range)) return null;
         if (dock == null && !level.getWorldBorder().isWithinBounds(new BlockPos(x, 0, z))) return null;
         return new Destination(level, body, dock, x, z);
     }
 
-    static boolean canReach(DimensionManager manager, IOrbitable source, IOrbitable body, boolean nuclear) {
+    static boolean canReach(DimensionManager manager, IOrbitable source, IOrbitable body, Range range) {
+        if (range == Range.UNLIMITED) return true;
         boolean local = source instanceof Planet && body instanceof Planet
                 && manager.arePlanetsInSamePlanetMoonSystem(source.getId(), body.getId());
-        boolean nuclearRoute = nuclear && source.getSystemStar() != null
+        boolean nuclearRoute = range == Range.STAR_SYSTEM && source.getSystemStar() != null
                 && source.getSystemStar() == body.getSystemStar();
         return local || nuclearRoute;
     }

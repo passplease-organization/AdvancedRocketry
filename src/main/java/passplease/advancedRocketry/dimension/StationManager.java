@@ -308,33 +308,48 @@ public final class StationManager {
         return create(level, orbitingBody, level.getMinBuildHeight() + level.getHeight() / 2, module);
     }
 
+    private static Optional<SpaceStation> deploymentRejected(ResourceKey<Level> key, String reason) {
+        LOGGER.warn("Station deployment rejected in {}: {}", key.location(), reason);
+        return Optional.empty();
+    }
+
     /** 新站以指定高度为中心。扩建从模块读取地址，保持已有站点的轨道和出生点。 */
     public Optional<SpaceStation> create(ServerLevel level, IOrbitable orbitingBody, int y, ItemStack module) {
         var key = level.dimension();
+        if (!level.getServer().isSameThread())
+            return deploymentRejected(key, "called outside the server thread");
+        if (DimensionManager.activeStations(level.getServer()).orElse(null) != this)
+            return deploymentRejected(key, "inactive station manager");
+        if (savedData == null) return deploymentRejected(key, "station storage not attached");
+        if (deploying != null) return deploymentRejected(key, "already deploying station " + deploying.getId());
         var space = spaces.get(key);
-        if (!level.getServer().isSameThread() || DimensionManager.activeStations(level.getServer()).orElse(null) != this
-                || savedData == null || deploying != null || space == null || space.layoutConflict
-                || owner.getOrbitable(orbitingBody.getId()).orElse(null) != orbitingBody) return Optional.empty();
+        if (space == null) return deploymentRejected(key, "unregistered space dimension");
+        if (space.layoutConflict) return deploymentRejected(key, "station layout conflict");
+        if (owner.getOrbitable(orbitingBody.getId()).orElse(null) != orbitingBody)
+            return deploymentRejected(key, "unregistered or stale orbiting body " + orbitingBody.getId());
         var contents = StationModule.read(module, key).orElse(null);
-        if (contents == null) return Optional.empty();
+        if (contents == null) return deploymentRejected(key, "invalid station module data");
         boolean extension = contents.stationId() != 0;
         var layout = space.dimension.layout();
         SpaceStation station;
         if (extension) {
             var object = space.objects.get(contents.stationId());
             if (!(object instanceof SpaceStation existing) || existing.getOrbitingBody() != orbitingBody
-                    || !existing.isCreated() || existing.isWarping()) return Optional.empty();
+                    || !existing.isCreated() || existing.isWarping())
+                return deploymentRejected(key, "invalid extension target " + contents.stationId());
             station = existing;
         } else {
             int id = nextAvailableId(key);
             var spawn = layout.center(id, y);
-            if (!level.isInWorldBounds(spawn) || !level.getWorldBorder().isWithinBounds(spawn)) return Optional.empty();
-            station = new SpaceStation(id, key, orbitingBody, spawn);
+            if (!level.isInWorldBounds(spawn) || !level.getWorldBorder().isWithinBounds(spawn))
+                return deploymentRejected(key, "spawn outside world bounds " + spawn);
+            station = new SpaceStation(id, key, orbitingBody, spawn, contents.owner());
         }
 
         var deployment = new StationDeployment(level, layout, station);
         try {
-            if (!deployment.prepare(contents.structure(), extension)) return Optional.empty();
+            if (!deployment.prepare(contents.structure(), extension))
+                return deploymentRejected(key, "module preparation failed for station " + station.getId());
         } catch (RuntimeException error) {
             LOGGER.warn("Cannot prepare station module {}/{}", key.location(), station.getId(), error);
             return Optional.empty();
@@ -345,7 +360,8 @@ public final class StationManager {
         try {
             // 放置期间方块实体可以查询本站，所有设施变化在成功后一次保存和同步。
             if (!extension) insert(station);
-            if (!deployment.place()) return Optional.empty();
+            if (!deployment.place())
+                return deploymentRejected(key, "structure placement failed for station " + station.getId());
             station.setCreated(true);
             savedData.update(station, kinds.get(station.getClass()), registries);
             committed = true;

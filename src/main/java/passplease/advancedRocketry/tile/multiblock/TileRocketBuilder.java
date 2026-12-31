@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
@@ -63,6 +64,14 @@ public class TileRocketBuilder extends BlockEntity implements MultiBlockControll
                 && level.getBlockEntity(worldPosition) == this;
     }
 
+    private @org.jetbrains.annotations.Nullable RocketEntity padRocket() {
+        if (pad == null || !(level instanceof ServerLevel server)) return null;
+        var area = AABB.encapsulatingFullBlocks(pad.min(), pad.max());
+        var rockets = server.getEntitiesOfClass(RocketEntity.class, area,
+                rocket -> area.contains(rocket.position()) && rocket.stats() != null && !rocket.isRemoved());
+        return rockets.size() == 1 ? rockets.getFirst() : null;
+    }
+
     public boolean begin(ServerPlayer player, int button) {
         if (!access(player)) return false;
         if (button == 2 && action != 0) {
@@ -74,12 +83,27 @@ public class TileRocketBuilder extends BlockEntity implements MultiBlockControll
             setChanged();
             return true;
         }
-        if (button < 0 || button > 1 || action != 0) return false;
+        if (button < 0 || button > 4 || button == 2 || action != 0) return false;
         var result = refresh(player.serverLevel());
         if (result != Validation.VALID) {
             player.displayClientMessage(Component.translatable(result == Validation.INVALID
                     ? "message.advancedrocketry.pad_invalid" : "message.advancedrocketry.pad_unloaded"), true);
             return false;
+        }
+        var rocket = padRocket();
+        if (button == 3 || button == 4) {
+            if (rocket == null || !rocket.controlFromBuilder(player, button == 4)) return false;
+            player.closeContainer();
+            return true;
+        }
+        if (rocket != null && rocket.builderCountdown() > 0) return false;
+        if (button == 1) {
+            var occupied = RocketScanner.occupied(player.serverLevel(), pad);
+            if (occupied.isPresent()) {
+                scan = occupied.get();
+                BlockRocketBuilder.showScan(player, scan);
+                return false;
+            }
         }
         var d = pad.max().subtract(pad.min());
         long volume = (1L + d.getX()) * (1L + d.getY()) * (1L + d.getZ());
@@ -91,6 +115,13 @@ public class TileRocketBuilder extends BlockEntity implements MultiBlockControll
         scan = null;
         setChanged();
         return true;
+    }
+
+    /** Zero for normal controls, -1 for launch, positive seconds during a ground countdown. */
+    private int launchState() {
+        var rocket = action == 0 ? padRocket() : null;
+        if (rocket == null || rocket.isVehicle() || rocket.isPassenger()) return 0;
+        return rocket.parked() ? -1 : rocket.builderCountdown();
     }
 
     public int display(int index) {
@@ -107,7 +138,9 @@ public class TileRocketBuilder extends BlockEntity implements MultiBlockControll
             case 8 -> scan == null ? 0 : scan.mass() >>> 15;
             case 9 -> scan == null ? 0 : scan.thrust() & 32767;
             case 10 -> scan == null ? 0 : scan.thrust() >>> 15;
-            case 11 -> scan == null ? 0 : scan.canAssemble() ? 1 : 2;
+            case 11 -> scan == null ? 0 : scan.problems().contains(RocketStats.Problem.OCCUPIED) ? 3
+                    : scan.canAssemble() ? 1 : 2;
+            case 12 -> launchState();
             default -> throw new IndexOutOfBoundsException(index);
         };
     }

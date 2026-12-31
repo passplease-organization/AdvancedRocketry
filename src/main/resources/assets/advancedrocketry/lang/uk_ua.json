@@ -1,3 +1,6 @@
+// 本文件保留原有翻译条目；缺失键按 en_us.json 键序追加在末尾。
+// 行尾标注 // 复用已有翻译 的条目复用了旧有译文，标注 // AI翻译 的条目由 AI 补译。
+// 注释仅用于维护说明，不影响游戏加载。
 {
   "itemGroup.advancedRocketry": "Advanced Rocketry",
   "itemGroup.advancedRocketryOres": "Руди Advanced Rocketry",
@@ -224,5 +227,1307 @@
   "item.advancedrocketry.jetpack": "Реактивный ранец",
   "fluid.advancedrocketry.oxygen": "Кисень",
   "fluid.advancedrocketry.hydrogen": "Водень",
-  "fluid.advancedrocketry.rocket_fuel": "Ракетне паливо"
+  "fluid.advancedrocketry.rocket_fuel": "Ракетне паливо",
+  "advancedrocketry.ponder.tag.industry": "Промислова переробка", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "Обробляйте метали, прокатуйте листи та перетворюйте пластини на мікросхеми.", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "Рідини та компоненти пального", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "Перекачуйте воду, розділяйте гази та заправляйте різні ракетні двигуни.", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "Атмосфери та виживання", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "Герметизуйте кабіну, поповнюйте кисень і готуйтеся до вакууму та штормів.", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "Проєктування та складання ракет", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "Вибирайте двигуни та баки, встановлюйте наведення й крісла та перевіряйте стартовий майданчик.", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "Запуск і логістика", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "З'єднуйте пускові комплекси, відправляйте ракети та переміщуйте вантажі й пасажирів.", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "Корисні навантаження та безпілотні місії", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "Розгортайте супутники та модулі станцій або відправляйте кораблі для видобутку й збору газу.", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "Будівництво космічних станцій", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "Пакуйте та стикуйте модулі, потім регулюйте орбіту, гравітацію й обертання.", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "Зоряні карти та варп", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "Відкривайте небесні тіла, задавайте пункти призначення та переміщуйте станцію варпом.", // AI翻译
+  "advancedrocketry.ponder.tag.research": "Супутники та дослідження", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "Збирайте й передавайте дослідження, керуйте супутниками, видобувайте з орбіти та тераформуйте планети.", // AI翻译
+  "advancedrocketry.ponder.tag.power": "Виробництво енергії", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "Живте базу сонячним світлом, супутниками або чорною дірою.", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "Пресування першого листа", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "Складіть один на одного обсидіан, алюмінієвий блок і прес для листів.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "Подайте енергію на прес важелем: блок під ним буде спресовано.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "Один алюмінієвий блок дає чотири листи. Використайте обсидіан як основу.", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "Перетворення залізного злитка на стрижні", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "Обидва порти розташовані з одного краю. Подавайте у верхній порт, а забирайте з нижнього.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "Вставте залізний злиток з боку входу та подайте енергію.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "Токарний верстат витрачає злиток і видає два залізні стрижні.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "Різання пластини мікросхеми", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "Усередині різального верстата різ виконує пилкове полотно.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "Подайте одну просунуту пластину мікросхеми у вхід для предметів.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "У результаті різання виходить чотири просунуті мікросхеми, а не одна.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "Вирощування монокристала кремнію", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "Підготуйте на вході як кремнієві злитки, так і кремнієві самородки.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "Подайте енергію, коли на вході лежать один кремнієвий злиток і один кремнієвий самородок.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "Кристал росте, доки на виході не з'явиться один кремнієвий монокристал.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "Розділення водню та кисню", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "Подайте воду у вхід для рідини на задній стороні електролізера.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "Подайте енергію, щоб розкласти воду на водень і кисень.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "Збирайте гази окремо. Перед підключенням труб перевірте, який газ містить кожен порт.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "Прокатка з використанням води", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "Алюмінієвий злиток надходить через порт для предметів, поки порт для рідини порожній.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "Подайте воду в порт для рідини. Для прокатки потрібні і вода, і алюмінієвий злиток.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "Вода витрачається в міру появи алюмінієвого листа; якщо процес зупинився, перевірте датчик рідини.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "Пошук відповідної лінзи для травлення", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "Лазер на конструкції — це не та лінза, що потрібна для рецепта.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "Підготуйте золотий лист, пил редстоуну та чотири пластини.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "Придатна для рецепта лінза вставляється в слот каталізатора й дає дві базові пластини мікросхеми.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "Складання пластини мікросхеми", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "Потрібні три матеріали: золотий злиток, блок редстоуну та пластина.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "Використайте для цього рецепта цілий блок редстоуну. Пил редстоуну не підійде.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "Складання дає просунуту пластину мікросхеми, готову для різального верстата.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "Виготовлення ракетного палива", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "Підготуйте лінію водню, лінію кисню та порожній паливний бак.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "Подайте обидва гази у їхні власні входи для рідини й залиште місце для виходу.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "Кожні 10 mB водню та 10 mB кисню дають 20 mB ракетного палива.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "Переробка збагаченої лави", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "Подайте одне відро збагаченої лави у вхід для рідини.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "Кожне оброблене відро повертає відро звичайної лави через вихід для рідини.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "Стандартний рецепт робить чотири кидки на самородки. Залізо трапляється частіше за золото.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "Виплавка першої сталі", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "Складіть корпус із вибухових цеглин. Подайте енергію зверху та встановіть порти для предметів на вхід і вихід.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "Вставте один залізний злиток і один шматок деревного вугілля. Звичайне вугілля тут не підійде.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "Заберіть один сталевий злиток із виходу для предметів після завершення плавки.", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "Перекачування рідини з водойми", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "Насос розташований над водоймою, поруч є приймальний бак.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "Подайте енергію на насос і переконайтеся, що прямо під ним є рідина.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "Рідина всмоктується вгору, накопичується в насосі й виштовхується в бак.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "Заповнення та спорожнення бака під тиском", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "Натисніть правою кнопкою миші по баку з порожньою рукою, щоб відкрити його.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "Помістіть відро з водою у верхній слот. Заберіть порожнє відро нижче.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "Наведіть курсор на індикатор ліворуч, щоб перевірити рідину та її кількість.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "Закрийте меню та натисніть правою кнопкою миші по баку з порожнім відром, щоб набрати воду.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "Подача кисню в герметичну кабіну", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "У герметичній кабіні у вакуумі в одну зі стін вбудовано кисневий клапан.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "Подайте на клапан енергію та кисень, увімкніть його й дочекайтеся завершення перевірки приміщення.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "Підсвічені внутрішні повітряні комірки залишаються придатними для дихання, поки клапан працює.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "Пошук витоку в кабіні", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "Почніть із тієї самої кабіни з живленням і великим запасом кисню.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "Ця стіна торкається повітря кабіни. Якщо її прибрати, відкриється шлях у вакуум.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "Закрийте щілину й дочекайтеся нової перевірки. Якщо кабіна залишається без повітря, перевірте енергію та кисень.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "Обслуговування скрубера", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "Залиште одне місце поруч із кисневим клапаном для скрубера.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "Поставте скрубер впритул до клапана й завантажте придатний вугільний картридж.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "Замініть вичерпаний картридж; сервер також може вимкнути вимогу до витратника.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "Подача редстоуну при зміні атмосфери", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "Детектор стежить за повітрям навколо себе й стоїть поруч із редстоуновою лампою.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "Виберіть цільову атмосферу в його інтерфейсі; відповідне повітря вмикає лампу.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "Змініть ціль знову — лампа піде за нею, підтверджуючи вибраний газ.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "Герметизація каналу, що проходить крізь стіну", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "Скло позначає місце, де труба проходить крізь стіну. Встановіть ущільнювачі навколо цієї комірки.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "Ущільнювачі труби ставляться зверху, знизу, ліворуч і праворуч від центру, утворюючи дві протилежні пари.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "Приберіть один бік — центральний проміжок перестане бути герметичним; поверніть його, щоб знову запечатати стіну.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "Як герметизуються двері шлюзу під час повороту", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "Повні двері шлюзу з двох блоків встановлено в прямій стіні.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "У закритому стані герметичність перевіряє блоки стіни ліворуч і праворуч від дверей.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "У відкритому стані перевірка переходить уперед і назад; кутові стіни та зміщені рами відрізняються.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "Встановлення компонентів скафандра", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "Помістіть частину скафандра в робочу станцію й подивіться на слоти компонентів, що відкрилися.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "Вставте компонент, сумісний із цією частиною тіла, потім витягніть скафандр назад.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "Покладіть скафандр назад: компоненти залишаються, а для несумісної частини слота немає.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "Заряджання скафандра на платформі", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Заповніть зарядну платформу киснем, перш ніж використовувати її для заправки скафандра.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "Спочатку подайте кисень на платформу, потім станьте на неї у заряджуваному спорядженні.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "Запас платформи зменшується, поки зростає кисень у скафандрі; зійдіть, коли він заповниться.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "Розширення силового поля", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "Проєктор спрямований у відкритий коридор, що закінчується суцільною стіною.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "Подайте сигнал редстоуну. Поле розширюється вперед, доки не досягне стіни.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "Вимкніть сигнал, щоб поле згорнулося з далекого краю.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "Повторне запалення термітного смолоскипа", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "Цей стоячий термітний смолоскип не горить і не дає світла.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "Використайте кресало на згаслому смолоскипі, і полум'я зі світлом повернуться.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "За допомогою кресала можна знову запалити й настінні термітні смолоскипи.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "Грозове світіння електричного гриба", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "На гарячому ґрунті в біомі штормів електричний гриб чекає на негоду.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "Стежте за дугами навколо рослини; якщо рослинну блискавку ввімкнено, удари можуть з'являтися й під дощем.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "Ці спалахи б'ють у випадкові місця поблизу гриба й не завдають шкоди.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "Визначення області сканування", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "Заповніть прямокутний майданчик. Поставте складач на один блок вище підлоги спинкою до майданчика.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "Навіть одна дірка всередині майданчика унеможливить коректне сканування.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "Збудуйте поруч із майданчиком вежу на рівні підлоги. Висота має бути щонайменше чотири блоки. Найвища вежа задає стелю сканування.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "Від сканування до зібраної ракети", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "Знизу вгору встановіть двигун, паливний бак, навігаційний комп'ютер і крісло.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "Подайте енергію на складач і проскануйте. Перевірте тягу та запас пального, перш ніж натиснути «Побудувати».", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "Підніміться на борт із порожньою рукою. Нове сканування покаже характеристики припаркованої ракети. Очистіть майданчик перед новим складанням.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "Однокомпонентна тяга", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "Сопло вниз: з'єднайте двигун із відповідним паливним баком у межах області сканування.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "Замініть двигун і проскануйте ще раз, щоб порівняти тягу та показники пального.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "Заправте зібрану ракету ракетним паливом. Під двигуном має бути повітря або стартовий майданчик.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "Два окремих баки для двокомпонентного пального", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "Двокомпонентному двигуну потрібні два компоненти пального. Почніть із паливного бака для водню.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "Додайте окремий бак окислювача для кисню.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "Просунутому двокомпонентному двигуну також потрібні обидва типи баків.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "Межі тяги ядерної тяги", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "Ядерний тепловий двигун працює на водні. Поставте ядерне ядро прямо над двигуном.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "Ядро дає внесок, лише якщо воно прямо над двигуном або іншим ядром.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "Встановіть ядерний бак. Додаткові ядра допомагають лише доти, доки двигуни не досягнуть власної межі тяги.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "Тестовий політ у творчому режимі", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "Креативний двигун стоїть поруч зі звичайним двигуном на випробувальному майданчику.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "Виберіть креативний двигун на вкладці «Творчий» і перевірте встановлену модель перед скануванням.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "У рядку сканування не показано витрату пального; він призначений лише для творчих тестів.", // AI翻译
+  "advancedrocketry.ponder.seat.header": "Залишити крісло для екіпажу", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "На землі натисніть правою кнопкою миші по кріслу, щоб спробувати сісти.", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "Помістіть крісло всередину пілотованої ракети й перевірте місця екіпажу під час сканування.", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "Натисніть правою кнопкою миші по зібраній ракеті з порожньою рукою, щоб піднятися на борт. Перший пасажир натискає стрибок, щоб запустити зворотний відлік.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "Читання пункту призначення на навігаційному комп'ютері", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "Навігаційний комп'ютер зчитує пункт призначення з чипа. У порожнього чипа планети немає координат.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "Вставте чип і прочитайте назву пункту призначення; поміняйте чипи, щоб знову перевірити ціль.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "Для доставки на локальну орбіту залиште навігаційний комп'ютер і не вставляйте чип у його слот.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "Завантаження корисного навантаження в супутниковий відсік", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "Перед складанням супутниковий відсік видно всередині стопки ракети.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "Відкрийте відсік і завантажте зібраний супутник; залиште його керуючий чип на землі.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "Скиньте корисне навантаження на орбіті, а потім поверніться до відповідного чипа на землі.", // AI翻译
+  "advancedrocketry.ponder.drill.header": "Налаштування астероїдного гірничодобувного корабля", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "Оснастіть гірничодобувний корабель буром, навігаційним комп'ютером і вантажним відсіком.", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "Встановіть бур, залиште місце для вантажу та задайте навігаційному комп'ютеру дійсну ціль-астероїд.", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "Перевірте чип астероїда й залиште достатньо вантажопідйомності для зворотного шляху.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "Побудова рами розгортаного розвідника", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "Простягніть блоки вежі з боків складача для ширини. Збудуйте вертикальну колону прямо над ним.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "Збудуйте щонайменше три блоки вгору. Протягніть суцільну балку мінімум на два блоки назад від верхівки.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "Бічні плечі мають у сумі становити щонайменше два блоки. Збудуйте апарат за складачем під балкою.", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "Вибір газу для збору", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "На орбіті газового гіганта рама вміщує забірник і місце для зберігання.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "Прогортайте доступні для збору гази, підтвердьте назву, потім проскануйте та зберіть.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "Якщо список порожній, перевірте, чи обертається станція навколо газового гіганта.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "Пакування модуля станції", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "Збудуйте модуль на стартовому майданчику. Проскануйте, щоб перевірити розміри та кількість блоків.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "Для нової станції вставте супутниковий відсік і порожній чип станції. Залиште обидва вихідні слоти порожніми.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "Пакування прибирає конструкцію з майданчика. Завантажте отриманий модуль на ракету для доставки.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "Подача пального в ракету", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "Зібрана ракета чекає поруч із заправною станцією, у якій є відповідне пальне.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "Зв'яжіть установку з ракетою, перевірте живлення та тип пального, потім почніть заправку.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "Спостерігайте, як спорожняється станція, поки зростає шкала ракети; вихідний сигнал налаштовується.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "Запуск зі станції моніторингу", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "Станція моніторингу зв'язана з готовою до запуску ракетою.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "Підтвердьте зв'язану ракету, перевірте налаштування входу редстоуну й тримайте зону майданчика вільною.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "Очистіть зону запуску перед відправленням команди запуску зі станції моніторингу.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "Напрямки завантаження та розвантаження вантажів", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "Скрині та бочки на борту ракети зберігають вантаж. Супутниковий відсік призначений для розгортаних корисних навантажень.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "Завантажувач вставляє предмети в ракету, а розвантажувач витягує їх.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "Задайте сторони передавання й перевірте вільні слоти в ракеті та в пункті призначення.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "Транспортування рідкого вантажу", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "Встановіть на ракету бак під тиском для перевезення рідкого вантажу. Тут ми перевозимо воду.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "Завантажте вантажний відсік із наземного бака, а після прибуття вивантажте в інший бак.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "Використовуйте ці завантажувачі для рідкого вантажу. Заповнюйте паливні баки на заправній станції.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "Автоматичне вилучення навігаційних чипів", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "Люк доступу з'єднаний із навігаційним комп'ютером поруч із контейнером для збору.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "Виберіть категорію чипа, перевірте автоматичний режим і вихідну грань, потім випробуйте кнопку викидання.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "Помістіть контейнер для збору на налаштовану сторону, щоб приймати викинуті чипи.", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "Найменування посадкового майданчика", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "Два посадкові майданчики розташовані на одній станції для порівняння.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "Відкрийте інтерфейс одного майданчика й дайте йому легко впізнавану назву.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "Дайте кожному майданчику окрему назву, щоб розпізнавати його під час вибору пункту призначення.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "Виклик космічного ліфта", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "Збудуйте повний термінал ліфта на обох кінцях: один на землі, інший на станції.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "З'єднайте обидва кінці, перевірте живлення та канал кабіни, потім натисніть кнопку виклику.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "Дочекайтеся прибуття кабіни перед посадкою, потім рухайтеся за нею до іншого кінця.", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "Налаштування умови пакетного запуску", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "Зв'яжіть відправника з приймачем, у якому є місце для вхідного вантажу.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "Зв'яжіть пункт призначення, задайте мінімальний розмір партії та умову редстоуну.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "Відправник чекає, доки накопичиться достатньо предметів для партії.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "Стикування двох модулів за номером", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "Встановіть стикувальний порт на новий модуль, перш ніж розширювати станцію.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "Запишіть власний номер встановленого порту, потім укажіть цей номер у полі цілі прибуваючого модуля.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "Вирівняйте за нормаллю порту, доки шви не зійдуться; неправильний номер цілі відхиляє стикування.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "Зміна висоти станції", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "На панелі показано початкову орбітальну висоту станції.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "Спочатку регулюйте ціль малими кроками, потім використайте більший крок, щоб збільшити різницю.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "Порівняйте початкову, цільову та фактичну висоту; один клік не переміщує станцію миттєво.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "Регулювання гравітації станції", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "Контролер гравітації задає гравітацію на всю станцію.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "Зчитайте поточне значення, задайте ціль кнопками плюс і мінус, підтвердьте режим і стежте за показанням.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "Стежте за поточним показанням після регулювання. Гравітація поступово наближається до цілі.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "Регулювання орієнтації станції", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "Незакріплена станція може обертатися навколо трьох осей.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "За допомогою регуляторів кожної осі задайте оберти на годину. Змініть знак, щоб змінити напрямок.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "Скидання обнуляє всі три цільові швидкості. Станція поступово перестає обертатися.", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "Заправка варп-ядра", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "Варп-ядро станції сформовано, але його спільний запас пального не заповнений.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "Подайте дилітій із відповідним тегом через вхід для предметів і стежте за спільним запасом.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "Перевірте приріст на моніторі; якщо вміщується менше однієї порції, вхід зберігається.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "Вибір і підтвердження цілі варпу", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "На станції є заряджене варп-ядро й монітор, готовий до вибору пункту призначення.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "Виберіть відому ціль на зоряній карті й перевірте поточне небесне тіло, ціль і пальне.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "Підтвердьте стрибок. Перевірте на моніторі статус переходу та нову орбіту після прибуття.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "Пошук і вивчення цілей варпу", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "Зберіть дані про відстань, масу та склад, щоб шукати нову планету.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "Завантажте дослідження з блоків даних. Вставте порожній чип планети перед початком пошуку.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "Уже є чип планети з ціллю? Натисніть «Вивчити», щоб додати її до відомих цілей.", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "Вибір небесного тіла на зоряній карті", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "Натисніть правою кнопкою миші, щоб відкрити зоряну карту, і переглядайте планети та місяці.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "Відкрийте небесне тіло, перевірте його назву та виберіть його; поверніться вгору й укажіть іншу ціль.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "Вибір пункту призначення не запускає стрибок. Підтвердьте стрибок на варп-моніторі.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "Перегляд голографічної системи", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "Натисніть правою кнопкою миші, щоб відкрити керування голографічною картою.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "Масштабуйте вигляд і перемикайте режими; використовуйте «Назад», щоб піднятися вище й знайти зірку у списку.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "Поверніться на рівень назад, щоб вибрати інше небесне тіло.", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "Встановлення маяка на планеті", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "Збудуйте маяк на придатній планеті, маючи під рукою її координати.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "Активуйте маяк, щоб зареєструвати його позицію на планеті.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "Вимкнення маяка видаляє його зареєстровану позицію.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "Перегляд області локальної гравітації", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "Використайте гравітаційну машину, щоб створити область низької гравітації поруч із нею.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "Задайте радіус і значення гравітації, потім перемістіть один об'єкт всередину, а інший залиште зовні.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "Поза налаштованою областю знову діє локальна гравітація.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "Складання супутника спостереження", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "Помістіть оптичний датчик у слот функції, щоб вибрати призначення супутника.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "Додайте компоненти живлення, зберігання та даних і залиште вихідний слот вільним.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "Зберіть його, потім перевірте підсвічені властивості та прочитайте тип і ID супутника.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "Запис ідентифікатора супутника", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "Підготуйте зібраний супутник і придатний порожній носій.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "Порівняйте ID супутника зі списком носіїв і скористайтеся функцією запису.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "Перевірте ідентифікатор на обох предметах і залиште наземний носій керування перед запуском.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "Підключення розгорнутого супутника", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "Термінал із живленням чекає, коли поруч опиниться чип розгорнутого супутника.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "Вставте відповідний чип, підключіться й прочитайте ціль та її статус.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "Підготуйте блок даних перед збереженням досліджень. Використовуйте «Знищити» обережно, адже це знищує супутник.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "Пошук місця для обсерваторії", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "Наземній обсерваторії потрібне відкрите небо. Цей дах перекриває огляд над контролером.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "Очистіть небо зверху й запустіть пристрій бездощової ночі; у космічної станції свої умови.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "Обсерваторія з відкритим небом збирає дані про відстань, масу та склад.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "Запис цілі-астероїда на чип", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "Дані досліджень і порожній чип астероїда готові.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "Проскануйте цілі-кандидати, прогортайте стрілками, виберіть одну й залиште вихід вільним.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "Запишіть ціль на чип астероїда та віднесіть його до планетарного аналізатора.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "Завершення даних досліджень астероїда", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "Помістіть записаний чип в основний слот, підготувавши три типи блоків даних.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "Розподіліть блоки даних за відповідними каналами й по черзі ввімкніть кожен канал.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "Дочекайтеся заповнення всіх трьох шкал досліджень, потім заберіть чип із вихідного слота.", // AI翻译
+  "advancedrocketry.ponder.databus.header": "Збереження та завантаження очок досліджень", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "Шина даних і блок даних починають зі своїх значень очок досліджень.", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "Використайте «Завантажити», щоб перенести очки в шину, потім «Зберегти», щоб записати їх назад у блок.", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "Якщо передавання зупинилося, перевірте тип даних і вільну ємність на приймальному боці.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "Бездротова передача даних досліджень", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "Два приймачі-передавачі розташовані в одному світі, кожен під'єднаний до інтерфейсу досліджень.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "З'єднайте мережу, задайте джерелу надсилання, а цілі — приймання, потім увімкніть обидва.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "Відправник бере дані зі свого заднього порту. Приймач видає їх через власний задній порт.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "Читання біомів з орбіти", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "Станція на планетній орбіті дивиться вниз крізь сканер біомів.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "Тримайте колонку вільною починаючи з чотирьох блоків нижче контролера. Дочекайтеся завершення варпу перед скануванням.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "Перекрийте шлях, щоб побачити повідомлення про перешкоду; газовий гігант повідомляє, що сканування до нього не застосовується.", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "Регулювання планетної атмосфери", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "Виберіть планету, що допускає тераформування, подайте енергію на конструкцію та підготуйте чип супутника-змінювача.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "Вставте відповідний чип біомного перетворювача, подайте азот і кисень згідно з налаштуваннями та виберіть підвищити або знизити.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "Перевіряйте тиск після кожного циклу. Якщо прогрес зупинився, перевірте подачу рідин і межу тиску.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "Відновлення орбітального лазерного видобутку", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "Збудуйте орбітальний лазерний бур на станції та залиште місце для руди на виході.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "Перевірте ціль, живлення та місце на виході, потім усуньте причину зупинки.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "Очистіть заблоковані виходи перед скиданням бура. Ціль визначає, які руди доступні.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "З'ясувати, чому не виробляється енергія", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "Камінь над цим сонячним генератором блокує сонячне світло та заважає виробленню енергії.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "Відкрийте панель, щоб побачити стан вироблення, потім розчистіть дах і дочекайтеся денного світла.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "За ясного неба генератор виробляє енергію вдень. Накопичена енергія залишається доступною вночі.", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "Підрахунок ефективних панелей масиву", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "Продовжте панелі за контролером. Враховуються лише панелі в межах сформованого масиву.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "Продовжте панелі в допустимій конфігурації, увімкніть контролер і не загороджуйте сонячне світло.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "Якщо виробіток низький, перевірте, скільки панелей виявлено та чи потрапляє на них сонячне світло.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "Отримання енергії від супутника", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "Підготуйте чип мікрохвильового супутника для цього тіла та масиву приймачів.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "Вставте відповідний чип і ввімкніть приймач; тримайте зону прийому вільною.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "Якщо енергія не надходить, перевірте, чи обертається пов'язаний із чипом супутник навколо цього тіла.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "Вироблення енергії на орбіті чорної діри", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "У станції на орбіті чорної діри залишилося місце для накопичення виробленої енергії.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "Подайте витратний предмет на вхід, увімкніть пристрій і стежте за витратою та тривалістю.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "На звичайній орбіті виробітку немає; тривалість горіння залежить від поточної конфігурації.", // AI翻译
+  "item.advancedrocketry.holoprojector": "Голо-проектор", // AI翻译
+  "gui.advancedrocketry.projector.hint": "Присядьте та клацніть правою кнопкою по повітрю, щоб вибрати машину", // AI翻译
+  "gui.advancedrocketry.projector.materials": "Матеріали", // AI翻译
+  "gui.advancedrocketry.projector.machines": "Машини", // AI翻译
+  "gui.advancedrocketry.projector.choice": "По одному на слот. Спочатку найвищий рівень.", // AI翻译
+  "gui.advancedrocketry.projector.missing": "У шаблоні є недоступні деталі", // AI翻译
+  "gui.advancedrocketry.projector.layer": "Шар %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "Усі шари", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "Творчий ракетний двигун", // AI翻译
+  "gui.advancedrocketry.builder.scan": "Сканувати", // AI翻译
+  "gui.advancedrocketry.builder.build": "Зібрати", // AI翻译
+  "gui.advancedrocketry.builder.size": "Область побудови  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "Маса %s   Тяга %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "Готово до збирання", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "Ракета на майданчику. Перемістіть її для збирання.", // AI翻译
+  "message.advancedrocketry.scan.occupied": "Стартовий майданчик зайнятий. Показано характеристики зібраної ракети.", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "Сканування не вдалося. Див. чат.", // AI翻译
+  "gui.advancedrocketry.builder.idle": "Простій", // AI翻译
+  "gui.advancedrocketry.builder.paused": "Недостатньо енергії", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "Швидкість ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "Пакет для %s створено. Перезапустіть перед додаванням дочірніх елементів.", // AI翻译
+  "commands.advancedrocketry.body.restored": "%s відновлено. Перезапустіть для завантаження пакета.", // AI翻译
+  "commands.advancedrocketry.body.undone": "Видалення %s скасовано.", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s буде остаточно очищено під час коректного завершення роботи. Використайте delete <id> undo до завершення, щоб скасувати. Зміни можуть потребувати додаткового перезапуску.", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s буде заархівовано під час коректного завершення роботи. Використайте delete <id> undo до завершення, щоб скасувати. Зміни можуть потребувати додаткового перезапуску.", // AI翻译
+  "commands.advancedrocketry.body.error": "Не вдалося обробити %1$s, оскільки %2$s", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "Керування небесними тілами недоступне.", // AI翻译
+  "commands.advancedrocketry.delete.warn": "Залиште цей вимір до видалення %s. Ви повернетеся до точки появи після виходу або завершення роботи.", // AI翻译
+  "commands.advancedrocketry.delete.purge": "Видалення %s знищить цей світ. Заберіть свої речі та йдіть. Ви повернетеся до точки появи після виходу або завершення роботи.", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — Тримайте блок у руці. За замовчуванням: примусово герметично. Використайте deny, щоб примусово зробити негерметичним, або reset для відновлення звичайних перевірок. Усі виміри в цьому збереженні використовують це правило. Вентиляція оновлюється поступово, по одній за серверний тік.", // AI翻译
+  "commands.advancedrocketry.seal.hold": "Тримайте предмет-блок у головній руці.", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "Правила герметичності для цього збереження не завантажені.", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "Правило цього блоку не змінено. Оновлення не потрібне.", // AI翻译
+  "commands.advancedrocketry.seal.allow": "примусово герметично", // AI翻译
+  "commands.advancedrocketry.seal.deny": "примусово негерметично", // AI翻译
+  "commands.advancedrocketry.seal.reset": "відновити звичайні перевірки", // AI翻译
+  "commands.advancedrocketry.seal.changed": "%1$s оновлено в усіх вимірах цього збереження (%2$s). Герметичні кімнати оновлюються по одній за серверний тік. Вентиляція у відкритих або рухомих просторах перевіряється самостійно.", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — За замовчуванням застосовується до себе. Використайте 0, щоб відновити гравітацію середовища.", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — Перезаписує BiomeDump.txt у робочій папці сервера відсортованими ID біомів.", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — Задає дані на утримуваному блоці даних або чипі астероїда. Пропустіть amount, щоб заповнити його.\nТипи: %2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — Переносить одного гравця в мережі до вашого виміру та позиції.", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — Шукає вгору від вашої поточної висоти два блоки повітря.\n/%1$s goto station <dimension ID> <station ID> — Перейти до добудованої станції в цьому вимірі.", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — Видає навігаційний чип для добудованої станції. За замовчуванням собі.", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — Показує планети та їхні прив'язки до вимірів. Дефіс означає відсутність прив'язки.\n/%1$s planet get [planet ID] <property> — За замовчуванням планета, прив'язана до цього виміру.\nВластивості лише для читання: %2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\nПотрібен рівень 4. Використовуйте namespace:path без скісних рисок. force включає дочірні елементи. force force також вимикає зовнішні залежності в цьому збереженні. purge безповоротно видаляє керовані дані.", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — Показує ID зірок, назви та кількість планет.\n/%1$s star get <temp|pos|planets> <star ID> — Показує температуру, координати або планети на прямій орбіті.\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — Назви з пробілами беріть у лапки. Сонце — 100.\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\nПотрібен рівень 4. Використовуйте namespace:path без скісних рисок. force включає дочірні елементи. force force також вимикає зовнішні залежності в цьому збереженні. purge безповоротно видаляє керовані дані.", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  Планети: %3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "У цього предмета немає ємності для дослідницьких даних", // AI翻译
+  "commands.advancedrocketry.travel.failed": "Телепортація не вдалася", // AI翻译
+  "block.advancedrocketry.unlit_torch": "Згаслий факел", // 复用已有翻译
+  "block.advancedrocketry.unlit_wall_torch": "Згаслий факел", // 复用已有翻译
+  "item.advancedrocketry.unlit_torch": "Згаслий факел", // 复用已有翻译
+  "block.advancedrocketry.unlit_lantern": "Погасний ліхтар", // AI翻译
+  "commands.advancedrocketry.torch.changed": "Правило кисню (%1$s) для %2$s оновлено в цьому збереженні. Завантажені чанки перевірятимуться пакетами.", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — Задає правило кисню для утримуваного блоку. add за замовчуванням, remove для виключення, reset для відновлення тегів і конфігурації.", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — Задає правило кисню для утримуваного блоку. add за замовчуванням, remove для виключення, reset для відновлення тегів і конфігурації.\n/%1$s addsolidblockoverride [allow|deny|reset] — Задає правило герметичності утримуваного блоку в цьому збереженні\n/%1$s help — Показати довідку\n/%1$s setgravity <multiplier> [target] — Використайте 0, щоб відновити гравітацію середовища\n/%1$s filldata <type> [amount] — За замовчуванням до ємності\n/%1$s dumpbiomes — Експорт у BiomeDump.txt\n/%1$s fetch <player> — Перемістити гравця до вас\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — Видати навігаційний чип\n/%1$s planet list | get [planet] <property> (див. /%1$s planet help)\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — Створити, видалити та відновити тіла", // AI翻译
+  "commands.advancedrocketry.data.hold": "Тримайте блок даних або чип астероїда у головній руці", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "Цей предмет не може зберігати цей тип даних", // AI翻译
+  "commands.advancedrocketry.data.set": "%s встановлено на %s", // AI翻译
+  "commands.advancedrocketry.dump.failed": "Не вдалося записати BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.dump.done": "Записано %s ID біомів у BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.planet.missing": "Невідома планета або до цього виміру не прив'язана планета", // AI翻译
+  "commands.advancedrocketry.star.missing": "Невідома зірка", // AI翻译
+  "commands.advancedrocketry.station.missing": "У цьому вимірі немає добудованої станції з таким ID", // AI翻译
+  "commands.advancedrocketry.station.full": "Інвентар отримувача заповнений", // AI翻译
+  "commands.advancedrocketry.station.given": "Видано %s чип для станції %s (%s)", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "Пункт призначення поза межами або немає місця для телепортації", // AI翻译
+  "commands.advancedrocketry.travel.done": "%s телепортовано до %s", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "Гравітацію середовища відновлено для %s", // AI翻译
+  "commands.advancedrocketry.gravity.set": "Множник гравітації для %s встановлено на %s", // AI翻译
+  "item.advancedrocketry.torch": "Термітний смолоскип", // AI翻译
+  "item.advancedrocketry.oxygen_bucket": "Відро кисню", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "Відро рідкого кисню", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "Відро водню", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "Відро азоту", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "Відро ракетного палива", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "Відро збагаченої лави", // AI翻译
+  "item.advancedrocketry.iron_dust": "Залізний пил", // AI翻译
+  "item.advancedrocketry.gold_dust": "Золотий пил", // AI翻译
+  "item.advancedrocketry.silicon_dust": "Кремнієвий пил", // AI翻译
+  "item.advancedrocketry.copper_dust": "Мідний пил", // AI翻译
+  "item.advancedrocketry.copper_nugget": "Мідний самородок", // AI翻译
+  "item.advancedrocketry.copper_rod": "Мідний стрижень", // AI翻译
+  "item.advancedrocketry.tin_dust": "Олов'яний пил", // AI翻译
+  "item.advancedrocketry.tin_ingot": "Олов'яний злиток", // AI翻译
+  "item.advancedrocketry.tin_nugget": "Олов'яний самородок", // AI翻译
+  "item.advancedrocketry.steel_dust": "Сталевий пил", // AI翻译
+  "item.advancedrocketry.steel_ingot": "Сталевий злиток", // AI翻译
+  "item.advancedrocketry.steel_nugget": "Сталевий самородок", // AI翻译
+  "item.advancedrocketry.steel_rod": "Сталевий стрижень", // AI翻译
+  "item.advancedrocketry.steel_gear": "Сталева шестерня", // AI翻译
+  "item.advancedrocketry.titanium_dust": "Титановий пил", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "Титановий злиток", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "Титановий самородок", // AI翻译
+  "item.advancedrocketry.titanium_rod": "Титановий стрижень", // AI翻译
+  "item.advancedrocketry.titanium_gear": "Титанова шестерня", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "Алюмінієвий пил", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "Алюмінієвий злиток", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "Алюмінієвий самородок", // AI翻译
+  "item.advancedrocketry.iridium_dust": "Іридієвий пил", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "Іридієвий злиток", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "Іридієвий самородок", // AI翻译
+  "item.advancedrocketry.iridium_rod": "Іридієвий стрижень", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "Пил з алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "Злиток алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "Самородок алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "Стрижень з алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "Шестерня з алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "Пил з титану-іридію", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "Злиток титану-іридію", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "Самородок титану-іридію", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "Стрижень з титану-іридію", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "Шестерня з титану-іридію", // AI翻译
+  "block.advancedrocketry.tin_block": "Олов'яний блок", // AI翻译
+  "block.advancedrocketry.titanium_block": "Титановий блок", // AI翻译
+  "block.advancedrocketry.aluminum_block": "Алюмінієвий блок", // AI翻译
+  "block.advancedrocketry.iridium_block": "Іридієвий блок", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "Блок алюмініду титану", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "Блок титану-іридію", // AI翻译
+  "block.advancedrocketry.tin_ore": "Олов'яна руда", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "Глибинносланцева олов'яна руда", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "Алюмінієва руда", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "Глибинносланцева алюмінієва руда", // AI翻译
+  "block.advancedrocketry.iridium_ore": "Іридієва руда", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "Глибинносланцева іридієва руда", // AI翻译
+  "block.advancedrocketry.rutile_ore": "Рутилова руда", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "Глибинносланцева рутилова руда", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "Дилітієва руда", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "Глибинносланцева дилітієва руда", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "Довговічне джерело енергії на дилітії. Ймовірно, воно переживе вас.", // AI翻译
+  "entity.advancedrocketry.hovercraft": "Судно на повітряній подушці", // AI翻译
+  "facility.ar.button.power_toggle": "Увімк / вимк", // AI翻译
+  "facility.ar.button.direction": "Надсилання / прийом", // AI翻译
+  "facility.ar.off": "Вимк", // AI翻译
+  "facility.ar.on": "Увімк", // AI翻译
+  "facility.ar.receive": "Прийом", // AI翻译
+  "facility.ar.send": "Надсилання", // AI翻译
+  "facility.ar.radio": "Мережа %s  %s  %s\nДослідницький порт ззаду", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\nВставте блок даних ліворуч і заберіть його праворуч.", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\nСтаньте на платформу, щоб поповнити кисень або водень.", // AI翻译
+  "block.advancedrocketry.databus": "Диск данних", // 复用已有翻译
+  "facility.ar.recover": "Відновити супутник #%s (потрібен порожній відсік)", // AI翻译
+  "facility.ar.biome_failed": "Неможливо запустити. Перевірте вибраний біом, заряд супутника й активне завдання.", // AI翻译
+  "facility.ar.biome_done": "Запущено перетворення пов'язаних біомів. Кожен замінений блок рельєфу коштує 1 FE.", // AI翻译
+  "facility.ar.biome_excluded": "Цей біом не можна записати", // AI翻译
+  "facility.ar.biome_scan": "Просканувати біом на рівні очей", // AI翻译
+  "facility.ar.biome_link": "Увімкніть тераформування та прив'яжіть локальний біомний супутник у складачі супутників", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "Лише оператор може знищити цей супутник", // AI翻译
+  "facility.ar.confirm_destroy": "Натисніть «Знищити» ще раз протягом 3 секунд, щоб видалити супутник і очистити чип", // AI翻译
+  "facility.ar.empty_buffer": "Спершу експортуйте збережені дослідження", // AI翻译
+  "facility.ar.passive": "Використайте спеціальне обладнання для цього супутника", // AI翻译
+  "facility.ar.no_link": "Вставте пов'язаний чип супутника", // AI翻译
+  "facility.ar.too_far": "  Поза зоною дії", // AI翻译
+  "facility.ar.power": "  Немає енергії", // AI翻译
+  "facility.ar.buffer": "Буфер %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "Відстань", // 复用已有翻译
+  "facility.ar.research.mass": "Маса", // 复用已有翻译
+  "facility.ar.research.composition": "Склад", // 复用已有翻译
+  "facility.ar.research.atmospheredensity": "Щільність повітря", // AI翻译
+  "facility.ar.research.humidity": "Вологість", // 复用已有翻译
+  "facility.ar.research.temperature": "Температура", // 复用已有翻译
+  "facility.ar.sat.optical": "Оптика", // AI翻译
+  "facility.ar.sat.density": "Щільність", // AI翻译
+  "facility.ar.sat.composition": "Склад", // 复用已有翻译
+  "facility.ar.sat.mass": "Маса", // 复用已有翻译
+  "facility.ar.sat.solar_energy": "Сонячний", // AI翻译
+  "facility.ar.sat.ore_scanner": "Картограф руд", // AI翻译
+  "facility.ar.sat.biome_changer": "Змінювач біомів", // AI翻译
+  "facility.ar.scanner_link": "Прив'язати до картографа руд на орбіті цієї планети", // AI翻译
+  "facility.ar.bind_scanner": "Прив'язати до картографа руд на орбіті у складачі супутників", // AI翻译
+  "facility.ar.map": "Орбітальна розвідка руд", // AI翻译
+  "facility.ar.center": "Відцентрувати", // AI翻译
+  "facility.ar.all_ores": "Усі руди", // AI翻译
+  "facility.ar.scan.0": "Задайте область і натисніть «Сканувати»", // AI翻译
+  "facility.ar.scan.1": "Обстеження рельєфу…", // AI翻译
+  "facility.ar.scan.3": "Сканування недоступне. Перевірте батарею, завантажені чанки, зразок або інше активне сканування.", // AI翻译
+  "facility.ar.sample": "1–9  Фільтр за слотом", // AI翻译
+  "facility.ar.chart": "Зоряна карта", // AI翻译
+  "facility.ar.back": "Назад", // AI翻译
+  "facility.ar.stars": "Усі зірки", // AI翻译
+  "facility.ar.selected": "Вибрано: %s", // AI翻译
+  "facility.ar.rejected": "Неможливо вибрати %s. Перевірте чип і пункт призначення.", // AI翻译
+  "facility.ar.choose.NAVIGATION": "Записати чип планети", // AI翻译
+  "facility.ar.choose.VIEW": "Вибрати", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "Проєктувати", // AI翻译
+  "facility.ar.choose.WARP": "Задати ціль варпу", // AI翻译
+  "facility.ar.planet_info": "Гравітація %s%%   Орбіта %s", // AI翻译
+  "facility.ar.chart_help": "Перетягуйте для переміщення · Колесо для масштабу · Подвійний клік для входу", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s тіків", // AI翻译
+  "facility.ar.search_help": "Спершу увімкніть відкриття планет. Для пошуку потрібен порожній чип планети та по 100 кожного типу даних. Для вивчення потрібен записаний чип.", // AI翻译
+  "facility.ar.projection": "Радіус %s  Сигнал %s  Ціль %s", // AI翻译
+  "facility.ar.button.chart": "Карта", // AI翻译
+  "facility.ar.button.load": "Завантажити", // AI翻译
+  "facility.ar.button.store": "Експортувати", // AI翻译
+  "facility.ar.button.search": "Пошук", // AI翻译
+  "facility.ar.button.learn": "Вивчити", // AI翻译
+  "facility.ar.button.connect": "Підключити", // AI翻译
+  "facility.ar.button.destroy": "Знищити", // AI翻译
+  "facility.ar.button.back": "Назад", // AI翻译
+  "facility.ar.button.stars": "Зірки", // AI翻译
+  "facility.ar.sat_chip": "Пов'язаний чип супутника", // AI翻译
+  "facility.ar.unit": "Блок даних", // AI翻译
+  "facility.ar.unit0": "Блок даних про відстань", // AI翻译
+  "facility.ar.unit1": "Блок даних про масу", // AI翻译
+  "facility.ar.unit2": "Блок даних про склад", // AI翻译
+  "facility.ar.planet_chip": "Вставте чип планети, потім відкрийте карту", // AI翻译
+  "facility.ar.artifact": "Артефакт варпу або відкриття", // AI翻译
+  "facility.ar.button.assemble": "Зібрати", // AI翻译
+  "facility.ar.button.asteroid": "Астероїд", // AI翻译
+  "facility.ar.gas": "Газ %s", // AI翻译
+  "facility.ar.no_gas": "Обертатися навколо газового гіганта зі збираними газами", // AI翻译
+  "facility.ar.frame": "Перевірте підвісну раму", // AI翻译
+  "facility.ar.craft": "Маса %s  Тяга %s", // AI翻译
+  "facility.ar.asteroidminer": "Видобуток", // AI翻译
+  "facility.ar.gasmining": "Збір газу", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s с", // AI翻译
+  "facility.ar.returning": "Очікування повернення", // AI翻译
+  "item.advancedrocketry.linker": "Зв'язувач", // AI翻译
+  "facility.ar.cleared": "Очищено", // AI翻译
+  "facility.ar.station": "Космічна станція #%s", // AI翻译
+  "facility.ar.new_station": "Нова станція (ID призначається під час розгортання)", // AI翻译
+  "facility.ar.blank": "Порожній чип. Використайте його на борту станції, щоб записати її ID.", // AI翻译
+  "facility.ar.no_station": "Тут немає космічної станції", // AI翻译
+  "facility.ar.warping": "Варп, залишилося %s тіків", // AI翻译
+  "facility.ar.altitude": "Висота %s км → %s км  %s", // AI翻译
+  "facility.ar.gravity": "Гравітація %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s об/год", // AI翻译
+  "facility.ar.mode.0": "Вручну", // AI翻译
+  "facility.ar.mode.1": "Прямий", // AI翻译
+  "facility.ar.mode.2": "Інвертований", // AI翻译
+  "facility.ar.warp": "Ціль %s  Паливо %s  Вартість %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "Готово", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "Очікування сервера", // AI翻译
+  "facility.ar.warp.ANCHORED": "Станція закріплена", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "Відсутнє варп-ядро", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "Уже у варпі", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "Виберіть пункт призначення", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "Уже на орбіті", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "Недійсний пункт призначення", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "Не відкрито", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "Недостатньо пального", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "Відсутні артефакти", // AI翻译
+  "facility.ar.builder": "Вставте ліворуч супутниковий відсік і чип станції. Залиште обидва виходи порожніми.", // AI翻译
+  "facility.ar.pad": "Перевірте стартовий майданчик, вежу та завантажені чанки", // AI翻译
+  "facility.ar.invalid": "Порожня структура або нерухомі блоки", // AI翻译
+  "facility.ar.scan": "%s × %s × %s, %s блоків", // AI翻译
+  "facility.ar.extension": "Розширення потребує дійсну станцію поза варпом і стикувальний порт", // AI翻译
+  "facility.ar.packed": "Заберіть упакований модуль і чип", // AI翻译
+  "facility.ar.bay": "Вставте супутник або упакований модуль станції", // AI翻译
+  "facility.ar.origin": "%s записано", // AI翻译
+  "facility.ar.linked": "Пов'язано", // AI翻译
+  "facility.ar.failed": "Перевірте ціль, дальність і завантажені чанки", // AI翻译
+  "facility.ar.online": "Пов'язано", // AI翻译
+  "facility.ar.offline": "Очікування ракети", // AI翻译
+  "facility.ar.out": "  Вихід %s", // AI翻译
+  "facility.ar.in": "  Вхід %s", // AI翻译
+  "facility.ar.rs.0": "Вимк", // AI翻译
+  "facility.ar.rs.1": "Прямий", // AI翻译
+  "facility.ar.rs.2": "Інвертований", // AI翻译
+  "facility.ar.filters": " Авто %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s м  %s м/т  Паливо %s мБ", // AI翻译
+  "facility.ar.phase.GROUNDED": "Припарковано", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "Зворотний відлік", // AI翻译
+  "facility.ar.phase.ASCENDING": "Підйом", // AI翻译
+  "facility.ar.phase.ORBITING": "На орбіті", // AI翻译
+  "facility.ar.phase.DESCENDING": "Спуск", // AI翻译
+  "facility.ar.phase.FALLING": "Падіння", // AI翻译
+  "facility.ar.button.mode": "Режим", // AI翻译
+  "facility.ar.button.warp": "Варп", // AI翻译
+  "facility.ar.button.scan": "Сканувати", // AI翻译
+  "facility.ar.button.pack": "Упакувати", // AI翻译
+  "facility.ar.button.output": "Вихід", // AI翻译
+  "facility.ar.button.input": "Вхід", // AI翻译
+  "facility.ar.button.launch": "Запуск", // AI翻译
+  "facility.ar.button.eject": "Викинути", // AI翻译
+  "facility.ar.button.auto": "Авто", // AI翻译
+  "facility.ar.button.planet": "Планета", // AI翻译
+  "facility.ar.button.station": "Станція", // AI翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "Відсік для супутника", // 复用已有翻译
+  "block.advancedrocketry.rocketloader": "Завантажувач ракет", // 复用已有翻译
+  "block.advancedrocketry.rocketunloader": "Розвантажувач ракет", // 复用已有翻译
+  "block.advancedrocketry.rocketfluidloader": "Завантажувач рідини ракети", // AI翻译
+  "block.advancedrocketry.rocketfluidunloader": "Розвантажувач рідини ракети", // AI翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "Люк доступу бортового комп'ютера", // AI翻译
+  "msg.spaceElevator.recorded": "Місцеположення ліфта записано", // AI翻译
+  "msg.spaceElevator.cleared": "Чип ліфта очищено", // AI翻译
+  "msg.spaceElevator.unavailable": "Перевірте обидві конструкції ліфта та завантажені чанки", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "Капсула космічного ліфта", // AI翻译
+  "spacelaser.advancedrocketry.reset": "Повторити", // AI翻译
+  "spacelaser.advancedrocketry.active": "Видобуток", // AI翻译
+  "spacelaser.advancedrocketry.idle": "Простій", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "Вихід переповнений", // AI翻译
+  "gui.advancedrocketry.research.start": "Старт", // AI翻译
+  "gui.advancedrocketry.research.stop": "Стоп", // AI翻译
+  "gui.advancedrocketry.research.scan": "Пошук", // AI翻译
+  "gui.advancedrocketry.research.write": "Записати", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "Зібрати", // AI翻译
+  "gui.advancedrocketry.research.open": "Відкрити %s", // AI翻译
+  "gui.advancedrocketry.research.closed": "Закрити %s", // AI翻译
+  "gui.advancedrocketry.research.type0": "Дист.", // AI翻译
+  "gui.advancedrocketry.research.type1": "Склад", // AI翻译
+  "gui.advancedrocketry.research.type2": "Маса", // 复用已有翻译
+  "gui.advancedrocketry.research.select": "ID показує список запущених вами супутників", // AI翻译
+  "gui.advancedrocketry.research.none": "Немає розгорнутих супутників", // AI翻译
+  "gui.advancedrocketry.research.parts": "Ядро · 6 деталей · ID-чип → вихід", // AI翻译
+  "gui.advancedrocketry.research.research": "Чип + відповідні блоки даних", // AI翻译
+  "block.advancedrocketry.advancedmotor": "Просунутий двигун", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "Покращений двигун", // AI翻译
+  "block.advancedrocketry.elitemotor": "Елітний двигун", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "Зоряна орбіта, без біомів", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "Маяк активний", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "Вимк", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "Тераформування вимкнено", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "Немає прив'язаної планети", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "Перевірте чип супутника", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "Досягнуто межу тиску", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "Недостатньо енергії", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "Недостатньо газу", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "Тераформування", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "Збільшити", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "Зменшити", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "Тиск %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "Немає стабільної орбіти", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "Заблоковано знизу", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "Газовий гігант", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "Немає біомів", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "Паливо варпу %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "Ви прокидаєтеся знову на станції.", // AI翻译
+  "railgun.advancedrocketry.incomplete": "Перевірте конструкцію та порти рейкотрона", // AI翻译
+  "railgun.advancedrocketry.unlink": "Відв'язати", // AI翻译
+  "railgun.advancedrocketry.unbound": "Не прив'язано", // AI翻译
+  "railgun.advancedrocketry.minimum": "Мін. %s", // AI翻译
+  "railgun.advancedrocketry.send": "Надсилання", // AI翻译
+  "railgun.advancedrocketry.receive": "Прийом", // AI翻译
+  "gravity.advancedrocketry.incomplete": "Перевірте конструкцію та налаштування контролера гравітації", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "Ігнорувати редстоун", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "Високий сигнал", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "Низький сигнал", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "Вимк", // AI翻译
+  "gravity.advancedrocketry.mode.1": "Задати", // AI翻译
+  "gravity.advancedrocketry.mode.2": "Додати", // AI翻译
+  "gravity.advancedrocketry.down": "Вниз", // AI翻译
+  "gravity.advancedrocketry.up": "Вгору", // AI翻译
+  "gravity.advancedrocketry.north": "Північ", // AI翻译
+  "gravity.advancedrocketry.south": "Південь", // AI翻译
+  "gravity.advancedrocketry.west": "Захід", // AI翻译
+  "gravity.advancedrocketry.east": "Схід", // AI翻译
+  "gravity.advancedrocketry.radius": "Радіус %s блоків", // AI翻译
+  "gravity.advancedrocketry.power": "Цільова сила %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "Поточна сила %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "Перевірте конструкцію та порти генератора", // AI翻译
+  "item.advancedrocketry.steel_fan": "Сталевий вентилятор", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "Просунутий структурний блок", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "Перевірте конструкцію та порти центрифуги", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "Перевірте двигун і порти хімічного реактора", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "Вхід %s: %s мБ", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "Вихід %s: %s мБ", // AI翻译
+  "item.advancedrocketry.user_interface": "Користувацький інтерфейс", // 复用已有翻译
+  "item.advancedrocketry.iron_saw_blade": "Металева пила", // 复用已有翻译
+  "item.advancedrocketry.carbon_brick": "Графітовий блок", // 复用已有翻译
+  "item.advancedrocketry.basic_solar_panel": "Сонячна панель", // 复用已有翻译
+  "item.advancedrocketry.large_solar_panel": "Велика сонячна панель", // 复用已有翻译
+  "item.advancedrocketry.optical_sensor": "Оптичний сенсор", // 复用已有翻译
+  "item.advancedrocketry.composition_sensor": "Датчик щільності атмосфери", // 复用已有翻译
+  "item.advancedrocketry.mass_detector": "Детектор мас", // 复用已有翻译
+  "item.advancedrocketry.microwave_transmitter": "Мікрохвильовий передатчик", // 复用已有翻译
+  "item.advancedrocketry.ore_mapper": "Сканер руд", // 复用已有翻译
+  "item.advancedrocketry.biome_changer_satellite": "Модифікатор біома", // 复用已有翻译
+  "item.advancedrocketry.advanced_battery": "Просунута батарея", // AI翻译
+  "item.advancedrocketry.basic_battery": "Базова батарея", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "Перевірте цеглу, котушки та порти дугової печі", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "Перевірте конструкцію, вхід енергії, вхід предметів і вихід предметів складача", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "Схема спостереження", // 复用已有翻译
+  "item.advancedrocketry.control_io_circuit": "Схема керування В/В", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "Схема В/В предметів", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "Схема В/В рідин", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "Конструкція прецизійного лазерного травлення неповна або недоступна", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "Швидкість", // AI翻译
+  "gui.advancedrocketry.etcher.power": "Енергія", // AI翻译
+  "item.advancedrocketry.lens": "Лінза", // AI翻译
+  "item.advancedrocketry.wafer": "Кремнієва пластина", // 复用已有翻译
+  "item.advancedrocketry.basic_circuit_plate": "Печатна плата", // 复用已有翻译
+  "item.advancedrocketry.advanced_circuit_plate": "Покращена плата", // 复用已有翻译
+  "item.advancedrocketry.basic_circuit": "Електросхема", // 复用已有翻译
+  "item.advancedrocketry.advanced_circuit": "Покращена електросхема", // 复用已有翻译
+  "block.advancedrocketry.steel_block": "Сталевий блок", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "Конструкція прокатного верстата неповна або недоступна", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "Рідина %s мБ", // AI翻译
+  "item.advancedrocketry.iron_plate": "Залізний лист", // AI翻译
+  "item.advancedrocketry.iron_sheet": "Тонкий залізний лист", // AI翻译
+  "item.advancedrocketry.gold_plate": "Золотий лист", // AI翻译
+  "item.advancedrocketry.silicon_plate": "Кремнієвий лист", // AI翻译
+  "item.advancedrocketry.copper_plate": "Мідний лист", // AI翻译
+  "item.advancedrocketry.copper_sheet": "Тонкий мідний лист", // AI翻译
+  "item.advancedrocketry.tin_plate": "Олов'яний лист", // AI翻译
+  "item.advancedrocketry.steel_plate": "Сталевий лист", // AI翻译
+  "item.advancedrocketry.steel_sheet": "Тонкий сталевий лист", // AI翻译
+  "item.advancedrocketry.titanium_plate": "Титановий лист", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "Тонкий титановий лист", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "Алюмінієвий лист", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "Тонкий алюмінієвий лист", // AI翻译
+  "item.advancedrocketry.iridium_plate": "Іридієвий лист", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "Лист з алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "Тонкий лист з алюмініду титану", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "Лист з титану-іридію", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "Тонкий лист з титану-іридію", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "Конструкція електролізера неповна або недоступна", // AI翻译
+  "block.advancedrocketry.copper_coil": "Мідна котушка", // AI翻译
+  "block.advancedrocketry.gold_coil": "Золота котушка", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "Алюмінієва котушка", // AI翻译
+  "block.advancedrocketry.titanium_coil": "Титанова котушка", // AI翻译
+  "block.advancedrocketry.iridium_coil": "Іридієва котушка", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "Вхід %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "Вихід 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "Вихід 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "Кремнієва буля", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "Кремнієвий самородок", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "Кремнієвий злиток", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "Кристал дилітію", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "Дилітієвий пил", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "Вхід %s / Вихід %s мБ", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "Порт входу рідини", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "Порт виходу рідини", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "Конструкція кристалізатора неповна або недоступна", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "Занадто висока гравітація", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "Невідома гравітація виміру", // AI翻译
+  "death.attack.Vacuum": "%1$s було розгерметизовано", // AI翻译
+  "death.attack.Vacuum.player": "%1$s було розгерметизовано", // AI翻译
+  "death.attack.OxygenToxicity": "%1$s загинув через кисневе отруєння", // AI翻译
+  "death.attack.OxygenToxicity.player": "%1$s загинув через кисневе отруєння", // AI翻译
+  "death.attack.LowOxygen": "%1$s загинув через нестачу кисню", // AI翻译
+  "death.attack.LowOxygen.player": "%1$s загинув через нестачу кисню", // AI翻译
+  "death.attack.Heat": "%1$s загинув через перегрів", // AI翻译
+  "death.attack.Heat.player": "%1$s загинув через перегрів", // AI翻译
+  "entity.hovercraft.name": "Судно на повітряній подушці", // AI翻译
+  "tile.landingPad.name": "Посадковий майданчик", // AI翻译
+  "tile.turfDark.name": "Темний місячний дерен", // AI翻译
+  "tile.spaceLaser.name": "Орбітальний лазерний бур", // AI翻译
+  "block.advancedrocketry.spacelaser": "Орбітальний лазерний бур", // AI翻译
+  "tile.loader.4.name": "Розвантажувач рідини ракети", // AI翻译
+  "tile.loader.5.name": "Завантажувач рідини ракети", // AI翻译
+  "tile.loader.6.name": "Люк доступу бортового комп'ютера", // AI翻译
+  "tile.bipropellantrocket.name": "Ракетний двигун на двокомпонентному паливі", // AI翻译
+  "tile.nuclearrocket.name": "Ядерний тепловий ракетний двигун", // AI翻译
+  "tile.bipropellantfueltank.name": "Бак двокомпонентного пального", // AI翻译
+  "tile.oxidizerfueltank.name": "Бак окислювача", // AI翻译
+  "tile.nuclearfueltank.name": "Бак теплоносія ядерного теплового двигуна", // AI翻译
+  "tile.nuclearcore.name": "Ядро поділу", // AI翻译
+  "tile.lightwoodlog.name": "Деревина Lightwood", // AI翻译
+  "tile.lightwoodplanks.name": "Дошки Lightwood", // AI翻译
+  "tile.nitrogenFluidBlock.name": "Азот", // AI翻译
+  "block.advancedrocketry.crystal": "Кристальний блок", // AI翻译
+  "tile.dataPipe.name": "Кабель даних (застаріло)", // AI翻译
+  "tile.liquidPipe.name": "Труба для рідини (застаріло)", // AI翻译
+  "tile.deployableRocketAssembler.name": "Складач безпілотних апаратів", // AI翻译
+  "tile.pressurizedTank.name": "Герметичний бак", // AI翻译
+  "tile.gasIntake.name": "Забір газу", // AI翻译
+  "tile.atmosphereTerraformer.name": "Тераформер атмосфери", // 复用已有翻译
+  "tile.circleLight.name": "Світло станції", // AI翻译
+  "tile.energyPipe.name": "Енергетична труба (застаріло)", // AI翻译
+  "tile.solarGenerator.name": "Сонячний генератор", // AI翻译
+  "tile.stationMarker.name": "Стикувальний порт станції", // AI翻译
+  "tile.altitudeController.name": "Контролер висоти", // AI翻译
+  "tile.railgun.name": "Рейкотрон", // AI翻译
+  "tile.advRocket.name": "Просунутий ракетний двигун на однокомпонентному паливі", // AI翻译
+  "tile.advbipropellantRocket.name": "Просунутий ракетний двигун на двокомпонентному паливі", // AI翻译
+  "tile.planetHoloSelector.name": "Голографічний селектор планет", // AI翻译
+  "tile.lens.name": "Лінза", // AI翻译
+  "tile.forceField.name": "Силове поле", // AI翻译
+  "tile.forceFieldProjector.name": "Проєктор силового поля", // AI翻译
+  "tile.vacuumLaser.name": "Високопотужний лазерний випромінювач із вакуумною камерою", // AI翻译
+  "tile.gravityMachine.name": "Зональний контролер гравітації", // AI翻译
+  "tile.pipeSeal.name": "Ущільнення труби", // AI翻译
+  "tile.spaceElevatorController.name": "Космічний ліфт", // AI翻译
+  "tile.beacon.name": "Маяк", // AI翻译
+  "tile.thermiteTorch.name": "Термітний смолоскип", // AI翻译
+  "tile.wirelessTransciever.name": "Бездротовий трансивер", // AI翻译
+  "tile.blackholegenerator.name": "Генератор чорної діри", // AI翻译
+  "tile.pump.name": "Насос для рідини", // AI翻译
+  "tile.centrifuge.name": "Центрифуга", // AI翻译
+  "tile.precisionlaseretcher.name": "Прецизійний лазерний травильник", // AI翻译
+  "tile.enrichedLavaBlock.name": "Блок збагаченої лави", // AI翻译
+  "tile.landingfloat.name": "Посадковий поплавець", // AI翻译
+  "tile.solararray.name": "Сонячний масив", // AI翻译
+  "tile.solararraypanel.name": "Панель сонячного масиву", // AI翻译
+  "item.stationchip.openmenu": "Присядьте та клацніть правою кнопкою, щоб відкрити меню налаштувань", // AI翻译
+  "item.itemUpgrade.4.name": "Захисний щиток від запотівання", // AI翻译
+  "item.itemUpgrade.5.name": "Щиток Earthbright", // AI翻译
+  "item.basicLaserGun.name": "Базова лазерна зброя", // AI翻译
+  "item.beaconFinder.name": "Пошук маяків", // AI翻译
+  "item.thermite.name": "Терміт", // AI翻译
+  "item.hovercraft.name": "Судно на повітряній подушці", // AI翻译
+  "item.hovercraft.tooltip": "Довговічне джерело енергії на дилітії.  Ймовірно, воно переживе вас.", // AI翻译
+  "item.elevatorChip.name": "Чип космічного ліфта", // AI翻译
+  "material.TitaniumIridium.name": "Сплав титану та іридію", // AI翻译
+  "enchantment.spaceBreathing": "Герметичне ущільнення", // AI翻译
+  "fluid.nitrogen": "Азот", // AI翻译
+  "fluid.enrichedLava": "Збагачена лава", // AI翻译
+  "mission.gascollection.name": "Збір газу", // AI翻译
+  "error.rocket.cannotGetThere": "Пункт призначення недосяжний", // AI翻译
+  "error.rocket.destinationNotExist": "Неможливо запустити: пункт призначення не існує", // AI翻译
+  "error.rocket.notSameSystem": "Неможливо запустити: пункт призначення не в тій самій планетній системі", // AI翻译
+  "advancement.holographic": "Голографічний", // AI翻译
+  "advancement.holographic.desc": "Створіть голо-проектор", // AI翻译
+  "advancement.flattening": "Вирівнювання", // AI翻译
+  "advancement.flattening.desc": "Створіть малий прес для листів", // AI翻译
+  "advancement.feelTheHeat": "Відчуй жар!", // AI翻译
+  "advancement.feelTheHeat.desc": "Створіть дугову піч", // AI翻译
+  "advancement.electrifying": "Електризуюче!", // AI翻译
+  "advancement.electrifying.desc": "Створіть електролізер", // AI翻译
+  "advancement.spinDoctor": "Доктор обертання", // AI翻译
+  "advancement.spinDoctor.desc": "Створіть токарний верстат", // AI翻译
+  "advancement.rollin": "Котимось!", // AI翻译
+  "advancement.rollin.desc": "Створіть прокатний верстат", // AI翻译
+  "advancement.crystalline": "Кристалічний", // AI翻译
+  "advancement.crystalline.desc": "Створіть кристалізатор", // AI翻译
+  "advancement.warp": "Варп", // AI翻译
+  "advancement.warp.desc": "Побудуйте варп-ядро", // AI翻译
+  "advancement.moonLanding": "Висадка на Місяць!", // AI翻译
+  "advancement.moonLanding.desc": "Приземліться на Місяці", // AI翻译
+  "advancement.oneSmallStep": "Один маленький крок...", // AI翻译
+  "advancement.oneSmallStep.desc": "Станьте першим, хто приземлиться на Місяці!", // AI翻译
+  "advancement.weReallyWentToTheMoon": "Ми справді літали на Місяць!", // AI翻译
+  "advancement.weReallyWentToTheMoon.desc": "Знайдіть місце посадки «Аполлона-11» на Місяці", // AI翻译
+  "advancement.dilithium": "Дилітій", // AI翻译
+  "advancement.dilithium.desc": "Знайдіть дилітієву руду", // AI翻译
+  "advancement.givingItAllShesGot": "Даємо все, що є!", // AI翻译
+  "advancement.givingItAllShesGot.desc": "Будьте на борту космічної станції, коли вона почне варп", // AI翻译
+  "advancement.flightOfThePhoenix": "Політ Фенікса", // AI翻译
+  "advancement.flightOfThePhoenix.desc": "Візьміть участь у першому пілотованому варпі станції в цьому світі", // AI翻译
+  "advancement.beerOnTheSun": "Напої для дорослих на Сонці", // AI翻译
+  "advancement.beerOnTheSun.desc": "Вам знадобиться більше TNT, щоб вийти на орбіту", // AI翻译
+  "advancement.suitedUp": "У скафандрі", // AI翻译
+  "advancement.suitedUp.desc": "Одягніть повний скафандр", // AI翻译
+  "key.openRocketUI": "Відкрити інтерфейс ракети", // AI翻译
+  "key.togglercs": "Перемкнути RCS", // AI翻译
+  "key.turnRocketLeft": "Повернути транспортний засіб ліворуч", // AI翻译
+  "key.turnRocketRight": "Повернути транспортний засіб праворуч", // AI翻译
+  "key.turnRocketUp": "Перемістити транспортний засіб вгору", // AI翻译
+  "key.turnRocketDown": "Перемістити транспортний засіб вниз", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing.desc": "Дозволяє частині броні створити герметичне ущільнення", // AI翻译
+  "machine.tooltip.smallplatepress": "Для роботи потрібен обсидіан на два блоки нижче", // AI翻译
+  "msg.crystalliser.gravityTooHigh": "Гравітація недостатньо низька!", // AI翻译
+  "msg.observetory.scan.tooltip": "Шукає нові астероїди, витрачає 100 даних про відстань", // AI翻译
+  "msg.observetory.scan.button": "Сканувати!", // AI翻译
+  "msg.observetory.text.asteroids": "Астероїди", // AI翻译
+  "msg.observetory.text.composition": "Склад", // 复用已有翻译
+  "msg.observetory.text.processdiscovery": "Обробити відкриття", // AI翻译
+  "msg.observetory.text.observabledistance": "Спостережувана відстань:", // AI翻译
+  "msg.observetory.text.missionTime": "Час місії:", // AI翻译
+  "msg.tooltip.data": "Дані", // AI翻译
+  "msg.tooltip.asteroidselection": "Вибір астероїда", // AI翻译
+  "msg.label.name": "Назва", // AI翻译
+  "msg.label.clear": "Очистити", // AI翻译
+  "msg.label.add": "Додати новий", // AI翻译
+  "msg.label.rename": "Перейменувати", // AI翻译
+  "msg.label.delete": "Видалити", // AI翻译
+  "msg.label.noneSelected": "Пункт призначення не вибрано", // AI翻译
+  "msg.label.selectDst": "Вибрати ціль", // AI翻译
+  "msg.label.destName": "Назва пункту", // AI翻译
+  "msg.label.coords": "Координати", // AI翻译
+  "msg.spaceElevator.button.summon": "Викликати капсулу", // AI翻译
+  "msg.spaceElevator.sameDimensionError": "Не можна з'єднати два ліфти на одній планеті!", // AI翻译
+  "msg.spaceElevator.linkNotGeostationaryError": "Станція не перебуває на геостаціонарній орбіті!", // AI翻译
+  "msg.spaceElevator.tetherWouldBreakError": "Станція має бути вертикальною та нерухомою, щоб прийняти трос!", // AI翻译
+  "msg.spaceElevator.linkCannotChangeError": "Троси ліфта не можуть змінювати положення, поки вони вже пов'язані!", // AI翻译
+  "msg.spaceElevator.newDstAdded": "Трос ліфта прив'язано!", // AI翻译
+  "msg.spaceElevator.ascentReady": "Підготовка до підйому", // AI翻译
+  "msg.spaceElevator.warning.anchored0": "Цей трос ліфта має", // AI翻译
+  "msg.spaceElevator.warning.anchored1": "станція закріплена!", // AI翻译
+  "msg.spaceElevator.warning.unanchored": "У цього ліфта немає троса", // AI翻译
+  "msg.spaceElevator.turnedOff": "Ліфт вимкнено", // AI翻译
+  "msg.fuelingStation.link": "Ви програмуєте зв'язувач на заправній станції в", // AI翻译
+  "msg.monitoringStation.missionProgressNA": "Прогрес місії: Н/Д", // AI翻译
+  "msg.monitoringStation.link": "Ви програмуєте зв'язувач на станції моніторингу в", // AI翻译
+  "msg.monitoringStation.progress": "Прогрес:", // AI翻译
+  "msg.guidanceComputerHatch.loadingState": "Стан завантаження:", // AI翻译
+  "msg.guidanceComputerHatch.ejectonlanding": "Автоматичне викидання після посадки", // AI翻译
+  "msg.guidanceComputerHatch.ejectonsatlanding": "Дозволити викидання чипів супутників", // AI翻译
+  "msg.guidanceComputerHatch.ejectonplanetlanding": "Дозволити викидання чипів планет", // AI翻译
+  "msg.guidanceComputerHatch.ejectonstationlanding": "Дозволити викидання чипів станцій", // AI翻译
+  "msg.guidanceComputerHatch.link": "Ви програмуєте зв'язувач на завантажувачі рідини в", // AI翻译
+  "msg.fluidLoader.loadingState": "Стан завантаження:", // AI翻译
+  "msg.fluidLoader.allowLoading": "Дозволити завантаження:", // AI翻译
+  "msg.fluidLoader.allowredstoneinput": "Дозволити вхід редстоуну", // AI翻译
+  "msg.fluidLoader.allowredstoneoutput": "Дозволити вихід редстоуну", // AI翻译
+  "msg.fluidLoader.none": "Немає", // AI翻译
+  "msg.fluidLoader.link": "Ви програмуєте зв'язувач на завантажувачі рідини в:", // AI翻译
+  "msg.rocketLoader.loadingState": "Стан завантаження:", // AI翻译
+  "msg.rocketLoader.allowLoading": "Дозволити завантаження:", // AI翻译
+  "msg.rocketLoader.allowredstoneinput": "Дозволити вхід редстоуну", // AI翻译
+  "msg.rocketLoader.allowredstoneoutput": "Дозволити вихід редстоуну", // AI翻译
+  "msg.rocketLoader.none": "Немає", // AI翻译
+  "msg.rocketLoader.link": "Ви програмуєте зв'язувач на завантажувачі ракети в:", // AI翻译
+  "msg.microwaverec.notgenerating": "Вироблення 0 FE/т", // AI翻译
+  "msg.microwaverec.generating": "Вироблення", // AI翻译
+  "msg.abdp.compositionresearch": "Дослідження складу", // AI翻译
+  "msg.abdp.distanceresearch": "Дослідження відстані", // AI翻译
+  "msg.abdp.massresearch": "Дослідження маси", // AI翻译
+  "msg.terraformer.atminc": "Збільшити атм.", // AI翻译
+  "msg.terraformer.atmdec": "Зменшити атм.", // AI翻译
+  "msg.terraformer.running": "Працює", // AI翻译
+  "msg.terraformer.missingbiome": "Відсутній зв'язок зі змінювачем біомів", // AI翻译
+  "msg.terraformer.outofgas": "Перервано: закінчилися гази", // AI翻译
+  "msg.terraformer.notrunning": "Не працює", // AI翻译
+  "msg.terraformer.status": "Статус", // AI翻译
+  "msg.terraformer.pressure": "Тиск", // AI翻译
+  "msg.biomescanner.gas": "Е-е, газів багато, га?", // AI翻译
+  "msg.biomescanner.star": "Якби ж у моїх датчиків були сонцезахисні екрани", // AI翻译
+  "msg.gravitycontroller.radius": "Радіус:", // AI翻译
+  "msg.gravitycontroller.targetgrav": "Цільова гравітація:", // AI翻译
+  "msg.gravitycontroller.none": "Не задано", // AI翻译
+  "msg.gravitycontroller.activeset": "Активно: задати", // AI翻译
+  "msg.gravitycontroller.activeadd": "Активно: додати", // AI翻译
+  "msg.gravitycontroller.targetdir.1": "Ціль->", // AI翻译
+  "msg.gravitycontroller.targetdir.2": "Напрямок", // AI翻译
+  "msg.railgun.transfermin": "Мін. розмір передачі", // AI翻译
+  "msg.spacelaser.reset": "Скинути", // AI翻译
+  "msg.satctrlcenter.toofar": "Занадто далеко", // AI翻译
+  "msg.satctrlcenter.nolink": "Немає зв'язку...", // AI翻译
+  "msg.satctrlcenter.info": "Інфо:", // AI翻译
+  "msg.satctrlcenter.destroysat": "Знищити супутник", // AI翻译
+  "msg.satctrlcenter.connect": "Підключити!", // AI翻译
+  "msg.satbuilder.writesecondchip": "Записати на вторинний чип", // AI翻译
+  "msg.dockingport.target": "ID цілі", // AI翻译
+  "msg.dockingport.me": "Мій ID", // AI翻译
+  "msg.planetholo.size": "Розмір голограми:", // AI翻译
+  "msg.stationaltctrl.maxaltrate": "Макс. швидкість зміни висоти:", // AI翻译
+  "msg.stationaltctrl.tgtalt": "Цільова висота:", // AI翻译
+  "msg.stationaltctrl.alt": "Висота:", // AI翻译
+  "msg.stationgravctrl.maxaltrate": "Макс. швидкість зміни гравітації:", // AI翻译
+  "msg.stationgravctrl.tgtalt": "Цільова гравітація:", // AI翻译
+  "msg.stationgravctrl.alt": "Штучна гравітація:", // AI翻译
+  "msg.stationorientctrl.alt": "Кутова швидкість:", // AI翻译
+  "msg.stationorientctrl.tgtalt": "Цільова кут. швидкість:", // AI翻译
+  "msg.warpmon.tab.warp": "Вибір варпу", // AI翻译
+  "msg.warpmon.tab.data": "Дані", // AI翻译
+  "msg.warpmon.tab.tracking": "Відстеження планет", // AI翻译
+  "msg.warpmon.selectplanet": "Вибрати планету", // AI翻译
+  "msg.warpmon.corestatus": "Статус ядра:", // AI翻译
+  "msg.warpmon.anchored": "Станція закріплена!", // AI翻译
+  "msg.warpmon.nowhere": "Нікуди йти", // AI翻译
+  "msg.warpmon.missingart": "Відсутній артефакт", // AI翻译
+  "msg.warpmon.ready": "Готово!", // AI翻译
+  "msg.warpmon.notready": "Не готово", // AI翻译
+  "msg.warpmon.warp": "Варп!", // AI翻译
+  "msg.warpmon.fuelcost": "Витрати пального:", // AI翻译
+  "msg.warpmon.fuel": "Паливо:", // AI翻译
+  "msg.warpmon.dest": "Ціль:", // AI翻译
+  "msg.warpmon.na": "Н/Д", // AI翻译
+  "msg.warpmon.search": "Шукати планету", // AI翻译
+  "msg.warpmon.chip": "Програмувати з чипа", // AI翻译
+  "msg.warpmon.datareq": "Потрібно по 100 кожного типу даних", // AI翻译
+  "msg.warpmon.artifact": "Артефакти", // AI翻译
+  "msg.rocketbuilder.success": "Зліт дозволено!", // AI翻译
+  "msg.rocketbuilder.nofuel": "Недостатня ємність пального!", // AI翻译
+  "msg.rocketbuilder.noseat": "Відсутнє сидіння або супутниковий відсік!", // AI翻译
+  "msg.rocketbuilder.noengines": "У вас недостатньо тяги!", // AI翻译
+  "msg.rocketbuilder.noguidance": "Відсутній бортовий комп'ютер", // AI翻译
+  "msg.rocketbuilder.unscanned": "Ракета не просканована", // AI翻译
+  "msg.rocketbuilder.success_station": "Готово!", // AI翻译
+  "msg.rocketbuilder.empty": "Тут нічого немає", // AI翻译
+  "msg.rocketbuilder.finished": "Збирання завершено!", // AI翻译
+  "msg.rocketbuild.invalidblock": "Недійсний блок!", // AI翻译
+  "msg.rocketbuilder.incompletestructure": "Недійсна конструкція стартового майданчика!", // AI翻译
+  "msg.rocketbuilder.nosatellitehatch": "Відсутній супутниковий відсік", // AI翻译
+  "msg.rocketbuilder.nosatellitechip": "Відсутній чип", // AI翻译
+  "msg.rocketbuilder.outputblocked": "Вихідний слот заблоковано", // AI翻译
+  "msg.rocketbuilder.thrust": "Тяга", // AI翻译
+  "msg.rocketbuilder.weight": "Вага", // AI翻译
+  "msg.rocketbuilder.fuel": "Паливо", // AI翻译
+  "msg.rocketbuilder.acc": "Прискор.", // AI翻译
+  "msg.rocketbuilder.build": "Зібрати", // AI翻译
+  "msg.rocketbuilder.scan": "Сканувати", // AI翻译
+  "msg.rocketbuild.combinedthrust": "Типи пального не можна змішувати!", // AI翻译
+  "msg.solar.collectingEnergy": "Збір енергії:", // AI翻译
+  "msg.solar.cannotcollectEnergy": "Не вдалося зібрати енергію", // AI翻译
+  "msg.asteroidChip.asteroid": "Астероїд", // AI翻译
+  "msg.atmanal.atmtype": "Тип атмосфери:", // AI翻译
+  "msg.atmanal.canbreathe": "Придатний для дихання:", // AI翻译
+  "msg.biomechanger.scan": "Сканувати біом", // AI翻译
+  "msg.biomechanger.nosat": "Супутник ще не запущено", // AI翻译
+  "msg.biomechanger.selBiome": "Вибраний біом:", // AI翻译
+  "msg.biomechanger.numBiome": "Проскановано біомів:", // AI翻译
+  "msg.itemorescanner.nosat": "Супутник ще не запущено", // AI翻译
+  "msg.itemorescanner.maxzoom": "Макс. наближення:", // AI翻译
+  "msg.itemorescanner.filter": "Фільтр руди:", // AI翻译
+  "msg.itemorescanner.value": "Значення:", // AI翻译
+  "msg.itemplanetidchip.planetname": "Назва планети:", // AI翻译
+  "msg.itemplanetidchip.stationid": "ID станції:", // AI翻译
+  "msg.itemplanetidchip.artifacts": "Артефакти:", // AI翻译
+  "msg.vent.trace": "Відстеження кисню", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "Подача кисню та пошук витоків поки недоступні", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "Редстоун: високий", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "Редстоун: ігнорувати", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "Редстоун: низький", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "Енергія: %s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "Кисень: %s / %s мБ", // AI翻译
+  "msg.itemsatellite.pwr": "Сховище енергії:", // AI翻译
+  "msg.itemsatellite.nopwr": "Немає сховища енергії", // AI翻译
+  "msg.itemsatellite.pwrgen": "Вироблення енергії:", // AI翻译
+  "msg.itemsatellite.nopwrgen": "Немає вироблення енергії!", // AI翻译
+  "msg.itemsatellite.microwavestatus": "Збір енергії", // AI翻译
+  "msg.itemsatellite.data": "Сховище даних:", // AI翻译
+  "msg.itemsatellite.nodata": "Немає сховища даних!", // AI翻译
+  "msg.itemsatellite.empty": "Порожній корпус", // AI翻译
+  "msg.itemsatchip.id": "ID:", // AI翻译
+  "msg.itemsatchip.planet": "Планета:", // AI翻译
+  "msg.itemsatchip.planetunk": "Планета: невідома", // AI翻译
+  "msg.itemsatchip.sat": "Супутник:", // AI翻译
+  "msg.itemsatchip.satlost": "Супутник: зв'язок втрачено", // AI翻译
+  "msg.sealdetector.unavailable": "Неможливо перевірити цю позицію.", // AI翻译
+  "msg.sealdetector.sealed": "Має забезпечувати хорошу герметичність.", // AI翻译
+  "msg.sealdetector.notsealmat": "Матеріал не забезпечує герметичність.", // AI翻译
+  "msg.sealdetector.notsealblock": "Блок не забезпечує герметичність.", // AI翻译
+  "msg.sealdetector.notfullblock": "Повітря проходитиме навколо цього блоку.", // AI翻译
+  "msg.sealdetector.fluid": "Повітря буде просочуватися крізь цей блок.", // AI翻译
+  "msg.sealdetector.other": "Повітря витікатиме крізь цей блок.", // AI翻译
+  "msg.stationchip.sation": "Станція", // AI翻译
+  "msg.entity.rocket.descend.1": "Натисніть пробіл, щоб знизитися!", // AI翻译
+  "msg.entity.rocket.descend.2": "Автоспуск через", // AI翻译
+  "msg.entity.rocket.ascend.1": "Натисніть пробіл, щоб злетіти!", // AI翻译
+  "msg.entity.rocket.ascend.2": "Ціль:", // AI翻译
+  "msg.entity.rocket.launch": "Запуск через T-", // AI翻译
+  "msg.entity.rocket.launch2": "Натисніть [пробіл], щоб скасувати", // AI翻译
+  "msg.entity.rocket.station": "Станція", // AI翻译
+  "msg.entity.rocket.pad": "Майданчик:", // AI翻译
+  "msg.entity.rocket.disass": "Розібрати", // AI翻译
+  "msg.entity.rocket.seldst": "Вибрати ціль", // AI翻译
+  "msg.entity.rocket.clear": "Очистити", // AI翻译
+  "msg.entity.rocket.rcs": "Режим RCS", // AI翻译
+  "msg.entity.rocket.none": "Нічого не вибрано", // AI翻译
+  "msg.wirelessTransciever.extract": "видобути", // AI翻译
+  "msg.powerunit.rfpertick": "FE/t", // AI翻译
+  "msg.linker.error.firstMachine": "Це має бути перша машина, яку зв'язують!", // AI翻译
+  "msg.linker.program": "Координати запрограмовані у зв'язувач", // AI翻译
+  "msg.linker.success": "Успішно пов'язано", // AI翻译
+  "msg.notenoughpower": "Недостатньо енергії!", // AI翻译
+  "msg.empty": "Порожньо", // AI翻译
+  "msg.yes": "так", // AI翻译
+  "msg.no": "ні", // AI翻译
+  "msg.connected": "підключено", // AI翻译
+  "msg.notconnected": "не підключено", // AI翻译
+  "msg.unprogrammed": "Не запрограмовано", // AI翻译
+  "msg.programfail": "Збій програмування", // AI翻译
+  "msg.modules": "модулі", // AI翻译
+  "msg.na": "Н/Д", // AI翻译
+  "msg.entityDeployedRocket.notGasGiant": "Тут немає газу", // AI翻译
+  "msg.noOxygen": "Попередження: в атмосфері немає кисню!", // AI翻译
+  "msg.tooHot": "Попередження: атмосфера занадто гаряча!", // AI翻译
+  "msg.tooDense": "Попередження: тиск атмосфери занадто високий!", // AI翻译
+  "msg.muchTooDense": "Попередження: тиск атмосфери критично високий!", // AI翻译
+  "msg.chat.nostation1": "Ви прокидаєтеся на космічній станції з нав'язливим відчуттям, що ваша далека космічна прогулянка була несхвалена якимось древнім божеством-лисом, і що було б нерозумно намагатися знову й очікувати іншого результату", // AI翻译
+  "msg.chat.nostation2": "Можливо, вам варто подумати, перш ніж знову переступати явно логічні та абсолютні межі, а потім вирішувати, що це була гарна ідея і що ви не винні, якщо щось піде не так", // AI翻译
+  "msg.chat.nostation3": "Щоб перебувати в цьому вимірі, ви маєте бути на космічній станції, а жодної ще не створено!", // AI翻译
+  "entity.advancedrocketry.arhovercraft": "Судно на повітряній подушці", // AI翻译
+  "message.advancedrocketry.scan.summary": "Ракета %s × %s, висота %s. Маса %s, тяга %s, двигуни %s, сидіння %s, прискорення %s, потужність буріння %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s ємність %s мБ, витрата %s мБ/т, потрібно для орбіти %s мБ", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "Однокомпонентне паливо", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "Двокомпонентне паливо", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "Окислювач", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "Ядерний теплоносій", // AI翻译
+  "message.advancedrocketry.scan.empty": "На стартовому майданчику немає ракети", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "Перший заборонений блок на", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "Невідомий тип пального двигуна або бака", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "Змішані типи рушійної установки або пального", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "Недостатня ефективна тяга", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "Недостатня ємність пального або робочої рідини", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "Недостатня ємність окиснювача", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "Для складання потрібен навігаційний комп'ютер або супутниковий люк", // AI翻译
+  "message.advancedrocketry.flight.assembled": "Ракету зібрано", // AI翻译
+  "message.advancedrocketry.flight.failed": "Складання не вдалося. Присядьте та проскануйте порожньою рукою.", // AI翻译
+  "message.advancedrocketry.flight.boarded": "Пілот може натиснути стрибок, щоб запалити або скасувати зворотний відлік", // AI翻译
+  "message.advancedrocketry.flight.countdown": "Запуск через %s с", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "Запуск скасовано", // AI翻译
+  "message.advancedrocketry.flight.destination": "Перевірте навігаційний чип, дальність або корисне навантаження", // AI翻译
+  "message.advancedrocketry.flight.thrust": "Недостатня тяга або неприпустима висота запуску", // AI翻译
+  "message.advancedrocketry.flight.fuel": "Недостатньо пального або окиснювача", // AI翻译
+  "message.advancedrocketry.flight.crashed": "Ракета розбилася", // AI翻译
+  "message.advancedrocketry.flight.landed": "Ракета приземлилася", // AI翻译
+  "message.advancedrocketry.flight.return": "Пункт призначення недоступний. Повернення на стартовий майданчик.", // AI翻译
+  "message.advancedrocketry.flight.status": "Висота %s  Пальне %s mB  Окиснювач %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "Корисне навантаження розгорнуто з ID %s", // AI翻译
+  "message.advancedrocketry.flight.retained": "Розгортання не вдалося. Корисне навантаження збережено.", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "Неможливо розібрати. Злийте компоненти пального й перевірте, що ракета нерухома, територія вільна й ви можете тут будувати.", // AI翻译
+  "message.advancedrocketry.pad_invalid": "Неприпустимий або зайнятий стартовий майданчик", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "Чанки стартового майданчика не завантажені", // AI翻译
+  "message.advancedrocketry.pad_ready": "Стартовий майданчик готовий. Зона будівництва %s × %s, висота %s. Присядьте та клікніть правою кнопкою з порожньою рукою для сканування", // AI翻译
+  "block.advancedrocketry.moonturf_dark": "Темний місячний дерен", // AI翻译
+  "block.advancedrocketry.bipropellantrocketmotor": "Ракетний двигун на двокомпонентному паливі", // AI翻译
+  "block.advancedrocketry.nuclearrocketmotor": "Ядерний тепловий ракетний двигун", // AI翻译
+  "block.advancedrocketry.bipropellantfueltank": "Бак двокомпонентного пального", // AI翻译
+  "block.advancedrocketry.oxidizerfueltank": "Бак окислювача", // AI翻译
+  "block.advancedrocketry.nuclearfueltank": "Бак теплоносія ядерного теплового двигуна", // AI翻译
+  "block.advancedrocketry.nuclearcore": "Ядро поділу", // AI翻译
+  "block.advancedrocketry.alienwood": "Деревина Lightwood", // AI翻译
+  "block.advancedrocketry.planks": "Дошки Lightwood", // AI翻译
+  "block.advancedrocketry.nitrogenfluid": "Азот", // AI翻译
+  "block.advancedrocketry.deployablerocketbuilder": "Складач безпілотних апаратів", // AI翻译
+  "block.advancedrocketry.liquidtank": "Герметичний бак", // AI翻译
+  "block.advancedrocketry.intake": "Забір газу", // AI翻译
+  "block.advancedrocketry.terraformer": "Тераформер атмосфери", // 复用已有翻译
+  "block.advancedrocketry.circlelight": "Світло станції", // AI翻译
+  "block.advancedrocketry.solargenerator": "Сонячний генератор", // AI翻译
+  "block.advancedrocketry.stationmarker": "Стикувальний порт станції", // AI翻译
+  "block.advancedrocketry.altitudecontroller": "Контролер висоти", // AI翻译
+  "block.advancedrocketry.railgun": "Рейкотрон", // AI翻译
+  "block.advancedrocketry.advrocketmotor": "Просунутий ракетний двигун на однокомпонентному паливі", // AI翻译
+  "block.advancedrocketry.advbipropellantrocketmotor": "Просунутий ракетний двигун на двокомпонентному паливі", // AI翻译
+  "block.advancedrocketry.planetholoselector": "Голографічний селектор планет", // AI翻译
+  "block.advancedrocketry.blocklens": "Лінза", // AI翻译
+  "block.advancedrocketry.forcefield": "Силове поле", // AI翻译
+  "block.advancedrocketry.forcefieldprojector": "Проєктор силового поля", // AI翻译
+  "block.advancedrocketry.vacuumlaser": "Високопотужний лазерний випромінювач із вакуумною камерою", // AI翻译
+  "block.advancedrocketry.gravitymachine": "Зональний контролер гравітації", // AI翻译
+  "block.advancedrocketry.pipesealer": "Ущільнення труби", // AI翻译
+  "block.advancedrocketry.spaceelevatorcontroller": "Космічний ліфт", // AI翻译
+  "block.advancedrocketry.beacon": "Маяк", // AI翻译
+  "block.advancedrocketry.thermitetorch": "Термітний смолоскип", // AI翻译
+  "block.advancedrocketry.wall_thermite_torch": "Термітний смолоскип", // AI翻译
+  "block.advancedrocketry.wirelesstransciever": "Бездротовий трансивер", // AI翻译
+  "block.advancedrocketry.blackholegenerator": "Генератор чорної діри", // AI翻译
+  "block.advancedrocketry.blockpump": "Насос для рідини", // AI翻译
+  "block.advancedrocketry.centrifuge": "Центрифуга", // AI翻译
+  "block.advancedrocketry.precisionlaseretcher": "Прецизійний лазерний травильник", // AI翻译
+  "block.advancedrocketry.enrichedlavafluid": "Блок збагаченої лави", // AI翻译
+  "block.advancedrocketry.landingfloat": "Посадковий поплавець", // AI翻译
+  "block.advancedrocketry.solararray": "Сонячний масив", // AI翻译
+  "block.advancedrocketry.solararraypanel": "Панель сонячного масиву", // AI翻译
+  "tooltip.advancedrocketry.research": "Дані %s: %s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "Балон низького тиску", // 复用已有翻译
+  "item.advancedrocketry.pressure_tank": "Балон", // 复用已有翻译
+  "item.advancedrocketry.high_pressure_tank": "Балон високого тиску", // 复用已有翻译
+  "item.advancedrocketry.super_high_pressure_tank": "Балон надвисокого тиску", // 复用已有翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "Порожньо (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s: %s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "Покращення \"Політ\"", // 复用已有翻译
+  "item.advancedrocketry.flight_speed_upgrade": "Покращення \"Контроль швидкості польоту\"", // 复用已有翻译
+  "item.advancedrocketry.bionic_legs": "Покращення \"Біонічні ноги\"", // 复用已有翻译
+  "item.advancedrocketry.landing_boots": "Покращення \"погашувач падінь\"", // 复用已有翻译
+  "item.advancedrocketry.anti_fog_visor": "Захисний щиток від запотівання", // AI翻译
+  "item.advancedrocketry.earthbright_visor": "Щиток Earthbright", // AI翻译
+  "item.advancedrocketry.dataunit": "Сховище даних", // 复用已有翻译
+  "tooltip.advancedrocketry.dataunit.empty": "Порожньо (0 / %s)", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "Встановлені модулі", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "Атмосфера: %s (%s, щільність %s)", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "Придатний для дихання: %s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "Так", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "Ні", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "Неможливо проаналізувати цю атмосферу.", // AI翻译
+  "atmosphere.pressure.vacuum": "Вакуум", // AI翻译
+  "atmosphere.pressure.normal": "Нормальний тиск", // AI翻译
+  "atmosphere.pressure.low": "Низький тиск", // AI翻译
+  "atmosphere.pressure.high": "Високий тиск", // AI翻译
+  "atmosphere.pressure.super_high": "Дуже високий тиск", // AI翻译
+  "item.advancedrocketry.basiclasergun": "Базова лазерна зброя", // AI翻译
+  "item.advancedrocketry.beaconfinder": "Пошук маяків", // AI翻译
+  "item.advancedrocketry.thermite": "Терміт", // AI翻译
+  "item.advancedrocketry.hovercraft": "Судно на повітряній подушці", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "Порожньо", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "Розташування: %s", // AI翻译
+  "item.advancedrocketry.elevatorchip": "Чип космічного ліфта", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing": "Герметичне ущільнення", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "Рідкий кисень", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "Рідкий кисень", // AI翻译
+  "fluid.advancedrocketry.nitrogen": "Азот", // AI翻译
+  "fluid.advancedrocketry.enriched_lava": "Збагачена лава", // AI翻译
+  "biome.advancedrocketry.space": "Космос", // AI翻译
+  "biome.advancedrocketry.moon": "Височини реголіту", // AI翻译
+  "biome.advancedrocketry.moondark": "Низини реголіту", // AI翻译
+  "biome.advancedrocketry.alien_forest": "Чужорідний ліс", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "Залізиста пустеля реголіту", // AI翻译
+  "biome.advancedrocketry.stormland": "Край бур", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "Кристальні прірви", // AI翻译
+  "biome.advancedrocketry.deepswamp": "Глибоке болото", // AI翻译
+  "biome.advancedrocketry.marsh": "Болото", // AI翻译
+  "biome.advancedrocketry.oceanspires": "Океанські шпилі", // AI翻译
+  "biome.advancedrocketry.volcanic": "Вулканічний", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "Вулканічні низини", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "Деревина Lightwood", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_log": "Очищене бревно світлого дерева", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "Очищена деревина світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "Сходи зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "Плита зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "Паркан зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "Хвіртка зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_door": "Двері зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "Люк зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_button": "Кнопка зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "Натискна плита зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "Табличка зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "Настінна табличка зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "Підвісна табличка зі світлого дерева", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "Настінна підвісна табличка зі світлого дерева", // AI翻译
+  "death.attack.advancedrocketry.vacuum": "%1$s було розгерметизовано", // AI翻译
+  "death.attack.advancedrocketry.vacuum.player": "%1$s було розгерметизовано", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen": "%1$s загинув через нестачу кисню", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen.player": "%1$s загинув через нестачу кисню", // AI翻译
+  "death.attack.advancedrocketry.heat": "%1$s загинув через перегрів", // AI翻译
+  "death.attack.advancedrocketry.heat.player": "%1$s загинув через перегрів", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity": "%1$s загинув через кисневе отруєння", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s загинув через кисневе отруєння", // AI翻译
+  "msg.lowOxygen": "Попередження: в атмосфері немає кисню!", // AI翻译
+  "atmosphere.air": "Повітря", // AI翻译
+  "atmosphere.PressurizedAir": "Повітря під тиском", // AI翻译
+  "atmosphere.vacuum": "Вакуум", // AI翻译
+  "atmosphere.lowO2": "Низький рівень кисню", // AI翻译
+  "atmosphere.HighPressure": "Високий тиск", // AI翻译
+  "atmosphere.SuperHighPressure": "Надвисокий тиск", // AI翻译
+  "atmosphere.VeryHot": "Дуже спекотно", // AI翻译
+  "atmosphere.Superheated": "Перегрітий", // AI翻译
+  "atmosphere.NoO2": "Без кисню", // AI翻译
+  "atmosphere.HighPressureNoO2": "Високий тиск, без кисню", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "Надвисокий тиск, без кисню", // AI翻译
+  "atmosphere.VeryHotNoO2": "Дуже спекотно, без кисню", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "Перегрітий, без кисню", // AI翻译
+  "block.advancedrocketry.airlock_door": "Малаі герметичні двері", // 复用已有翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "Немає сонячного світла", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "Вироблення енергії", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "Буфер енергії заповнений", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "Швидкість вироблення дорівнює нулю", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "Дані про інсоляцію недоступні", // AI翻译
+  "block.advancedrocketry.rocketfire": "Ракетний вогонь", // AI翻译
+  "block.advancedrocketry.motor": "Мотор машини", // AI翻译
+  "block.advancedrocketry.structure_block": "Блок структури машини", // AI翻译
+  "block.advancedrocketry.item_input_port": "Порт введення предметів", // AI翻译
+  "block.advancedrocketry.item_output_port": "Порт виведення предметів", // AI翻译
+  "block.advancedrocketry.energy_input_port": "Порт введення енергії", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "Пауза", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "Продовжити", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "Прогрес: %s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "Токарний верстат зібрано", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "Структура токарного верстата неповна або недоступна", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "Структура ріжучого верстата неповна або недоступна", // AI翻译
+  "item.advancedrocketry.iron_rod": "Залізний стрижень", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "Ракетне паливо", // AI翻译
+  "viewer.advancedrocketry.category.gas": "Збір ресурсів із газових гігантів", // AI翻译
+  "viewer.advancedrocketry.category.laser": "Орбітальний лазерний видобуток", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "Видобуток на астероїдах", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "Складання супутників", // AI翻译
+  "viewer.advancedrocketry.category.bind": "Прив'язка супутникового чипа до пристрою", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "Генерація чорною дірою", // AI翻译
+  "viewer.advancedrocketry.category.data": "Передача дослідницьких даних", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "Мікрохвильова енергія", // AI翻译
+  "viewer.advancedrocketry.category.warp": "Варп-пальне станції", // AI翻译
+  "viewer.advancedrocketry.tool": "Багаторазовий", // AI翻译
+  "viewer.advancedrocketry.press": "Притисніть блок до обсидіану імпульсом редстоуну", // AI翻译
+  "viewer.advancedrocketry.gravity": "Потрібна гравітація нижче %s g", // AI翻译
+  "viewer.advancedrocketry.seal": "Герметизація зберігає дані броні", // AI翻译
+  "viewer.advancedrocketry.rolls": "%s незалежних спроб · наведіть для шансів", // AI翻译
+  "viewer.advancedrocketry.chance": "%s за спробу · у середньому %s · щонайменше один %s", // AI翻译
+  "viewer.advancedrocketry.missing": "Перевірте інгредієнти, курсор і вільне місце в інвентарі", // AI翻译
+  "viewer.advancedrocketry.fill": "Заповнити входи предметів", // AI翻译
+  "viewer.advancedrocketry.fluid": "Подайте %s вручну (%s mB)", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "Однокомпонентне паливо", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "Двокомпонентне пальне", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "Окиснювач двокомпонентного пального", // AI翻译
+  "viewer.advancedrocketry.nuclear": "Ядерний теплоносій", // AI翻译
+  "viewer.advancedrocketry.multiplier": "Витрата ×%s · приклад: 1 відро", // AI翻译
+  "viewer.advancedrocketry.survey": "Відстань впливає на успіх, маса та склад — на вихід", // AI翻译
+  "viewer.advancedrocketry.possible": "Можливий ресурс, змінний вихід", // AI翻译
+  "viewer.advancedrocketry.data": "Імпорт або експорт до %s одиниць даних на носій", // AI翻译
+  "viewer.advancedrocketry.solar": "Підключіть локальний енергосупутник за допомогою чипа", // AI翻译
+  "viewer.advancedrocketry.solar_power": "Потужність = передача × пікова інсоляція × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "%s пального за кожен кристал дилітію", // AI翻译
+  "viewer.advancedrocketry.travel": "Локальна вартість залежить від відстані · міжзоряна 500", // AI翻译
+  "viewer.advancedrocketry.burn": "%s тіків при %s FE/t", // AI翻译
+  "viewer.advancedrocketry.black_hole": "Потрібна орбіта навколо чорної діри", // AI翻译
+  "viewer.advancedrocketry.other": "Інші предмети використовують стандартну тривалість", // AI翻译
+  "viewer.advancedrocketry.gas": "Виберіть газ · вихід залежить від баків", // AI翻译
+  "viewer.advancedrocketry.default_loot": "Стандартна таблиця здобичі космічного лазера", // AI翻译
+  "viewer.advancedrocketry.ore": "Частка в пулі руди %s · випадає як під час видобутку", // AI翻译
+  "viewer.advancedrocketry.empty": "Порожній пул руди · лише кругляк", // AI翻译
+  "viewer.advancedrocketry.laser": "Стандартні шанси · 90%% кругляк, 10%% руди", // AI翻译
+  "viewer.advancedrocketry.loot": "Алмазне кайло без зачарувань · застосовується таблиця здобичі", // AI翻译
+  "viewer.advancedrocketry.panel": "Базова +4 FE/t · велика +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "Додаткова батарея або сумісний порожній носій даних", // AI翻译
+  "viewer.advancedrocketry.modules": "До 6 модулів, включно з щонайменше 1 сонячною панеллю", // AI翻译
+  "viewer.advancedrocketry.example": "Приклад з однією базовою сонячною панеллю", // AI翻译
+  "viewer.advancedrocketry.bound": "Прив'язано до вибраного супутника", // AI翻译
+  "viewer.advancedrocketry.binding": "Виберіть супутник, який вам належить", // AI翻译
+  "viewer.advancedrocketry.chip": "Запишіть ID супутника на чип", // AI翻译
+  "viewer.advancedrocketry.scanner": "Потрібен супутник картографування руд", // AI翻译
+  "viewer.advancedrocketry.biome": "Потрібен супутник зміни біомів", // AI翻译
+  "block.advancedrocketry.enriched_lava": "Збагачена лава" // AI翻译
 }

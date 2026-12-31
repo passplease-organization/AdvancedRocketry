@@ -1,0 +1,1522 @@
+// 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
+// 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
+{
+  "advancedrocketry.ponder.tag.industry": "工業加工", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "加工金屬、壓延板材，並將晶圓製成電路。", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "流體與推進劑", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "抽水、分離氣體，並為不同的火箭引擎加注燃料。", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "大氣與生存", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "密封艙室、補充氧氣，並為真空與風暴做好準備。", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "火箭設計與組裝", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "選擇引擎與儲罐、安裝導引與座位，並檢查發射台。", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "發射與物流", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "連接發射設施、派遣火箭，並運送貨物與乘客。", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "酬載與無人任務", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "部署衛星與太空站模組，或派出採礦與氣體收集載具。", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "太空站建造", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "打包並對接模組，然後調整軌道、重力與旋轉。", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "星圖與躍遷", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "發現天體、設定目的地，並讓太空站進行躍遷。", // AI翻译
+  "advancedrocketry.ponder.tag.research": "衛星與研究", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "收集並傳輸研究資料、操作衛星、從軌道採礦並改造行星環境。", // AI翻译
+  "advancedrocketry.ponder.tag.power": "發電", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "利用陽光、衛星或黑洞為基地供電。", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "壓製第一塊板材", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "依序堆疊黑曜石、鋁方塊和板材壓機。", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "用拉桿為壓機供電，下方的方塊便會被壓製。", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "一塊鋁方塊可壓出四塊板材。底座請使用黑曜石。", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "將鐵錠加工成杆", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "兩個連接埠位於同一端。從上方連接埠投入，從下方連接埠收集。", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "從輸入端放入鐵錠並供應能量。", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "車床會消耗鐵錠並產出兩根鐵杆。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "切割電路板", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "切割機內部由鋸片負責切割。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "將一塊高級電路板放入物品輸入端。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "切割完成後會得到四個高級電路，而不是一個。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "生長矽晶棒", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "準備好放入輸入端的矽錠與矽粒。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "在輸入端放入一個矽錠和一個矽粒，並供應能量。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "晶體會持續生長，直到輸出端出現一根矽晶棒。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "分離氫氣與氧氣", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "將水注入電解機背面的流體輸入端。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "供應能量以將水分解為氫氣和氧氣。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "分開收集氣體。連接管道前，先確認各個連接埠內含哪種氣體。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "水輔助壓延", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "在流體連接埠為空時，從物品連接埠放入鋁錠。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "向流體連接埠供水。壓延同時需要水和鋁錠。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "鋁板出現時會消耗水；若製程停滯，請檢查流體表。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "尋找蝕刻用的鏡片", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "結構上的雷射不是配方所需的鏡片。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "準備金板、紅石粉和四片晶圓。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "將配方允許的鏡片放入觸媒槽，可產出兩塊基礎電路板。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "組裝電路板", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "需要三種材料：金錠、紅石方塊和晶圓。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "此配方需要使用完整的紅石方塊，紅石粉無法替代。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "組裝後可得到高級電路板，可接著送上切割機。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "製造火箭燃料", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "準備氫氣管線、氧氣管線和一個空的燃料槽。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "將兩種氣體分別送入各自的流體輸入端，並為輸出預留空間。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "每 10 mB 氫氣和 10 mB 氧氣可產出 20 mB 火箭燃料。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "處理濃縮熔岩", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "將一桶濃縮熔岩注入流體輸入端。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "每處理一桶會透過流體輸出端返回一桶普通熔岩。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "預設配方會抽選四次粒狀物，鐵比金更常見。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "冶煉第一批鋼", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "以防爆磚搭建外殼。從頂部供應能量，並安裝物品連接埠用於輸入和輸出。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "放入一個鐵錠和一個木炭。煤炭在這裡無法使用。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "冶煉完成後，從物品輸出端收集一個鋼錠。", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "從水池抽取流體", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "抽水機位於水池上方，附近有一個接收槽。", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "為抽水機供電，並確認其正下方有液體。", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "液體被向上抽取，暫存於抽水機中，再推送至儲槽。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "填充與排空加壓槽", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "空手右鍵點擊儲槽即可開啟。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "將水桶放入上方槽位，從下方取回空桶。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "將游標停留在左側的儀表上，查看流體種類與數量。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "關閉介面後，用空桶右鍵點擊儲槽即可裝水。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "為密封艙室供應氧氣", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "真空中的密封艙室有一面牆嵌有氧氣排放口。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "為排放口供電並供應氧氣，啟用後等待它完成空間檢查。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "排放口運作期間，被標示的內部空氣格會保持可呼吸狀態。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "找出艙室的漏氣處", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "從同一間已供電且氧氣充足的艙室開始。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "這面牆與艙室空氣相接。拆除後會打開通往真空的路徑。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "密封缺口並等待重新檢查。若艙室仍無空氣，請檢查電力與氧氣。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "維護淨化器", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "在氧氣排放口旁留一格空間給淨化器。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "將淨化器緊貼排放口放置，並裝填可用的碳濾芯。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "更換已耗盡的濾芯；伺服器也可以停用消耗品需求。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "在大氣變化時觸發紅石", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "偵測器會監測周圍的空氣，並放在紅石燈旁邊。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "在其介面中選擇目標大氣；空氣符合時紅石燈便會亮起。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "再次變更目標，紅石燈也會跟著反應，確認所選氣體。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "密封穿牆管道", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "玻璃標示出管道穿牆的位置。在此格周圍安裝密封管。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "密封管放在中心的上、下、左、右，形成兩組相對的配對。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "移除其中一側，中央缺口就不再密封；裝回去即可重新密封牆面。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "氣密門轉向時的密封方式", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "完整的兩格氣密門安裝在平直的牆面上。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "關閉時，密封判定會檢查門左側與右側的牆壁方塊。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "打開時，判定移到前方與後方；轉角牆面與偏移的門框結果不同。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "安裝太空服組件", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "將太空服部件放入調節台，查看它開啟的組件槽位。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "放入與該部位相容的組件，然後將太空服取出。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "將太空服放回：組件會保留，而不相容的部件則沒有對應槽位。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "在充填台上為太空服充氣", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "在使用充填台補充太空服前，先將充填台裝滿氧氣。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "先為充填台供應氧氣，再穿著可充填裝備站上去。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "充填台的存量下降，太空服的氧氣上升；充滿後請離開。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "延伸力場", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "投影器朝向一條延伸至實心牆面的開放走廊。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "施加紅石訊號後，力場會向前延伸，直到碰到牆面。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "關閉訊號後，力場會從最遠端開始收縮。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "重新點燃鋁熱火把", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "這支立式鋁熱火把未點燃，因此不會發光。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "對著未點燃的火把使用打火石，火焰與光亮就會恢復。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "也可以用打火石重新點燃裝在牆上的鋁熱火把。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "電蘑菇的風暴之光", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "在風暴生物群系的炎熱地面上，電蘑菇會等待惡劣天氣。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "觀察植物周圍的電弧；若啟用植物閃電，下雨時也可能出現落雷。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "這些閃光會落在蘑菇附近的隨機位置，且不會造成傷害。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "定義掃描範圍", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "鋪滿矩形平台。將組裝機放在地面上方一格，背面朝向平台。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "平台內部只要有一個缺洞，就無法完成有效掃描。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "在平台旁從地面高度開始建塔，至少建四格高。最高的塔決定掃描上限。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "從掃描到組裝完成的火箭", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "由下往上依序安裝馬達、燃料槽、導航電腦與座位。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "為組裝機供電並掃描。選擇「建造」前，先檢查推力與燃料容量。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "空手登機。重新掃描會顯示停放火箭的數據。再次建造前請清空平台。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "單組元推進", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "噴嘴朝下：在掃描範圍內將引擎與對應的燃料槽配對。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "更換馬達後再次掃描，比較推力與燃料數值。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "為組裝完成的火箭加滿火箭燃料。馬達下方請留空氣或發射台。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "雙組元推進所需的兩個獨立儲槽", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "雙組元馬達需要兩種推進劑。先準備一個氫氣燃料槽。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "再添加一個獨立的氧氣氧化劑槽。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "高級雙組元馬達同樣需要兩種儲槽。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "核推進的推力上限", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "核熱馬達以氫氣運作。將核子核心直接堆疊在馬達上方。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "核心只有在位於馬達或另一個核心正上方時才會產生作用。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "安裝核能槽。額外核心只有在馬達尚未達到自身推力上限前才有幫助。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "創造模式測試飛行", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "測試台上，創造模式馬達旁放著一個普通馬達。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "從創造模式分頁取得創造模式馬達，掃描前先確認已安裝的型號。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "掃描資訊不顯示燃料消耗；此馬達僅供創造模式測試。", // AI翻译
+  "advancedrocketry.ponder.seat.header": "為乘員保留座位", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "在地面上右鍵點擊座位，試著坐上去。", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "在載人火箭內放置座位，掃描時檢查乘員位置。", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "空手右鍵點擊組裝完成的火箭即可登機。第一位乘客按下跳躍鍵即可開始倒數。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "在導航電腦上讀取目的地", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "導航電腦會從晶片讀取目的地。空白行星晶片沒有座標。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "插入晶片並讀取目的地名稱；交換晶片可再次確認目標。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "若要在本地軌道投遞，請保留導航電腦並讓晶片槽保持空白。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "將酬載裝入衛星艙", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "組裝前，衛星艙會顯示在火箭堆疊中。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "打開衛星艙並裝入已建造的衛星；對應的控制晶片請留在地面。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "在軌道釋放酬載，然後回到地面上對應的晶片。", // AI翻译
+  "advancedrocketry.ponder.drill.header": "設定小行星採礦載具", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "為採礦載具裝備鑽頭、導航電腦和貨艙空間。", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "安裝鑽頭、保留貨艙空間，並為導航電腦設定有效的小行星目標。", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "檢查小行星晶片，並為回程保留足夠的貨物容量。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "搭建可部署偵察機框架", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "在組裝機兩側延伸塔塊以增加寬度，並在其正上方建一根垂直柱。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "至少向上建三格。從頂端向後延伸一段至少兩格的連續橫樑。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "兩側延伸臂合計至少要有兩格。在橫樑下方、組裝機後方建造載具。", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "選擇要收集的氣體", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "在氣態巨行星軌道上，框架內含進氣口與儲存空間。", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "翻頁瀏覽可收集的氣體、確認名稱，然後掃描並組裝。", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "如果清單是空的，請確認太空站是否環繞氣態巨行星。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "打包太空站模組", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "在發射台上建造模組。掃描以確認尺寸與方塊數量。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "若建造新太空站，放入衛星艙與空白的太空站晶片，兩個輸出槽都保持空白。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "打包會將結構從發射台移除。將產生的模組裝上火箭運送。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "將燃料送至火箭", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "組裝完成的火箭停在燃料補給站旁，站內存放對應的燃料。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "將設施連接到火箭，檢查電力與燃料種類，然後開始加注。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "觀察補給站存量下降、火箭儀表上升；輸出訊號可設定。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "從監測站發射", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "監測站已連接到一枚準備發射的火箭。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "確認已連接的火箭、檢查紅石輸入設定，並保持發射台區域淨空。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "從監測站下達發射指令前，請先清空發射區域。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "貨物裝卸方向", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "火箭上的儲物箱與木桶可存放貨物；衛星艙則用於可部署酬載。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "裝載機會將物品送入火箭，卸載機則將物品取出。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "設定傳輸方向，並檢查火箭與目的地是否有空槽位。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "運送流體貨物", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "在火箭上安裝加壓槽以運送流體貨物。這裡運送的是水。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "從地面儲槽裝滿貨艙，抵達後再卸入另一個儲槽。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "流體貨物請使用這些裝載機。推進槽請在燃料補給站加注。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "自動取出導航晶片", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "存取艙門會與回收容器旁的導航電腦連接。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "選擇晶片類別、檢查自動模式與輸出面，然後測試退出按鈕。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "在設定的那一側放置收集容器，接住被推出的晶片。", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "為著陸台命名", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "同一座太空站上有兩個著陸台可供比較。", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "開啟其中一個著陸台的介面，為它取一個容易辨認的名稱。", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "為每個著陸台取不同的名稱，這樣選擇目的地時就能分辨。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "呼叫太空電梯", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "在兩端各建造一座完整的電梯終端，一端在地面、一端在太空站。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "配對兩端、檢查電力與車廂頻道，然後按下呼叫按鈕。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "等車廂抵達後再上車，接著隨它移動到另一端。", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "設定批次發射條件", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "將發送端連接到有空間接收貨物的接收端。", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "連接目的地、設定最小批次量與紅石條件。", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "發送端會等到累積足夠一個批次的物品後再發送。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "依編號對接兩個模組", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "擴建太空站前，先在新模組上安裝對接埠。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "記下已安裝連接埠本身的編號，再把該編號填入要進入的模組的目標欄位。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "沿連接埠法線對齊，直到接縫密合；目標編號錯誤會拒絕對接。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "變更太空站高度", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "面板會顯示太空站的初始軌道高度。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "先以小幅度調整目標，再用較大的幅度拉開差距。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "比較初始高度、目標高度與實際高度；點擊一次不會讓太空站立刻移動。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "調整太空站重力", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "重力控制器會設定整座太空站的重力。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "讀取目前數值，用加減按鈕設定目標、確認模式，並觀察讀數。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "調整後觀察目前讀數；重力會逐漸趨近目標值。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "調整太空站朝向", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "未固定的太空站可以繞三個軸旋轉。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "使用各軸的控制項設定每小時轉數，改變正負號即可反轉方向。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "重設會將三個目標速度全部歸零，太空站會逐漸停止旋轉。", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "為躍遷核心補充燃料", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "太空站的躍遷核心已成形，但共用燃料儲備尚未補滿。", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "從物品輸入端放入符合標籤的雙鋰，並觀察共用儲備的變化。", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "在監視器上檢查增加量；若連一份都放不下，輸入物會留在原處。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "選擇並確認躍遷目標", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "太空站有充能完成的躍遷核心與可設定目的地的監視器。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "在星圖上選擇已知目標，並檢查目前天體、目標與燃料。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "確認跳躍。在監視器上查看航行狀態，並在抵達後查看新軌道。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "搜尋並學習躍遷目標", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "收集距離、質量與組成資料，以搜尋新的行星。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "從資料單元載入研究資料。開始搜尋前請先放入空白的行星晶片。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "已經有寫入目的地的行星晶片？使用「學習」將它加入已知目標。", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "在星圖上選擇天體", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "右鍵點擊開啟星圖，瀏覽行星與衛星。", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "開啟天體、確認名稱並選取；返回上一層再挑選另一個目標。", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "選擇目的地不會啟動跳躍；請在躍遷監視器上確認跳躍。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "瀏覽全像星系", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "右鍵點擊開啟全像地圖控制項。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "縮放畫面並切換模式；使用返回鍵回到上一層，並從清單中找到恆星。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "返回上一層即可選擇另一個天體。", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "在行星上標記信標", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "在有效的行星上建造信標，並備妥其座標。", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "啟用信標即可在行星上登記其位置。", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "停用信標會移除已登記的位置。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "查看局部重力區域", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "使用重力裝置在機器附近建立低重力區域。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "設定範圍與重力值，然後將一個物件移入範圍內、另一個留在範圍外。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "在設定區域之外，會重新套用當地重力。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "組裝觀測衛星", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "將光學感測器放入功能槽，以選擇衛星的用途。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "加入電力、儲存與資料組件，並保持輸出槽空著。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "建造完成後檢查亮起的屬性，並讀取衛星類型與 ID。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "寫入衛星身分識別", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "準備好已建造的衛星與合適的空白載具。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "比對衛星 ID 與載具清單，然後使用寫入功能。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "檢查兩件物品上的身分識別，發射前保留好地面控制媒介。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "連接已部署的衛星", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "已供電的終端等待附近出現已部署衛星的晶片。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "插入對應晶片並連線，然後讀取目標及其狀態。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "儲存研究資料前請先準備資料單元。「銷毀」會破壞衛星，請謹慎使用。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "尋找天文台地點", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "地面天文台需要開闊的天空。這個屋頂擋住了控制器上方的視線。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "清除上方的遮擋，並在無雨的夜晚運作裝置；太空站則有各自的條件。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "視野開闊的天文台會收集距離、質量與組成資料。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "將小行星目標寫入晶片", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "研究資料與空白小行星晶片已準備就緒。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "掃描候選目標、用箭頭翻頁、選取其中一個，並保持輸出端空著。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "將目標寫入小行星晶片，並帶到行星分析儀。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "完成小行星研究資料", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "將寫入完成的晶片放入主槽位，並準備三種資料單元。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "將資料單元分配到對應的通道，並逐一啟用每個通道。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "等待三條研究進度條全部填滿，然後從輸出槽取出晶片。", // AI翻译
+  "advancedrocketry.ponder.databus.header": "儲存與載入研究點數", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "資料匯流排與資料單元各自以既有的研究點數值開始。", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "使用載入將點數移入匯流排，再用儲存寫回資料單元。", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "若傳輸停止，請檢查資料類型與接收端的可用容量。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "無線傳輸研究資料", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "同一個世界中有兩個收發器，各自連接一個研究介面。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "配對網路，將來源設為發送、目的地設為接收，然後同時啟用兩者。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "發送端會從後方連接埠取得資料；接收端則透過自己的後方連接埠輸出資料。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "從軌道讀取生物群系", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "位於行星軌道的太空站會透過生物群系掃描器向下掃描。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "從控制器下方四格開始保持這一列暢通。掃描前請等待躍遷完成。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "擋住路徑即可看到阻擋訊息；氣態巨行星會回報掃描不適用。", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "調整行星大氣", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "選擇允許環境改造的行星、為結構供電，並準備改造衛星晶片。", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "插入對應的生物群系改造晶片，依設定輸送氮氣與氧氣，然後選擇提高或降低。", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "每次循環後檢查氣壓。若進度停滯，請檢查流體供應與氣壓上限。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "恢復軌道雷射採礦", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "在太空站建造軌道雷射鑽頭，並在輸出端預留礦石空間。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "檢查目標、電力與輸出空間，然後排除停止原因。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "重設鑽頭前先清空被堵塞的輸出端。目標會決定可取得哪些礦石。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "找出沒有發電的原因", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "這座太陽能發電機上方的石頭遮擋了陽光，導致無法發電。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "打開面板查看發電狀態，然後清空屋頂並等待白天。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "天空晴朗時，發電機在白天會產生電力。儲存的能量在夜間仍可使用。", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "正在計算有效陣列面板", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "請在控制器後方延伸面板。只有已成形陣列內的面板才會被計入。", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "請以有效佈局延伸面板、啟用控制器，並保持陽光無阻擋。", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "若輸出偏低，請檢查偵測到多少面板，以及它們是否照得到陽光。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "正在接收衛星電力", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "請為這個天體準備微波衛星晶片與接收器陣列。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "插入對應的晶片並啟用接收器，保持接收區域淨空。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "若沒有能量送達，請檢查與晶片連結的衛星是否環繞這個天體。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "正在黑洞軌道發電", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "位於黑洞軌道的太空站還有空間可儲存產生的能量。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "將消耗性物品送入輸入端，啟用裝置並觀察消耗量與持續時間。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "一般軌道沒有輸出；燃燒持續時間取決於目前的設定。", // AI翻译
+  "item.advancedrocketry.holoprojector": "全像投影機", // AI翻译
+  "gui.advancedrocketry.projector.hint": "潛行並右鍵點擊空氣以選擇機器", // AI翻译
+  "gui.advancedrocketry.projector.materials": "材料", // AI翻译
+  "gui.advancedrocketry.projector.machines": "機器", // AI翻译
+  "gui.advancedrocketry.projector.choice": "每格一個。最高階級優先。", // AI翻译
+  "gui.advancedrocketry.projector.missing": "範本含有無法使用的零件", // AI翻译
+  "gui.advancedrocketry.projector.layer": "圖層 %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "所有圖層", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "創造模式火箭引擎", // AI翻译
+  "gui.advancedrocketry.builder.scan": "掃描", // AI翻译
+  "gui.advancedrocketry.builder.build": "建造", // AI翻译
+  "gui.advancedrocketry.builder.size": "建造範圍  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "質量 %s   推力 %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "準備好組裝", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "火箭在發射台上。請移動它以建造。", // AI翻译
+  "message.advancedrocketry.scan.occupied": "發射台已被占用。顯示已組裝火箭的數據。", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "掃描失敗。請查看聊天室。", // AI翻译
+  "gui.advancedrocketry.builder.idle": "閒置", // AI翻译
+  "gui.advancedrocketry.builder.paused": "電力不足", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "速度 ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "已為 %s 建立套件。新增子項目前請重新啟動。", // AI翻译
+  "commands.advancedrocketry.body.restored": "已還原 %s。請重新啟動以載入套件。", // AI翻译
+  "commands.advancedrocketry.body.undone": "已取消刪除 %s。", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s 會在正常關機時被永久清除。若要取消，請在關機前使用 delete <id> undo。變更可能需要額外重新啟動一次。", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s 會在正常關機時被封存。若要取消，請在關機前使用 delete <id> undo。變更可能需要額外重新啟動一次。", // AI翻译
+  "commands.advancedrocketry.body.error": "因為 %2$s，無法處理 %1$s", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "天體管理功能無法使用。", // AI翻译
+  "commands.advancedrocketry.delete.warn": "請在刪除 %s 之前離開這個維度。登出或關機時你會回到出生點。", // AI翻译
+  "commands.advancedrocketry.delete.purge": "刪除 %s 將會抹除這個世界。請帶走你的物品並離開。登出或關機時你會回到出生點。", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — 手持方塊。預設為強制密閉。使用 deny 強制非密閉，或使用 reset 還原一般檢查。此存檔中的所有維度共用這條規則。通風口會逐步更新，每個伺服器刻更新一個。", // AI翻译
+  "commands.advancedrocketry.seal.hold": "請在主手拿著方塊物品。", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "此存檔的密閉規則尚未載入。", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "此方塊的規則沒有變更。不需要重新整理。", // AI翻译
+  "commands.advancedrocketry.seal.allow": "強制密閉", // AI翻译
+  "commands.advancedrocketry.seal.deny": "強制非密閉", // AI翻译
+  "commands.advancedrocketry.seal.reset": "還原一般檢查", // AI翻译
+  "commands.advancedrocketry.seal.changed": "已在此存檔的所有維度更新 %1$s（%2$s）。密閉房間每個伺服器刻更新一間。位於開放或移動空間中的通風口會自行重新檢查。", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — 預設套用於自己。使用 0 可還原環境重力。", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — 以排序後的生態域 ID 覆寫伺服器工作目錄中的 BiomeDump.txt。", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — 在手持的資料單元或小行星晶片上設定資料。省略 amount 即填滿。\n類型：%2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — 將一名線上玩家帶到你的維度與位置。", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — 從你目前高度向上搜尋兩個空氣方塊。\n/%1$s goto station <dimension ID> <station ID> — 前往該維度中已完成的太空站。", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — 給予已完成太空站的導航晶片。預設給予自己。", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — 顯示行星及其維度綁定。破折號表示未綁定。\n/%1$s planet get [planet ID] <property> — 預設為綁定到此維度的行星。\n唯讀屬性：%2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\n需要等級 4。使用不含斜線的 namespace:path。force 包含子項。force force 也會停用此存檔中的外部相依項目。purge 會永久移除受管理的資料。", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — 顯示恆星 ID、名稱與行星數量。\n/%1$s star get <temp|pos|planets> <star ID> — 顯示溫度、座標或直接環繞的行星。\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — 含空格的名稱請加引號。太陽為 100。\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\n需要等級 4。使用不含斜線的 namespace:path。force 包含子項。force force 也會停用此存檔中的外部相依項目。purge 會永久移除受管理的資料。", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  行星：%3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "此物品沒有研究資料容量", // AI翻译
+  "commands.advancedrocketry.travel.failed": "傳送失敗", // AI翻译
+  "block.advancedrocketry.unlit_torch": "熄滅的火把", // AI翻译
+  "block.advancedrocketry.unlit_wall_torch": "熄滅的火把", // AI翻译
+  "item.advancedrocketry.unlit_torch": "熄滅的火把", // AI翻译
+  "block.advancedrocketry.unlit_lantern": "熄滅的燈籠", // AI翻译
+  "commands.advancedrocketry.torch.changed": "已更新此存檔中 %2$s 的氧氣規則（%1$s）。已載入的區塊將分批檢查。", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — 設定手持方塊的氧氣規則。預設為 add，remove 為排除，reset 為還原標籤與設定。", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — 設定手持方塊的氧氣規則。預設為 add，remove 為排除，reset 為還原標籤與設定。\n/%1$s addsolidblockoverride [allow|deny|reset] — 設定此存檔中手持方塊的密閉規則\n/%1$s help — 顯示說明\n/%1$s setgravity <multiplier> [target] — 使用 0 還原環境重力\n/%1$s filldata <type> [amount] — 預設為容量上限\n/%1$s dumpbiomes — 匯出至 BiomeDump.txt\n/%1$s fetch <player> — 將玩家帶到你身邊\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — 給予導航晶片\n/%1$s planet list | get [planet] <property>（參見 /%1$s planet help）\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — 生成、刪除與還原天體", // AI翻译
+  "commands.advancedrocketry.data.hold": "請在主手拿著資料單元或小行星晶片", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "此物品無法儲存該資料類型", // AI翻译
+  "commands.advancedrocketry.data.set": "已將 %s 設為 %s", // AI翻译
+  "commands.advancedrocketry.dump.failed": "無法寫入 BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.dump.done": "已將 %s 個生態域 ID 寫入 BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.planet.missing": "未知的行星，或此維度沒有綁定行星", // AI翻译
+  "commands.advancedrocketry.star.missing": "未知的恆星", // AI翻译
+  "commands.advancedrocketry.station.missing": "此維度中沒有具有該 ID 的已完成太空站", // AI翻译
+  "commands.advancedrocketry.station.full": "接收者的物品欄已滿", // AI翻译
+  "commands.advancedrocketry.station.given": "已給予 %s 一個 %s 太空站 %s 的晶片", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "目的地超出範圍或沒有空間可供傳送", // AI翻译
+  "commands.advancedrocketry.travel.done": "已將 %s 傳送至 %s", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "已為 %s 還原環境重力", // AI翻译
+  "commands.advancedrocketry.gravity.set": "已將 %s 的重力倍率設為 %s", // AI翻译
+  "item.advancedrocketry.torch": "鋁熱劑火把", // AI翻译
+  "item.advancedrocketry.oxygen_bucket": "氧氣桶", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "液態氧桶", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "氫氣桶", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "氮氣桶", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "火箭燃料桶", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "濃縮岩漿桶", // AI翻译
+  "item.advancedrocketry.iron_dust": "鐵粉", // AI翻译
+  "item.advancedrocketry.gold_dust": "金粉", // AI翻译
+  "item.advancedrocketry.silicon_dust": "矽粉", // AI翻译
+  "item.advancedrocketry.copper_dust": "銅粉", // AI翻译
+  "item.advancedrocketry.copper_nugget": "銅粒", // AI翻译
+  "item.advancedrocketry.copper_rod": "銅棒", // AI翻译
+  "item.advancedrocketry.tin_dust": "錫粉", // AI翻译
+  "item.advancedrocketry.tin_ingot": "錫錠", // AI翻译
+  "item.advancedrocketry.tin_nugget": "錫粒", // AI翻译
+  "item.advancedrocketry.steel_dust": "鋼粉", // AI翻译
+  "item.advancedrocketry.steel_ingot": "鋼錠", // AI翻译
+  "item.advancedrocketry.steel_nugget": "鋼粒", // AI翻译
+  "item.advancedrocketry.steel_rod": "鋼棒", // AI翻译
+  "item.advancedrocketry.steel_gear": "鋼齒輪", // AI翻译
+  "item.advancedrocketry.titanium_dust": "鈦粉", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "鈦錠", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "鈦粒", // AI翻译
+  "item.advancedrocketry.titanium_rod": "鈦棒", // AI翻译
+  "item.advancedrocketry.titanium_gear": "鈦齒輪", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "鋁粉", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "鋁錠", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "鋁粒", // AI翻译
+  "item.advancedrocketry.iridium_dust": "銥粉", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "銥錠", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "銥粒", // AI翻译
+  "item.advancedrocketry.iridium_rod": "銥棒", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "鈦鋁合金粉", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "鈦鋁合金錠", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "鈦鋁合金粒", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "鈦鋁合金棒", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "鈦鋁合金齒輪", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "鈦銥合金粉", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "鈦銥合金錠", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "鈦銥合金粒", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "鈦銥合金棒", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "鈦銥合金齒輪", // AI翻译
+  "block.advancedrocketry.tin_block": "錫方塊", // AI翻译
+  "block.advancedrocketry.titanium_block": "鈦方塊", // AI翻译
+  "block.advancedrocketry.aluminum_block": "鋁方塊", // AI翻译
+  "block.advancedrocketry.iridium_block": "銥方塊", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "鈦鋁合金方塊", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "鈦銥合金方塊", // AI翻译
+  "block.advancedrocketry.tin_ore": "錫礦", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "深板岩錫礦", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "鋁礦", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "深板岩鋁礦", // AI翻译
+  "block.advancedrocketry.iridium_ore": "銥礦", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "深板岩銥礦", // AI翻译
+  "block.advancedrocketry.rutile_ore": "金紅石礦", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "深板岩金紅石礦", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "雙鋰礦", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "深板岩雙鋰礦", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "持久耐用的雙鋰能源。它大概會比你活得還久。", // AI翻译
+  "entity.advancedrocketry.hovercraft": "氣墊船", // AI翻译
+  "facility.ar.button.power_toggle": "開 / 關", // AI翻译
+  "facility.ar.button.direction": "發送 / 接收", // AI翻译
+  "facility.ar.off": "關", // AI翻译
+  "facility.ar.on": "開", // AI翻译
+  "facility.ar.receive": "接收", // AI翻译
+  "facility.ar.send": "發送", // AI翻译
+  "facility.ar.radio": "網路 %s  %s  %s\n研究埠在背面", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\n將資料單元插入左側，並在右側收取。", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\n站在平台上以補充氧氣或氫氣。", // AI翻译
+  "block.advancedrocketry.databus": "資料匯流排", // AI翻译
+  "facility.ar.recover": "回收衛星 #%s（需要空機艙）", // AI翻译
+  "facility.ar.biome_failed": "無法開始。請檢查所選生態域、衛星電力與進行中的工作。", // AI翻译
+  "facility.ar.biome_done": "已開始已連結生態域轉換。每替換一個地形方塊消耗 1 FE。", // AI翻译
+  "facility.ar.biome_excluded": "無法記錄此生態域", // AI翻译
+  "facility.ar.biome_scan": "在視線高度掃描生態域", // AI翻译
+  "facility.ar.biome_link": "啟用地球化並在衛星建造機綁定本地生態域衛星", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "只有操作員可以摧毀這顆衛星", // AI翻译
+  "facility.ar.confirm_destroy": "在 3 秒內再次點擊「摧毀」即可移除衛星並清除晶片", // AI翻译
+  "facility.ar.empty_buffer": "請先匯出儲存的研究資料", // AI翻译
+  "facility.ar.passive": "請使用此衛星專用的設備", // AI翻译
+  "facility.ar.no_link": "請插入已連結的衛星晶片", // AI翻译
+  "facility.ar.too_far": "  超出範圍", // AI翻译
+  "facility.ar.power": "  無電力", // AI翻译
+  "facility.ar.buffer": "緩衝 %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "距離", // AI翻译
+  "facility.ar.research.mass": "質量", // AI翻译
+  "facility.ar.research.composition": "組成", // AI翻译
+  "facility.ar.research.atmospheredensity": "空氣密度", // AI翻译
+  "facility.ar.research.humidity": "濕度", // AI翻译
+  "facility.ar.research.temperature": "溫度", // AI翻译
+  "facility.ar.sat.optical": "光學", // AI翻译
+  "facility.ar.sat.density": "密度", // AI翻译
+  "facility.ar.sat.composition": "組成", // AI翻译
+  "facility.ar.sat.mass": "質量", // AI翻译
+  "facility.ar.sat.solar_energy": "太陽", // AI翻译
+  "facility.ar.sat.ore_scanner": "礦物測繪器", // AI翻译
+  "facility.ar.sat.biome_changer": "生態域變更器", // AI翻译
+  "facility.ar.scanner_link": "連結至環繞此行星的礦物測繪器", // AI翻译
+  "facility.ar.bind_scanner": "在衛星建造機綁定環繞中的礦物測繪器", // AI翻译
+  "facility.ar.map": "軌道礦物探勘", // AI翻译
+  "facility.ar.center": "重新置中", // AI翻译
+  "facility.ar.all_ores": "所有礦物", // AI翻译
+  "facility.ar.scan.0": "設定範圍並按下掃描", // AI翻译
+  "facility.ar.scan.1": "正在勘測地形…", // AI翻译
+  "facility.ar.scan.3": "無法掃描。請檢查電池、已載入的區塊、樣本或其他進行中的掃描。", // AI翻译
+  "facility.ar.sample": "1–9  依欄位篩選", // AI翻译
+  "facility.ar.chart": "星圖", // AI翻译
+  "facility.ar.back": "返回", // AI翻译
+  "facility.ar.stars": "所有恆星", // AI翻译
+  "facility.ar.selected": "已選擇 %s", // AI翻译
+  "facility.ar.rejected": "無法選擇 %s。請檢查晶片與目的地。", // AI翻译
+  "facility.ar.choose.NAVIGATION": "寫入行星晶片", // AI翻译
+  "facility.ar.choose.VIEW": "選擇", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "投影", // AI翻译
+  "facility.ar.choose.WARP": "設定躍遷目標", // AI翻译
+  "facility.ar.planet_info": "重力 %s%%   軌道 %s", // AI翻译
+  "facility.ar.chart_help": "拖曳以平移 · 滾輪縮放 · 連按兩下以進入", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s 刻", // AI翻译
+  "facility.ar.search_help": "請先啟用行星發現。搜尋需要空白行星晶片與每種資料類型各 100 個。學習需要已寫入的晶片。", // AI翻译
+  "facility.ar.projection": "半徑 %s  訊號 %s  目標 %s", // AI翻译
+  "facility.ar.button.chart": "星圖", // AI翻译
+  "facility.ar.button.load": "載入", // AI翻译
+  "facility.ar.button.store": "匯出", // AI翻译
+  "facility.ar.button.search": "搜尋", // AI翻译
+  "facility.ar.button.learn": "學習", // AI翻译
+  "facility.ar.button.connect": "連結", // AI翻译
+  "facility.ar.button.destroy": "摧毀", // AI翻译
+  "facility.ar.button.back": "返回", // AI翻译
+  "facility.ar.button.stars": "恆星", // AI翻译
+  "facility.ar.sat_chip": "已連結衛星晶片", // AI翻译
+  "facility.ar.unit": "資料單元", // AI翻译
+  "facility.ar.unit0": "距離資料單元", // AI翻译
+  "facility.ar.unit1": "質量資料單元", // AI翻译
+  "facility.ar.unit2": "組成資料單元", // AI翻译
+  "facility.ar.planet_chip": "插入行星晶片，然後開啟星圖", // AI翻译
+  "facility.ar.artifact": "躍遷或發現神器", // AI翻译
+  "facility.ar.button.assemble": "組裝", // AI翻译
+  "facility.ar.button.asteroid": "小行星", // AI翻译
+  "facility.ar.gas": "氣體 %s", // AI翻译
+  "facility.ar.no_gas": "環繞有可收集氣體的氣體巨行星", // AI翻译
+  "facility.ar.frame": "檢查懸掛框架", // AI翻译
+  "facility.ar.craft": "質量 %s  推力 %s", // AI翻译
+  "facility.ar.asteroidminer": "採礦", // AI翻译
+  "facility.ar.gasmining": "氣體收集", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s 秒", // AI翻译
+  "facility.ar.returning": "等待返回", // AI翻译
+  "item.advancedrocketry.linker": "連結器", // AI翻译
+  "facility.ar.cleared": "已清除", // AI翻译
+  "facility.ar.station": "太空站 #%s", // AI翻译
+  "facility.ar.new_station": "新太空站（部署時指派 ID）", // AI翻译
+  "facility.ar.blank": "空白晶片。在太空站上使用以記錄其 ID。", // AI翻译
+  "facility.ar.no_station": "這裡沒有太空站", // AI翻译
+  "facility.ar.warping": "躍遷中，剩餘 %s 刻", // AI翻译
+  "facility.ar.altitude": "高度 %s km → %s km  %s", // AI翻译
+  "facility.ar.gravity": "重力 %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s 轉/小時", // AI翻译
+  "facility.ar.mode.0": "手動", // AI翻译
+  "facility.ar.mode.1": "直接", // AI翻译
+  "facility.ar.mode.2": "反轉", // AI翻译
+  "facility.ar.warp": "目標 %s  燃料 %s  成本 %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "就緒", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "等待伺服器", // AI翻译
+  "facility.ar.warp.ANCHORED": "太空站已固定", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "缺少躍遷核心", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "已在躍遷中", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "請選擇目的地", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "已在軌道上", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "無效的目的地", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "未發現", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "燃料不足", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "缺少神器", // AI翻译
+  "facility.ar.builder": "在左側放入衛星機艙與太空站晶片。兩個輸出端請保持淨空。", // AI翻译
+  "facility.ar.pad": "請檢查發射台、塔與已載入的區塊", // AI翻译
+  "facility.ar.invalid": "結構為空或有無法移動的方塊", // AI翻译
+  "facility.ar.scan": "%s × %s × %s，%s 個方塊", // AI翻译
+  "facility.ar.extension": "擴充需要躍遷外的有效太空站與對接埠", // AI翻译
+  "facility.ar.packed": "收取封裝模組與晶片", // AI翻译
+  "facility.ar.bay": "插入衛星或封裝的太空站模組", // AI翻译
+  "facility.ar.origin": "已記錄 %s", // AI翻译
+  "facility.ar.linked": "已連結", // AI翻译
+  "facility.ar.failed": "請檢查目標、範圍與已載入的區塊", // AI翻译
+  "facility.ar.online": "已連結", // AI翻译
+  "facility.ar.offline": "等待火箭", // AI翻译
+  "facility.ar.out": "  輸出 %s", // AI翻译
+  "facility.ar.in": "  輸入 %s", // AI翻译
+  "facility.ar.rs.0": "關", // AI翻译
+  "facility.ar.rs.1": "直接", // AI翻译
+  "facility.ar.rs.2": "反轉", // AI翻译
+  "facility.ar.filters": " 自動 %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s m  %s m/t  燃料 %s mB", // AI翻译
+  "facility.ar.phase.GROUNDED": "停靠中", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "倒數計時", // AI翻译
+  "facility.ar.phase.ASCENDING": "上升中", // AI翻译
+  "facility.ar.phase.ORBITING": "環繞中", // AI翻译
+  "facility.ar.phase.DESCENDING": "下降中", // AI翻译
+  "facility.ar.phase.FALLING": "墜落中", // AI翻译
+  "facility.ar.button.mode": "模式", // AI翻译
+  "facility.ar.button.warp": "躍遷", // AI翻译
+  "facility.ar.button.scan": "掃描", // AI翻译
+  "facility.ar.button.pack": "封裝", // AI翻译
+  "facility.ar.button.output": "輸出", // AI翻译
+  "facility.ar.button.input": "輸入", // AI翻译
+  "facility.ar.button.launch": "發射", // AI翻译
+  "facility.ar.button.eject": "彈射", // AI翻译
+  "facility.ar.button.auto": "自動", // AI翻译
+  "facility.ar.button.planet": "行星", // AI翻译
+  "facility.ar.button.station": "太空站", // AI翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "衛星機艙", // AI翻译
+  "block.advancedrocketry.rocketloader": "火箭裝載機", // AI翻译
+  "block.advancedrocketry.rocketunloader": "火箭卸載機", // AI翻译
+  "block.advancedrocketry.rocketfluidloader": "火箭流體裝載機", // AI翻译
+  "block.advancedrocketry.rocketfluidunloader": "火箭流體卸載機", // AI翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "導航電腦檢修艙口", // AI翻译
+  "msg.spaceElevator.recorded": "已記錄電梯位置", // AI翻译
+  "msg.spaceElevator.cleared": "已清除電梯晶片", // AI翻译
+  "msg.spaceElevator.unavailable": "請檢查兩處電梯結構與已載入的區塊", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "太空電梯艙", // AI翻译
+  "spacelaser.advancedrocketry.reset": "重試", // AI翻译
+  "spacelaser.advancedrocketry.active": "採礦", // AI翻译
+  "spacelaser.advancedrocketry.idle": "閒置", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "輸出已滿", // AI翻译
+  "gui.advancedrocketry.research.start": "開始", // AI翻译
+  "gui.advancedrocketry.research.stop": "停止", // AI翻译
+  "gui.advancedrocketry.research.scan": "搜尋", // AI翻译
+  "gui.advancedrocketry.research.write": "寫入", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "建造", // AI翻译
+  "gui.advancedrocketry.research.open": "開啟 %s", // AI翻译
+  "gui.advancedrocketry.research.closed": "關閉 %s", // AI翻译
+  "gui.advancedrocketry.research.type0": "距離", // AI翻译
+  "gui.advancedrocketry.research.type1": "組成", // AI翻译
+  "gui.advancedrocketry.research.type2": "質量", // AI翻译
+  "gui.advancedrocketry.research.select": "ID 會列出你發射的衛星", // AI翻译
+  "gui.advancedrocketry.research.none": "沒有已部署的衛星", // AI翻译
+  "gui.advancedrocketry.research.parts": "核心 · 6 個零件 · ID 晶片 → 輸出", // AI翻译
+  "gui.advancedrocketry.research.research": "晶片 + 對應的資料單元", // AI翻译
+  "block.advancedrocketry.advancedmotor": "進階馬達", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "強化馬達", // AI翻译
+  "block.advancedrocketry.elitemotor": "精英馬達", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "恆星軌道，沒有生態域", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "信標啟用中", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "關", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "地球化已停用", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "沒有綁定的行星", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "請檢查衛星晶片", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "已達壓力上限", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "能量不足", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "氣體不足", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "地球化", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "增加", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "減少", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "壓力 %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "沒有穩定軌道", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "下方受阻", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "氣體巨行星", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "沒有生態域", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "躍遷燃料 %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "你醒來時回到了太空站上。", // AI翻译
+  "railgun.advancedrocketry.incomplete": "請檢查磁軌砲結構與埠", // AI翻译
+  "railgun.advancedrocketry.unlink": "取消連結", // AI翻译
+  "railgun.advancedrocketry.unbound": "未綁定", // AI翻译
+  "railgun.advancedrocketry.minimum": "最小 %s", // AI翻译
+  "railgun.advancedrocketry.send": "發送", // AI翻译
+  "railgun.advancedrocketry.receive": "接收", // AI翻译
+  "gravity.advancedrocketry.incomplete": "請檢查重力控制器結構與設定", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "忽略紅石", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "高訊號", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "低訊號", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "關", // AI翻译
+  "gravity.advancedrocketry.mode.1": "設定", // AI翻译
+  "gravity.advancedrocketry.mode.2": "新增", // AI翻译
+  "gravity.advancedrocketry.down": "下", // AI翻译
+  "gravity.advancedrocketry.up": "上", // AI翻译
+  "gravity.advancedrocketry.north": "北", // AI翻译
+  "gravity.advancedrocketry.south": "南", // AI翻译
+  "gravity.advancedrocketry.west": "西", // AI翻译
+  "gravity.advancedrocketry.east": "東", // AI翻译
+  "gravity.advancedrocketry.radius": "半徑 %s 個方塊", // AI翻译
+  "gravity.advancedrocketry.power": "目標強度 %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "目前強度 %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "請檢查發電機結構與埠", // AI翻译
+  "item.advancedrocketry.steel_fan": "鋼製風扇", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "進階結構方塊", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "請檢查離心機結構與埠", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "請檢查化學反應爐馬達與埠", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "輸入 %s：%s mB", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "輸出 %s：%s mB", // AI翻译
+  "item.advancedrocketry.user_interface": "使用者介面", // AI翻译
+  "item.advancedrocketry.iron_saw_blade": "鐵鋸片", // AI翻译
+  "item.advancedrocketry.carbon_brick": "碳磚", // AI翻译
+  "item.advancedrocketry.basic_solar_panel": "基礎太陽能面板", // AI翻译
+  "item.advancedrocketry.large_solar_panel": "大型太陽能面板", // AI翻译
+  "item.advancedrocketry.optical_sensor": "光學感測器", // AI翻译
+  "item.advancedrocketry.composition_sensor": "組成感測器", // AI翻译
+  "item.advancedrocketry.mass_detector": "質量偵測器", // AI翻译
+  "item.advancedrocketry.microwave_transmitter": "微波發射器", // AI翻译
+  "item.advancedrocketry.ore_mapper": "礦物測繪器", // AI翻译
+  "item.advancedrocketry.biome_changer_satellite": "生態域變更器", // AI翻译
+  "item.advancedrocketry.advanced_battery": "進階電池", // AI翻译
+  "item.advancedrocketry.basic_battery": "基礎電池", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "請檢查電弧爐的磚塊、線圈與埠", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "請檢查組裝機結構、電力輸入、物品輸入與物品輸出", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "追蹤電路", // AI翻译
+  "item.advancedrocketry.control_io_circuit": "控制 I/O 電路", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "物品 I/O 電路", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "液體 I/O 電路", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "精密雷射蝕刻機結構不完整或無法使用", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "速度", // AI翻译
+  "gui.advancedrocketry.etcher.power": "電力", // AI翻译
+  "item.advancedrocketry.lens": "透鏡", // AI翻译
+  "item.advancedrocketry.wafer": "矽晶圓", // AI翻译
+  "item.advancedrocketry.basic_circuit_plate": "基礎電路板", // AI翻译
+  "item.advancedrocketry.advanced_circuit_plate": "進階電路板", // AI翻译
+  "item.advancedrocketry.basic_circuit": "基礎電路", // AI翻译
+  "item.advancedrocketry.advanced_circuit": "進階電路", // AI翻译
+  "block.advancedrocketry.steel_block": "鋼方塊", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "軋製機結構不完整或無法使用", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "流體 %s mB", // AI翻译
+  "item.advancedrocketry.iron_plate": "鐵板", // AI翻译
+  "item.advancedrocketry.iron_sheet": "鐵薄板", // AI翻译
+  "item.advancedrocketry.gold_plate": "金板", // AI翻译
+  "item.advancedrocketry.silicon_plate": "矽板", // AI翻译
+  "item.advancedrocketry.copper_plate": "銅板", // AI翻译
+  "item.advancedrocketry.copper_sheet": "銅薄板", // AI翻译
+  "item.advancedrocketry.tin_plate": "錫板", // AI翻译
+  "item.advancedrocketry.steel_plate": "鋼板", // AI翻译
+  "item.advancedrocketry.steel_sheet": "鋼薄板", // AI翻译
+  "item.advancedrocketry.titanium_plate": "鈦板", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "鈦薄板", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "鋁板", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "鋁薄板", // AI翻译
+  "item.advancedrocketry.iridium_plate": "銥板", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "鈦鋁合金板", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "鈦鋁合金薄板", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "鈦銥合金板", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "鈦銥合金薄板", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "電解槽結構不完整或無法使用", // AI翻译
+  "block.advancedrocketry.copper_coil": "銅線圈", // AI翻译
+  "block.advancedrocketry.gold_coil": "金線圈", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "鋁線圈", // AI翻译
+  "block.advancedrocketry.titanium_coil": "鈦線圈", // AI翻译
+  "block.advancedrocketry.iridium_coil": "銥線圈", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "輸入 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "輸出 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "輸出 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "矽晶棒", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "矽粒", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "矽錠", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "雙鋰寶石", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "雙鋰粉", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "輸入 %s / 輸出 %s mB", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "流體輸入埠", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "流體輸出埠", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "結晶器結構不完整或無法使用", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "重力過高", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "未知的維度重力", // AI翻译
+  "itemGroup.advancedRocketry": "Advanced Rocketry", // AI翻译
+  "itemGroup.advancedRocketryOres": "Advanced Rocketry – 礦物", // AI翻译
+  "death.attack.Vacuum": "%1$s 失壓了", // AI翻译
+  "death.attack.Vacuum.player": "%1$s 失壓了", // AI翻译
+  "death.attack.OxygenToxicity": "%1$s 因氧氣中毒而死亡", // AI翻译
+  "death.attack.OxygenToxicity.player": "%1$s 因氧氣中毒而死亡", // AI翻译
+  "death.attack.LowOxygen": "%1$s 因缺氧而死亡", // AI翻译
+  "death.attack.LowOxygen.player": "%1$s 因缺氧而死亡", // AI翻译
+  "death.attack.Heat": "%1$s 因過熱而死亡", // AI翻译
+  "death.attack.Heat.player": "%1$s 因過熱而死亡", // AI翻译
+  "entity.advancedRocketry.rocket.name": "火箭", // AI翻译
+  "entity.rocket.name": "火箭", // AI翻译
+  "entity.hovercraft.name": "氣墊船", // AI翻译
+  "tile.landingPad.name": "降落平台", // AI翻译
+  "tile.seat.name": "座位", // AI翻译
+  "tile.pad.name": "發射台", // AI翻译
+  "tile.structuretower.name": "結構塔", // AI翻译
+  "tile.rocketAssembler.name": "火箭組裝機", // AI翻译
+  "tile.turf.name": "月球草皮", // AI翻译
+  "tile.turfDark.name": "暗色月球草皮", // AI翻译
+  "tile.cuttingMachine.name": "切割機", // AI翻译
+  "tile.sawBlade.name": "鋸片組件", // AI翻译
+  "tile.controlComp.name": "任務控制電腦", // AI翻译
+  "tile.precisionAssemblingMachine.name": "精密組裝機", // AI翻译
+  "tile.spaceLaser.name": "軌道雷射鑽頭", // AI翻译
+  "block.advancedrocketry.spacelaser": "軌道雷射鑽頭", // AI翻译
+  "tile.Crystallizer.name": "結晶器", // AI翻译
+  "tile.blastBrick.name": "耐熱磚", // AI翻译
+  "tile.blastFurnaceController.name": "耐熱爐控制器", // AI翻译
+  "tile.fuelStation.name": "燃料補給站", // AI翻译
+  "tile.loader.0.name": "資料匯流排", // AI翻译
+  "tile.loader.1.name": "衛星機艙", // AI翻译
+  "tile.loader.2.name": "火箭卸載機", // AI翻译
+  "tile.loader.3.name": "火箭裝載機", // AI翻译
+  "tile.loader.4.name": "火箭流體卸載機", // AI翻译
+  "tile.loader.5.name": "火箭流體裝載機", // AI翻译
+  "tile.loader.6.name": "導航電腦檢修艙口", // AI翻译
+  "tile.observatory.name": "天文台", // AI翻译
+  "tile.satelliteBuilder.name": "衛星建造機", // AI翻译
+  "tile.rocket.name": "單推進劑火箭引擎", // AI翻译
+  "tile.bipropellantrocket.name": "雙推進劑火箭引擎", // AI翻译
+  "tile.nuclearrocket.name": "核熱火箭引擎", // AI翻译
+  "tile.fuelTank.name": "單推進劑燃料槽", // AI翻译
+  "tile.bipropellantfueltank.name": "雙推進劑燃料槽", // AI翻译
+  "tile.oxidizerfueltank.name": "氧化劑燃料槽", // AI翻译
+  "tile.nuclearfueltank.name": "核熱工作流體槽", // AI翻译
+  "tile.nuclearcore.name": "核熱分裂核心", // AI翻译
+  "tile.monitoringstation.name": "火箭監控站", // AI翻译
+  "tile.satelliteMonitor.name": "衛星終端機", // AI翻译
+  "tile.lightwoodlog.name": "輕木木材", // AI翻译
+  "tile.lightwoodsapling.name": "輕木樹苗", // AI翻译
+  "tile.lightwoodleaves.name": "輕木樹葉", // AI翻译
+  "tile.lightwoodplanks.name": "輕木木板", // AI翻译
+  "tile.chipStorage.name": "衛星 ID 儲存器", // AI翻译
+  "tile.planetanalyser.name": "天體資料處理器", // AI翻译
+  "tile.lunaranalyser.name": "月球分析儀", // AI翻译
+  "tile.guidanceComputer.name": "導航電腦", // AI翻译
+  "tile.electricArcFurnace.name": "電弧爐", // AI翻译
+  "tile.hotDryturf.name": "氧化鐵砂", // AI翻译
+  "tile.concrete.name": "混凝土", // AI翻译
+  "tile.lathe.name": "車床", // AI翻译
+  "tile.rollingMachine.name": "軋製機", // AI翻译
+  "tile.planetSelector.name": "行星選擇器", // AI翻译
+  "tile.blockHandPress.name": "小型板材壓製機", // AI翻译
+  "tile.placeHolder.name": "機器", // AI翻译
+  "tile.stationAssembler.name": "太空站組裝機", // AI翻译
+  "tile.electrolyser.name": "電解槽", // AI翻译
+  "tile.chemreactor.name": "化學反應爐", // AI翻译
+  "tile.scrubber.name": "二氧化碳洗滌器", // AI翻译
+  "tile.oxygenVent.name": "氧氣通風口", // AI翻译
+  "tile.liquidHatch.name": "流體艙口", // AI翻译
+  "tile.rocketFuelBlock.name": "火箭燃料", // AI翻译
+  "tile.hydrogenFluidBlock.name": "氫", // AI翻译
+  "tile.oxygenFluidBlock.name": "氧", // AI翻译
+  "tile.nitrogenFluidBlock.name": "氮", // AI翻译
+  "tile.oxygenCharger.name": "氣體補充平台", // AI翻译
+  "tile.dockingPad.name": "對接平台", // AI翻译
+  "tile.stationmonitor.name": "躍遷控制器", // AI翻译
+  "tile.warpCore.name": "躍遷核心", // AI翻译
+  "tile.atmosphereDetector.name": "大氣偵測器", // AI翻译
+  "tile.unlittorch.name": "熄滅的火把", // AI翻译
+  "tile.geode.name": "晶洞方塊", // AI翻译
+  "tile.electricMushroom.name": "電菇", // AI翻译
+  "tile.charcoallog.name": "木炭原木", // AI翻译
+  "tile.vitrifiedSand.name": "玻璃化砂", // AI翻译
+  "block.advancedrocketry.crystal": "水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.ruby": "紅色水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.emerald": "綠色水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.sapphire": "藍色水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.citrine": "黃色水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.wulfentite": "橘色水晶方塊", // AI翻译
+  "block.advancedrocketry.crystal.amethyst": "紫色水晶方塊", // AI翻译
+  "tile.gravityControl.name": "太空站重力控制器", // AI翻译
+  "tile.drill.name": "鑽頭", // AI翻译
+  "tile.dataPipe.name": "資料纜線（已棄用）", // AI翻译
+  "tile.liquidPipe.name": "液體管線（已棄用）", // AI翻译
+  "tile.rfOutput.name": "紅石通量輸出插頭", // AI翻译
+  "tile.microwaveReciever.name": "微波接收器", // AI翻译
+  "tile.solarPanel.name": "太陽能面板", // AI翻译
+  "tile.suitWorkStation.name": "太空衣工作台", // AI翻译
+  "tile.orientationControl.name": "方向控制器", // AI翻译
+  "tile.biomeScanner.name": "生態域掃描器", // AI翻译
+  "tile.atmoshereTerraformer.name": "大氣地球化裝置", // AI翻译
+  "tile.deployableRocketAssembler.name": "無人載具組裝機", // AI翻译
+  "tile.pressurizedTank.name": "加壓槽", // AI翻译
+  "tile.gasIntake.name": "氣體進氣口", // AI翻译
+  "tile.atmosphereTerraformer.name": "大氣地球化裝置", // AI翻译
+  "tile.circleLight.name": "太空站燈", // AI翻译
+  "tile.energyPipe.name": "能量管線（已棄用）", // AI翻译
+  "tile.solarGenerator.name": "太陽能發電機", // AI翻译
+  "tile.stationMarker.name": "太空站對接埠", // AI翻译
+  "tile.qcrucible.name": "石英坩堝", // AI翻译
+  "tile.altitudeController.name": "高度控制器", // AI翻译
+  "tile.railgun.name": "磁軌砲", // AI翻译
+  "tile.advRocket.name": "進階單推進劑火箭引擎", // AI翻译
+  "tile.advbipropellantRocket.name": "進階雙推進劑火箭引擎", // AI翻译
+  "tile.planetHoloSelector.name": "全像行星選擇器", // AI翻译
+  "tile.lens.name": "透鏡", // AI翻译
+  "tile.forceField.name": "力場", // AI翻译
+  "tile.forceFieldProjector.name": "力場投影機", // AI翻译
+  "tile.vacuumLaser.name": "真空腔高功率雷射發射器", // AI翻译
+  "tile.gravityMachine.name": "區域重力控制器", // AI翻译
+  "tile.pipeSeal.name": "管線密封", // AI翻译
+  "tile.spaceElevatorController.name": "太空電梯", // AI翻译
+  "tile.beacon.name": "信標", // AI翻译
+  "tile.thermiteTorch.name": "鋁熱劑火把", // AI翻译
+  "tile.wirelessTransciever.name": "無線收發器", // AI翻译
+  "tile.blackholegenerator.name": "黑洞產生器", // AI翻译
+  "tile.pump.name": "流體幫浦", // AI翻译
+  "tile.centrifuge.name": "離心機", // AI翻译
+  "tile.precisionlaseretcher.name": "精密雷射蝕刻機", // AI翻译
+  "tile.enrichedLavaBlock.name": "濃縮岩漿方塊", // AI翻译
+  "tile.landingfloat.name": "降落浮筒", // AI翻译
+  "tile.solararray.name": "太陽能陣列", // AI翻译
+  "tile.solararraypanel.name": "太陽能陣列面板", // AI翻译
+  "item.lens.0.name": "基礎透鏡", // AI翻译
+  "item.wafer.0.name": "矽晶圓", // AI翻译
+  "item.circuitplate.0.name": "基礎電路板", // AI翻译
+  "item.circuitplate.1.name": "進階電路板", // AI翻译
+  "item.circuitIC.0.name": "基礎電路", // AI翻译
+  "item.circuitIC.1.name": "追蹤電路", // AI翻译
+  "item.circuitIC.2.name": "進階電路", // AI翻译
+  "item.circuitIC.3.name": "控制電路板", // AI翻译
+  "item.circuitIC.4.name": "物品 I/O 電路板", // AI翻译
+  "item.circuitIC.5.name": "液體 I/O 電路板", // AI翻译
+  "item.OreScanner.name": "礦物掃描器", // AI翻译
+  "item.dataUnit.0.name": "資料儲存單元", // AI翻译
+  "item.sawBlade.0.name": "鐵鋸片", // AI翻译
+  "item.satellite.name": "衛星", // AI翻译
+  "item.satellitePowerSource.0.name": "基礎太陽能面板", // AI翻译
+  "item.satellitePowerSource.1.name": "大型太陽能面板", // AI翻译
+  "item.satellitePrimaryFunction.0.name": "光學感測器", // AI翻译
+  "item.satellitePrimaryFunction.1.name": "組成感測器", // AI翻译
+  "item.satellitePrimaryFunction.2.name": "質量偵測器", // AI翻译
+  "item.satellitePrimaryFunction.3.name": "微波發射器", // AI翻译
+  "item.satellitePrimaryFunction.4.name": "礦物測繪器", // AI翻译
+  "item.satellitePrimaryFunction.5.name": "生態域變更器", // AI翻译
+  "item.satelliteIdChip.name": "衛星 ID 晶片", // AI翻译
+  "item.planetIdChip.name": "行星 ID 晶片", // AI翻译
+  "item.asteroidChip.name": "小行星晶片", // AI翻译
+  "item.miscpart.0.name": "使用者介面", // AI翻译
+  "item.miscpart.1.name": "碳磚", // AI翻译
+  "item.station.name": "太空站容器", // AI翻译
+  "item.stationChip.name": "太空站 ID 晶片", // AI翻译
+  "item.stationchip.openmenu": "潛行並右鍵點擊以開啟設定選單", // AI翻译
+  "item.spaceHelmet.name": "太空衣頭盔", // AI翻译
+  "item.spaceChest.name": "太空衣胸甲", // AI翻译
+  "item.spaceLeggings.name": "太空衣護腿", // AI翻译
+  "item.spaceBoots.name": "太空衣靴子", // AI翻译
+  "item.smallAirlock.name": "小型氣閘門", // AI翻译
+  "item.carbonScrubberCartridge.name": "碳收集匣", // AI翻译
+  "item.jackhammer.name": "手持破碎機", // AI翻译
+  "item.sealDetector.name": "密閉偵測器", // AI翻译
+  "item.itemUpgrade.0.name": "懸浮升級", // AI翻译
+  "item.itemUpgrade.1.name": "飛行速度控制升級", // AI翻译
+  "item.itemUpgrade.2.name": "仿生腿部升級", // AI翻译
+  "item.itemUpgrade.3.name": "緩衝降落靴", // AI翻译
+  "item.itemUpgrade.4.name": "防霧面罩", // AI翻译
+  "item.itemUpgrade.5.name": "地球之光面罩", // AI翻译
+  "item.atmAnalyser.name": "大氣分析儀", // AI翻译
+  "item.biomeChanger.name": "生態域變更器遙控器", // AI翻译
+  "item.basicLaserGun.name": "基礎雷射槍", // AI翻译
+  "item.beaconFinder.name": "信標定位器", // AI翻译
+  "item.thermite.name": "鋁熱劑", // AI翻译
+  "item.hovercraft.name": "氣墊船", // AI翻译
+  "item.hovercraft.tooltip": "持久耐用的雙鋰能源。  它大概會比你活得還久。", // AI翻译
+  "item.jetPack.name": "太空衣噴射背包", // AI翻译
+  "item.pressureTank.0.name": "低壓槽", // AI翻译
+  "item.pressureTank.1.name": "壓力槽", // AI翻译
+  "item.pressureTank.2.name": "高壓槽", // AI翻译
+  "item.pressureTank.3.name": "超高壓槽", // AI翻译
+  "item.elevatorChip.name": "太空電梯晶片", // AI翻译
+  "container.satellite": "衛星機艙", // AI翻译
+  "container.monitoringstation": "監控站", // AI翻译
+  "material.TitaniumAluminide.name": "鈦鋁合金", // AI翻译
+  "material.TitaniumIridium.name": "鈦銥合金", // AI翻译
+  "enchantment.spaceBreathing": "氣密密封", // AI翻译
+  "data.undefined.name": "一些隨機資料", // AI翻译
+  "data.distance.name": "距離", // AI翻译
+  "data.humidity.name": "濕度", // AI翻译
+  "data.temperature.name": "溫度", // AI翻译
+  "data.composition.name": "組成", // AI翻译
+  "data.atmospheredensity.name": "大氣密度", // AI翻译
+  "data.mass.name": "質量", // AI翻译
+  "fluid.oxygen": "氧", // AI翻译
+  "fluid.hydrogen": "氫", // AI翻译
+  "fluid.nitrogen": "氮", // AI翻译
+  "fluid.rocketFuel": "火箭燃料", // AI翻译
+  "fluid.enrichedLava": "濃縮岩漿", // AI翻译
+  "mission.asteroidmining.name": "小行星採礦", // AI翻译
+  "mission.gascollection.name": "氣體收集", // AI翻译
+  "error.rocket.cannotGetThere": "目的地無法到達", // AI翻译
+  "error.rocket.destinationNotExist": "無法發射：目的地不存在", // AI翻译
+  "error.rocket.notSameSystem": "無法發射：目的地不在同一個行星系", // AI翻译
+  "advancement.holographic": "全像", // AI翻译
+  "advancement.holographic.desc": "製作全像投影機", // AI翻译
+  "advancement.flattening": "平坦化", // AI翻译
+  "advancement.flattening.desc": "製作小型板材壓製機", // AI翻译
+  "advancement.feelTheHeat": "感受熱度！", // AI翻译
+  "advancement.feelTheHeat.desc": "製作電弧爐", // AI翻译
+  "advancement.electrifying": "電力十足！", // AI翻译
+  "advancement.electrifying.desc": "製作電解槽", // AI翻译
+  "advancement.spinDoctor": "旋轉大師", // AI翻译
+  "advancement.spinDoctor.desc": "製作車床", // AI翻译
+  "advancement.rollin": "滾起來！", // AI翻译
+  "advancement.rollin.desc": "製作軋製機", // AI翻译
+  "advancement.crystalline": "結晶的", // AI翻译
+  "advancement.crystalline.desc": "製作結晶器", // AI翻译
+  "advancement.warp": "躍遷", // AI翻译
+  "advancement.warp.desc": "建造躍遷核心", // AI翻译
+  "advancement.moonLanding": "登月成功！", // AI翻译
+  "advancement.moonLanding.desc": "登陸月球", // AI翻译
+  "advancement.oneSmallStep": "一小步…", // AI翻译
+  "advancement.oneSmallStep.desc": "成為第一個登陸月球的人！", // AI翻译
+  "advancement.weReallyWentToTheMoon": "我們真的登上月球了！", // AI翻译
+  "advancement.weReallyWentToTheMoon.desc": "在月球上找到阿波羅 11 號登陸地點", // AI翻译
+  "advancement.dilithium": "雙鋰", // AI翻译
+  "advancement.dilithium.desc": "找到雙鋰礦", // AI翻译
+  "advancement.givingItAllShesGot": "卯足全力！", // AI翻译
+  "advancement.givingItAllShesGot.desc": "在太空站開始躍遷時位於站內", // AI翻译
+  "advancement.flightOfThePhoenix": "鳳凰號的飛行", // AI翻译
+  "advancement.flightOfThePhoenix.desc": "參與此世界中第一次載人太空站躍遷", // AI翻译
+  "advancement.beerOnTheSun": "在太陽上喝成人飲料", // AI翻译
+  "advancement.beerOnTheSun.desc": "你需要更多 TNT 才能進入軌道", // AI翻译
+  "advancement.suitedUp": "整裝待發", // AI翻译
+  "advancement.suitedUp.desc": "穿上整套太空衣", // AI翻译
+  "key.controls.advancedrocketry": "Advanced Rocketry", // AI翻译
+  "key.openRocketUI": "開啟火箭介面", // AI翻译
+  "key.toggleJetpack": "切換噴射背包 / 在氣墊船下降", // AI翻译
+  "key.togglercs": "切換 RCS", // AI翻译
+  "key.turnRocketLeft": "載具向左旋轉", // AI翻译
+  "key.turnRocketRight": "載具向右旋轉", // AI翻译
+  "key.turnRocketUp": "載具向上移動", // AI翻译
+  "key.turnRocketDown": "載具向下移動", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing.desc": "讓這件護甲形成氣密密封", // AI翻译
+  "machine.tooltip.smallplatepress": "需要下方兩個方塊處有黑曜石才能運作", // AI翻译
+  "msg.crystalliser.gravityTooHigh": "重力不夠低！", // AI翻译
+  "msg.observetory.scan.tooltip": "掃描新的小行星，消耗 100 距離資料", // AI翻译
+  "msg.observetory.scan.button": "掃描！", // AI翻译
+  "msg.observetory.text.asteroids": "小行星", // AI翻译
+  "msg.observetory.text.composition": "組成", // AI翻译
+  "msg.observetory.text.processdiscovery": "處理發現", // AI翻译
+  "msg.observetory.text.observabledistance": "可觀測距離：", // AI翻译
+  "msg.observetory.text.missionTime": "任務時間：", // AI翻译
+  "msg.tooltip.data": "資料", // AI翻译
+  "msg.tooltip.asteroidselection": "小行星選擇", // AI翻译
+  "msg.label.name": "名稱", // AI翻译
+  "msg.label.clear": "清除", // AI翻译
+  "msg.label.add": "新增", // AI翻译
+  "msg.label.rename": "重新命名", // AI翻译
+  "msg.label.delete": "刪除", // AI翻译
+  "msg.label.noneSelected": "未選擇目的地", // AI翻译
+  "msg.label.selectDst": "選擇目的地", // AI翻译
+  "msg.label.destName": "目的地名稱", // AI翻译
+  "msg.label.coords": "座標", // AI翻译
+  "msg.spaceElevator.button.summon": "召喚太空艙", // AI翻译
+  "msg.spaceElevator.sameDimensionError": "無法連接同一行星上的兩座電梯！", // AI翻译
+  "msg.spaceElevator.linkNotGeostationaryError": "太空站不在同步軌道上！", // AI翻译
+  "msg.spaceElevator.tetherWouldBreakError": "太空站必須直立且靜止才能接收繫繩！", // AI翻译
+  "msg.spaceElevator.linkCannotChangeError": "電梯繫繩在已連結時無法改變位置！", // AI翻译
+  "msg.spaceElevator.newDstAdded": "電梯繫繩已連結！", // AI翻译
+  "msg.spaceElevator.ascentReady": "準備上升", // AI翻译
+  "msg.spaceElevator.warning.anchored0": "這條電梯繫繩有", // AI翻译
+  "msg.spaceElevator.warning.anchored1": "太空站已固定！", // AI翻译
+  "msg.spaceElevator.warning.unanchored": "這座電梯沒有繫繩", // AI翻译
+  "msg.spaceElevator.turnedOff": "電梯已關閉", // AI翻译
+  "msg.fuelingStation.link": "你將連結器設定為燃料補給站，位於", // AI翻译
+  "msg.monitoringStation.missionProgressNA": "任務進度：N/A", // AI翻译
+  "msg.monitoringStation.link": "你將連結器設定為監控站，位於", // AI翻译
+  "msg.monitoringStation.progress": "進度：", // AI翻译
+  "msg.guidanceComputerHatch.loadingState": "載入狀態：", // AI翻译
+  "msg.guidanceComputerHatch.ejectonlanding": "降落時自動彈射", // AI翻译
+  "msg.guidanceComputerHatch.ejectonsatlanding": "允許彈射衛星晶片", // AI翻译
+  "msg.guidanceComputerHatch.ejectonplanetlanding": "允許彈射行星晶片", // AI翻译
+  "msg.guidanceComputerHatch.ejectonstationlanding": "允許彈射太空站晶片", // AI翻译
+  "msg.guidanceComputerHatch.link": "你將連結器設定為流體裝載機，位於", // AI翻译
+  "msg.fluidLoader.loadingState": "載入狀態：", // AI翻译
+  "msg.fluidLoader.allowLoading": "允許裝載：", // AI翻译
+  "msg.fluidLoader.allowredstoneinput": "允許紅石輸入", // AI翻译
+  "msg.fluidLoader.allowredstoneoutput": "允許紅石輸出", // AI翻译
+  "msg.fluidLoader.none": "無", // AI翻译
+  "msg.fluidLoader.link": "你將連結器設定為流體裝載機，位於：", // AI翻译
+  "msg.rocketLoader.loadingState": "載入狀態：", // AI翻译
+  "msg.rocketLoader.allowLoading": "允許裝載：", // AI翻译
+  "msg.rocketLoader.allowredstoneinput": "允許紅石輸入", // AI翻译
+  "msg.rocketLoader.allowredstoneoutput": "允許紅石輸出", // AI翻译
+  "msg.rocketLoader.none": "無", // AI翻译
+  "msg.rocketLoader.link": "你將連結器設定為火箭裝載機，位於：", // AI翻译
+  "msg.microwaverec.notgenerating": "發電中 0 FE/t", // AI翻译
+  "msg.microwaverec.generating": "發電中", // AI翻译
+  "msg.abdp.compositionresearch": "組成研究", // AI翻译
+  "msg.abdp.distanceresearch": "距離研究", // AI翻译
+  "msg.abdp.massresearch": "質量研究", // AI翻译
+  "msg.terraformer.atminc": "增加大氣", // AI翻译
+  "msg.terraformer.atmdec": "減少大氣", // AI翻译
+  "msg.terraformer.running": "運作中", // AI翻译
+  "msg.terraformer.missingbiome": "缺少生態域變更器連結", // AI翻译
+  "msg.terraformer.outofgas": "已中止：氣體用盡", // AI翻译
+  "msg.terraformer.notrunning": "未運作", // AI翻译
+  "msg.terraformer.status": "狀態", // AI翻译
+  "msg.terraformer.pressure": "壓力", // AI翻译
+  "msg.biomescanner.gas": "呃，氣還真多，不是嗎？", // AI翻译
+  "msg.biomescanner.star": "要是我的感測器有遮陽板就好了", // AI翻译
+  "msg.gravitycontroller.radius": "半徑：", // AI翻译
+  "msg.gravitycontroller.targetgrav": "目標重力：", // AI翻译
+  "msg.gravitycontroller.none": "未設定", // AI翻译
+  "msg.gravitycontroller.activeset": "啟用：設定", // AI翻译
+  "msg.gravitycontroller.activeadd": "啟用：新增", // AI翻译
+  "msg.gravitycontroller.targetdir.1": "目標->", // AI翻译
+  "msg.gravitycontroller.targetdir.2": "方向", // AI翻译
+  "msg.railgun.transfermin": "最小傳輸量", // AI翻译
+  "msg.spacelaser.reset": "重設", // AI翻译
+  "msg.satctrlcenter.toofar": "太遠", // AI翻译
+  "msg.satctrlcenter.nolink": "沒有連結…", // AI翻译
+  "msg.satctrlcenter.info": "資訊：", // AI翻译
+  "msg.satctrlcenter.destroysat": "摧毀衛星", // AI翻译
+  "msg.satctrlcenter.connect": "連結！", // AI翻译
+  "msg.satbuilder.writesecondchip": "寫入次要晶片", // AI翻译
+  "msg.dockingport.target": "目標 ID", // AI翻译
+  "msg.dockingport.me": "我的 ID", // AI翻译
+  "msg.planetholo.size": "全像大小：", // AI翻译
+  "msg.stationaltctrl.maxaltrate": "最大高度變化率：", // AI翻译
+  "msg.stationaltctrl.tgtalt": "目標高度：", // AI翻译
+  "msg.stationaltctrl.alt": "高度：", // AI翻译
+  "msg.stationgravctrl.maxaltrate": "最大重力變化率：", // AI翻译
+  "msg.stationgravctrl.tgtalt": "目標重力：", // AI翻译
+  "msg.stationgravctrl.alt": "人工重力：", // AI翻译
+  "msg.stationorientctrl.alt": "角速度：", // AI翻译
+  "msg.stationorientctrl.tgtalt": "目標角速度：", // AI翻译
+  "msg.warpmon.tab.warp": "躍遷選擇", // AI翻译
+  "msg.warpmon.tab.data": "資料", // AI翻译
+  "msg.warpmon.tab.tracking": "行星追蹤", // AI翻译
+  "msg.warpmon.selectplanet": "選擇行星", // AI翻译
+  "msg.warpmon.corestatus": "核心狀態：", // AI翻译
+  "msg.warpmon.anchored": "太空站已固定！", // AI翻译
+  "msg.warpmon.nowhere": "無處可去", // AI翻译
+  "msg.warpmon.missingart": "缺少神器", // AI翻译
+  "msg.warpmon.ready": "就緒！", // AI翻译
+  "msg.warpmon.notready": "未就緒", // AI翻译
+  "msg.warpmon.warp": "躍遷！", // AI翻译
+  "msg.warpmon.fuelcost": "燃料成本：", // AI翻译
+  "msg.warpmon.fuel": "燃料：", // AI翻译
+  "msg.warpmon.dest": "目的地：", // AI翻译
+  "msg.warpmon.na": "N/A", // AI翻译
+  "msg.warpmon.search": "搜尋行星", // AI翻译
+  "msg.warpmon.chip": "從晶片設定", // AI翻译
+  "msg.warpmon.datareq": "每種資料類型需要 100 個", // AI翻译
+  "msg.warpmon.artifact": "神器", // AI翻译
+  "msg.rocketbuilder.success": "可以起飛！", // AI翻译
+  "msg.rocketbuilder.nofuel": "燃料容量不足！", // AI翻译
+  "msg.rocketbuilder.noseat": "缺少座位或衛星機艙！", // AI翻译
+  "msg.rocketbuilder.noengines": "推力不足！", // AI翻译
+  "msg.rocketbuilder.noguidance": "缺少導航電腦", // AI翻译
+  "msg.rocketbuilder.unscanned": "火箭尚未掃描", // AI翻译
+  "msg.rocketbuilder.success_station": "就緒！", // AI翻译
+  "msg.rocketbuilder.empty": "這裡什麼都沒有", // AI翻译
+  "msg.rocketbuilder.finished": "建造完成！", // AI翻译
+  "msg.rocketbuild.invalidblock": "無效的方塊！", // AI翻译
+  "msg.rocketbuilder.incompletestructure": "無效的發射台結構！", // AI翻译
+  "msg.rocketbuilder.nosatellitehatch": "缺少衛星機艙", // AI翻译
+  "msg.rocketbuilder.nosatellitechip": "缺少晶片", // AI翻译
+  "msg.rocketbuilder.outputblocked": "輸出欄位受阻", // AI翻译
+  "msg.rocketbuilder.thrust": "推力", // AI翻译
+  "msg.rocketbuilder.weight": "重量", // AI翻译
+  "msg.rocketbuilder.fuel": "燃料", // AI翻译
+  "msg.rocketbuilder.acc": "加速度", // AI翻译
+  "msg.rocketbuilder.build": "建造", // AI翻译
+  "msg.rocketbuilder.scan": "掃描", // AI翻译
+  "msg.rocketbuild.combinedthrust": "燃料類型不可混合！", // AI翻译
+  "msg.solar.collectingEnergy": "收集能量：", // AI翻译
+  "msg.solar.cannotcollectEnergy": "無法收集能量", // AI翻译
+  "msg.asteroidChip.asteroid": "小行星", // AI翻译
+  "msg.atmanal.atmtype": "大氣類型：", // AI翻译
+  "msg.atmanal.canbreathe": "可呼吸：", // AI翻译
+  "msg.biomechanger.scan": "掃描生態域", // AI翻译
+  "msg.biomechanger.nosat": "衛星尚未發射", // AI翻译
+  "msg.biomechanger.selBiome": "已選生態域：", // AI翻译
+  "msg.biomechanger.numBiome": "已掃描生態域數量：", // AI翻译
+  "msg.itemorescanner.nosat": "衛星尚未發射", // AI翻译
+  "msg.itemorescanner.maxzoom": "最大縮放：", // AI翻译
+  "msg.itemorescanner.filter": "可篩選礦物：", // AI翻译
+  "msg.itemorescanner.value": "數值：", // AI翻译
+  "msg.itemplanetidchip.planetname": "行星名稱：", // AI翻译
+  "msg.itemplanetidchip.stationid": "太空站 ID：", // AI翻译
+  "msg.itemplanetidchip.artifacts": "神器：", // AI翻译
+  "msg.vent.trace": "氧氣追蹤", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "氧氣供應與洩漏追蹤尚未提供", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "紅石：高", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "紅石：忽略", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "紅石：低", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "能量：%s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "氧氣：%s / %s mB", // AI翻译
+  "msg.itemsatellite.pwr": "電力儲存：", // AI翻译
+  "msg.itemsatellite.nopwr": "沒有電力儲存", // AI翻译
+  "msg.itemsatellite.pwrgen": "發電：", // AI翻译
+  "msg.itemsatellite.nopwrgen": "沒有發電！", // AI翻译
+  "msg.itemsatellite.microwavestatus": "收集電力", // AI翻译
+  "msg.itemsatellite.data": "資料儲存：", // AI翻译
+  "msg.itemsatellite.nodata": "沒有資料儲存！", // AI翻译
+  "msg.itemsatellite.empty": "空底盤", // AI翻译
+  "msg.itemsatchip.id": "ID：", // AI翻译
+  "msg.itemsatchip.planet": "行星：", // AI翻译
+  "msg.itemsatchip.planetunk": "行星：未知", // AI翻译
+  "msg.itemsatchip.sat": "衛星：", // AI翻译
+  "msg.itemsatchip.satlost": "衛星：失去聯絡", // AI翻译
+  "msg.sealdetector.unavailable": "無法檢查此位置。", // AI翻译
+  "msg.sealdetector.sealed": "應該能保持良好密閉。", // AI翻译
+  "msg.sealdetector.notsealmat": "此材質無法保持密閉。", // AI翻译
+  "msg.sealdetector.notsealblock": "此方塊無法保持密閉。", // AI翻译
+  "msg.sealdetector.notfullblock": "空氣會繞過此方塊。", // AI翻译
+  "msg.sealdetector.fluid": "空氣會穿過此方塊。", // AI翻译
+  "msg.sealdetector.other": "空氣會從此方塊洩漏。", // AI翻译
+  "msg.stationchip.sation": "太空站", // AI翻译
+  "msg.entity.rocket.descend.1": "按空白鍵下降！", // AI翻译
+  "msg.entity.rocket.descend.2": "自動下降倒數", // AI翻译
+  "msg.entity.rocket.ascend.1": "按空白鍵起飛！", // AI翻译
+  "msg.entity.rocket.ascend.2": "目的地：", // AI翻译
+  "msg.entity.rocket.launch": "發射倒數 T-", // AI翻译
+  "msg.entity.rocket.launch2": "按 [空白鍵] 中止", // AI翻译
+  "msg.entity.rocket.station": "太空站", // AI翻译
+  "msg.entity.rocket.pad": "平台：", // AI翻译
+  "msg.entity.rocket.disass": "拆解", // AI翻译
+  "msg.entity.rocket.seldst": "選擇目的地", // AI翻译
+  "msg.entity.rocket.clear": "清除", // AI翻译
+  "msg.entity.rocket.rcs": "RCS 模式", // AI翻译
+  "msg.entity.rocket.none": "未選擇", // AI翻译
+  "msg.wirelessTransciever.extract": "擷取", // AI翻译
+  "msg.powerunit.rfpertick": "FE/t", // AI翻译
+  "msg.linker.error.firstMachine": "這必須是第一台連結的機器！", // AI翻译
+  "msg.linker.program": "已將座標設定至連結器", // AI翻译
+  "msg.linker.success": "連結成功", // AI翻译
+  "msg.notenoughpower": "電力不足！", // AI翻译
+  "msg.empty": "空", // AI翻译
+  "msg.yes": "是", // AI翻译
+  "msg.no": "否", // AI翻译
+  "msg.connected": "已連結", // AI翻译
+  "msg.notconnected": "未連結", // AI翻译
+  "msg.unprogrammed": "未設定", // AI翻译
+  "msg.programfail": "設定失敗", // AI翻译
+  "msg.modules": "模組", // AI翻译
+  "msg.na": "N/A", // AI翻译
+  "msg.entityDeployedRocket.notGasGiant": "這裡沒有氣體", // AI翻译
+  "msg.noOxygen": "警告：大氣中缺乏氧氣！", // AI翻译
+  "msg.tooHot": "警告：大氣溫度過高！", // AI翻译
+  "msg.tooDense": "警告：大氣壓力過高！", // AI翻译
+  "msg.muchTooDense": "警告：大氣壓力已達危險密度！", // AI翻译
+  "msg.chat.nostation1": "你在太空站上醒來，心中縈繞著一種感覺：你那趟遠赴的太空漫步似乎惹惱了某位古老的狐神，而再嘗試一次並期待不同結果是愚蠢的", // AI翻译
+  "msg.chat.nostation2": "或許你應該先想一想，再重新跨越那些顯而易見的邏輯與絕對界線，然後認定那是個好主意，並在出問題時認為不是你的錯", // AI翻译
+  "msg.chat.nostation3": "你必須待在太空站上才能處於這個維度，但目前還沒有人建造任何太空站！", // AI翻译
+  "entity.advancedrocketry.rocket": "火箭", // AI翻译
+  "entity.advancedrocketry.arhovercraft": "氣墊船", // AI翻译
+  "block.advancedrocketry.seat": "座位", // AI翻译
+  "block.advancedrocketry.launchpad": "發射台", // AI翻译
+  "block.advancedrocketry.structuretower": "結構塔", // AI翻译
+  "message.advancedrocketry.scan.summary": "火箭 %s × %s，高度 %s。質量 %s，推力 %s，引擎 %s，座位 %s，加速度 %s，鑽掘力 %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s 容量 %s mB，消耗 %s mB/t，進入軌道所需 %s mB", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "單推進劑", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "雙推進劑", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "氧化劑", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "核工作流體", // AI翻译
+  "message.advancedrocketry.scan.empty": "發射台上沒有火箭", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "第一個禁止方塊位於", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "無法辨識引擎或儲槽的燃料類型", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "推進方式或燃料類型混用", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "有效推力不足", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "燃料或工作流體容量不足", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "氧化劑容量不足", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "組裝需要導航電腦或衛星艙門", // AI翻译
+  "message.advancedrocketry.flight.assembled": "火箭已組裝", // AI翻译
+  "message.advancedrocketry.flight.failed": "組裝失敗。潛行並以空手掃描。", // AI翻译
+  "message.advancedrocketry.flight.boarded": "飛行員可按跳躍鍵點火或取消倒數", // AI翻译
+  "message.advancedrocketry.flight.countdown": "%s 秒後發射", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "發射已取消", // AI翻译
+  "message.advancedrocketry.flight.destination": "請檢查導航晶片、射程或酬載", // AI翻译
+  "message.advancedrocketry.flight.thrust": "推力不足或發射高度無效", // AI翻译
+  "message.advancedrocketry.flight.fuel": "燃料或氧化劑不足", // AI翻译
+  "message.advancedrocketry.flight.crashed": "火箭墜毀", // AI翻译
+  "message.advancedrocketry.flight.landed": "火箭已著陸", // AI翻译
+  "message.advancedrocketry.flight.return": "目的地無法使用。正返回發射地點。", // AI翻译
+  "message.advancedrocketry.flight.status": "高度 %s  燃料 %s mB  氧化劑 %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "已部署酬載，ID 為 %s", // AI翻译
+  "message.advancedrocketry.flight.retained": "部署失敗。酬載已保留。", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "無法拆解。請排空推進劑，並確認火箭靜止、周圍無障礙且可在此建造。", // AI翻译
+  "message.advancedrocketry.pad_invalid": "發射台無效或已被占用", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "發射台區塊未載入", // AI翻译
+  "message.advancedrocketry.pad_ready": "發射台就緒。建造範圍 %s × %s，高度 %s。潛行並以空手右鍵掃描", // AI翻译
+  "block.advancedrocketry.rocketbuilder": "火箭組裝機", // AI翻译
+  "block.advancedrocketry.moonturf": "月球草皮", // AI翻译
+  "block.advancedrocketry.moonturf_dark": "暗色月球草皮", // AI翻译
+  "block.advancedrocketry.cuttingmachine": "切割機", // AI翻译
+  "block.advancedrocketry.sawblade": "鋸片組件", // AI翻译
+  "block.advancedrocketry.precisionassemblingmachine": "精密組裝機", // AI翻译
+  "block.advancedrocketry.crystallizer": "結晶器", // AI翻译
+  "block.advancedrocketry.blastbrick": "耐熱磚", // AI翻译
+  "block.advancedrocketry.fuelingstation": "燃料補給站", // AI翻译
+  "block.advancedrocketry.observatory": "天文台", // AI翻译
+  "block.advancedrocketry.satellitebuilder": "衛星建造機", // AI翻译
+  "block.advancedrocketry.rocketmotor": "單推進劑火箭引擎", // AI翻译
+  "block.advancedrocketry.bipropellantrocketmotor": "雙推進劑火箭引擎", // AI翻译
+  "block.advancedrocketry.nuclearrocketmotor": "核熱火箭引擎", // AI翻译
+  "block.advancedrocketry.fueltank": "單推進劑燃料槽", // AI翻译
+  "block.advancedrocketry.bipropellantfueltank": "雙推進劑燃料槽", // AI翻译
+  "block.advancedrocketry.oxidizerfueltank": "氧化劑燃料槽", // AI翻译
+  "block.advancedrocketry.nuclearfueltank": "核熱工作流體槽", // AI翻译
+  "block.advancedrocketry.nuclearcore": "核熱分裂核心", // AI翻译
+  "block.advancedrocketry.monitoringstation": "火箭監控站", // AI翻译
+  "block.advancedrocketry.satellitecontrolcenter": "衛星終端機", // AI翻译
+  "block.advancedrocketry.alienwood": "輕木木材", // AI翻译
+  "block.advancedrocketry.aliensapling": "輕木樹苗", // AI翻译
+  "block.advancedrocketry.alienleaves": "輕木樹葉", // AI翻译
+  "block.advancedrocketry.planks": "輕木木板", // AI翻译
+  "block.advancedrocketry.planetanalyser": "天體資料處理器", // AI翻译
+  "block.advancedrocketry.guidancecomputer": "導航電腦", // AI翻译
+  "block.advancedrocketry.arcfurnace": "電弧爐", // AI翻译
+  "block.advancedrocketry.hotturf": "氧化鐵砂", // AI翻译
+  "block.advancedrocketry.concrete": "混凝土", // AI翻译
+  "block.advancedrocketry.lathe": "車床", // AI翻译
+  "block.advancedrocketry.rollingmachine": "軋製機", // AI翻译
+  "block.advancedrocketry.planetselector": "行星選擇器", // AI翻译
+  "block.advancedrocketry.platepress": "小型板材壓製機", // AI翻译
+  "block.advancedrocketry.stationbuilder": "太空站組裝機", // AI翻译
+  "block.advancedrocketry.electrolyser": "電解槽", // AI翻译
+  "block.advancedrocketry.chemicalreactor": "化學反應爐", // AI翻译
+  "block.advancedrocketry.oxygenscrubber": "二氧化碳洗滌器", // AI翻译
+  "block.advancedrocketry.oxygenvent": "氧氣通風口", // AI翻译
+  "block.advancedrocketry.rocketfuel": "火箭燃料", // AI翻译
+  "block.advancedrocketry.hydrogenfluid": "氫", // AI翻译
+  "block.advancedrocketry.oxygenfluid": "氧", // AI翻译
+  "block.advancedrocketry.nitrogenfluid": "氮", // AI翻译
+  "block.advancedrocketry.oxygencharger": "氣體補充平台", // AI翻译
+  "block.advancedrocketry.landingpad": "對接平台", // AI翻译
+  "block.advancedrocketry.warpmonitor": "躍遷控制器", // AI翻译
+  "block.advancedrocketry.warpcore": "躍遷核心", // AI翻译
+  "block.advancedrocketry.oxygendetection": "大氣偵測器", // AI翻译
+  "block.advancedrocketry.unlittorch": "熄滅的火把", // AI翻译
+  "block.advancedrocketry.geode": "晶洞方塊", // AI翻译
+  "block.advancedrocketry.electricmushroom": "電菇", // AI翻译
+  "block.advancedrocketry.charcoallog": "木炭原木", // AI翻译
+  "block.advancedrocketry.vitrifiedsand": "玻璃化砂", // AI翻译
+  "block.advancedrocketry.gravitycontroller": "太空站重力控制器", // AI翻译
+  "block.advancedrocketry.drill": "鑽頭", // AI翻译
+  "block.advancedrocketry.microwavereciever": "微波接收器", // AI翻译
+  "block.advancedrocketry.solarpanel": "太陽能面板", // AI翻译
+  "block.advancedrocketry.suitworkstation": "太空衣工作台", // AI翻译
+  "block.advancedrocketry.orientationcontroller": "方向控制器", // AI翻译
+  "block.advancedrocketry.biomescanner": "生態域掃描器", // AI翻译
+  "block.advancedrocketry.deployablerocketbuilder": "無人載具組裝機", // AI翻译
+  "block.advancedrocketry.liquidtank": "加壓槽", // AI翻译
+  "block.advancedrocketry.intake": "氣體進氣口", // AI翻译
+  "block.advancedrocketry.terraformer": "大氣地球化裝置", // AI翻译
+  "block.advancedrocketry.circlelight": "太空站燈", // AI翻译
+  "block.advancedrocketry.solargenerator": "太陽能發電機", // AI翻译
+  "block.advancedrocketry.stationmarker": "太空站對接埠", // AI翻译
+  "block.advancedrocketry.quartzcrucible": "石英坩堝", // AI翻译
+  "block.advancedrocketry.altitudecontroller": "高度控制器", // AI翻译
+  "block.advancedrocketry.railgun": "磁軌砲", // AI翻译
+  "block.advancedrocketry.advrocketmotor": "進階單推進劑火箭引擎", // AI翻译
+  "block.advancedrocketry.advbipropellantrocketmotor": "進階雙推進劑火箭引擎", // AI翻译
+  "block.advancedrocketry.planetholoselector": "全像行星選擇器", // AI翻译
+  "block.advancedrocketry.blocklens": "透鏡", // AI翻译
+  "block.advancedrocketry.forcefield": "力場", // AI翻译
+  "block.advancedrocketry.forcefieldprojector": "力場投影機", // AI翻译
+  "block.advancedrocketry.vacuumlaser": "真空腔高功率雷射發射器", // AI翻译
+  "block.advancedrocketry.gravitymachine": "區域重力控制器", // AI翻译
+  "block.advancedrocketry.pipesealer": "管線密封", // AI翻译
+  "block.advancedrocketry.spaceelevatorcontroller": "太空電梯", // AI翻译
+  "block.advancedrocketry.beacon": "信標", // AI翻译
+  "block.advancedrocketry.thermitetorch": "鋁熱劑火把", // AI翻译
+  "block.advancedrocketry.wall_thermite_torch": "鋁熱劑火把", // AI翻译
+  "block.advancedrocketry.wirelesstransciever": "無線收發器", // AI翻译
+  "block.advancedrocketry.blackholegenerator": "黑洞產生器", // AI翻译
+  "block.advancedrocketry.blockpump": "流體幫浦", // AI翻译
+  "block.advancedrocketry.centrifuge": "離心機", // AI翻译
+  "block.advancedrocketry.precisionlaseretcher": "精密雷射蝕刻機", // AI翻译
+  "block.advancedrocketry.enrichedlavafluid": "濃縮岩漿方塊", // AI翻译
+  "block.advancedrocketry.landingfloat": "降落浮筒", // AI翻译
+  "block.advancedrocketry.solararray": "太陽能陣列", // AI翻译
+  "block.advancedrocketry.solararraypanel": "太陽能陣列面板", // AI翻译
+  "item.advancedrocketry.orescanner": "礦物掃描器", // AI翻译
+  "item.advancedrocketry.satellite": "衛星", // AI翻译
+  "item.advancedrocketry.satelliteidchip": "衛星 ID 晶片", // AI翻译
+  "item.advancedrocketry.planetidchip": "行星 ID 晶片", // AI翻译
+  "tooltip.advancedrocketry.research": "%s 資料：%s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "低壓槽", // AI翻译
+  "item.advancedrocketry.pressure_tank": "壓力槽", // AI翻译
+  "item.advancedrocketry.high_pressure_tank": "高壓槽", // AI翻译
+  "item.advancedrocketry.super_high_pressure_tank": "超高壓槽", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "空 (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s：%s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "懸浮升級", // AI翻译
+  "item.advancedrocketry.flight_speed_upgrade": "飛行速度控制升級", // AI翻译
+  "item.advancedrocketry.bionic_legs": "仿生腿部升級", // AI翻译
+  "item.advancedrocketry.landing_boots": "緩衝降落靴", // AI翻译
+  "item.advancedrocketry.anti_fog_visor": "防霧面罩", // AI翻译
+  "item.advancedrocketry.earthbright_visor": "地球之光面罩", // AI翻译
+  "item.advancedrocketry.dataunit": "資料儲存單元", // AI翻译
+  "tooltip.advancedrocketry.dataunit.empty": "空 (0 / %s)", // AI翻译
+  "item.advancedrocketry.asteroidchip": "小行星晶片", // AI翻译
+  "item.advancedrocketry.spacestation": "太空站容器", // AI翻译
+  "item.advancedrocketry.spacestationchip": "太空站 ID 晶片", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "已安裝模組", // AI翻译
+  "item.advancedrocketry.spacehelmet": "太空衣頭盔", // AI翻译
+  "item.advancedrocketry.spacechestplate": "太空衣胸甲", // AI翻译
+  "item.advancedrocketry.spaceleggings": "太空衣護腿", // AI翻译
+  "item.advancedrocketry.spaceboots": "太空衣靴子", // AI翻译
+  "item.advancedrocketry.smallairlockdoor": "小型氣閘門", // AI翻译
+  "item.advancedrocketry.carbonscrubbercartridge": "碳收集匣", // AI翻译
+  "item.advancedrocketry.jackhammer": "手持破碎機", // AI翻译
+  "item.advancedrocketry.sealdetector": "密閉偵測器", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "大氣：%s（%s，密度 %s）", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "可呼吸：%s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "是", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "否", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "無法分析此大氣。", // AI翻译
+  "atmosphere.pressure.vacuum": "真空", // AI翻译
+  "atmosphere.pressure.normal": "正常氣壓", // AI翻译
+  "atmosphere.pressure.low": "低氣壓", // AI翻译
+  "atmosphere.pressure.high": "高氣壓", // AI翻译
+  "atmosphere.pressure.super_high": "極高氣壓", // AI翻译
+  "item.advancedrocketry.atmanalyser": "大氣分析儀", // AI翻译
+  "item.advancedrocketry.biomechanger": "生態域變更器遙控器", // AI翻译
+  "item.advancedrocketry.basiclasergun": "基礎雷射槍", // AI翻译
+  "item.advancedrocketry.beaconfinder": "信標定位器", // AI翻译
+  "item.advancedrocketry.thermite": "鋁熱劑", // AI翻译
+  "item.advancedrocketry.hovercraft": "氣墊船", // AI翻译
+  "item.advancedrocketry.jetpack": "太空衣噴射背包", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "空", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "地點：%s", // AI翻译
+  "item.advancedrocketry.elevatorchip": "太空電梯晶片", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing": "氣密密封", // AI翻译
+  "fluid.advancedrocketry.oxygen": "氧", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "液氧", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "液氧", // AI翻译
+  "fluid.advancedrocketry.hydrogen": "氫", // AI翻译
+  "fluid.advancedrocketry.nitrogen": "氮", // AI翻译
+  "fluid.advancedrocketry.rocket_fuel": "火箭燃料", // AI翻译
+  "fluid.advancedrocketry.enriched_lava": "濃縮岩漿", // AI翻译
+  "biome.advancedrocketry.space": "太空", // AI翻译
+  "biome.advancedrocketry.moon": "月壤高地", // AI翻译
+  "biome.advancedrocketry.moondark": "月壤低地", // AI翻译
+  "biome.advancedrocketry.alien_forest": "異星森林", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "鐵質風化層荒地", // AI翻译
+  "biome.advancedrocketry.stormland": "風暴之地", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "水晶峽谷", // AI翻译
+  "biome.advancedrocketry.deepswamp": "深層沼澤", // AI翻译
+  "biome.advancedrocketry.marsh": "濕地", // AI翻译
+  "biome.advancedrocketry.oceanspires": "海洋尖塔", // AI翻译
+  "biome.advancedrocketry.volcanic": "火山地帶", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "火山低地", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "輕木木材", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_log": "剝皮的輕木原木", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "剝皮的輕木樹皮木", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "輕木階梯", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "輕木半磚", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "輕木柵欄", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "輕木柵欄門", // AI翻译
+  "block.advancedrocketry.lightwood_door": "輕木門", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "輕木地板門", // AI翻译
+  "block.advancedrocketry.lightwood_button": "輕木按鈕", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "輕木壓力板", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "輕木告示牌", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "牆上的輕木告示牌", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "懸掛式輕木告示牌", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "牆上的懸掛式輕木告示牌", // AI翻译
+  "death.attack.advancedrocketry.vacuum": "%1$s 失壓了", // AI翻译
+  "death.attack.advancedrocketry.vacuum.player": "%1$s 失壓了", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen": "%1$s 因缺氧而死亡", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen.player": "%1$s 因缺氧而死亡", // AI翻译
+  "death.attack.advancedrocketry.heat": "%1$s 因過熱而死亡", // AI翻译
+  "death.attack.advancedrocketry.heat.player": "%1$s 因過熱而死亡", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity": "%1$s 因氧氣中毒而死亡", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s 因氧氣中毒而死亡", // AI翻译
+  "msg.lowOxygen": "警告：大氣中缺乏氧氣！", // AI翻译
+  "atmosphere.air": "空氣", // AI翻译
+  "atmosphere.PressurizedAir": "加壓空氣", // AI翻译
+  "atmosphere.vacuum": "真空", // AI翻译
+  "atmosphere.lowO2": "低氧", // AI翻译
+  "atmosphere.HighPressure": "高氣壓", // AI翻译
+  "atmosphere.SuperHighPressure": "超高壓", // AI翻译
+  "atmosphere.VeryHot": "高溫", // AI翻译
+  "atmosphere.Superheated": "過熱", // AI翻译
+  "atmosphere.NoO2": "無氧", // AI翻译
+  "atmosphere.HighPressureNoO2": "高氣壓、無氧", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "超高壓、無氧", // AI翻译
+  "atmosphere.VeryHotNoO2": "高溫、無氧", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "過熱、無氧", // AI翻译
+  "block.advancedrocketry.airlock_door": "小型氣閘門", // AI翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "沒有可用陽光", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "正在發電", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "儲能空間不足", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "發電倍率為零", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "日照資料尚未接入", // AI翻译
+  "block.advancedrocketry.rocketfire": "火箭火焰", // AI翻译
+  "block.advancedrocketry.motor": "機器馬達", // AI翻译
+  "block.advancedrocketry.structure_block": "機器結構方塊", // AI翻译
+  "block.advancedrocketry.item_input_port": "物品輸入口", // AI翻译
+  "block.advancedrocketry.item_output_port": "物品輸出口", // AI翻译
+  "block.advancedrocketry.energy_input_port": "能源輸入口", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "暫停", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "繼續", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "加工進度：%s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "車床已成型", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "車床結構不完整或暫不可用", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "切割機結構不完整或暫不可用", // AI翻译
+  "item.advancedrocketry.iron_rod": "鐵桿", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "火箭燃料", // AI翻译
+  "viewer.advancedrocketry.category.gas": "氣態巨行星採氣", // AI翻译
+  "viewer.advancedrocketry.category.laser": "軌道雷射採礦", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "小行星採礦", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "衛星組裝", // AI翻译
+  "viewer.advancedrocketry.category.bind": "衛星晶片與裝置綁定", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "黑洞發電", // AI翻译
+  "viewer.advancedrocketry.category.data": "科研資料讀寫", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "微波發電", // AI翻译
+  "viewer.advancedrocketry.category.warp": "太空站躍遷燃料", // AI翻译
+  "viewer.advancedrocketry.tool": "不消耗", // AI翻译
+  "viewer.advancedrocketry.press": "用紅石脈衝將原料方塊壓在黑曜石上", // AI翻译
+  "viewer.advancedrocketry.gravity": "重力須低於 %s g", // AI翻译
+  "viewer.advancedrocketry.seal": "氣密加工保留原裝備資料", // AI翻译
+  "viewer.advancedrocketry.rolls": "獨立抽取 %s 次，懸停查看機率", // AI翻译
+  "viewer.advancedrocketry.chance": "單次 %s，期望 %s 個，至少一次 %s", // AI翻译
+  "viewer.advancedrocketry.missing": "請檢查原料、滑鼠持有物和背包空間", // AI翻译
+  "viewer.advancedrocketry.fill": "填充物品輸入槽", // AI翻译
+  "viewer.advancedrocketry.fluid": "請手動提供 %s（%s mB）", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "單推進劑", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "雙組元燃料", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "雙組元氧化劑", // AI翻译
+  "viewer.advancedrocketry.nuclear": "核工作流體", // AI翻译
+  "viewer.advancedrocketry.multiplier": "消耗倍率 ×%s，範例用量 1 桶", // AI翻译
+  "viewer.advancedrocketry.survey": "距離影響成功率，質量和成分影響產量", // AI翻译
+  "viewer.advancedrocketry.possible": "可能產物，產量不固定", // AI翻译
+  "viewer.advancedrocketry.data": "每個資料單元可讀寫至多 %s 點", // AI翻译
+  "viewer.advancedrocketry.solar": "用晶片連接本地軌道上的發電衛星", // AI翻译
+  "viewer.advancedrocketry.solar_power": "功率 = 傳輸量 × 峰值日照倍率 × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "每顆雙鋰晶體補充 %s 點燃料", // AI翻译
+  "viewer.advancedrocketry.travel": "星系內按距離消耗，跨星系消耗 500", // AI翻译
+  "viewer.advancedrocketry.burn": "持續 %s 刻，每刻 %s FE", // AI翻译
+  "viewer.advancedrocketry.black_hole": "僅能在黑洞軌道上發電", // AI翻译
+  "viewer.advancedrocketry.other": "其他物品使用預設燃燒時間", // AI翻译
+  "viewer.advancedrocketry.gas": "選擇一種氣體，產量取決於儲槽容量", // AI翻译
+  "viewer.advancedrocketry.default_loot": "預設雷射鑽機戰利品表", // AI翻译
+  "viewer.advancedrocketry.ore": "礦池內佔比 %s，實際產物按採掘掉落", // AI翻译
+  "viewer.advancedrocketry.empty": "無礦物，預設僅產出鵝卵石", // AI翻译
+  "viewer.advancedrocketry.laser": "預設鵝卵石 90%%，礦池 10%%", // AI翻译
+  "viewer.advancedrocketry.loot": "按無附魔鑽石鎬掉落，服從戰利品表", // AI翻译
+  "viewer.advancedrocketry.panel": "基礎板 +4 FE/t，大型板 +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "電池及適用的空資料單元為可選組件", // AI翻译
+  "viewer.advancedrocketry.modules": "最多 6 個組件，至少一塊太陽能板", // AI翻译
+  "viewer.advancedrocketry.example": "範例為安裝一塊基礎太陽能板", // AI翻译
+  "viewer.advancedrocketry.bound": "綁定至所選衛星", // AI翻译
+  "viewer.advancedrocketry.binding": "選擇自己名下的衛星", // AI翻译
+  "viewer.advancedrocketry.chip": "將衛星編號寫入晶片", // AI翻译
+  "viewer.advancedrocketry.scanner": "僅支援礦物探測衛星", // AI翻译
+  "viewer.advancedrocketry.biome": "僅支援群系改造衛星", // AI翻译
+  "block.advancedrocketry.enriched_lava": "濃縮岩漿" // AI翻译
+}

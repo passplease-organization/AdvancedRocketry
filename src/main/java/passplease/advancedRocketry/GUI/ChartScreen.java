@@ -20,6 +20,8 @@ import passplease.advancedRocketry.tile.Facility;
 public final class ChartScreen extends AbstractContainerScreen<ChartMenu> {
     private static final ResourceLocation SKY = ResourceLocation.parse("advancedrocketry:textures/gui/starrybg.png");
     private static final ResourceLocation SUN = ResourceLocation.parse("advancedrocketry:textures/env/sun.png");
+    private static final int HERE = 0xffff5959;
+    private static final int LIST_TOP = 44;
     private IOrbitable focus, selected;
     private List<StarChart.Node> nodes = List.of();
     private EditBox xField, zField;
@@ -53,7 +55,7 @@ public final class ChartScreen extends AbstractContainerScreen<ChartMenu> {
         if (!initialized) {
             initialized = true;
             var current = manager.getEffectiveBody(minecraft.level.dimension(), menu.pos).orElse(null);
-            focus(current == null ? null : current.getSystemStar());
+            focus(current instanceof Planet ? StarChart.visibleParent(minecraft.level, menu.pos, current) : current);
             if (menu.previous != null) manager.getOrbitable(menu.previous).filter(b -> StarChart.visible(minecraft.level, menu.pos, b))
                     .ifPresent(b -> { focus(StarChart.visibleParent(minecraft.level, menu.pos, b)); selected = b; });
         }
@@ -78,11 +80,11 @@ public final class ChartScreen extends AbstractContainerScreen<ChartMenu> {
     private int cy() { return (int)(height / 2d + dy); }
     private int x(StarChart.Node n) { return cx() + (int)(radius() * n.x()); }
     private int y(StarChart.Node n) { return cy() + (int)(radius() * n.z()); }
-    private int rows() { return Math.max(1, (height - 157) / 14); }
+    private int rows() { return Math.max(1, (height - LIST_TOP - 125) / 14); }
     private int pick(double mx, double my) {
         if (mx >= panel) {
-            int index = (int)((my - 32) / 14);
-            return my >= 32 && index < rows() && index + offset < nodes.size() ? index + offset : -1;
+            int index = (int)((my - LIST_TOP) / 14);
+            return my >= LIST_TOP && index < rows() && index + offset < nodes.size() ? index + offset : -1;
         }
         int best = -1;
         double distance = 13;
@@ -94,6 +96,7 @@ public final class ChartScreen extends AbstractContainerScreen<ChartMenu> {
         return best;
     }
     @Override protected void renderBg(GuiGraphics g, float partial, int mx, int my) {
+        var current = DimensionManager.get(minecraft.level).getEffectiveBody(minecraft.level.dimension(), menu.pos).orElse(null);
         nodes = StarChart.nodes(minecraft.level, menu.pos, focus == null ? null : focus.getId());
         offset = Math.clamp(offset, 0, Math.max(0, nodes.size() - rows()));
         confirm.active = selected != null && nodes.stream().anyMatch(n -> n.body() == selected)
@@ -115,25 +118,31 @@ public final class ChartScreen extends AbstractContainerScreen<ChartMenu> {
         for (int i = 0; i < nodes.size(); i++) {
             var node = nodes.get(i);
             int x = x(node), y = y(node);
+            boolean here = node.body() == current;
             boolean highlight = node.body() == selected || i == hover;
             int size = node.body() == focus ? 30 : node.body() instanceof Planet ? 16 : 22;
             if (highlight) g.renderOutline(x - size/2 - 2, y - size/2 - 2, size + 4, size + 4, 0xff70eafa);
+            if (here) g.renderOutline(x - size/2 - 4, y - size/2 - 4, size + 8, size + 8, HERE);
             g.blit(icon(node.body()), x - size/2, y - size/2, size, size, 0, 0, 32, 32, 32, 32);
-            if (highlight || nodes.size() < 9)
-                g.drawCenteredString(font, node.body().getName(), x, y + size/2 + 4, highlight ? 0xffecae : 0xbfdeef);
+            if (here || highlight || nodes.size() < 9)
+                g.drawCenteredString(font, node.body().getName(), x, y + size/2 + 6, here ? HERE : highlight ? 0xffecae : 0xbfdeef);
         }
         g.disableScissor();
         g.fill(panel, 0, width, height, 0xff0a1727);
         g.fill(panel, 0, panel + 1, height, 0xff376077);
         g.drawString(font, font.plainSubstrByWidth(focus == null ? title.getString() : focus.getName(), 132), panel + 10, 12, 0x82e8ff);
+        if (current != null) {
+            var location = Facility.text("chart_here", current.getName());
+            g.drawString(font, font.plainSubstrByWidth(location.getString(), 134), panel + 10, 26, HERE);
+        }
         for (int i = 0; i < rows() && offset + i < nodes.size(); i++) {
             var body = nodes.get(offset + i).body();
-            int y = 32 + i * 14;
+            int y = LIST_TOP + i * 14;
             if (body == selected || offset + i == hover) g.fill(panel + 6, y - 2, width - 6, y + 11, 0xff20465c);
-            g.drawString(font, font.plainSubstrByWidth(body.getName(), 132), panel + 11, y, body == selected ? 0xffdc91 : 0xd3eaf2);
+            g.drawString(font, font.plainSubstrByWidth(body.getName(), 132), panel + 11, y, body == current ? HERE : body == selected ? 0xffdc91 : 0xd3eaf2);
         }
         if (selected != null) {
-            g.drawString(font, font.plainSubstrByWidth(selected.getName(), 134), panel + 10, height - 117, 0xffdc91);
+            g.drawString(font, font.plainSubstrByWidth(selected.getName(), 134), panel + 10, height - 117, selected == current ? HERE : 0xffdc91);
             if (selected instanceof Planet p)
                 g.drawWordWrap(font, Facility.text("planet_info", Math.round(100*p.getGravitationalMultiplier()), p.getOrbitalDist()),
                         panel + 10, height - 103, 132, 0xe2eef2);

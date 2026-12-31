@@ -2,6 +2,8 @@ package passplease.advancedRocketry.entity;
 
 import net.neoforged.neoforge.common.NeoForge;
 import passplease.advancedRocketry.api.RocketEvent;
+import passplease.advancedRocketry.api.RocketPartHitResult;
+import passplease.advancedRocketry.api.RocketPartInteractEvent;
 import com.mojang.logging.LogUtils;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -9,6 +11,8 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.UUID;
+import net.minecraft.ChatFormatting;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.chat.Component;
@@ -74,6 +78,11 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
     private static final EntityDataAccessor<Integer> GAUGES = SynchedEntityData.defineId(RocketEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> EXHAUST = SynchedEntityData.defineId(RocketEntity.class, EntityDataSerializers.INT);
     private boolean transferring;
+    private static final int MIN_CLICK_TICKS = 5;
+    private static final int CONFIRM_TIMEOUT = 60;
+    private record Confirmation(int clicks, long lastClick, long lastAttempt, boolean onPad, boolean fueled) {}
+    // Per rocket, server only. Never carry a confirmation through a save or dimension transfer.
+    private final Map<UUID, Confirmation> confirmations = new HashMap<>();
     private static final EntityDataAccessor<Integer> PHASE = SynchedEntityData.defineId(RocketEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<CompoundTag> RIDERS = SynchedEntityData.defineId(RocketEntity.class, EntityDataSerializers.COMPOUND_TAG);
     final RocketFlight flight = new RocketFlight(this);
@@ -82,7 +91,7 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
     private BlockPos computer;
     private final ItemStackHandler navigation = new ItemStackHandler(1) {
         @Override public int getSlotLimit(int slot) { return 1; }
-        @Override public boolean isItemValid(int slot, ItemStack stack) { return FlightPlan.accepts(stack); }
+        @Override public boolean isItemValid(int slot, ItemStack stack) { return stack.is(passplease.advancedRocketry.item.ItemRegister.PLANET_CHIP.get()) || FlightPlan.accepts(stack); }
         @Override protected void onContentsChanged(int slot) {
             var chip = getStackInSlot(slot);
             destination = FlightPlan.accepts(chip) ? FlightPlan.read(chip.getOrDefault(DataComponents.CUSTOM_DATA,
@@ -92,6 +101,31 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
 
     public boolean parked() { return flight.parked() && !transferring && !flight.transferring && !isRemoved(); }
     public IItemHandler navigation() { return parked() && computer != null ? navigation : null; }
+    /** Only the active computer owns the live slot. Recheck this on menu clicks and chart commits. */
+    public boolean canEditNavigation(Player player, BlockPos part) {
+        if (!part.equals(computer) || !parked() || player.level() != level() || player.isSpectator()
+                || !player.mayBuild() || !player.canInteractWithEntity(this, 1)) return false;
+        var box = getBoundingBox();
+        var target = new AABB(part).move(box.minX, box.minY, box.minZ);
+        double reach = player.entityInteractionRange() + 1;
+        return target.distanceToSqr(player.getEyePosition()) <= reach * reach
+                && level().mayInteract(player, BlockPos.containing(target.getCenter()));
+    }
+
+    public int builderCountdown() { return flight.builderCountdown(); }
+
+    public boolean controlFromBuilder(ServerPlayer player, boolean cancel) {
+        if (player.level() != level() || isVehicle() || isPassenger()) return false;
+        if (cancel) {
+            if (builderCountdown() == 0 || !player.getUUID().equals(flight.operator())) return false;
+            flight.cancelCountdown(RocketEvent.LaunchCancelled.Reason.MANUAL);
+        } else {
+            if (!parked()) return false;
+            flight.remoteLaunch(player.serverLevel(), player, true);
+        }
+        return true;
+    }
+
     public void remoteLaunch(ServerLevel world, ServerPlayer player) {
         if (world == level() && parked()) flight.remoteLaunch(world, player);
     }
@@ -184,9 +218,14 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
         if (!hasPayload() || !(level() instanceof ServerLevel server)) return;
         long id = RocketPayload.deploy(server, planet, payload, flight.operator());
         if (id >= 0) payload = ItemStack.EMPTY;
+        var message = Component.translatable("message.advancedrocketry.flight." +
+                (id >= 0 ? "deployed" : "retained"), id);
         for (var rider : getPassengers()) if (rider instanceof ServerPlayer player)
-            player.sendSystemMessage(Component.translatable("message.advancedrocketry.flight." +
-                    (id >= 0 ? "deployed" : "retained"), id));
+            player.sendSystemMessage(message);
+        if (!isVehicle() && flight.operator() != null) {
+            var operator = server.getServer().getPlayerList().getPlayer(flight.operator());
+            if (operator != null) operator.sendSystemMessage(message);
+        }
     }
 
     @Override public void tick() {
@@ -197,6 +236,10 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
                 if (parked()) TileLandingPad.restoreDock(server, this);
             }
             flight.tick(server);
+            if (!confirmations.isEmpty()) {
+                if (!parked() || isVehicle() || isPassenger() || hasPayload()) confirmations.clear();
+                else confirmations.values().removeIf(c -> server.getGameTime() - c.lastClick() > CONFIRM_TIMEOUT);
+            }
             if (!isRemoved()) {
                 syncExhaust(server);
                 if (isVehicle()) entityData.set(GAUGES, (flight.countdownSeconds() << 8) | propulsion.remainingPercent());
@@ -567,12 +610,61 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
                 && level.hasChunkAt(pos) && level.mayInteract(player, pos);
     }
 
-    public boolean disassemble(ServerPlayer player) {
-        if (!(level() instanceof ServerLevel level) || player.serverLevel() != level || !player.mayBuild()
-                || !flight.parked() || hasPayload() || isRemoved() || transferring || isVehicle() || isPassenger() || !player.canInteractWithEntity(this, 1)
-                || getDeltaMovement().lengthSqr() > 1.0E-8 || parts.isEmpty()) return false;
+    private boolean onDisassemblyPad() {
+        var support = level().getBlockState(blockPosition().below());
+        return support.is(BlockRegister.LAUNCHPAD.get()) || support.is(BlockRegister.LANDING_PAD.get());
+    }
+
+    private boolean hasPropellant() {
         for (int i = 0; i < propulsion.getTanks(); i++)
-            if (!propulsion.getFluidInTank(i).isEmpty()) return false;
+            if (!propulsion.getFluidInTank(i).isEmpty()) return true;
+        return false;
+    }
+
+    private boolean canDisassemble(ServerPlayer player) {
+        return player.serverLevel() == level() && player.mayBuild() && !player.isSpectator()
+                && parked() && !hasPayload() && !isVehicle() && !isPassenger()
+                && player.canInteractWithEntity(this, 1) && getDeltaMovement().lengthSqr() <= 1.0E-8
+                && !parts.isEmpty();
+    }
+
+    /** Direct callers can only perform a normal, empty-tank disassembly. */
+    public boolean disassemble(ServerPlayer player) {
+        return canDisassemble(player) && onDisassemblyPad() && !hasPropellant() && restoreBlocks(player);
+    }
+
+    private void requestDisassembly(ServerPlayer player) {
+        UUID id = player.getUUID();
+        var previous = confirmations.remove(id);
+        if (canDisassemble(player)) {
+            boolean onPad = onDisassemblyPad();
+            boolean fueled = hasPropellant();
+            int required = !onPad ? 10 : fueled ? 3 : 1;
+            long now = level().getGameTime();
+            int clicks = 1;
+            if (previous != null && previous.onPad() == onPad && previous.fueled() == fueled
+                    && now - previous.lastClick() <= CONFIRM_TIMEOUT) {
+                // Include ignored repeats in the debounce window so holding use cannot advance it.
+                if (now - previous.lastAttempt() < MIN_CLICK_TICKS) {
+                    confirmations.put(id, new Confirmation(previous.clicks(), previous.lastClick(), now, onPad, fueled));
+                    return;
+                }
+                clicks += previous.clicks();
+            }
+            if (clicks < required) {
+                confirmations.put(id, new Confirmation(clicks, now, now, onPad, fueled));
+                String warning = onPad ? "fuel" : fueled ? "field_fuel" : "field";
+                player.displayClientMessage(Component.translatable("message.advancedrocketry.rocket_confirm_" + warning,
+                        clicks, required).withStyle(clicks == required - 1 ? ChatFormatting.RED : ChatFormatting.GOLD), true);
+                return;
+            }
+            if (restoreBlocks(player)) return;
+        }
+        player.displayClientMessage(Component.translatable("message.advancedrocketry.rocket_restore_failed"), true);
+    }
+
+    private boolean restoreBlocks(ServerPlayer player) {
+        ServerLevel level = player.serverLevel();
         var origin = BlockPos.containing(getBoundingBox().minX + 0.5, getY() + 0.5, getBoundingBox().minZ + 0.5);
         for (var part : parts) {
             var pos = origin.offset(part.pos());
@@ -607,6 +699,8 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
             }
             transferring = false;
         }
+        // Propulsion is separate from the structure snapshot. Only drop it after a successful restore.
+        propulsion.empty();
         NeoForge.EVENT_BUS.post(new RocketEvent.Dismantled(this, origin));
         return true;
     }
@@ -614,6 +708,17 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
     @Override public InteractionResult interact(Player player, InteractionHand hand) {
         var stack = player.getItemInHand(hand);
         if (player.isSpectator() || isRemoved() || transferring) return InteractionResult.PASS;
+        // Vanilla follows an unconsumed interactAt with interact. Dispatch once, on the latter.
+        var hit = RocketPartHitResult.trace(this, player).orElse(null);
+        if (hit != null) {
+            if (level().isClientSide) {
+                NeoForge.EVENT_BUS.post(new RocketPartInteractEvent.Client(this, player, hand, hit));
+            } else if (player instanceof ServerPlayer server) {
+                var event = NeoForge.EVENT_BUS.post(new RocketPartInteractEvent.Server(this, server, hand, hit));
+                if (event.isCanceled()) return event.getCancellationResult();
+                if (isRemoved() || transferring || player.level() != level()) return InteractionResult.FAIL;
+            }
+        }
         if (stack.is(passplease.advancedRocketry.item.ItemRegister.LINKER.get())) {
             if (player instanceof ServerPlayer server) passplease.advancedRocketry.item.ItemLinker.connect(stack, server, this);
             return InteractionResult.sidedSuccess(level().isClientSide);
@@ -625,15 +730,22 @@ public final class RocketEntity extends Entity implements IEntityWithComplexSpaw
             if (player instanceof ServerPlayer server && player.mayBuild()) flight.command(server);
         } else if (!stack.isEmpty()) {
             if (!player.mayBuild() || !RocketPayload.valid(stack)) return InteractionResult.PASS;
-            if (player instanceof ServerPlayer && !loadPayload(stack)) return InteractionResult.FAIL;
+            if (player instanceof ServerPlayer server) {
+                if (hasPayload()) {
+                    server.displayClientMessage(Component.translatable("message.advancedrocketry.flight.payload_full", payload.getHoverName()), true);
+                    return InteractionResult.FAIL;
+                }
+                if (!loadPayload(stack)) return InteractionResult.FAIL;
+                server.displayClientMessage(Component.translatable("message.advancedrocketry.flight.payload_loaded", payload.getHoverName()), true);
+            }
         }
         else if (player instanceof ServerPlayer server) {
             if (player.isShiftKeyDown()) {
                 if (flight.parked() && hasPayload()) {
                     player.getInventory().placeItemBackInInventory(payload);
                     payload = ItemStack.EMPTY;
-                } else if (!disassemble(server))
-                    player.displayClientMessage(Component.translatable("message.advancedrocketry.rocket_restore_failed"), true);
+                    confirmations.clear();
+                } else requestDisassembly(server);
             } else if (canAddPassenger(player) && player.startRiding(this))
                 player.displayClientMessage(flight.boardingMessage(server.serverLevel()), true);
             else return InteractionResult.FAIL;

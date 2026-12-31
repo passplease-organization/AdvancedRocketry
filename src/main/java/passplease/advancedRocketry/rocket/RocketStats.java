@@ -13,7 +13,7 @@ public record RocketStats(BlockPos origin, BlockPos size, int mass, int thrust, 
                           Map<Fuel, Supply> supplies, Set<Problem> problems, List<BlockPos> forbidden) {
     public enum Fuel { MONOPROPELLANT, BIPROPELLANT, OXIDIZER, NUCLEAR }
     public enum Problem {
-        EMPTY, FORBIDDEN, UNKNOWN_FUEL, MIXED_PROPULSION, NO_THRUST, FUEL_CAPACITY, OXIDIZER_CAPACITY, NO_GUIDANCE
+        OCCUPIED, EMPTY, FORBIDDEN, UNKNOWN_FUEL, MIXED_PROPULSION, NO_THRUST, FUEL_CAPACITY, OXIDIZER_CAPACITY, NO_GUIDANCE
     }
 
     public record Engine(BlockPos position, Fuel fuel) {}

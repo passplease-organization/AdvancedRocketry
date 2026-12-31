@@ -21,6 +21,7 @@ import passplease.advancedRocketry.item.ItemRegister;
 import passplease.advancedRocketry.item.ItemStationChip;
 import passplease.advancedRocketry.rocket.RocketScanner;
 import passplease.advancedRocketry.stations.StationModule;
+import passplease.advancedRocketry.stations.SpaceStation;
 import passplease.advancedRocketry.tile.multiblock.TileRocketBuilder;
 import static passplease.advancedRocketry.tile.Facility.text;
 
@@ -53,6 +54,21 @@ public final class TileStationAssembler extends TileRocketBuilder implements Fac
         return true;
     }
 
+    public Component bindChip(ServerPlayer player, SpaceStation station) {
+        if (packing || level != player.serverLevel() || !player.mayBuild()
+                || !level.mayInteract(player, worldPosition)
+                || !station.canBindChip(player.getUUID())
+                || DimensionManager.get(level).getStationManager()
+                    .getSpaceObject(DimensionManager.SPACE_STATION, station.getId()).orElse(null) != station)
+            return text("owner_only");
+        var chip = inventory.getStackInSlot(1).copyWithCount(1);
+        if (!inventory.getStackInSlot(3).isEmpty()) return text("clear_chip_output");
+        if (!ItemStationChip.bind(chip, station, player)) return text("need_blank");
+        inventory.extractItem(1, 1, false);
+        inventory.setStackInSlot(3, chip);
+        return text("bound", station.getId());
+    }
+
     private Component process(ServerPlayer player, boolean pack) {
         var world = player.serverLevel();
         if (refresh(world) != Validation.VALID) return text("pad");
@@ -67,27 +83,45 @@ public final class TileStationAssembler extends TileRocketBuilder implements Fac
                 return text("invalid");
             positions.add(pos.immutable());
         }
+        var chip = inventory.getStackInSlot(1);
+        var destination = ItemStationChip.address(chip);
+        if (destination.isEmpty() && chip.getOrDefault(net.minecraft.core.component.DataComponents.CUSTOM_DATA,
+                net.minecraft.world.item.component.CustomData.EMPTY).copyTag().contains(passplease.advancedRocketry.rocket.FlightPlan.KEY))
+            return text("extension");
+        if (destination.isEmpty()) {
+            boolean found = false;
+            boolean clear = false;
+            // Only packed blocks move into orbit. The arriving rocket's footprint is checked at landing.
+            for (var pos : positions) {
+                if (!world.getBlockState(pos).is(BlockRegister.LANDING_PAD.get())) continue;
+                found = true;
+                var above = pos.mutable().move(net.minecraft.core.Direction.UP);
+                while (above.getY() <= pad.max().getY() && world.getBlockState(above).isAir())
+                    above.move(net.minecraft.core.Direction.UP);
+                if (above.getY() > pad.max().getY()) {
+                    clear = true;
+                    break;
+                }
+            }
+            if (!found) return text("station_pad_missing");
+            if (!clear) return text("station_pad_blocked");
+        }
         if (positions.isEmpty()) return text("invalid");
         var bounds = BoundingBox.encapsulatingPositions(positions).orElseThrow();
         if (!pack) return text("scan", bounds.getXSpan(), bounds.getYSpan(), bounds.getZSpan(), positions.size());
-        var chip = inventory.getStackInSlot(1);
-        if (!inventory.isItemValid(0, inventory.getStackInSlot(0)) || !inventory.isItemValid(1, chip)
+        if (!inventory.isItemValid(0, inventory.getStackInSlot(0)) || (!chip.isEmpty() && !inventory.isItemValid(1, chip))
                 || !inventory.getStackInSlot(2).isEmpty() || !inventory.getStackInSlot(3).isEmpty()) return text("builder");
         var module = new ItemStack(ItemRegister.STATION_MODULE.get());
         var template = new StructureTemplate();
         template.fillFromWorld(world, new BlockPos(bounds.minX(), bounds.minY(), bounds.minZ()),
                 new BlockPos(bounds.getXSpan(), bounds.getYSpan(), bounds.getZSpan()), false, Blocks.AIR);
-        var destination = ItemStationChip.address(chip);
-        if (destination.isEmpty() && chip.getOrDefault(net.minecraft.core.component.DataComponents.CUSTOM_DATA,
-                net.minecraft.world.item.component.CustomData.EMPTY).copyTag().contains(passplease.advancedRocketry.rocket.FlightPlan.KEY))
-            return text("extension");
         if (destination.isPresent()) {
             var station = destination.get().resolveStation(DimensionManager.get(world));
             if (station == null || station.isWarping() || !station.getLevelKey().equals(DimensionManager.SPACE_STATION)
                     || positions.stream().noneMatch(pos -> world.getBlockState(pos).is(BlockRegister.DOCKING_PORT.get())))
                 return text("extension");
-            StationModule.packExtension(module, template, station);
-        } else StationModule.pack(module, template);
+            if (!StationModule.packExtension(module, template, station)) return text("module_encoding_failed");
+        } else if (!StationModule.pack(module, template, player.getUUID())) return text("module_encoding_failed");
 
         var backups = positions.stream().map(p -> BlockSnapshot.create(world.dimension(), world, p)).toList();
         int flags = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE | Block.UPDATE_SUPPRESS_DROPS;

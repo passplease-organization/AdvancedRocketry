@@ -2,6 +2,8 @@ package passplease.advancedRocketry.Mixin.create;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.llamalad7.mixinextras.sugar.Share;
+import com.llamalad7.mixinextras.sugar.ref.LocalRef;
 import com.simibubi.create.content.schematics.SchematicPrinter;
 import com.simibubi.create.content.schematics.cannon.SchematicannonInventory;
 import com.simibubi.create.content.schematics.requirement.ItemRequirement;
@@ -9,6 +11,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.*;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import passplease.advancedRocketry.compat.create.CreateProjection;
 import passplease.advancedRocketry.item.ItemProjector;
 
@@ -52,10 +56,39 @@ abstract class ProjectorCannonMixin {
         call.call(printer,selected == null ? blocks : CreateProjection.substitute(blocks,selected),entities);
     }
 
-    // A reusable projector stays in its input slot on success, failed load and empty template.
+    @Shadow public SchematicannonInventory inventory;
+    @Shadow private boolean blockSkipped;
+    @Shadow public SchematicPrinter printer;
+
+    // Create stacks blank schematics in slot 1. A reusable projector needs the entire slot.
+    @Inject(method={"tickPrinter", "tickPaperPrinter", "finishedPrinting"}, at=@At("HEAD"), cancellable=true)
+    private void ar$waitForOutput(CallbackInfo ci) {
+        var input = inventory.getStackInSlot(0);
+        var output = inventory.getStackInSlot(1);
+        if (!input.isEmpty() && !output.isEmpty() && (ItemProjector.is(input) || ItemProjector.is(output))) {
+            blockSkipped = false; // End Create's fast-forward loop for this tick.
+            ci.cancel();
+        }
+    }
+
+    // Keep the consumed stack local to this invocation, including Create's failed-load paths.
+    // Never turn a previously returned projector into a stack of blank schematics on a second finish.
     @WrapOperation(method={"initializePrinter","finishedPrinting"}, at=@At(value="INVOKE",
             target="Lcom/simibubi/create/content/schematics/cannon/SchematicannonInventory;setStackInSlot(ILnet/minecraft/world/item/ItemStack;)V"))
-    private void ar$retain(SchematicannonInventory inventory, int slot, ItemStack stack, Operation<Void> call) {
-        if (!ItemProjector.is(inventory.getStackInSlot(0))) call.call(inventory,slot,stack);
+    private void ar$retain(SchematicannonInventory inventory, int slot, ItemStack stack, Operation<Void> call,
+                           @Share("projector") LocalRef<ItemStack> consumed) {
+        if (slot == 0) {
+            var input = inventory.getStackInSlot(0);
+            if (ItemProjector.is(input)) consumed.set(input);
+        } else if (slot == 1) {
+            if (ItemProjector.is(inventory.getStackInSlot(1))) return;
+            if (consumed.get() != null) {
+                stack = consumed.get();
+            } else if (CreateProjection.plan(printer) != null) {
+                // The projector was removed while the printer still had its plan.
+                return;
+            }
+        }
+        call.call(inventory, slot, stack);
     }
 }

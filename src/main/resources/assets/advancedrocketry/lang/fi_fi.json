@@ -1,3 +1,6 @@
+// 本文件保留原有翻译条目；缺失键按 en_us.json 键序追加在末尾。
+// 行尾标注 // 复用已有翻译 的条目复用了旧有译文，标注 // AI翻译 的条目由 AI 补译。
+// 注释仅用于维护说明，不影响游戏加载。
 {
   "itemGroup.advancedRocketry": "Advanced Rocketry",
   "itemGroup.advancedRocketryOres": "Advanced Rocketry Malmit",
@@ -593,5 +596,928 @@
   "death.attack.advancedrocketry.heat": "%1$s kuoli ylikuumenemiseen",
   "death.attack.advancedrocketry.heat.player": "%1$s kuoli ylikuumenemiseen",
   "death.attack.advancedrocketry.oxygen_toxicity": "%1$s kuoli happimyrkytykseen",
-  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s kuoli happimyrkytykseen"
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s kuoli happimyrkytykseen",
+  "advancedrocketry.ponder.tag.industry": "Teollinen käsittely", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "Käsittele metalleja, valssaa levyjä ja muuta kiekot piireiksi.", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "Nesteet ja ajoaineet", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "Pumppaa vettä, erota kaasut ja syötä polttoainetta eri rakettimoottoreille.", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "Ilmakehät ja selviytyminen", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "Tiivistä hytti, täydennä happi ja varaudu tyhjiöön ja myrskyihin.", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "Raketin suunnittelu ja kokoaminen", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "Valitse moottorit ja säiliöt, asenna ohjaus ja istuimet sekä tarkista laukaisualusta.", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "Laukaisu ja logistiikka", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "Yhdistä laukaisulaitteet, lähetä raketit ja siirrä lasti ja matkustajat.", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "Hyötykuormat ja miehittämättömät lennot", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "Laukaise satelliitteja ja asemamoduuleja tai lähetä kaivos- ja kaasunkeruualuksia.", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "Avaruusaseman rakentaminen", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "Pakkaa ja telakoitse moduulit ja säädä sitten rataa, painovoimaa ja pyörimistä.", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "Tähtikartat ja hyperavaruus", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "Löydä taivaankappaleita, aseta kohteet ja siirrä asemasi hyperavaruushypyllä.", // AI翻译
+  "advancedrocketry.ponder.tag.research": "Satelliitit ja tutkimus", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "Kerää ja lähetä tutkimustietoa, käytä satelliitteja, louhi radalta ja terraformoi planeettoja.", // AI翻译
+  "advancedrocketry.ponder.tag.power": "Energiantuotanto", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "Virtasyötä tukikohtasi auringonvalolla, satelliiteilla tai mustalla aukolla.", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "Ensimmäisen levyn puristaminen", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "Pinoa obsidiaani, alumiinilohko ja levyprässi.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "Anna prässille virtaa vivusta: alla oleva lohko puristetaan.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "Yksi alumiinilohko antaa neljä levyä. Käytä obsidiaania alustana.", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "Rautaharkon muuttaminen tangoiksi", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "Molemmat liittimet ovat samassa päässä. Syötä ylempään ja kerää alemmasta.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "Syötä rautaharkko sisääntulopuolelta ja anna virtaa.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "Sorvi kuluttaa harkon ja tuottaa kaksi rautatankoa.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "Piirilevyn leikkaaminen", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "Leikkauskoneessa sahanterä tekee leikkauksen.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "Syötä yksi edistynyt piirilevy esineensisääntuloon.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "Leikkauksesta syntyy neljä edistynyttä piiriä, ei yhtä.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "Piikiteen kasvattaminen", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "Pidä sekä piiharkot että piipalat valmiina sisääntulossa.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "Anna virtaa, kun sisääntulossa on yksi piiharkko ja yksi piipala.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "Kide kasvaa, kunnes ulostuloon ilmestyy yksi piikide.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "Vedyn ja hapen erottaminen", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "Syötä vettä elektrolyysilaitteen takana olevaan nesteensisääntuloon.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "Anna virtaa, jotta vesi hajoaa vedyksi ja hapeksi.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "Kerää kaasut erikseen. Tarkista ennen putkien liittämistä, mitä kaasua kussakin liittimessä on.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "Veden avustama valssaus", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "Alumiiniharkko syötetään esineliittimen kautta, kun nesteliitin on kuiva.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "Syötä vettä nesteliittimeen. Valssaus vaatii sekä vettä että alumiiniharkon.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "Vesi kuluu, kun alumiinilevy ilmestyy; tarkista nestemittari, jos prosessi pysähtyy.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "Etsaukseen sopivan linssin löytäminen", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "Rakenteessa oleva laser ei ole reseptin tarvitsema linssi.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "Valmistele kultalevy, redstone-pöly ja neljä kiekkoa.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "Reseptille kelpaava linssi laitetaan katalyyttipaikkaan, ja tuloksena on kaksi peruspiirilevyä.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "Piirilevyn kokoaminen", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "Tarvitaan kolmea materiaalia: kultaharkko, redstone-lohko ja kiekko.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "Käytä tässä reseptissä kokonaista redstone-lohkoa. Redstone-pöly ei kelpaa.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "Kokoaminen tuottaa edistyneen piirilevyn, valmiina leikkauskoneelle.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "Rakettipolttoaineen valmistus", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "Valmistele vetylinja, happilinja ja tyhjä polttoainesäiliö.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "Syötä molemmat kaasut omiin nestesyöttöihinsä ja jätä tilaa ulostulolle.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "Jokaiset 10 mB vetyä ja 10 mB happea tuottavat 20 mB rakettipolttoainetta.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "Rikastetun laavan käsittely", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "Syötä yksi ämpärillinen rikastettua laavaa nestesyöttöön.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "Jokainen käsitelty ämpärillinen palauttaa ämpärillisen tavallista laavaa nesteulostulon kautta.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "Oletusresepti arpoo paloja neljä kertaa. Rauta on yleisempää kuin kulta.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "Ensimmäisen teräksen sulattaminen", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "Rakenna kuori räjäytystiilistä. Anna virtaa yläpuolelta ja asenna esineliittimet sisään- ja ulostuloa varten.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "Syötä yksi rautaharkko ja yksi puuhiili. Kivihiili ei kelpaa tässä.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "Kerää yksi teräsharkko esinelähdöstä, kun sulatus on valmis.", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "Nesteen pumppaaminen altaasta", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "Pumppu on vesialtaan yläpuolella ja vastaanottava säiliö on lähellä.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "Anna pumpulle virtaa ja varmista, että sen suoraan alapuolella on nestettä.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "Neste imetään ylöspäin, puskuroidaan pumppuun ja työnnetään säiliöön.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "Painesäiliön täyttö ja tyhjennys", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "Avaa säiliö napsauttamalla sitä oikealla painikkeella tyhjällä kädellä.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "Aseta vesiämpäri ylempään paikkaan. Ota tyhjä ämpäri alempaa.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "Vie osoitin vasemmalla olevan mittarin päälle ja tarkista neste ja määrä.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "Sulje valikko ja ota vettä napsauttamalla säiliötä oikealla painikkeella tyhjällä ämpärillä.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "Tiivistetyn hytin hapetus", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "Tyhjiössä olevassa tiivistetyssä hytissä on seinään asennettu happiaukko.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "Anna aukolle virtaa ja happea, ota se käyttöön ja anna sen tarkistaa tila loppuun.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "Korostetut sisätilan ilmakentät pysyvät hengitettävinä, kun aukko on toiminnassa.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "Vuodon löytäminen hytistä", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "Aloita samasta virransaavasta hytistä, jossa on runsaasti happea.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "Tämä seinä koskettaa hytin ilmaa. Sen poistaminen avaa tien tyhjiöön.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "Tiivistä aukko ja odota uutta tarkistusta. Jos hytti pysyy hapettomana, tarkista virta ja happi.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "Pesurin ylläpito", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "Jätä happiaukon viereen yksi tila pesurille.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "Aseta pesuri aukkoa vasten ja lataa käyttökelpoinen hiilipatruuna.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "Vaihda loppuun käytetty patruuna; palvelin voi myös poistaa kulutustarvetta koskevan vaatimuksen.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "Redstonen laukaisu ilmakehän muutoksella", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "Tunnistin tarkkailee ympärillään olevaa ilmaa ja seisoo redstone-lampun vieressä.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "Valitse kohdeilmakehä sen käyttöliittymästä; vastaava ilma sytyttää lampun.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "Vaihda kohdetta uudelleen, niin lamppu seuraa ja vahvistaa valitun kaasun.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "Kanavan tiivistäminen seinän läpi", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "Lasi merkitsee kohdan, jossa putki ylittää seinän. Asenna tiivisteet tämän kennon ympärille.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "Putkitiivisteet tulevat keskikohdan ylä-, ala-, vasen- ja oikeapuolelle muodostaen kaksi vastakkaista paria.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "Poista yksi puoli, niin keskiaukko lakkaa tiivistymästä; palauta se tiivistääksesi seinän uudelleen.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "Miten ilmalukon ovi tiivistyy kääntyessään", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "Täysi kaksilohkoinen ilmalukon ovi on asennettu suoraan seinään.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "Suljettuna tiivistys tarkistaa oven vasemmalla ja oikealla puolella olevat seinälohkot.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "Avattuna tarkistus siirtyy eteen ja taakse; kulmaseinät ja siirretyt kehykset eroavat.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "Puvun osien asentaminen", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "Aseta puvun osa työasemaan ja katso avautuvia komponenttipaikkoja.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "Aseta kyseiselle kehonosalle sopiva komponentti ja ota puku sitten pois.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "Laita puku takaisin: komponentit säilyvät, kun taas yhteensopimattomalle osalle ei ole paikkaa.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "Puvun lataaminen alustalla", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Täytä latausalusta hapella ennen kuin käytät sitä puvun täyttämiseen.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "Syötä alustalle ensin happea ja seiso sitten sen päällä ladattavaa varustetta käyttäen.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "Alustan varasto laskee, kun puvun happi nousee; astu pois, kun se on täynnä.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "Voimakentän laajentaminen", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "Projektori osoittaa avoimeen käytävään, joka päättyy umpiseinään.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "Anna redstone-signaali. Kenttä laajenee eteenpäin, kunnes se yltää seinään.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "Sammuta signaali, niin kenttä vetäytyy kauimmasta päästä.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "Termiittisoihtun uudelleen sytyttäminen", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "Tämä pystyssä oleva termiittisoihtu ei ole sytytetty, joten se ei anna valoa.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "Käytä piikiveä ja terästä sammuneeseen soihtuun, niin liekki ja valo palaavat.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "Voit sytyttää uudelleen myös seinään asennetut termiittisoihdut piikivellä ja teräksellä.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "Myrskyvalo sähkösienessä", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "Kuumalla maalla myrskybiomissa sähkösieni odottaa huonoa säätä.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "Tarkkaile kasvin ympärillä olevia valokaaria; jos kasvisalamointi on käytössä, iskuja voi näkyä myös sateella.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "Nämä välähdykset iskevät satunnaisiin kohtiin sienen lähellä eivätkä aiheuta vahinkoa.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "Skannausalueen määrittäminen", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "Täytä suorakaiteen muotoinen alusta. Aseta kokoaja yhden lohkon korkeudelle lattiasta selkä alustaan päin.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "Yksikin reikä alustan sisällä estää kelvollisen skannauksen.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "Aloita torni alustan viereen lattiatasolla. Rakenna vähintään neljä lohkoa korkeaksi. Korkein torni määrittää skannauskaton.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "Skannauksesta koottuun rakettiin", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "Asenna alhaalta ylöspäin moottori, polttoainesäiliö, ohjaustietokone ja istuin.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "Anna kokoajalle virtaa ja skannaa. Tarkista työntövoima ja polttoainekapasiteetti ennen Rakennuksen valitsemista.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "Nouse kyytiin tyhjällä kädellä. Uusi skannaus näyttää pysäköidyn raketin tiedot. Tyhjennä alusta ennen uutta rakennusta.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "Yksiajoaineinen propulsio", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "Suurin alas: yhdistä moottori sitä vastaavaan polttoainesäiliöön skannausalueen sisällä.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "Vaihda moottori ja skannaa uudelleen vertaillaksesi työntövoima- ja polttoainelukuja.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "Täytä koottu raketti rakettipolttoaineella. Jätä moottorin alle ilmaa tai laukaisualusta.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "Kaksi erillistä säiliötä kaksiajoaineelle", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "Kaksiajoainemoottori tarvitsee kaksi ajoainetta. Aloita vetyä varten tarkoitetulla polttoainesäiliöllä.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "Lisää erillinen hapetinsäiliö hapelle.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "Edistynyt kaksiajoainemoottori tarvitsee myös molemmat säiliötyypit.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "Ydinpropulsion työntövoimarajat", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "Ydinlämpömoottori käy vetyllä. Pinoa ydin välittömästi moottorin yläpuolelle.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "Ydin vaikuttaa vain ollessaan suoraan moottorin tai toisen ytimen yläpuolella.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "Asenna ydinsäiliö. Lisäytimet auttavat vain, kunnes moottorit saavuttavat oman työntövoimarajansa.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "Luovatilan testilento", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "Luovamoottori seisoo tavallisen moottorin vieressä testimisalustalla.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "Valitse luovamoottori luova-välilehdeltä ja tarkista asennettu malli ennen skannausta.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "Sen skannausrivillä ei näy polttoaineen kulutusta; se on tarkoitettu vain luovaan testaukseen.", // AI翻译
+  "advancedrocketry.ponder.seat.header": "Istuinpaikan jättäminen miehistölle", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "Maassa ollessasi napsauta istuinta oikealla painikkeella kokeillaksesi siihen istumista.", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "Aseta istuin miehitettyyn rakettiin ja tarkista miehistöpaikat skannatessa.", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "Nouse kyytiin napsauttamalla koottua rakettia oikealla painikkeella tyhjällä kädellä. Ensimmäinen matkustaja aloittaa lähtölaskennan hyppäämällä.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "Kohteen lukeminen ohjaustietokoneelta", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "Ohjaustietokone lukee kohteen sirusta. Tyhjällä planeettasirulla ei ole koordinaatteja.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "Aseta siru ja lue kohteen nimi; vaihda siruja varmistaaksesi kohteen uudelleen.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "Paikallista ratalähetystä varten pidä ohjaustietokone ja jätä sen sirupaikka tyhjäksi.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "Hyötykuorman lataaminen satelliittialkoviin", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "Ennen kokoamista satelliittialkovi näkyy rakettipinon sisällä.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "Avaa alkovi ja lataa valmis satelliitti; pidä sen vastaava ohjaussiru maassa.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "Vapauta hyötykuorma radalla ja palaa sitten vastaavalle sirulle maahan.", // AI翻译
+  "advancedrocketry.ponder.drill.header": "Asteroidikaivosaluksen määrittäminen", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "Varusta kaivosalus poralla, ohjaustietokoneella ja lastitilalla.", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "Asenna pora, jätä lastitilaa ja anna ohjaustietokoneelle kelvollinen asteroidikohde.", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "Tarkista asteroidisiru ja jätä tarpeeksi lastikapasiteettia paluumatkaa varten.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "Laukaistavan tiedustelurungon rakentaminen", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "Laajenna tornilohkoja kokoajalaitteen sivuille leveyden saamiseksi. Rakenna pystysuora pylväs suoraan sen yläpuolelle.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "Rakenna vähintään kolme lohkoa ylöspäin. Vedä yhtenäinen palkki vähintään kaksi lohkoa taaksepäin huipusta.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "Sivuhaarojen on oltava yhteensä vähintään kaksi lohkoa. Rakenna ajoneuvo kokoajan taakse palkin alle.", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "Kerättävän kaasun valitseminen", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "Kaasujättiläisen radalla runko sisältää ilmanoton ja säilytystilaa.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "Selaa kerättäviä kaasuja, vahvista nimi ja skannaa sitten että kokoa.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "Jos lista on tyhjä, tarkista, että asema kiertää kaasujättiläistä.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "Asemamoduulin pakkaaminen", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "Rakenna moduuli laukaisualustalla. Skannaa tarkistaaksesi sen mitat ja lohkomäärän.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "Uutta asemaa varten aseta satelliittialkovi ja tyhjä asemasiru. Jätä molemmat ulostulopaikat tyhjiksi.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "Pakkaaminen poistaa rakenteen alustalta. Lataa syntynyt moduuli rakettiin toimitusta varten.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "Polttoaineen lähettäminen rakettiin", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "Koottu raketti odottaa tankkausaseman lähellä, jossa on vastaavaa polttoainetta.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "Yhdistä laitos rakettiin, tarkista sen virta ja polttoainetyyppi ja aloita sitten tankkaus.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "Seuraa, kuinka asema tyhjenee raketin mittarin noustessa; lähtösignaali on määritettävissä.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "Laukaiseminen seuranta-asemalta", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "Seuranta-asema on yhdistetty rakettiin, joka on valmis laukaisuun.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "Vahvista yhdistetty raketti, tarkista redstone-tulon asetus ja pidä alustan alue vapaana.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "Tyhjennä laukaisualue ennen kuin lähetät laukaisukäskyn seuranta-asemalta.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "Lastin lastaus- ja purkusuunnat", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "Arkkujen ja tynnyreiden kyydissä raketissa on lastia. Satelliittialkovi on laukaistavia hyötykuormia varten.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "Lastaaja työntää esineitä rakettiin, kun taas purkaja vetää niitä ulos.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "Aseta siirtosivut ja tarkista vapaat paikat raketissa ja kohteessa.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "Nestemäisen lastin kuljettaminen", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "Asenna painesäiliö rakettiin nestemäisen lastin kuljettamista varten. Tässä kuljetamme vettä.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "Lastaa lastiruuma maasäiliöstä ja pura se toiseen säiliöön saapuessa.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "Käytä näitä lastaajia nestemäiselle lastille. Täytä propulsiosäiliöt tankkausasemalla.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "Navigointisirujen automaattinen poisto", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "Huoltoluukku yhdistyy ohjaustietokoneeseen talteenottosäiliön vieressä.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "Valitse siruluokka, tarkista automaattitila ja ulostulopuoli ja testaa sitten ulostyöntopainike.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "Aseta keräysastia määritetylle puolelle vastaanottamaan ulostyönnetyt sirut.", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "Laskeutumisalustan nimeäminen", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "Kaksi laskeutumisalustaa on samalla asemalla vertailua varten.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "Avaa yhden alustan käyttöliittymä ja anna sille helposti tunnistettava nimi.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "Anna jokaiselle alustalle eri nimi, jotta tunnistat sen kohdetta valitessa.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "Avaruushissin kutsuminen", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "Rakenna täydellinen hissiterminaali molempiin päihin, yksi maahan ja yksi asemalle.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "Parita molemmat päät, tarkista virta ja vaunukanava ja paina sitten kutsupainiketta.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "Odota vaunun saapumista ennen kyytiin nousua ja seuraa sitä sitten toiseen päähän.", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "Erälaukaisun ehdon asettaminen", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "Yhdistä lähettäjä vastaanottajaan, jossa on tilaa saapuvalle lastille.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "Yhdistä kohde, aseta vähimmäiserä ja redstone-ehto.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "Lähettäjä odottaa, kunnes esineitä on kertynyt tarpeeksi erää varten.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "Kahden moduulin telakointi numeron perusteella", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "Asenna telakointisatama uuteen moduuliin ennen aseman laajentamista.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "Kirjaa asennetun sataman oma numero ja syötä tämä numero saapuvan moduulin kohdekenttään.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "Kohdista sataman normaalin suuntaisesti, kunnes saumat kohtaavat; väärä kohdenumero hylkää telakoinnin.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "Aseman korkeuden muuttaminen", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "Paneeli näyttää aseman alkuperäisen ratakorkeuden.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "Säädä tavoitetta ensin pienin askelin ja suurenna sitten eroa isommalla askeleella.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "Vertaa alkuperäistä, tavoite- ja todellista korkeutta; yksi napsautus ei siirrä asemaa heti.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "Aseman painovoiman säätäminen", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "Painovoimasäädin asettaa painovoiman koko asemalle.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "Lue nykyinen arvo, aseta tavoite plus- ja miinuspainikkeilla, vahvista tila ja seuraa näyttämää.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "Seuraa nykyistä näyttämää säädön jälkeen. Painovoima lähestyy tavoitettaan vähitellen.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "Aseman suunnan säätäminen", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "Ankkuroimaton asema voi pyöriä kolmen akselin ympäri.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "Aseta kierrosta tunnissa kunkin akselin säätimillä. Vaihda merkki kääntääksesi suunnan.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "Nollaa asettaa kaikki kolme tavoitenopeutta nollaan. Asema lakkaa pyörimästä vähitellen.", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "Hyperavaruusytimen tankkaus", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "Aseman hyperavaruusydin on muodostettu, mutta sen jaettu polttoainevarasto ei ole täynnä.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "Syötä tagiyhteensopivaa dilitiumia esinesyötön kautta ja seuraa jaettua varastoa.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "Tarkista lisäys monitorilta; jos yhteen annokseen ei mahdu, syöte säilytetään.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "Hyperavaruuskohteen valitseminen ja vahvistaminen", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "Asemalla on ladattu hyperavaruusydin ja kohdetta varten valmis monitori.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "Valitse tunnettu kohde tähtikartalta ja tarkista nykyinen taivaankappale, kohde ja polttoaine.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "Vahvista hyppy. Tarkista monitorilta matkatila ja saapuessa uusi rata.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "Hyperavaruuskohteiden haku ja oppiminen", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "Kerää etäisyys-, massa- ja koostumustietoja etsiäksesi uutta planeettaa.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "Lataa tutkimustietoa datayksiköistä. Aseta tyhjä planeettasiru ennen haun aloittamista.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "Onko sinulla jo kohde planeettasirussa? Lisää se tunnettuihin kohteisiin Learn-painikkeella.", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "Taivaankappaleen valitseminen tähtikartalta", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "Avaa tähtikartta napsauttamalla oikealla ja selaa planeettoja ja kuineja.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "Avaa taivaankappale, tarkista sen nimi ja valitse se; palaa ylös ja valitse toinen kohde.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "Kohteen valitseminen ei aloita hyppyä. Vahvista hyppy hyperavaruusmonitorilla.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "Holografisen järjestelmän selaus", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "Avaa holografisen kartan säätimet napsauttamalla oikealla.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "Zoomaa näkymää ja vaihda tilaa; palaa taaksepäin päästäksesi ylös ja etsi tähti luettelosta.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "Palaa yksi taso taaksepäin valitaksesi toisen taivaankappaleen.", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "Majakan merkitseminen planeetalle", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "Rakenna majakka kelvolliselle planeetalle ja pidä sen koordinaatit käsillä.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "Aktivoi majakka rekisteröidäksesi sen sijainnin planeetalla.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "Majakan poistaminen käytöstä poistaa sen rekisteröidyn sijainnin.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "Paikallisen painovoima-alueen näkeminen", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "Luo painovoimakoneella matalan painovoiman alue koneen lähelle.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "Aseta kantama ja painovoima-arvo, siirrä sitten yksi kohde sisälle ja jätä yksi ulkopuolelle.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "Asetetun alueen ulkopuolella paikallinen painovoima palaa voimaan.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "Havaintosatelliitin kokoaminen", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "Aseta optinen anturi toimintopaikkaan valitaksesi satelliitin käyttötarkoituksen.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "Lisää virta-, tallennus- ja datakomponentit ja pidä ulostulopaikka vapaana.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "Rakenna se, tarkista sitten korostetut ominaisuudet ja lue satelliittityyppi ja ID.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "Satelliitin identiteetin kirjoittaminen", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "Pidä valmis satelliitti ja sopiva tyhjä kantaja valmiina.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "Vertaa satelliitin ID:tä kantajaluetteloon ja käytä kirjoitustoimintoa.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "Tarkista identiteetti molemmista esineistä ja pidä maaohjausväline ennen laukaisua.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "Laukaistun satelliitin yhdistäminen", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "Virransaava terminaali odottaa, kun laukaistun satelliitin siru on lähellä.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "Aseta vastaava siru, yhdistä ja lue kohde ja sen tila.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "Valmistele datayksikkö ennen tutkimuksen tallentamista. Käytä Tuhoa-painiketta varoen, sillä se tuhoaa satelliitin.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "Observatorion paikan löytäminen", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "Maanpäällinen observatorio tarvitsee avoimen taivaan. Tämä katto estää näkymän ohjaimen yläpuolelta.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "Raivaa taivas yläpuolelta ja käytä laitetta sateettomana yönä; avaruusasemalla on omat ehtonsa.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "Avoin observatorio kerää etäisyys-, massa- ja koostumustietoja.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "Asteroidikohteen kirjoittaminen siruun", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "Tutkimustiedot ja tyhjä asteroidisiru ovat valmiina.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "Skannaa ehdokaskohteet, selaa nuolilla, valitse yksi ja pidä ulostulo vapaana.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "Kirjoita kohde asteroidisiruun ja vie se planeetta-analysaattoriin.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "Asteroiditutkimustietojen täydentäminen", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "Aseta kirjoitettu siru pääpaikkaan ja pidä kolmea datayksikkötyyppiä valmiina.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "Jaa datayksiköt vastaaviin kanaviin ja ota kukin kanava käyttöön vuorollaan.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "Odota, että kaikki kolme tutkimuspalkkia täyttyvät, ja ota siru sitten ulostulopaikasta.", // AI翻译
+  "advancedrocketry.ponder.databus.header": "Tutkimuspisteiden tallentaminen ja lataaminen", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "Dataväylä ja datayksikkö alkavat tutkimuspistearvoillaan.", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "Siirrä pisteet väylään Lataa-toiminnolla ja kirjoita ne sitten takaisin yksikköön Tallenna-toiminnolla.", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "Jos siirto pysähtyy, tarkista tietotyyppi ja vastaanottopään vapaa kapasiteetti.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "Tutkimustietojen siirtäminen langattomasti", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "Kaksi lähetin-vastaanotinta seisoo samassa maailmassa, kummankin takana tutkimusliitäntä.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "Parita verkko, aseta lähde lähettämään ja kohde vastaanottamaan ja ota sitten molemmat käyttöön.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "Lähettäjä ottaa tiedot takaliittimestään. Vastaanottaja toimittaa ne oman takaliittimensä kautta.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "Biomien lukeminen radalta", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "Planeetan radalla oleva asema katsoo alas biomiskannerin kautta.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "Pidä sarake vapaana alkaen neljä lohkoa ohjaimen alapuolelta. Odota hyperavaruuden päättymistä ennen skannausta.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "Tuki polku nähdäksesi esteilmoituksen; kaasujättiläinen ilmoittaa, ettei skannaus koske sitä.", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "Planeetan ilmakehän säätäminen", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "Valitse planeetta, jolle terraformointi on sallittu, anna rakenteelle virtaa ja valmistele muuttajasatelliittisiru.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "Aseta vastaava biomimuuttajasiru, ohjaa typpi ja happi asetusten mukaan ja valitse nosta tai laske.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "Tarkista paine jokaisen syklin jälkeen. Jos edistyminen pysähtyy, tarkista nesteen saanti ja paineraja.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "Ratalasertuotannon jatkaminen", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "Rakenna rata laserpora asemalle ja jätä ulostuloon tilaa malmille.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "Tarkista kohde, virta ja ulostulotila ja poista sitten pysäytyssyy.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "Tyhjennä tukkiutuneet ulostulot ennen poran nollaamista. Kohde määrittää, mitkä malmit ovat saatavilla.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "Selvittää, miksi virtaa ei tuoteta", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "Tämän aurinkogeneraattorin yläpuolella oleva kivi estää auringonvalon ja estää tuotannon.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "Avaa sen paneeli lukeaksesi tuotannon tilan, poista sitten katto ja odota päivänvaloa.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "Kirkkaalla taivaalla generaattori tuottaa energiaa päivänvalossa. Varastoitu energia on käytettävissä myös yöllä.", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "Tehokkaiden paneelien laskenta", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "Laajenna paneleita ohjaimen taakse. Vain muodostetun paneelin sisällä olevat paneelit lasketaan.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "Laajenna paneleita kelvollisella asettelulla, ota ohjain käyttöön ja pidä auringonvalo esteettömänä.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "Jos teho on matala, tarkista kuinka monta paneelia havaittiin ja saavatko ne auringonvaloa.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "Virran vastaanottaminen satelliitilta", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "Valmistele mikroaaltosatelliittisiru tälle taivaankappaleelle ja vastaanotinryhmälle.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "Aseta oikea siru ja ota vastaanotin käyttöön; pidä vastaanottoalue vapaana.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "Jos energiaa ei saavu, tarkista että siruun liitetty satelliitti kiertää tätä taivaankappaletta.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "Energian tuottaminen mustan aukon kiertoradalla", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "Mustan aukon kiertoradalla olevalla asemalla on jäljellä varastotilaa tuotetulle energialle.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "Syötä kulutusosa laitteeseen, ota laite käyttöön ja seuraa kulutusta ja kestoa.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "Tavallisella kiertoradalla tuottoa ei ole; palamisaika riippuu nykyisestä asetuksesta.", // AI翻译
+  "item.advancedrocketry.holoprojector": "Holoprojektori", // AI翻译
+  "gui.advancedrocketry.projector.hint": "Kyyristy ja napsauta oikealla ilmassa valitaksesi koneen", // AI翻译
+  "gui.advancedrocketry.projector.materials": "Materiaalit", // AI翻译
+  "gui.advancedrocketry.projector.machines": "Koneet", // AI翻译
+  "gui.advancedrocketry.projector.choice": "Yksi paikkaa kohden. Korkein taso ensin.", // AI翻译
+  "gui.advancedrocketry.projector.missing": "Mallissa on osia, joita ei ole saatavilla", // AI翻译
+  "gui.advancedrocketry.projector.layer": "Kerros %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "Kaikki kerrokset", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "Luova rakettimoottori", // AI翻译
+  "gui.advancedrocketry.builder.scan": "Skannaa", // 复用已有翻译
+  "gui.advancedrocketry.builder.build": "Rakenna", // 复用已有翻译
+  "gui.advancedrocketry.builder.size": "Rakennusala  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "Massa %s   Työntövoima %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "Valmis kokoamiseen", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "Raketti alustalla. Siirrä se rakentaaksesi.", // AI翻译
+  "message.advancedrocketry.scan.occupied": "Laukaisualusta on varattu. Näytetään kootun raketin tiedot.", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "Skannaus epäonnistui. Katso chat.", // AI翻译
+  "gui.advancedrocketry.builder.idle": "Joutokäynti", // AI翻译
+  "gui.advancedrocketry.builder.paused": "Riittämätön energia", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "Nopeus ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "Paketti luotu kohteelle %s. Käynnistä uudelleen ennen alikohteiden lisäämistä.", // AI翻译
+  "commands.advancedrocketry.body.restored": "%s palautettu. Käynnistä uudelleen ladataksesi paketin.", // AI翻译
+  "commands.advancedrocketry.body.undone": "Kohteen %s poisto peruutettiin.", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s poistetaan pysyvästi puhtaassa sammutuksessa. Käytä komentoa delete <id> undo ennen sammutusta peruuttaaksesi. Muutokset voivat vaatia ylimääräisen uudelleenkäynnistyksen.", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s arkistoidaan puhtaassa sammutuksessa. Käytä komentoa delete <id> undo ennen sammutusta peruuttaaksesi. Muutokset voivat vaatia ylimääräisen uudelleenkäynnistyksen.", // AI翻译
+  "commands.advancedrocketry.body.error": "Kohteen %1$s käsittely ei onnistunut, koska %2$s", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "Taivaankappaleiden hallinta ei ole käytettävissä.", // AI翻译
+  "commands.advancedrocketry.delete.warn": "Poistu tästä ulottuvuudesta ennen kohteen %s poistoa. Palaat syntymäpaikkaan kirjautuessasi ulos tai sammuttaessasi.", // AI翻译
+  "commands.advancedrocketry.delete.purge": "Kohteen %s poisto pyyhkii tämän maailman. Ota tavarasi ja lähde. Palaat syntymäpaikkaan kirjautuessasi ulos tai sammuttaessasi.", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — Pidä lohkoa kädessä. Oletus: pakota tiiviys. Käytä deny pakottaaksesi ei-tiiviiksi tai reset palauttaaksesi normaalit tarkistukset. Kaikki tämän tallennuksen ulottuvuudet jakavat säännön. Tuuletusaukot päivittyvät vähitellen, yksi palvelimen tickiä kohden.", // AI翻译
+  "commands.advancedrocketry.seal.hold": "Pidä lohkoesinettä päakädessä.", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "Tämän tallennuksen tiiviyssäännöt eivät ole ladattuina.", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "Tämän lohkon sääntöön ei tullut muutosta. Päivitystä ei tarvita.", // AI翻译
+  "commands.advancedrocketry.seal.allow": "pakota tiiviiksi", // AI翻译
+  "commands.advancedrocketry.seal.deny": "pakota ei-tiiviiksi", // AI翻译
+  "commands.advancedrocketry.seal.reset": "palauta normaalit tarkistukset", // AI翻译
+  "commands.advancedrocketry.seal.changed": "%1$s päivitettiin kaikissa tämän tallennuksen ulottuvuuksissa (%2$s). Tiiviit huoneet päivittyvät yksi palvelimen tickiä kohden. Avoimissa tai liikkuvissa tiloissa olevat tuuletusaukot tarkistavat itsensä uudelleen.", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — Oletuksena itse. Käytä arvoa 0 palauttaaksesi ympäristön painovoiman.", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — Korvaa palvelimen työhakemistossa olevan BiomeDump.txt-tiedoston lajitelluilla biomitunnuksilla.", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — Aseta tietoja kädessä pidettävään tietoyksikköön tai asteroidisiruun. Jätä amount pois täyttääksesi sen.\nTyypit: %2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — Tuo yksi verkossa oleva pelaaja ulottuvuuteesi ja sijaintiisi.", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — Etsi nykyisestä korkeudestasi ylöspäin kahta ilmalohkoa.\n/%1$s goto station <dimension ID> <station ID> — Siirry valmiiseen asemaan kyseisessä ulottuvuudessa.", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — Anna navigointisiru valmiiseen asemaan. Oletuksena itselle.", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — Näyttää planeetat ja niiden ulottuvuussidokset. Viiva tarkoittaa sitomaton.\n/%1$s planet get [planet ID] <property> — Oletuksena tähän ulottuvuuteen sidottu planeetta.\nVain luku -ominaisuudet: %2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\nVaatii tason 4. Käytä muotoa namespace:path ilman vinoviivoja. force sisältää alikohteet. force force poistaa käytöstä myös ulkoiset riippuvuudet tässä tallennuksessa. purge poistaa hallinnoidut tiedot pysyvästi.", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — Näyttää tähtien ID:t, nimet ja planeettojen määrät.\n/%1$s star get <temp|pos|planets> <star ID> — Näyttää lämpötilan, koordinaatit tai suoraan kiertävät planeetat.\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — Lainausmerkit nimetessä, joissa on välilyöntejä. Aurinko on 100.\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\nVaatii tason 4. Käytä muotoa namespace:path ilman vinoviivoja. force sisältää alikohteet. force force poistaa käytöstä myös ulkoiset riippuvuudet tässä tallennuksessa. purge poistaa hallinnoidut tiedot pysyvästi.", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  Planeetat: %3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "Tällä esineellä ei ole tutkimustietokapasiteettia", // AI翻译
+  "commands.advancedrocketry.travel.failed": "Teleporttaus epäonnistui", // AI翻译
+  "block.advancedrocketry.unlit_torch": "Sammunut Soihtu", // 复用已有翻译
+  "block.advancedrocketry.unlit_wall_torch": "Sammunut Soihtu", // 复用已有翻译
+  "item.advancedrocketry.unlit_torch": "Sammunut Soihtu", // 复用已有翻译
+  "block.advancedrocketry.unlit_lantern": "Sammutettu lyhty", // AI翻译
+  "commands.advancedrocketry.torch.changed": "Happisääntö (%1$s) kohteelle %2$s päivitettiin tässä tallennuksessa. Ladatut chunkit tarkistetaan erissä.", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — Asettaa kädessä pidettävän lohkon happisäännön. Oletuksena add, remove vapauttaa, reset palauttaa tunnisteet ja asetukset.", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — Asettaa kädessä pidettävän lohkon happisäännön. Oletuksena add, remove vapauttaa, reset palauttaa tunnisteet ja asetukset.\n/%1$s addsolidblockoverride [allow|deny|reset] — Asettaa kädessä pidettävän lohkon tiiviyssäännön tässä tallennuksessa\n/%1$s help — Näytä ohje\n/%1$s setgravity <multiplier> [target] — Käytä arvoa 0 palauttaaksesi ympäristön painovoiman\n/%1$s filldata <type> [amount] — Oletuksena kapasiteetti\n/%1$s dumpbiomes — Vie tiedostoon BiomeDump.txt\n/%1$s fetch <player> — Tuo pelaaja luoksesi\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — Anna navigointisiru\n/%1$s planet list | get [planet] <property> (katso /%1$s planet help)\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — Luo, poista ja palauta taivaankappaleita", // AI翻译
+  "commands.advancedrocketry.data.hold": "Pidä tietoyksikkö tai asteroidisiru päakädessä", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "Tämä esine ei voi tallentaa tätä tietotyyppiä", // AI翻译
+  "commands.advancedrocketry.data.set": "%s asetettu arvoon %s", // AI翻译
+  "commands.advancedrocketry.dump.failed": "BiomeDump.txt-tiedostoa ei voitu kirjoittaa", // AI翻译
+  "commands.advancedrocketry.dump.done": "Kirjoitettiin %s biomitunnusta tiedostoon BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.planet.missing": "Tuntematon planeetta tai tähän ulottuvuuteen ei ole sidottu planeettaa", // AI翻译
+  "commands.advancedrocketry.star.missing": "Tuntematon tähti", // AI翻译
+  "commands.advancedrocketry.station.missing": "Tässä ulottuvuudessa ei ole valmista asemaa tällä tunnuksella", // AI翻译
+  "commands.advancedrocketry.station.full": "Vastaanottajan inventaario on täynnä", // AI翻译
+  "commands.advancedrocketry.station.given": "Annettiin käyttäjälle %s siru asemalle %s (%s)", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "Kohde rajojen ulkopuolella tai ei tilaa teleporttaamiseen", // AI翻译
+  "commands.advancedrocketry.travel.done": "%s teleportattiin kohteeseen %s", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "Ympäristön painovoima palautettiin kohteelle %s", // AI翻译
+  "commands.advancedrocketry.gravity.set": "Painovoimakerroin kohteelle %s asetettu arvoon %s", // AI翻译
+  "item.advancedrocketry.torch": "Termiittisoihtu", // 复用已有翻译
+  "item.advancedrocketry.oxygen_bucket": "Happisanko", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "Nestemäisen hapen sanko", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "Vetysanko", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "Typpisanko", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "Rakettipolttoainesanko", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "Rikastetun laavan sanko", // AI翻译
+  "item.advancedrocketry.iron_dust": "Rautapöly", // AI翻译
+  "item.advancedrocketry.gold_dust": "Kultapöly", // AI翻译
+  "item.advancedrocketry.silicon_dust": "Piipöly", // AI翻译
+  "item.advancedrocketry.copper_dust": "Kuparipöly", // AI翻译
+  "item.advancedrocketry.copper_nugget": "Kuparipala", // AI翻译
+  "item.advancedrocketry.copper_rod": "Kuparitanko", // AI翻译
+  "item.advancedrocketry.tin_dust": "Tinapöly", // AI翻译
+  "item.advancedrocketry.tin_ingot": "Tinaharkko", // AI翻译
+  "item.advancedrocketry.tin_nugget": "Tinapala", // AI翻译
+  "item.advancedrocketry.steel_dust": "Teräspöly", // AI翻译
+  "item.advancedrocketry.steel_ingot": "Teräsharkko", // AI翻译
+  "item.advancedrocketry.steel_nugget": "Teräspala", // AI翻译
+  "item.advancedrocketry.steel_rod": "Terästanko", // AI翻译
+  "item.advancedrocketry.steel_gear": "Teräsratas", // AI翻译
+  "item.advancedrocketry.titanium_dust": "Titaanipöly", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "Titaaniharkko", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "Titaanipala", // AI翻译
+  "item.advancedrocketry.titanium_rod": "Titaanitanko", // AI翻译
+  "item.advancedrocketry.titanium_gear": "Titaaniratas", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "Alumiinipöly", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "Alumiiniharkko", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "Alumiinipala", // AI翻译
+  "item.advancedrocketry.iridium_dust": "Iridiumpöly", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "Iridiumharkko", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "Iridiumpala", // AI翻译
+  "item.advancedrocketry.iridium_rod": "Iridiumtanko", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "Titaanialuminidipöly", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "Titaanialuminidiharkko", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "Titaanialuminidipala", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "Titaanialuminiditanko", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "Titaanialuminidiratas", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "Titaani-iridiumpöly", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "Titaani-iridiumharkko", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "Titaani-iridiumpala", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "Titaani-iridiumtanko", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "Titaani-iridiumratas", // AI翻译
+  "block.advancedrocketry.tin_block": "Tinalohko", // AI翻译
+  "block.advancedrocketry.titanium_block": "Titaanilohko", // AI翻译
+  "block.advancedrocketry.aluminum_block": "Alumiinilohko", // AI翻译
+  "block.advancedrocketry.iridium_block": "Iridiumlohko", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "Titaanialuminidilohko", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "Titaani-iridiumlohko", // AI翻译
+  "block.advancedrocketry.tin_ore": "Tinamalmi", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "Liuskekivi-tinamalmi", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "Alumiinimalmi", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "Liuskekivi-alumiinimalmi", // AI翻译
+  "block.advancedrocketry.iridium_ore": "Iridiummalmi", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "Liuskekivi-iridiummalmi", // AI翻译
+  "block.advancedrocketry.rutile_ore": "Rutiilimalmi", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "Liuskekivi-rutiilimalmi", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "Dilitiummalmi", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "Liuskekivi-dilitiummalmi", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "Pitkäikäinen dilitium-energialähde. Se todennäköisesti elää sinua kauemmin.", // AI翻译
+  "entity.advancedrocketry.hovercraft": "Leijualus", // 复用已有翻译
+  "facility.ar.button.power_toggle": "Päällä / pois", // AI翻译
+  "facility.ar.button.direction": "Lähetä / vastaanota", // AI翻译
+  "facility.ar.off": "Pois", // AI翻译
+  "facility.ar.on": "Päällä", // AI翻译
+  "facility.ar.receive": "Vastaanota", // AI翻译
+  "facility.ar.send": "Lähetä", // AI翻译
+  "facility.ar.radio": "Verkko %s  %s  %s\nTutkimusportti takana", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\nAseta tietoyksikkö vasemmalle ja nouda se oikealta.", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\nSeiso alustalla täyttääksesi hapen tai vedyn.", // AI翻译
+  "block.advancedrocketry.databus": "Dataväylä", // 复用已有翻译
+  "facility.ar.recover": "Palauta satelliitti #%s (tyhjä laituripaikka vaaditaan)", // AI翻译
+  "facility.ar.biome_failed": "Aloitus ei onnistu. Tarkista valittu biomi, satelliitin varaus ja aktiivinen työ.", // AI翻译
+  "facility.ar.biome_done": "Yhdistetty biomimuunnos aloitettu. Jokainen korvattu maastolohko maksaa 1 FE:n.", // AI翻译
+  "facility.ar.biome_excluded": "Tätä biomia ei voi tallentaa", // AI翻译
+  "facility.ar.biome_scan": "Skannaa biomi silmien korkeudelta", // AI翻译
+  "facility.ar.biome_link": "Ota maanmuokkaus käyttöön ja liitä paikallinen biomisatelliitti satelliittirakentajalla", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "Vain käyttäjä voi tuhota tämän satelliitin", // AI翻译
+  "facility.ar.confirm_destroy": "Napsauta Tuhoa uudelleen 3 sekunnin kuluessa poistaaksesi satelliitin ja tyhjentääksesi sirun", // AI翻译
+  "facility.ar.empty_buffer": "Vie ensin tallennettu tutkimus", // AI翻译
+  "facility.ar.passive": "Käytä tälle satelliitille tarkoitettua laitetta", // AI翻译
+  "facility.ar.no_link": "Aseta linkitetty satelliittisiru", // AI翻译
+  "facility.ar.too_far": "  Kantaman ulkopuolella", // AI翻译
+  "facility.ar.power": "  Ei virtaa", // AI翻译
+  "facility.ar.buffer": "Puskuri %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "Etäisyys", // 复用已有翻译
+  "facility.ar.research.mass": "Massa", // 复用已有翻译
+  "facility.ar.research.composition": "Koostumus", // 复用已有翻译
+  "facility.ar.research.atmospheredensity": "Ilman tiheys", // AI翻译
+  "facility.ar.research.humidity": "Ilmankosteus", // 复用已有翻译
+  "facility.ar.research.temperature": "Lämpötila", // 复用已有翻译
+  "facility.ar.sat.optical": "Optinen", // AI翻译
+  "facility.ar.sat.density": "Tiheys", // AI翻译
+  "facility.ar.sat.composition": "Koostumus", // 复用已有翻译
+  "facility.ar.sat.mass": "Massa", // 复用已有翻译
+  "facility.ar.sat.solar_energy": "Aurinko", // AI翻译
+  "facility.ar.sat.ore_scanner": "Malmikartoittaja", // AI翻译
+  "facility.ar.sat.biome_changer": "Biomimuuttaja", // AI翻译
+  "facility.ar.scanner_link": "Linkitä tätä planeettaa kiertävään malmikartoittajaan", // AI翻译
+  "facility.ar.bind_scanner": "Liitä kiertävään malmikartoittajaan satelliittirakentajalla", // AI翻译
+  "facility.ar.map": "Kiertoradan malmikartoitus", // AI翻译
+  "facility.ar.center": "Keskitä uudelleen", // AI翻译
+  "facility.ar.all_ores": "Kaikki malmit", // AI翻译
+  "facility.ar.scan.0": "Aseta alue ja paina Skannaa", // AI翻译
+  "facility.ar.scan.1": "Maastoa kartoitetaan…", // AI翻译
+  "facility.ar.scan.3": "Skannaus ei käytettävissä. Tarkista akku, ladatut chunkit, näyte tai toinen käynnissä oleva skannaus.", // AI翻译
+  "facility.ar.sample": "1–9  Suodata paikan mukaan", // AI翻译
+  "facility.ar.chart": "Tähtikartta", // AI翻译
+  "facility.ar.back": "Takaisin", // AI翻译
+  "facility.ar.stars": "Kaikki tähdet", // AI翻译
+  "facility.ar.selected": "Valittu %s", // AI翻译
+  "facility.ar.rejected": "Kohdetta %s ei voi valita. Tarkista siru ja määränpää.", // AI翻译
+  "facility.ar.choose.NAVIGATION": "Kirjoita planeettasiru", // AI翻译
+  "facility.ar.choose.VIEW": "Valitse", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "Projektoi", // AI翻译
+  "facility.ar.choose.WARP": "Aseta warp-kohde", // AI翻译
+  "facility.ar.planet_info": "Painovoima %s%%   Kiertorata %s", // AI翻译
+  "facility.ar.chart_help": "Vedä siirtääksesi · Rullaa zoomataksesi · Kaksoisnapauta siirtyäksesi", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s tickiä", // AI翻译
+  "facility.ar.search_help": "Ota planeettalöytö ensin käyttöön. Haku tarvitsee tyhjän planeettasirun ja 100 kutakin tietotyyppiä. Oppiminen tarvitsee kirjoitetun sirun.", // AI翻译
+  "facility.ar.projection": "Säde %s  Signaali %s  Kohde %s", // AI翻译
+  "facility.ar.button.chart": "Kartta", // AI翻译
+  "facility.ar.button.load": "Lataa", // AI翻译
+  "facility.ar.button.store": "Vie", // AI翻译
+  "facility.ar.button.search": "Hae", // AI翻译
+  "facility.ar.button.learn": "Opi", // AI翻译
+  "facility.ar.button.connect": "Yhdistä", // AI翻译
+  "facility.ar.button.destroy": "Tuhoa", // AI翻译
+  "facility.ar.button.back": "Takaisin", // AI翻译
+  "facility.ar.button.stars": "Tähdet", // AI翻译
+  "facility.ar.sat_chip": "Linkitetty satelliittisiru", // AI翻译
+  "facility.ar.unit": "Tietoyksikkö", // AI翻译
+  "facility.ar.unit0": "Etäisyystietoyksikkö", // AI翻译
+  "facility.ar.unit1": "Massatietoyksikkö", // AI翻译
+  "facility.ar.unit2": "Koostumustietoyksikkö", // AI翻译
+  "facility.ar.planet_chip": "Aseta planeettasiru ja avaa sitten kartta", // AI翻译
+  "facility.ar.artifact": "Warp- tai löytöartefakti", // AI翻译
+  "facility.ar.button.assemble": "Kokoa", // AI翻译
+  "facility.ar.button.asteroid": "Asteroidi", // 复用已有翻译
+  "facility.ar.gas": "Kaasu %s", // AI翻译
+  "facility.ar.no_gas": "Kierrä kaasujättiä, josta voi kerätä kaasuja", // AI翻译
+  "facility.ar.frame": "Tarkista ripustuskehys", // AI翻译
+  "facility.ar.craft": "Massa %s  Työntövoima %s", // AI翻译
+  "facility.ar.asteroidminer": "Kaivos", // AI翻译
+  "facility.ar.gasmining": "Kaasun keräys", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s s", // AI翻译
+  "facility.ar.returning": "Odottaa paluuta", // AI翻译
+  "item.advancedrocketry.linker": "Linkittäjä", // AI翻译
+  "facility.ar.cleared": "Tyhjennetty", // AI翻译
+  "facility.ar.station": "Avaruusasema #%s", // AI翻译
+  "facility.ar.new_station": "Uusi asema (tunnus annetaan käyttöönotossa)", // AI翻译
+  "facility.ar.blank": "Tyhjä siru. Käytä asemalla tallentaaksesi sen tunnuksen.", // AI翻译
+  "facility.ar.no_station": "Täällä ei ole avaruusasemaa", // AI翻译
+  "facility.ar.warping": "Warpataan, %s tickiä jäljellä", // AI翻译
+  "facility.ar.altitude": "Korkeus %s km → %s km  %s", // AI翻译
+  "facility.ar.gravity": "Painovoima %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s kierr/h", // AI翻译
+  "facility.ar.mode.0": "Manuaalinen", // AI翻译
+  "facility.ar.mode.1": "Suora", // AI翻译
+  "facility.ar.mode.2": "Käänteinen", // AI翻译
+  "facility.ar.warp": "Kohde %s  Polttoaine %s  Kustannus %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "Valmis", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "Odottaa palvelinta", // AI翻译
+  "facility.ar.warp.ANCHORED": "Asema ankkuroitu", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "Warp-ydin puuttuu", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "Warpataan jo", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "Valitse määränpää", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "Jo kiertoradalla", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "Virheellinen määränpää", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "Löytämätön", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "Riittämätön polttoaine", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "Artefaktit puuttuvat", // AI翻译
+  "facility.ar.builder": "Aseta vasemmalle satelliittilahti ja asemasiru. Jätä molemmat tulosteet tyhjiksi.", // AI翻译
+  "facility.ar.pad": "Tarkista laukaisualusta, torni ja ladatut chunkit", // AI翻译
+  "facility.ar.invalid": "Tyhjä rakenne tai liikuttamattomia lohkoja", // AI翻译
+  "facility.ar.scan": "%s × %s × %s, %s lohkoa", // AI翻译
+  "facility.ar.extension": "Laajennus vaatii kelvollisen aseman warpin ulkopuolella ja telakointiportin", // AI翻译
+  "facility.ar.packed": "Nouda pakattu moduuli ja siru", // AI翻译
+  "facility.ar.bay": "Aseta satelliitti tai pakattu asemamoduuli", // AI翻译
+  "facility.ar.origin": "%s tallennettu", // AI翻译
+  "facility.ar.linked": "Linkitetty", // AI翻译
+  "facility.ar.failed": "Tarkista kohde, kantama ja ladatut chunkit", // AI翻译
+  "facility.ar.online": "Linkitetty", // AI翻译
+  "facility.ar.offline": "Odottaa rakettia", // AI翻译
+  "facility.ar.out": "  Ulos %s", // AI翻译
+  "facility.ar.in": "  Sisään %s", // AI翻译
+  "facility.ar.rs.0": "Pois", // AI翻译
+  "facility.ar.rs.1": "Suora", // AI翻译
+  "facility.ar.rs.2": "Käänteinen", // AI翻译
+  "facility.ar.filters": " Auto %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s m  %s m/t  Polttoaine %s mB", // AI翻译
+  "facility.ar.phase.GROUNDED": "Pysäköity", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "Lähtölaskenta", // AI翻译
+  "facility.ar.phase.ASCENDING": "Nousee", // AI翻译
+  "facility.ar.phase.ORBITING": "Kiertoradalla", // AI翻译
+  "facility.ar.phase.DESCENDING": "Laskeutuu", // AI翻译
+  "facility.ar.phase.FALLING": "Putoaa", // AI翻译
+  "facility.ar.button.mode": "Tila", // AI翻译
+  "facility.ar.button.warp": "Hyperavaruus", // 复用已有翻译
+  "facility.ar.button.scan": "Skannaa", // 复用已有翻译
+  "facility.ar.button.pack": "Pakkaa", // AI翻译
+  "facility.ar.button.output": "Tuloste", // AI翻译
+  "facility.ar.button.input": "Sisään", // AI翻译
+  "facility.ar.button.launch": "Laukaise", // AI翻译
+  "facility.ar.button.eject": "Poista", // AI翻译
+  "facility.ar.button.auto": "Auto", // AI翻译
+  "facility.ar.button.planet": "Planeetta", // AI翻译
+  "facility.ar.button.station": "Asema", // 复用已有翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "Satelliittiasema", // 复用已有翻译
+  "block.advancedrocketry.rocketloader": "Rakettitäyttäjä", // 复用已有翻译
+  "block.advancedrocketry.rocketunloader": "Rakettipurkaja", // 复用已有翻译
+  "block.advancedrocketry.rocketfluidloader": "Rakettinestetäyttäjä", // 复用已有翻译
+  "block.advancedrocketry.rocketfluidunloader": "Rakettinestepurkaja", // 复用已有翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "Ohjaustietokoneen pääsyluukku", // 复用已有翻译
+  "msg.spaceElevator.recorded": "Hissin sijainti tallennettu", // AI翻译
+  "msg.spaceElevator.cleared": "Hissisiru tyhjennetty", // AI翻译
+  "msg.spaceElevator.unavailable": "Tarkista molemmat hissirakenteet ja ladatut chunkit", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "Avaruushissikapseli", // AI翻译
+  "spacelaser.advancedrocketry.reset": "Yritä uudelleen", // AI翻译
+  "spacelaser.advancedrocketry.active": "Kaivos", // AI翻译
+  "spacelaser.advancedrocketry.idle": "Joutokäynti", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "Tuloste täynnä", // AI翻译
+  "gui.advancedrocketry.research.start": "Aloita", // AI翻译
+  "gui.advancedrocketry.research.stop": "Pysäytä", // AI翻译
+  "gui.advancedrocketry.research.scan": "Hae", // AI翻译
+  "gui.advancedrocketry.research.write": "Kirjoita", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "Rakenna", // 复用已有翻译
+  "gui.advancedrocketry.research.open": "Avaa %s", // AI翻译
+  "gui.advancedrocketry.research.closed": "Sulje %s", // AI翻译
+  "gui.advancedrocketry.research.type0": "Etäis.", // AI翻译
+  "gui.advancedrocketry.research.type1": "Koost.", // AI翻译
+  "gui.advancedrocketry.research.type2": "Massa", // 复用已有翻译
+  "gui.advancedrocketry.research.select": "Tunnus listaa laukaisemasi satelliitit", // AI翻译
+  "gui.advancedrocketry.research.none": "Ei käyttöönotettuja satelliitteja", // AI翻译
+  "gui.advancedrocketry.research.parts": "Ydin · 6 osaa · ID-siru → tuloste", // AI翻译
+  "gui.advancedrocketry.research.research": "Siru + vastaavat tietoyksiköt", // AI翻译
+  "block.advancedrocketry.advancedmotor": "Edistynyt moottori", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "Paranneltu moottori", // AI翻译
+  "block.advancedrocketry.elitemotor": "Eliittimoottori", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "Tähtikierto, ei biomeja", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "Majakka aktiivinen", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "Pois", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "Maanmuokkaus poistettu käytöstä", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "Ei sidottua planeettaa", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "Tarkista satelliittisiru", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "Paineraja saavutettu", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "Riittämätön energia", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "Riittämätön kaasu", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "Maanmuokkaus", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "Lisää", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "Vähennä", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "Paine %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "Ei vakaa kiertorata", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "Estetty alapuolella", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "Kaasujätti", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "Ei biomeja", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "Warp-polttoaine %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "Heräät takaisin asemalla.", // AI翻译
+  "railgun.advancedrocketry.incomplete": "Tarkista kiskotykin rakenne ja portit", // AI翻译
+  "railgun.advancedrocketry.unlink": "Poista linkki", // AI翻译
+  "railgun.advancedrocketry.unbound": "Sitomaton", // AI翻译
+  "railgun.advancedrocketry.minimum": "Min. %s", // AI翻译
+  "railgun.advancedrocketry.send": "Lähetä", // AI翻译
+  "railgun.advancedrocketry.receive": "Vastaanota", // AI翻译
+  "gravity.advancedrocketry.incomplete": "Tarkista painovoimaohjaimen rakenne ja asetukset", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "Ohita redstone", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "Korkea signaali", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "Matala signaali", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "Pois", // AI翻译
+  "gravity.advancedrocketry.mode.1": "Aseta", // AI翻译
+  "gravity.advancedrocketry.mode.2": "Lisää", // AI翻译
+  "gravity.advancedrocketry.down": "Alas", // AI翻译
+  "gravity.advancedrocketry.up": "Ylös", // AI翻译
+  "gravity.advancedrocketry.north": "Pohjoinen", // AI翻译
+  "gravity.advancedrocketry.south": "Etelä", // AI翻译
+  "gravity.advancedrocketry.west": "Länsi", // AI翻译
+  "gravity.advancedrocketry.east": "Itä", // AI翻译
+  "gravity.advancedrocketry.radius": "Säde %s lohkoa", // AI翻译
+  "gravity.advancedrocketry.power": "Tavoitevoimakkuus %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "Nykyinen voimakkuus %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "Tarkista generaattorin rakenne ja portit", // AI翻译
+  "item.advancedrocketry.steel_fan": "Terästuuletin", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "Edistynyt rakennelohko", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "Tarkista sentrifugin rakenne ja portit", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "Tarkista kemiallisen reaktorin moottori ja portit", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "Sisään %s: %s mB", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "Tuloste %s: %s mB", // AI翻译
+  "item.advancedrocketry.user_interface": "Käyttöliittymä", // 复用已有翻译
+  "item.advancedrocketry.iron_saw_blade": "Rautainen Sahanterä", // 复用已有翻译
+  "item.advancedrocketry.carbon_brick": "Hiilitiili", // 复用已有翻译
+  "item.advancedrocketry.basic_solar_panel": "Perusaurinkopaneeli", // 复用已有翻译
+  "item.advancedrocketry.large_solar_panel": "Iso Aurinkopaneeli", // 复用已有翻译
+  "item.advancedrocketry.optical_sensor": "Optinen Sensori", // 复用已有翻译
+  "item.advancedrocketry.composition_sensor": "Koostumussensori", // 复用已有翻译
+  "item.advancedrocketry.mass_detector": "Massasensori", // 复用已有翻译
+  "item.advancedrocketry.microwave_transmitter": "Mikroaaltolähetin", // 复用已有翻译
+  "item.advancedrocketry.ore_mapper": "Malmikartoittaja", // 复用已有翻译
+  "item.advancedrocketry.biome_changer_satellite": "Biomimuuttaja", // 复用已有翻译
+  "item.advancedrocketry.advanced_battery": "Edistynyt akku", // AI翻译
+  "item.advancedrocketry.basic_battery": "Perusakku", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "Tarkista valokaariuunin tiilet, kelat ja portit", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "Tarkista kokoajan rakenne, virransyöttö, esinesyöttö ja esinetuloste", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "Seurantapiiri", // 复用已有翻译
+  "item.advancedrocketry.control_io_circuit": "Ohjauksen I/O-piiri", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "Esineiden I/O-piiri", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "Nesteiden I/O-piiri", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "Tarkkuuslasetsaimen rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "Nopeus", // AI翻译
+  "gui.advancedrocketry.etcher.power": "Virta", // AI翻译
+  "item.advancedrocketry.lens": "Linssi", // 复用已有翻译
+  "item.advancedrocketry.wafer": "Piikiekko", // 复用已有翻译
+  "item.advancedrocketry.basic_circuit_plate": "Peruspiirilevy", // 复用已有翻译
+  "item.advancedrocketry.advanced_circuit_plate": "Edistynyt Piirilevy", // 复用已有翻译
+  "item.advancedrocketry.basic_circuit": "Peruspiiri", // 复用已有翻译
+  "item.advancedrocketry.advanced_circuit": "Edistynyt Piiri", // 复用已有翻译
+  "block.advancedrocketry.steel_block": "Teräslohko", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "Valssauskoneen rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "Neste %s mB", // AI翻译
+  "item.advancedrocketry.iron_plate": "Rautalevy", // AI翻译
+  "item.advancedrocketry.iron_sheet": "Rautaohutlevy", // AI翻译
+  "item.advancedrocketry.gold_plate": "Kultalevy", // AI翻译
+  "item.advancedrocketry.silicon_plate": "Piilevy", // AI翻译
+  "item.advancedrocketry.copper_plate": "Kuparilevy", // AI翻译
+  "item.advancedrocketry.copper_sheet": "Kupariohutlevy", // AI翻译
+  "item.advancedrocketry.tin_plate": "Tinalevy", // AI翻译
+  "item.advancedrocketry.steel_plate": "Teräslevy", // AI翻译
+  "item.advancedrocketry.steel_sheet": "Teräsohutlevy", // AI翻译
+  "item.advancedrocketry.titanium_plate": "Titaanilevy", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "Titaaniohutlevy", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "Alumiinilevy", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "Alumiiniohutlevy", // AI翻译
+  "item.advancedrocketry.iridium_plate": "Iridiumlevy", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "Titaanialuminidilevy", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "Titaanialuminidiohutlevy", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "Titaani-iridiumlevy", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "Titaani-iridiumohutlevy", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "Elektrolyysilaitteen rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "block.advancedrocketry.copper_coil": "Kuparikela", // AI翻译
+  "block.advancedrocketry.gold_coil": "Kultakela", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "Alumiinikela", // AI翻译
+  "block.advancedrocketry.titanium_coil": "Titaanikela", // AI翻译
+  "block.advancedrocketry.iridium_coil": "Iridiumkela", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "Sisään %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "Ulos 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "Ulos 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "Piiboule", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "Piipala", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "Piiharkko", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "Dilitiumkivi", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "Dilitiumpöly", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "Sisään %s / Ulos %s mB", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "Nesteen sisääntuloportti", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "Nesteen ulostuloportti", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "Kiteyttimen rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "Painovoima liian suuri", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "Tuntematon ulottuvuuden painovoima", // AI翻译
+  "block.advancedrocketry.crystal": "Kristallilohko", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "Hapen syöttö ja vuotojen jäljitys eivät ole vielä käytettävissä", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "Redstone: korkea", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "Redstone: ohita", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "Redstone: matala", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "Energia: %s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "Happi: %s / %s mB", // AI翻译
+  "msg.sealdetector.unavailable": "Tätä sijaintia ei voi tarkistaa.", // AI翻译
+  "message.advancedrocketry.scan.summary": "Raketti %s × %s, korkeus %s. Massa %s, työntövoima %s, moottorit %s, istuimet %s, kiihtyvyys %s, porausvoima %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s kapasiteetti %s mB, kulutus %s mB/t, kiertoradalle tarvitaan %s mB", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "Yksikomponenttinen", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "Kaksikomponenttinen", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "Hapetin", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "Ydintyöneste", // AI翻译
+  "message.advancedrocketry.scan.empty": "Laukaisualustalla ei ole rakettia", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "Ensimmäinen kielletty lohko kohdassa", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "Tuntematon moottorin tai säiliön polttoainetyyppi", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "Sekaantuneita työntövoima- tai polttoainetyyppejä", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "Riittämätön tehokas työntövoima", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "Riittämätön polttoaineen tai työnesteen kapasiteetti", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "Riittämätön hapettimen kapasiteetti", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "Kokoaminen vaatii ohjaustietokoneen tai satelliittiluukun", // AI翻译
+  "message.advancedrocketry.flight.assembled": "Raketti koottu", // AI翻译
+  "message.advancedrocketry.flight.failed": "Kokoaminen epäonnistui. Kyyristy ja skannaa tyhjällä kädellä.", // AI翻译
+  "message.advancedrocketry.flight.boarded": "Lentäjä voi painaa hyppyä sytyttääkseen tai peruakseen lähtölaskennan", // AI翻译
+  "message.advancedrocketry.flight.countdown": "Lähtö %s s", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "Lähtö peruttu", // AI翻译
+  "message.advancedrocketry.flight.destination": "Tarkista navigointisiru, kantama tai hyötykuorma", // AI翻译
+  "message.advancedrocketry.flight.thrust": "Riittämätön työntövoima tai virheellinen lähtökorkeus", // AI翻译
+  "message.advancedrocketry.flight.fuel": "Riittämätön polttoaine tai hapetin", // AI翻译
+  "message.advancedrocketry.flight.crashed": "Raketti syöksyi maahan", // AI翻译
+  "message.advancedrocketry.flight.landed": "Raketti laskeutui", // AI翻译
+  "message.advancedrocketry.flight.return": "Kohde ei ole käytettävissä. Palataan lähtöpaikkaan.", // AI翻译
+  "message.advancedrocketry.flight.status": "Korkeus %s  Polttoaine %s mB  Hapetin %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "Hyötykuorma laukaistu tunnuksella %s", // AI翻译
+  "message.advancedrocketry.flight.retained": "Laukaisu epäonnistui. Hyötykuorma säilytetty.", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "Ei voida purkaa. Tyhjennä ajoaineet ja varmista, että raketti on paikallaan, alue on vapaa ja voit rakentaa tänne.", // AI翻译
+  "message.advancedrocketry.pad_invalid": "Virheellinen tai varattu lähtöalusta", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "Lähtöalustan chunkit eivät ole ladattuina", // AI翻译
+  "message.advancedrocketry.pad_ready": "Lähtöalusta valmis. Rakennusalue %s × %s, korkeus %s. Kyyristy ja napsauta oikealla tyhjällä kädellä skannataksesi", // AI翻译
+  "tooltip.advancedrocketry.research": "%s-tiedot: %s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "Matalapainetankki", // 复用已有翻译
+  "item.advancedrocketry.pressure_tank": "Painetankki", // 复用已有翻译
+  "item.advancedrocketry.high_pressure_tank": "Korkeapainetankki", // 复用已有翻译
+  "item.advancedrocketry.super_high_pressure_tank": "Superkorkeapainetankki", // 复用已有翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "Tyhjä (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s: %s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "Leijumispäivitys", // 复用已有翻译
+  "item.advancedrocketry.flight_speed_upgrade": "Lentonopeuden Ohjauspäivitys", // 复用已有翻译
+  "item.advancedrocketry.bionic_legs": "Bioninen Jalkapäivitys", // 复用已有翻译
+  "item.advancedrocketry.landing_boots": "Pehmustetut Laskeutumiskengät", // 复用已有翻译
+  "item.advancedrocketry.anti_fog_visor": "Sumunestovisiiri", // 复用已有翻译
+  "item.advancedrocketry.earthbright_visor": "Maankirkas Visiiri", // 复用已有翻译
+  "item.advancedrocketry.dataunit": "Datatallennusyksikkö", // 复用已有翻译
+  "tooltip.advancedrocketry.dataunit.empty": "Tyhjä (0 / %s)", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "Asennetut moduulit", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "Ilmakehä: %s (%s, tiheys %s)", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "Hengitettävä: %s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "Kyllä", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "Ei", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "Tätä ilmakehää ei voida analysoida.", // AI翻译
+  "atmosphere.pressure.vacuum": "Tyhjiö", // AI翻译
+  "atmosphere.pressure.normal": "Normaali paine", // AI翻译
+  "atmosphere.pressure.low": "Matala paine", // AI翻译
+  "atmosphere.pressure.high": "Korkea paine", // AI翻译
+  "atmosphere.pressure.super_high": "Erittäin korkea paine", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "Tyhjä", // 复用已有翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "Sijainnit: %s", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "Nestemäinen happi", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "Nestemäinen happi", // AI翻译
+  "biome.advancedrocketry.space": "Avaruus", // AI翻译
+  "biome.advancedrocketry.moon": "Regoliittiyänkö", // AI翻译
+  "biome.advancedrocketry.moondark": "Regoliittialanko", // AI翻译
+  "biome.advancedrocketry.alien_forest": "Muukalaislehto", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "Rautaregoliittaerämaa", // AI翻译
+  "biome.advancedrocketry.stormland": "Myrskymaa", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "Kristallikanjonit", // AI翻译
+  "biome.advancedrocketry.deepswamp": "Syvä suo", // AI翻译
+  "biome.advancedrocketry.marsh": "Räme", // AI翻译
+  "biome.advancedrocketry.oceanspires": "Merenpiikit", // AI翻译
+  "biome.advancedrocketry.volcanic": "Tulivuorimaa", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "Tulivuorialanko", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "Valopuu", // 复用已有翻译
+  "block.advancedrocketry.stripped_lightwood_log": "Kuorittu kevytpuun runko", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "Kuorittu kevytpuu", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "Kevytpuun portaat", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "Kevytpuun laatta", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "Kevytpuun aita", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "Kevytpuun aitaportti", // AI翻译
+  "block.advancedrocketry.lightwood_door": "Kevytpuun ovi", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "Kevytpuun luukku", // AI翻译
+  "block.advancedrocketry.lightwood_button": "Kevytpuun painike", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "Kevytpuun painelevy", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "Kevytpuun kyltti", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "Kevytpuun seinäkyltti", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "Kevytpuun riippukyltti", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "Kevytpuun seinäriippukyltti", // AI翻译
+  "msg.lowOxygen": "Varoitus: Ilmakehässä ei ole happea!", // 复用已有翻译
+  "atmosphere.air": "Ilma", // AI翻译
+  "atmosphere.PressurizedAir": "Paineistettu ilma", // AI翻译
+  "atmosphere.vacuum": "Tyhjiö", // AI翻译
+  "atmosphere.lowO2": "Vähän happea", // AI翻译
+  "atmosphere.HighPressure": "Korkea paine", // AI翻译
+  "atmosphere.SuperHighPressure": "Superkorkea paine", // AI翻译
+  "atmosphere.VeryHot": "Erittäin kuuma", // AI翻译
+  "atmosphere.Superheated": "Ylikuumentunut", // AI翻译
+  "atmosphere.NoO2": "Ei happea", // AI翻译
+  "atmosphere.HighPressureNoO2": "Korkea paine, ei happea", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "Erittäin korkea paine, ei happea", // AI翻译
+  "atmosphere.VeryHotNoO2": "Erittäin kuuma, ei happea", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "Ylikuumentunut, ei happea", // AI翻译
+  "block.advancedrocketry.airlock_door": "Pieni Ilmalukko-ovi", // 复用已有翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "Ei auringonvaloa", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "Tuottaa energiaa", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "Energiapuskuri täynnä", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "Tuotantonopeus on nolla", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "Säteilytiedot eivät saatavilla", // AI翻译
+  "block.advancedrocketry.rocketfire": "Raketin tuli", // AI翻译
+  "block.advancedrocketry.motor": "Koneen moottori", // AI翻译
+  "block.advancedrocketry.structure_block": "Konerakennepalikka", // AI翻译
+  "block.advancedrocketry.item_input_port": "Esineen syöttöportti", // AI翻译
+  "block.advancedrocketry.item_output_port": "Esineen tulostusportti", // AI翻译
+  "block.advancedrocketry.energy_input_port": "Energian syöttöportti", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "Tauko", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "Jatka", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "Edistyminen: %s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "Sorvi koottu", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "Sorvin rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "Leikkauskoneen rakenne puutteellinen tai ei käytettävissä", // AI翻译
+  "item.advancedrocketry.iron_rod": "Rautatanko", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "Rakettipolttoaineet", // AI翻译
+  "viewer.advancedrocketry.category.gas": "Kaasujättiläisten keruu", // AI翻译
+  "viewer.advancedrocketry.category.laser": "Orbitaalinen laserlouhinta", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "Asteroidien louhinta", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "Satelliittien kokoaminen", // AI翻译
+  "viewer.advancedrocketry.category.bind": "Satelliittisirun ja laitteen sidonta", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "Mustan aukon energiantuotanto", // AI翻译
+  "viewer.advancedrocketry.category.data": "Tutkimustietojen siirto", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "Mikroaaltovoima", // AI翻译
+  "viewer.advancedrocketry.category.warp": "Aseman warp-polttoaine", // AI翻译
+  "viewer.advancedrocketry.tool": "Uudelleenkäytettävä", // AI翻译
+  "viewer.advancedrocketry.press": "Paina palikka obsidiaania vasten redstone-pulssilla", // AI翻译
+  "viewer.advancedrocketry.gravity": "Vaatii painovoiman, joka on alle %s g", // AI翻译
+  "viewer.advancedrocketry.seal": "Tiivistys säilyttää haarniskatiedot", // AI翻译
+  "viewer.advancedrocketry.rolls": "%s riippumatonta arvontaa · vie hiiri todennäköisyyksiin", // AI翻译
+  "viewer.advancedrocketry.chance": "%s per arvonta · keskiarvo %s · vähintään yksi %s", // AI翻译
+  "viewer.advancedrocketry.missing": "Tarkista ainesosat, kohdistin ja vapaa repertoaritila", // AI翻译
+  "viewer.advancedrocketry.fill": "Täytä esinesyötteet", // AI翻译
+  "viewer.advancedrocketry.fluid": "Syötä %s manuaalisesti (%s mB)", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "Yksikomponenttinen", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "Kaksikomponenttinen polttoaine", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "Kaksikomponenttinen hapetin", // AI翻译
+  "viewer.advancedrocketry.nuclear": "Ydintyöneste", // AI翻译
+  "viewer.advancedrocketry.multiplier": "Kulutus ×%s · esimerkki 1 ämpäri", // AI翻译
+  "viewer.advancedrocketry.survey": "Etäisyys vaikuttaa onnistumiseen, massa ja koostumus tuottoon", // AI翻译
+  "viewer.advancedrocketry.possible": "Mahdollinen resurssi, vaihteleva tuotto", // AI翻译
+  "viewer.advancedrocketry.data": "Tuo tai vie enintään %s pistettä yksikköä kohti", // AI翻译
+  "viewer.advancedrocketry.solar": "Yhdistä paikallinen voimasatelliitti sirulla", // AI翻译
+  "viewer.advancedrocketry.solar_power": "Teho = siirto × huippusäteily × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "%s polttoainetta per dilitiumikivi", // AI翻译
+  "viewer.advancedrocketry.travel": "Paikallinen hinta etäisyyden mukaan · tähtienvälinen 500", // AI翻译
+  "viewer.advancedrocketry.burn": "%s tikkiä nopeudella %s FE/t", // AI翻译
+  "viewer.advancedrocketry.black_hole": "Vaatii kiertoradan mustan aukon ympärillä", // AI翻译
+  "viewer.advancedrocketry.other": "Muut esineet käyttävät oletuskestoa", // AI翻译
+  "viewer.advancedrocketry.gas": "Valitse yksi kaasu · tuotto riippuu säiliöistä", // AI翻译
+  "viewer.advancedrocketry.default_loot": "Avaruuslaserin oletussaalislista", // AI翻译
+  "viewer.advancedrocketry.ore": "Osuus malmivalikoimasta %s · putoaa louhittaessa", // AI翻译
+  "viewer.advancedrocketry.empty": "Tyhjä malmivalikoima · vain mukulakivi", // AI翻译
+  "viewer.advancedrocketry.laser": "Oletustodennäköisyydet · 90%% mukulakivi, 10%% malmit", // AI翻译
+  "viewer.advancedrocketry.loot": "Loitsuton timanttihakku · saalislista pätee", // AI翻译
+  "viewer.advancedrocketry.panel": "Perus +4 FE/t · suuri +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "Valinnainen akku tai yhteensopiva tyhjä tietoyksikkö", // AI翻译
+  "viewer.advancedrocketry.modules": "Enintään 6 moduulia, vähintään 1 aurinkopaneeli", // AI翻译
+  "viewer.advancedrocketry.example": "Esimerkki yhdellä perusaurinkopaneelilla", // AI翻译
+  "viewer.advancedrocketry.bound": "Yhdistetty valittuun satelliittiin", // AI翻译
+  "viewer.advancedrocketry.binding": "Valitse omistamasi satelliitti", // AI翻译
+  "viewer.advancedrocketry.chip": "Kirjoita satelliitin tunnus sirulle", // AI翻译
+  "viewer.advancedrocketry.scanner": "Vaatii malmikartoitussatelliitin", // AI翻译
+  "viewer.advancedrocketry.biome": "Vaatii biomimuutossatelliitin", // AI翻译
+  "block.advancedrocketry.enriched_lava": "Rikastettu Laava" // 复用已有翻译
 }

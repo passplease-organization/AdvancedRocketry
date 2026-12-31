@@ -21,8 +21,8 @@ import passplease.advancedRocketry.multiblock.Projection;
 
 /**
  * Server-side tests for the holographic projector selection menu and item data.
- * Client preview rendering, layering, material list rendering and Create cannon integration
- * are outside the static server suite.
+ * Create integration is covered by CreateProjectorGameTests when installed.
+ * Actual preview rendering, layering and material list rendering require a client.
  */
 @GameTestHolder(GameTestSupport.TEST_NAMESPACE)
 @PrefixGameTestTemplate(false)

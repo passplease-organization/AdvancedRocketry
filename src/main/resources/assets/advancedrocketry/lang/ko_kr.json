@@ -1,0 +1,1522 @@
+// 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
+// 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
+{
+  "advancedrocketry.ponder.tag.industry": "산업 가공", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "금속을 가공하고 판을 압연하며 웨이퍼를 회로로 바꿉니다.", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "유체 및 추진제", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "물을 펌프질하고 기체를 분리하며 다양한 로켓 엔진에 연료를 공급합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "대기와 생존", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "선실을 밀폐하고 산소를 보충하여 진공과 폭풍에 대비하세요.", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "로켓 설계 및 조립", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "모터와 탱크를 고르고 유도 장치와 좌석을 설치한 뒤 발사대를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "발사 및 물류", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "발사 설비를 연결하고 로켓을 출격시키며 화물과 승객을 수송합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "탑재물 및 무인 임무", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "위성과 정거장 모듈을 배치하거나 채굴선 및 가스 수집선을 보내세요.", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "우주 정거장 건설", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "모듈을 포장해 도킹한 뒤 궤도, 중력, 회전을 조정합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "성도와 워프", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "천체를 발견하고 목적지를 설정하며 정거장을 워프시키세요.", // AI翻译
+  "advancedrocketry.ponder.tag.research": "위성과 연구", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "연구를 수집·전송하고 위성을 운영하며 궤도에서 채굴하고 행성을 테라포밍합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.power": "전력 생산", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "태양광, 위성 또는 블랙홀로 기지에 전력을 공급하세요.", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "첫 판 압착하기", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "흑요석, 알루미늄 블록, 판 압착기를 쌓으세요.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "레버로 판 압착기에 전력을 공급하면 아래 블록이 압착됩니다.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "알루미늄 블록 하나로 판 네 개가 나옵니다. 바닥에는 흑요석을 사용하세요.", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "철 주괴를 막대로 가공하기", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "두 포트 모두 같은 쪽 끝에 있습니다. 위쪽 포트로 넣고 아래쪽 포트에서 꺼내세요.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "입력 쪽에서 철 주괴를 넣고 전력을 공급하세요.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "선반은 주괴를 소모하고 철 막대 두 개를 출력합니다.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "회로판 자르기", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "절단기 안에서는 톱날이 절단을 담당합니다.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "아이템 입력구에 고급 회로판 하나를 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "절단을 마치면 고급 회로가 하나가 아니라 네 개 나옵니다.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "실리콘 단결정 키우기", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "입력구에 실리콘 주괴와 실리콘 조각을 모두 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "입력구에 실리콘 주괴 하나와 실리콘 조각 하나를 넣고 전력을 공급하세요.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "결정이 자라 출력구에 실리콘 단결정 하나가 나타납니다.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "수소와 산소 분리하기", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "전기분해 장치 뒤쪽의 유체 입력구에 물을 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "전력을 공급해 물을 수소와 산소로 분해하세요.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "기체는 따로 모으세요. 파이프를 연결하기 전에 각 포트에 어떤 기체가 있는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "물 보조 압연", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "유체 포트가 비어 있는 상태에서 아이템 포트로 알루미늄 주괴를 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "유체 포트에 물을 공급하세요. 압연에는 물과 알루미늄 주괴가 모두 필요합니다.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "알루미늄 판이 나올 때 물이 소모됩니다. 멈추면 유체 게이지를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "식각용 렌즈 찾기", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "구조물에 있는 레이저는 제작에 필요한 렌즈가 아닙니다.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "금 판, 레드스톤 가루, 웨이퍼 네 개를 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "제작에 적합한 렌즈를 촉매 슬롯에 넣으면 기본 회로판 두 개가 나옵니다.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "회로판 조립하기", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "필요한 재료는 세 가지입니다: 금 주괴, 레드스톤 블록, 웨이퍼.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "이 제작에는 레드스톤 블록 하나를 온전히 사용하세요. 레드스톤 가루로는 되지 않습니다.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "조립을 마치면 고급 회로판이 나와 절단기에 넣을 수 있습니다.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "로켓 연료 만들기", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "수소 라인, 산소 라인, 빈 연료 탱크를 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "두 기체를 각각의 유체 입력구로 넣고 출력할 공간을 남겨 두세요.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "수소 10 mB와 산소 10 mB로 로켓 연료 20 mB가 만들어집니다.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "농축 용암 가공하기", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "농축 용암 한 양동이를 유체 입력구에 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "가공된 양동이마다 일반 용암 한 양동이가 유체 출력구로 나옵니다.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "기본 제작에서는 조각을 네 번 추첨합니다. 금보다 철이 더 흔합니다.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "첫 강철 제련하기", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "폭발 벽돌로 외벽을 만드세요. 위쪽에서 전력을 공급하고 입출력용 아이템 포트를 설치하세요.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "철 주괴 하나와 목탄 하나를 넣으세요. 석탄은 여기서 작동하지 않습니다.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "제련이 끝나면 아이템 출력구에서 강철 주괴 하나를 꺼내세요.", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "웅덩이에서 유체 퍼내기", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "펌프는 물 웅덩이 위에 있고 근처에 받는 탱크가 있습니다.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "펌프에 전력을 공급하고 바로 아래에 액체가 있는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "액체는 위로 끌어올려져 펌프에 저장된 뒤 탱크로 밀려 나갑니다.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "가압 탱크 채우기 및 비우기", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "빈손으로 탱크를 우클릭해 여세요.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "위쪽 슬롯에 물 양동이를 넣으세요. 아래쪽에서 빈 양동이를 꺼내세요.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "왼쪽 게이지에 마우스를 올려 유체와 양을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "메뉴를 닫고 빈 양동이로 탱크를 우클릭해 물을 퍼내세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "밀폐된 선실에 산소 공급하기", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "진공 속 밀폐된 선실의 벽 한쪽에 산소 배출구가 설치되어 있습니다.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "배출구에 전력과 산소를 공급하고 작동시킨 뒤 공간 검사가 끝날 때까지 기다리세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "배출구가 작동하는 동안 강조 표시된 내부 공기 칸은 호흡 가능한 상태로 유지됩니다.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "선실 누출 찾기", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "전력과 산소가 충분한 같은 선실에서 시작하세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "이 벽은 선실 공기와 맞닿아 있습니다. 벽을 제거하면 진공으로 통하는 길이 열립니다.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "틈을 막고 새 검사를 기다리세요. 선실에 공기가 없다면 전력과 산소를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "정화기 유지 관리", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "산소 배출구 옆에 정화기를 위한 공간 한 칸을 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "정화기를 배출구에 붙여 놓고 사용 가능한 탄소 카트리지를 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "소진된 카트리지를 교체하세요. 서버에서 소모품 요구 사항을 비활성화할 수도 있습니다.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "대기 변화 시 레드스톤 작동시키기", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "탐지기는 주변 공기를 감시하며 레드스톤 램프 옆에 있습니다.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "인터페이스에서 목표 대기를 선택하세요. 일치하는 공기가 있으면 램프가 켜집니다.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "목표를 다시 변경하면 램프도 따라가 선택한 기체를 확인해 줍니다.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "벽을 통과하는 덕트 밀폐하기", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "유리는 파이프가 벽을 통과하는 지점을 표시합니다. 이 칸 주위에 실러를 설치하세요.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "파이프 실러는 중앙의 상하좌우에 놓아 서로 마주 보는 두 쌍을 만듭니다.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "한쪽을 치우면 중앙 틈이 밀폐되지 않습니다. 다시 설치하면 벽이 다시 밀폐됩니다.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "에어록 문을 돌릴 때 밀폐되는 방식", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "두 블록으로 이루어진 완성된 에어록 문이 일직선 벽에 설치되어 있습니다.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "닫혀 있을 때는 문의 왼쪽과 오른쪽 벽 블록을 밀폐 판정에 사용합니다.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "열려 있으면 판정이 앞과 뒤로 이동합니다. 모서리 벽과 어긋난 틀은 다르게 판정됩니다.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "우주복 부품 설치하기", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "우주복 부위를 작업대에 올려놓고 열리는 부품 슬롯을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "해당 부위와 호환되는 부품을 넣은 뒤 우주복을 다시 꺼내세요.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "우주복을 다시 넣으면 부품은 남아 있고, 호환되지 않는 부위에는 슬롯이 없습니다.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "패드에서 우주복 충전하기", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "우주복을 채우기 전에 충전 패드에 산소를 채우세요.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "먼저 패드에 산소를 공급한 다음 충전 가능한 장비를 착용하고 그 위에 서세요.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "패드의 예비량은 줄고 우주복의 산소는 늘어납니다. 가득 차면 내리세요.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "역장 확장하기", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "투사기는 단단한 벽으로 막힌 열린 통로를 향하고 있습니다.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "레드스톤 신호를 주면 역장이 벽에 닿을 때까지 앞으로 확장됩니다.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "신호를 끄면 역장이 먼 쪽 끝부터 물러납니다.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "테르마이트 횃불 다시 켜기", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "서 있는 이 테르마이트 횃불은 꺼져 있어 빛을 내지 않습니다.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "꺼진 횃불에 부싯돌과 부시를 사용하면 불꽃과 빛이 돌아옵니다.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "벽에 붙은 테르마이트 횃불도 부싯돌과 부시로 다시 켤 수 있습니다.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "전기 버섯의 폭풍 빛", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "폭풍 바이옴의 뜨거운 땅에서 전기 버섯은 악천후를 기다립니다.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "식물 주변의 전호를 지켜보세요. 식물 번개가 활성화되어 있으면 비 오는 날에도 방전이 나타날 수 있습니다.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "이 섬광은 버섯 근처의 무작위 위치에 떨어지며 피해를 주지 않습니다.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "스캔 영역 정의하기", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "직사각형 바닥을 채우세요. 조립기는 바닥보다 한 블록 위에 뒤쪽을 바닥 쪽으로 향하게 두세요.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "바닥 안에 구멍이 하나라도 있으면 유효한 스캔이 되지 않습니다.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "바닥 높이에서 바닥 옆에 탑을 세우세요. 최소 네 블록 높이로 지으세요. 가장 높은 탑이 스캔 상한을 정합니다.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "스캔에서 조립된 로켓까지", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "아래에서 위로 모터, 연료 탱크, 유도 컴퓨터, 좌석을 설치하세요.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "조립기에 전력을 공급하고 스캔하세요. 빌드를 선택하기 전에 추력과 연료 용량을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "빈손으로 탑승하세요. 다시 스캔하면 대기 중인 로켓의 성능이 표시됩니다. 다시 조립하기 전에 바닥을 치우세요.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "단일 추진제 추진", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "노즐을 아래로 향하게 하고 스캔 영역 안에서 엔진에 맞는 연료 탱크를 연결하세요.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "모터를 교체하고 다시 스캔해 추력과 연료 수치를 비교하세요.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "조립된 로켓에 로켓 연료를 채우세요. 모터 아래에는 공기나 발사대를 두세요.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "이종 추진제용 별도의 탱크 두 개", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "이종 추진제 모터에는 두 가지 추진제가 필요합니다. 수소용 연료 탱크부터 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "산소용 산화제 탱크를 따로 추가하세요.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "고급 이종 추진제 모터에도 두 종류의 탱크가 모두 필요합니다.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "핵 추진의 추력 한계", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "핵 열추진 모터는 수소로 작동합니다. 모터 바로 위에 핵심을 쌓으세요.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "핵심은 모터나 다른 핵심 바로 위에 있을 때만 기여합니다.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "핵 탱크를 설치하세요. 추가 핵심은 모터가 자체 추력 한계에 도달할 때까지만 도움이 됩니다.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "크리에이티브 모드 테스트 비행", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "테스트 패드에서 크리에이티브 모터가 일반 모터 옆에 있습니다.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "크리에이티브 탭에서 크리에이티브 모터를 고르고 스캔하기 전에 설치된 모델을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "스캔 줄에 연료 사용량이 표시되지 않으며, 크리에이티브 테스트 전용입니다.", // AI翻译
+  "advancedrocketry.ponder.seat.header": "승무원용 좌석 남겨 두기", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "땅에서 좌석을 우클릭해 앉아 보세요.", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "유인 로켓 안에 좌석을 설치하고 스캔할 때 승무원 위치를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "빈손으로 조립된 로켓을 우클릭해 탑승하세요. 첫 번째 승객이 점프를 누르면 카운트다운이 시작됩니다.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "유도 컴퓨터에서 목적지 읽기", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "유도 컴퓨터는 칩에서 목적지를 읽습니다. 빈 행성 칩에는 좌표가 없습니다.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "칩을 넣고 목적지 이름을 확인하세요. 칩을 바꿔 목표를 다시 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "근거리 궤도 배송이라면 유도 컴퓨터를 두고 칩 슬롯을 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "위성 베이에 탑재물 적재하기", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "조립하기 전에는 로켓 스택 안에 위성 베이가 보입니다.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "베이를 열어 완성된 위성을 적재하고, 대응하는 제어 칩은 지상에 두세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "궤도에서 탑재물을 분리한 뒤 지상의 대응 칩으로 돌아가세요.", // AI翻译
+  "advancedrocketry.ponder.drill.header": "소행성 채굴선 설정하기", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "채굴선에 드릴, 유도 컴퓨터, 화물 공간을 장착하세요.", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "드릴을 설치하고 화물 공간을 남긴 뒤 유도 컴퓨터에 유효한 소행성 목표를 지정하세요.", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "소행성 칩을 확인하고 귀환 항해에 충분한 화물 용량을 남겨 두세요.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "전개형 정찰기 프레임 만들기", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "너비를 위해 조립기 양옆으로 탑 블록을 늘리세요. 바로 위에는 수직 기둥을 세우세요.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "최소 세 블록 위로 쌓으세요. 꼭대기에서 뒤로 최소 두 블록 이어지는 들보를 설치하세요.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "측면 팔은 합쳐서 최소 두 블록이어야 합니다. 들보 아래 조립기 뒤에 기체를 만드세요.", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "수집할 기체 선택하기", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "가스 행성 궤도에서는 프레임에 흡입구와 저장 공간이 포함됩니다.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "수집 가능한 기체를 넘겨 보며 이름을 확인한 뒤 스캔하고 조립하세요.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "목록이 비어 있다면 정거장이 가스 행성을 공전하고 있는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "정거장 모듈 포장하기", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "발사대 위에 모듈을 지으세요. 스캔해 크기와 블록 수를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "새 정거장에는 위성 베이와 빈 정거장 칩을 넣으세요. 출력 슬롯 두 개는 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "포장하면 구조물이 패드에서 제거됩니다. 완성된 모듈을 로켓에 실어 배달하세요.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "로켓으로 연료 보내기", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "조립된 로켓이 연료 보급소 근처에서 대기하며, 보급소에는 맞는 연료가 들어 있습니다.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "설비를 로켓에 연결하고 전력과 연료 종류를 확인한 뒤 급유를 시작하세요.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "로켓 게이지가 올라가는 동안 보급소가 비워지는 것을 지켜보세요. 출력 신호는 설정 가능합니다.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "모니터링 스테이션에서 발사하기", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "모니터링 스테이션은 발사 준비가 된 로켓과 연결되어 있습니다.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "연결된 로켓을 확인하고 레드스톤 입력 설정을 점검하며 패드 주변을 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "모니터링 스테이션에서 발사 명령을 보내기 전에 발사 구역을 치우세요.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "화물 적재 및 하역 방향", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "로켓 안의 상자와 통은 화물을 보관합니다. 위성 베이는 전개형 탑재물용입니다.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "로더는 아이템을 로켓으로 밀어 넣고 언로더는 밖으로 꺼냅니다.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "전송 방향을 설정하고 로켓과 목적지에 빈 슬롯이 있는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "유체 화물 운송하기", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "유체 화물을 운반하기 위해 로켓에 가압 탱크를 설치하세요. 여기서는 물을 운송합니다.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "지상 탱크에서 화물칸을 채우고 도착하면 다른 탱크로 내리세요.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "유체 화물에는 이 로더를 사용하세요. 추진 탱크는 연료 보급소에서 채우세요.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "항법 칩 자동 제거하기", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "접근 해치는 회수 컨테이너 옆의 유도 컴퓨터와 연결됩니다.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "칩 카테고리를 고르고 자동 모드와 출력 면을 확인한 뒤 배출 버튼을 시험해 보세요.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "설정한 쪽에 수집 컨테이너를 놓아 배출된 칩을 받으세요.", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "착륙 패드 이름 짓기", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "비교를 위해 같은 정거장에 착륙 패드 두 개가 있습니다.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "패드 하나의 인터페이스를 열고 알아보기 쉬운 이름을 지어 주세요.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "목적지를 고를 때 알아볼 수 있도록 각 패드에 뚜렷한 이름을 붙이세요.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "우주 엘리베이터 호출하기", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "지상과 정거장 양쪽 끝에 완전한 엘리베이터 터미널을 각각 하나씩 지으세요.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "양쪽 끝을 연결하고 전력과 캐빈 채널을 확인한 뒤 호출 버튼을 누르세요.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "탑승하기 전에 캐빈이 도착할 때까지 기다린 뒤 반대쪽 끝까지 따라가세요.", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "일괄 발사 조건 설정하기", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "보내는 쪽을 들어오는 화물을 받을 공간이 있는 받는 쪽과 연결하세요.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "목적지를 연결하고 최소 배치 수량과 레드스톤 조건을 설정하세요.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "보내는 쪽은 한 배치 분량의 아이템이 모일 때까지 기다립니다.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "번호로 두 모듈 도킹하기", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "정거장을 확장하기 전에 새 모듈에 도킹 포트를 설치하세요.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "설치된 포트의 고유 번호를 적어 두고, 그 번호를 들어오는 모듈의 목표 칸에 입력하세요.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "이음매가 맞을 때까지 포트 법선 방향으로 정렬하세요. 목표 번호가 틀리면 도킹이 거부됩니다.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "정거장 고도 변경하기", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "패널에는 정거장의 초기 궤도 고도가 표시됩니다.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "먼저 작은 단위로 목표를 조정한 다음, 더 큰 단위로 차이를 벌리세요.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "초기 고도, 목표 고도, 실제 고도를 비교하세요. 한 번 클릭한다고 정거장이 즉시 이동하지는 않습니다.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "정거장 중력 조정하기", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "중력 제어기는 정거장 전체의 중력을 설정합니다.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "현재 값을 읽고, 더하기와 빼기로 목표를 설정한 뒤 모드를 확인하고 수치를 지켜보세요.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "조정 후 현재 수치를 지켜보세요. 중력은 목표에 서서히 가까워집니다.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "정거장 방향 조정하기", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "고정되지 않은 정거장은 세 축을 중심으로 회전할 수 있습니다.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "각 축의 조작부로 시간당 회전수를 설정하세요. 부호를 바꾸면 방향이 반전됩니다.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "재설정하면 세 목표 속도가 모두 0이 됩니다. 정거장은 서서히 회전을 멈춥니다.", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "워프 코어 연료 보급하기", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "정거장의 워프 코어는 형성되었지만 공유 연료 비축량이 가득 차지 않았습니다.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "태그 호환 딜리튬을 아이템 입력구로 넣고 공유 비축량을 지켜보세요.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "모니터에서 증가량을 확인하세요. 한 몫도 들어가지 않으면 입력물이 유지됩니다.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "워프 목표 선택 및 확인하기", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "정거장에는 충전된 워프 코어와 목적지를 기다리는 모니터가 있습니다.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "성도에서 알려진 목표를 고르고 현재 천체, 목표, 연료를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "점프를 확인하세요. 모니터에서 이동 상태와 도착 후 새 궤도를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "워프 목표 검색 및 학습하기", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "거리, 질량, 조성 데이터를 모아 새 행성을 탐색하세요.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "데이터 유닛에서 연구를 불러오세요. 검색을 시작하기 전에 빈 행성 칩을 넣으세요.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "목적지가 적힌 행성 칩이 이미 있나요? 학습을 눌러 알려진 목표에 추가하세요.", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "성도에서 천체 선택하기", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "우클릭으로 성도를 열고 행성과 위성을 둘러보세요.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "천체를 열어 이름을 확인하고 선택하세요. 위로 돌아가 다른 목표를 고르세요.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "목적지를 고른다고 점프가 시작되지는 않습니다. 워프 모니터에서 점프를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "홀로그램 항성계 둘러보기", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "우클릭으로 홀로그램 지도 조작부를 여세요.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "화면을 확대·축소하고 모드를 전환하세요. 뒤로 가기를 눌러 위로 돌아가 목록에서 별을 찾으세요.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "한 단계 뒤로 돌아가 다른 천체를 고르세요.", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "행성에 비콘 표시하기", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "유효한 행성에 비콘을 세우고 좌표를 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "비콘을 활성화해 행성에서의 위치를 등록하세요.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "비콘을 비활성화하면 등록된 위치가 제거됩니다.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "지역 중력 구역 보기", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "중력 장치로 그 근처에 저중력 구역을 만드세요.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "범위와 중력 값을 설정한 뒤 한 물체는 안으로, 하나는 밖에 두세요.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "설정한 구역 밖에서는 다시 현지 중력이 적용됩니다.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "관측 위성 조립하기", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "기능 슬롯에 광학 센서를 넣어 위성의 용도를 선택하세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "전력, 저장, 데이터 부품을 추가하고 출력 슬롯을 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "조립한 뒤 불이 켜진 속성을 확인하고 위성 유형과 ID를 읽으세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "위성 식별 정보 쓰기", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "완성된 위성과 적절한 빈 캐리어를 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "위성 ID를 캐리어 목록과 비교하고 쓰기 기능을 사용하세요.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "두 아이템에서 식별 정보를 확인하고 발사 전에 지상 관제 매체를 보관하세요.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "배치된 위성 연결하기", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "전력이 공급된 터미널이 배치된 위성의 칩을 근처에 두고 대기합니다.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "대응하는 칩을 넣고 연결한 뒤 목표와 상태를 읽으세요.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "연구를 저장하기 전에 데이터 유닛을 준비하세요. 파괴는 위성을 없애므로 신중히 사용하세요.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "천문대 부지 찾기", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "지상 천문대에는 열린 하늘이 필요합니다. 이 지붕이 컨트롤러 위의 시야를 가립니다.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "위쪽 하늘을 치우고 비 없는 밤에 장치를 작동하세요. 우주 정거장에는 별도의 조건이 있습니다.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "하늘이 열린 천문대는 거리, 질량, 조성 데이터를 수집합니다.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "소행성 목표를 칩에 쓰기", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "연구 데이터와 빈 소행성 칩을 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "후보 목표를 스캔하고 화살표로 페이지를 넘겨 하나를 고른 뒤 출력구를 비워 두세요.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "목표를 소행성 칩에 쓰고 행성 분석기로 가져가세요.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "소행성 연구 데이터 완성하기", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "기록된 칩을 주 슬롯에 넣고 세 종류의 데이터 유닛을 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "데이터 유닛을 맞는 채널에 분배하고 각 채널을 차례로 활성화하세요.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "연구 바 세 개가 모두 채워질 때까지 기다린 뒤 출력 슬롯에서 칩을 꺼내세요.", // AI翻译
+  "advancedrocketry.ponder.databus.header": "연구 포인트 저장 및 불러오기", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "데이터 버스와 데이터 유닛은 각자의 연구 포인트 값으로 시작합니다.", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "불러오기로 포인트를 버스로 옮긴 다음 저장으로 유닛에 다시 기록하세요.", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "전송이 멈추면 데이터 유형과 수신 측의 여유 용량을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "연구 데이터 무선 전송하기", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "같은 월드에 송수신기 두 대가 있으며, 각각 연구 인터페이스에 연결되어 있습니다.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "네트워크를 연결하고 송신원은 보내기, 대상은 받기로 설정한 뒤 둘 다 활성화하세요.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "보내는 쪽은 후면 포트에서 데이터를 가져옵니다. 받는 쪽은 자신의 후면 포트로 데이터를 내보냅니다.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "궤도에서 바이옴 읽기", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "행성 궤도의 정거장이 바이옴 스캐너로 아래를 내려다봅니다.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "컨트롤러 아래 네 블록부터 세로줄을 비워 두세요. 스캔 전에 워프가 끝날 때까지 기다리세요.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "경로를 막으면 장애물 메시지가 표시됩니다. 가스 행성은 스캔이 적용되지 않는다고 알려 줍니다.", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "행성 대기 조정하기", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "테라포밍이 가능한 행성을 고르고 구조물에 전력을 공급한 뒤 변환 위성 칩을 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "맞는 바이옴 변환 칩을 넣고 설정에 따라 질소와 산소를 공급한 뒤 올리기 또는 내리기를 선택하세요.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "각 주기 후 기압을 확인하세요. 진행이 멈추면 유체 공급과 기압 한계를 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "궤도 레이저 채굴 재개하기", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "정거장에 궤도 레이저 드릴을 설치하고 출력구에 광석을 둘 공간을 남기세요.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "목표, 전력, 출력 공간을 확인한 뒤 정지 원인을 해소하세요.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "드릴을 재설정하기 전에 막힌 출력구를 치우세요. 어떤 광석을 얻을 수 있는지는 목표에 따라 달라집니다.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "전력이 생산되지 않는 이유 찾기", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "이 태양광 발전기 위의 돌이 햇빛을 막아 발전을 방해합니다.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "패널을 열어 발전 상태를 확인한 뒤 지붕을 치우고 햇빛을 기다리세요.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "하늘이 맑으면 발전기는 낮 동안 전력을 생산합니다. 저장된 에너지는 밤에도 사용할 수 있습니다.", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "유효 배열 패널 계산 중", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "컨트롤러 뒤쪽으로 패널을 확장하세요. 형성된 배열 안의 패널만 계산됩니다.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "유효한 배치로 패널을 확장하고 컨트롤러를 활성화한 뒤 햇빛을 가리지 마세요.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "출력이 낮다면 감지된 패널 수와 햇빛이 닿는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "위성으로부터 전력 수신 중", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "이 천체용 마이크로파 위성 칩과 수신 배열을 준비하세요.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "맞는 칩을 넣고 수신기를 활성화하며, 수신 구역을 비워두세요.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "전력이 오지 않는다면 칩과 연결된 위성이 이 천체를 공전하는지 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "블랙홀 궤도에서 전력 생성 중", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "블랙홀 궤도의 우주정거장에는 생성된 에너지를 저장할 공간이 남아 있습니다.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "소모 아이템을 입력구에 공급하고 장치를 활성화한 뒤 소비량과 지속 시간을 확인하세요.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "일반 궤도에서는 출력이 없습니다. 연소 시간은 현재 설정에 따라 달라집니다.", // AI翻译
+  "item.advancedrocketry.holoprojector": "홀로 프로젝터", // AI翻译
+  "gui.advancedrocketry.projector.hint": "웅크린 채 공중을 우클릭하여 기계를 선택하세요", // AI翻译
+  "gui.advancedrocketry.projector.materials": "재료", // AI翻译
+  "gui.advancedrocketry.projector.machines": "기계", // AI翻译
+  "gui.advancedrocketry.projector.choice": "슬롯당 하나. 가장 높은 등급부터.", // AI翻译
+  "gui.advancedrocketry.projector.missing": "템플릿에 사용할 수 없는 부품이 있습니다", // AI翻译
+  "gui.advancedrocketry.projector.layer": "레이어 %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "모든 레이어", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "크리에이티브 로켓 엔진", // AI翻译
+  "gui.advancedrocketry.builder.scan": "스캔", // AI翻译
+  "gui.advancedrocketry.builder.build": "건설", // AI翻译
+  "gui.advancedrocketry.builder.size": "건설 영역  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "질량 %s   추력 %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "조립 준비 완료", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "발사대에 로켓이 있습니다. 건설하려면 이동하세요.", // AI翻译
+  "message.advancedrocketry.scan.occupied": "발사대가 점유 중입니다. 조립된 로켓의 성능을 표시합니다.", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "스캔에 실패했습니다. 채팅을 확인하세요.", // AI翻译
+  "gui.advancedrocketry.builder.idle": "대기 중", // AI翻译
+  "gui.advancedrocketry.builder.paused": "전력 부족", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "속도 ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "%s의 팩을 생성했습니다. 하위 항목을 추가하기 전에 재시작하세요.", // AI翻译
+  "commands.advancedrocketry.body.restored": "%s을(를) 복원했습니다. 팩을 불러오려면 재시작하세요.", // AI翻译
+  "commands.advancedrocketry.body.undone": "%s 삭제를 취소했습니다.", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s은(는) 정상 종료 시 영구적으로 제거됩니다. 취소하려면 종료 전에 delete <id> undo를 사용하세요. 변경 사항에 추가 재시작이 필요할 수 있습니다.", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s은(는) 정상 종료 시 보관됩니다. 취소하려면 종료 전에 delete <id> undo를 사용하세요. 변경 사항에 추가 재시작이 필요할 수 있습니다.", // AI翻译
+  "commands.advancedrocketry.body.error": "%2$s 때문에 %1$s을(를) 처리할 수 없습니다", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "천체 관리 기능을 사용할 수 없습니다.", // AI翻译
+  "commands.advancedrocketry.delete.warn": "%s 삭제 전에 이 차원을 떠나세요. 로그아웃하거나 종료하면 스폰 지점으로 돌아갑니다.", // AI翻译
+  "commands.advancedrocketry.delete.purge": "%s을(를) 삭제하면 이 월드가 지워집니다. 아이템을 챙기고 떠나세요. 로그아웃하거나 종료하면 스폰 지점으로 돌아갑니다.", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — 블록을 손에 들고 사용하세요. 기본값은 밀폐 강제입니다. deny로 비밀폐를 강제하거나 reset으로 일반 검사를 복원하세요. 이 저장의 모든 차원이 같은 규칙을 공유합니다. 통풍구는 서버 틱마다 하나씩 점진적으로 갱신됩니다.", // AI翻译
+  "commands.advancedrocketry.seal.hold": "주 손에 블록 아이템을 들고 있으세요.", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "이 저장의 밀폐 규칙이 로드되지 않았습니다.", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "이 블록의 규칙에 변경이 없습니다. 갱신이 필요하지 않습니다.", // AI翻译
+  "commands.advancedrocketry.seal.allow": "밀폐 강제", // AI翻译
+  "commands.advancedrocketry.seal.deny": "비밀폐 강제", // AI翻译
+  "commands.advancedrocketry.seal.reset": "일반 검사 복원", // AI翻译
+  "commands.advancedrocketry.seal.changed": "이 저장의 모든 차원에서 %1$s을(를) 갱신했습니다(%2$s). 밀폐된 방은 서버 틱마다 하나씩 갱신됩니다. 열린 공간이나 움직이는 공간의 통풍구는 스스로 다시 검사합니다.", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — 기본 대상은 자신입니다. 0을 사용하면 환경 중력으로 복원합니다.", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — 서버 작업 디렉터리의 BiomeDump.txt를 정렬된 바이옴 ID로 덮어씁니다.", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — 들고 있는 데이터 유닛 또는 소행성 칩에 데이터를 설정합니다. amount를 생략하면 가득 채웁니다.\n종류: %2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — 접속 중인 플레이어 한 명을 당신의 차원과 위치로 데려옵니다.", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — 현재 높이에서 위쪽으로 공기 블록 두 칸을 찾습니다.\n/%1$s goto station <dimension ID> <station ID> — 해당 차원의 완성된 우주정거장으로 이동합니다.", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — 완성된 우주정거장의 항법 칩을 지급합니다. 기본 대상은 자신입니다.", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — 행성과 그 차원 연결을 표시합니다. 하이픈은 연결 없음을 뜻합니다.\n/%1$s planet get [planet ID] <property> — 기본값은 이 차원에 연결된 행성입니다.\n읽기 전용 속성: %2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\n레벨 4가 필요합니다. 슬래시 없는 namespace:path를 사용하세요. force는 하위 항목을 포함합니다. force force는 이 저장의 외부 종속성도 비활성화합니다. purge는 관리 데이터를 영구적으로 제거합니다.", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — 항성 ID, 이름, 행성 수를 표시합니다.\n/%1$s star get <temp|pos|planets> <star ID> — 온도, 좌표 또는 직접 공전하는 행성을 표시합니다.\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — 공백이 있는 이름은 따옴표로 묶으세요. 태양은 100입니다.\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\n레벨 4가 필요합니다. 슬래시 없는 namespace:path를 사용하세요. force는 하위 항목을 포함합니다. force force는 이 저장의 외부 종속성도 비활성화합니다. purge는 관리 데이터를 영구적으로 제거합니다.", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  행성: %3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "이 아이템에는 연구 데이터 용량이 없습니다", // AI翻译
+  "commands.advancedrocketry.travel.failed": "텔레포트 실패", // AI翻译
+  "block.advancedrocketry.unlit_torch": "꺼진 횃불", // AI翻译
+  "block.advancedrocketry.unlit_wall_torch": "꺼진 횃불", // AI翻译
+  "item.advancedrocketry.unlit_torch": "꺼진 횃불", // AI翻译
+  "block.advancedrocketry.unlit_lantern": "꺼진 랜턴", // AI翻译
+  "commands.advancedrocketry.torch.changed": "이 저장에서 %2$s의 산소 규칙(%1$s)을 갱신했습니다. 로드된 청크는 일괄로 검사됩니다.", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — 들고 있는 블록의 산소 규칙을 설정합니다. 기본은 add, remove로 제외, reset으로 태그와 설정을 복원합니다.", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — 들고 있는 블록의 산소 규칙을 설정합니다. 기본은 add, remove로 제외, reset으로 태그와 설정을 복원합니다.\n/%1$s addsolidblockoverride [allow|deny|reset] — 이 저장에서 들고 있는 블록의 밀폐 규칙을 설정합니다\n/%1$s help — 도움말 표시\n/%1$s setgravity <multiplier> [target] — 0을 사용하면 환경 중력으로 복원합니다\n/%1$s filldata <type> [amount] — 기본값은 용량\n/%1$s dumpbiomes — BiomeDump.txt로 내보냅니다\n/%1$s fetch <player> — 플레이어를 당신에게 데려옵니다\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — 항법 칩을 지급합니다\n/%1$s planet list | get [planet] <property> (/%1$s planet help 참고)\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — 천체 생성, 삭제, 복원", // AI翻译
+  "commands.advancedrocketry.data.hold": "주 손에 데이터 유닛 또는 소행성 칩을 들고 있으세요", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "이 아이템은 해당 데이터 유형을 저장할 수 없습니다", // AI翻译
+  "commands.advancedrocketry.data.set": "%s을(를) %s(으)로 설정했습니다", // AI翻译
+  "commands.advancedrocketry.dump.failed": "BiomeDump.txt를 쓸 수 없습니다", // AI翻译
+  "commands.advancedrocketry.dump.done": "%s개의 바이옴 ID를 BiomeDump.txt에 기록했습니다", // AI翻译
+  "commands.advancedrocketry.planet.missing": "알 수 없는 행성이거나 이 차원에 연결된 행성이 없습니다", // AI翻译
+  "commands.advancedrocketry.star.missing": "알 수 없는 항성", // AI翻译
+  "commands.advancedrocketry.station.missing": "이 차원에 해당 ID의 완성된 우주정거장이 없습니다", // AI翻译
+  "commands.advancedrocketry.station.full": "받는 사람의 인벤토리가 가득 찼습니다", // AI翻译
+  "commands.advancedrocketry.station.given": "%s에게 %s 우주정거장(%s)의 칩을 지급했습니다", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "목적지가 범위를 벗어났거나 텔레포트할 공간이 없습니다", // AI翻译
+  "commands.advancedrocketry.travel.done": "%s을(를) %s(으)로 텔레포트했습니다", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "%s의 환경 중력을 복원했습니다", // AI翻译
+  "commands.advancedrocketry.gravity.set": "%s의 중력 배율을 %s(으)로 설정했습니다", // AI翻译
+  "item.advancedrocketry.torch": "테르밋 횃불", // AI翻译
+  "item.advancedrocketry.oxygen_bucket": "산소 양동이", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "액체 산소 양동이", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "수소 양동이", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "질소 양동이", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "로켓 연료 양동이", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "농축 용암 양동이", // AI翻译
+  "item.advancedrocketry.iron_dust": "철 가루", // AI翻译
+  "item.advancedrocketry.gold_dust": "금 가루", // AI翻译
+  "item.advancedrocketry.silicon_dust": "규소 가루", // AI翻译
+  "item.advancedrocketry.copper_dust": "구리 가루", // AI翻译
+  "item.advancedrocketry.copper_nugget": "구리 조각", // AI翻译
+  "item.advancedrocketry.copper_rod": "구리 막대", // AI翻译
+  "item.advancedrocketry.tin_dust": "주석 가루", // AI翻译
+  "item.advancedrocketry.tin_ingot": "주석 주괴", // AI翻译
+  "item.advancedrocketry.tin_nugget": "주석 조각", // AI翻译
+  "item.advancedrocketry.steel_dust": "강철 가루", // AI翻译
+  "item.advancedrocketry.steel_ingot": "강철 주괴", // AI翻译
+  "item.advancedrocketry.steel_nugget": "강철 조각", // AI翻译
+  "item.advancedrocketry.steel_rod": "강철 막대", // AI翻译
+  "item.advancedrocketry.steel_gear": "강철 톱니바퀴", // AI翻译
+  "item.advancedrocketry.titanium_dust": "티타늄 가루", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "티타늄 주괴", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "티타늄 조각", // AI翻译
+  "item.advancedrocketry.titanium_rod": "티타늄 막대", // AI翻译
+  "item.advancedrocketry.titanium_gear": "티타늄 톱니바퀴", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "알루미늄 가루", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "알루미늄 주괴", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "알루미늄 조각", // AI翻译
+  "item.advancedrocketry.iridium_dust": "이리듐 가루", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "이리듐 주괴", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "이리듐 조각", // AI翻译
+  "item.advancedrocketry.iridium_rod": "이리듐 막대", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "티타늄 알루미나이드 가루", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "티타늄 알루미나이드 주괴", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "티타늄 알루미나이드 조각", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "티타늄 알루미나이드 막대", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "티타늄 알루미나이드 톱니바퀴", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "티타늄-이리듐 가루", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "티타늄-이리듐 주괴", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "티타늄-이리듐 조각", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "티타늄-이리듐 막대", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "티타늄-이리듐 톱니바퀴", // AI翻译
+  "block.advancedrocketry.tin_block": "주석 블록", // AI翻译
+  "block.advancedrocketry.titanium_block": "티타늄 블록", // AI翻译
+  "block.advancedrocketry.aluminum_block": "알루미늄 블록", // AI翻译
+  "block.advancedrocketry.iridium_block": "이리듐 블록", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "티타늄 알루미나이드 블록", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "티타늄-이리듐 블록", // AI翻译
+  "block.advancedrocketry.tin_ore": "주석 원석", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "심층암 주석 원석", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "알루미늄 원석", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "심층암 알루미늄 원석", // AI翻译
+  "block.advancedrocketry.iridium_ore": "이리듐 원석", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "심층암 이리듐 원석", // AI翻译
+  "block.advancedrocketry.rutile_ore": "루틸 원석", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "심층암 루틸 원석", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "딜리튬 원석", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "심층암 딜리튬 원석", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "오래가는 딜리튬 전원입니다. 아마 당신보다 오래 살 것입니다.", // AI翻译
+  "entity.advancedrocketry.hovercraft": "호버크래프트", // AI翻译
+  "facility.ar.button.power_toggle": "켜기 / 끄기", // AI翻译
+  "facility.ar.button.direction": "송신 / 수신", // AI翻译
+  "facility.ar.off": "끄기", // AI翻译
+  "facility.ar.on": "켜기", // AI翻译
+  "facility.ar.receive": "수신", // AI翻译
+  "facility.ar.send": "송신", // AI翻译
+  "facility.ar.radio": "네트워크 %s  %s  %s\n뒷면에 연구 포트", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\n데이터 유닛을 왼쪽에 넣고 오른쪽에서 꺼내세요.", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\n패드 위에 서서 산소 또는 수소를 보충하세요.", // AI翻译
+  "block.advancedrocketry.databus": "데이터 버스", // AI翻译
+  "facility.ar.recover": "위성 #%s 회수 (빈 격납고 필요)", // AI翻译
+  "facility.ar.biome_failed": "시작할 수 없습니다. 선택한 바이옴, 위성 충전량, 진행 중인 작업을 확인하세요.", // AI翻译
+  "facility.ar.biome_done": "연결된 바이옴 변환을 시작했습니다. 대체된 지형 블록 하나당 1 FE가 소모됩니다.", // AI翻译
+  "facility.ar.biome_excluded": "이 바이옴은 기록할 수 없습니다", // AI翻译
+  "facility.ar.biome_scan": "눈높이에서 바이옴 스캔", // AI翻译
+  "facility.ar.biome_link": "테라포밍을 활성화하고 위성 제작기에서 지역 바이옴 위성을 연결하세요", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "운영자만 이 위성을 파괴할 수 있습니다", // AI翻译
+  "facility.ar.confirm_destroy": "3초 이내에 파괴를 다시 클릭하면 위성을 제거하고 칩을 비웁니다", // AI翻译
+  "facility.ar.empty_buffer": "먼저 저장된 연구를 내보내세요", // AI翻译
+  "facility.ar.passive": "이 위성용 전용 장비를 사용하세요", // AI翻译
+  "facility.ar.no_link": "연결된 위성 칩을 넣으세요", // AI翻译
+  "facility.ar.too_far": "  범위 밖", // AI翻译
+  "facility.ar.power": "  전력 없음", // AI翻译
+  "facility.ar.buffer": "버퍼 %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "거리", // AI翻译
+  "facility.ar.research.mass": "질량", // AI翻译
+  "facility.ar.research.composition": "조성", // AI翻译
+  "facility.ar.research.atmospheredensity": "대기 밀도", // AI翻译
+  "facility.ar.research.humidity": "습도", // AI翻译
+  "facility.ar.research.temperature": "온도", // AI翻译
+  "facility.ar.sat.optical": "광학", // AI翻译
+  "facility.ar.sat.density": "밀도", // AI翻译
+  "facility.ar.sat.composition": "조성", // AI翻译
+  "facility.ar.sat.mass": "질량", // AI翻译
+  "facility.ar.sat.solar_energy": "태양", // AI翻译
+  "facility.ar.sat.ore_scanner": "광물 매퍼", // AI翻译
+  "facility.ar.sat.biome_changer": "바이옴 변환기", // AI翻译
+  "facility.ar.scanner_link": "이 행성을 공전하는 광물 매퍼에 연결", // AI翻译
+  "facility.ar.bind_scanner": "위성 제작기에서 공전 중인 광물 매퍼에 바인딩", // AI翻译
+  "facility.ar.map": "궤도 광물 탐사", // AI翻译
+  "facility.ar.center": "중앙 재정렬", // AI翻译
+  "facility.ar.all_ores": "모든 광물", // AI翻译
+  "facility.ar.scan.0": "영역을 지정하고 스캔을 누르세요", // AI翻译
+  "facility.ar.scan.1": "지형 조사 중…", // AI翻译
+  "facility.ar.scan.3": "스캔할 수 없습니다. 배터리, 로드된 청크, 샘플 또는 다른 활성 스캔을 확인하세요.", // AI翻译
+  "facility.ar.sample": "1–9  슬롯별 필터", // AI翻译
+  "facility.ar.chart": "성도", // AI翻译
+  "facility.ar.back": "뒤로", // AI翻译
+  "facility.ar.stars": "모든 항성", // AI翻译
+  "facility.ar.selected": "%s 선택됨", // AI翻译
+  "facility.ar.rejected": "%s을(를) 선택할 수 없습니다. 칩과 목적지를 확인하세요.", // AI翻译
+  "facility.ar.choose.NAVIGATION": "행성 칩 쓰기", // AI翻译
+  "facility.ar.choose.VIEW": "선택", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "투영", // AI翻译
+  "facility.ar.choose.WARP": "워프 대상 설정", // AI翻译
+  "facility.ar.planet_info": "중력 %s%%   궤도 %s", // AI翻译
+  "facility.ar.chart_help": "드래그하여 이동 · 스크롤하여 확대/축소 · 두 번 클릭하여 진입", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s 틱", // AI翻译
+  "facility.ar.search_help": "먼저 행성 발견을 활성화하세요. 검색에는 빈 행성 칩과 각 데이터 유형 100개가 필요합니다. 학습에는 기록된 칩이 필요합니다.", // AI翻译
+  "facility.ar.projection": "반경 %s  신호 %s  대상 %s", // AI翻译
+  "facility.ar.button.chart": "성도", // AI翻译
+  "facility.ar.button.load": "불러오기", // AI翻译
+  "facility.ar.button.store": "내보내기", // AI翻译
+  "facility.ar.button.search": "검색", // AI翻译
+  "facility.ar.button.learn": "학습", // AI翻译
+  "facility.ar.button.connect": "연결", // AI翻译
+  "facility.ar.button.destroy": "파괴", // AI翻译
+  "facility.ar.button.back": "뒤로", // AI翻译
+  "facility.ar.button.stars": "항성", // AI翻译
+  "facility.ar.sat_chip": "연결된 위성 칩", // AI翻译
+  "facility.ar.unit": "데이터 유닛", // AI翻译
+  "facility.ar.unit0": "거리 데이터 유닛", // AI翻译
+  "facility.ar.unit1": "질량 데이터 유닛", // AI翻译
+  "facility.ar.unit2": "조성 데이터 유닛", // AI翻译
+  "facility.ar.planet_chip": "행성 칩을 넣은 뒤 성도를 여세요", // AI翻译
+  "facility.ar.artifact": "워프 또는 발견 유물", // AI翻译
+  "facility.ar.button.assemble": "조립", // AI翻译
+  "facility.ar.button.asteroid": "소행성", // AI翻译
+  "facility.ar.gas": "가스 %s", // AI翻译
+  "facility.ar.no_gas": "채취 가능한 가스가 있는 가스 행성을 공전", // AI翻译
+  "facility.ar.frame": "매달린 프레임을 확인", // AI翻译
+  "facility.ar.craft": "질량 %s  추력 %s", // AI翻译
+  "facility.ar.asteroidminer": "채굴", // AI翻译
+  "facility.ar.gasmining": "가스 수집", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s초", // AI翻译
+  "facility.ar.returning": "귀환 대기 중", // AI翻译
+  "item.advancedrocketry.linker": "링커", // AI翻译
+  "facility.ar.cleared": "비워짐", // AI翻译
+  "facility.ar.station": "우주정거장 #%s", // AI翻译
+  "facility.ar.new_station": "새 우주정거장 (배치 시 ID가 할당됨)", // AI翻译
+  "facility.ar.blank": "빈 칩. 우주정거장 안에서 사용하면 ID를 기록합니다.", // AI翻译
+  "facility.ar.no_station": "여기에는 우주정거장이 없습니다", // AI翻译
+  "facility.ar.warping": "워프 중, %s틱 남음", // AI翻译
+  "facility.ar.altitude": "고도 %s km → %s km  %s", // AI翻译
+  "facility.ar.gravity": "중력 %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s 회전/시", // AI翻译
+  "facility.ar.mode.0": "수동", // AI翻译
+  "facility.ar.mode.1": "직접", // AI翻译
+  "facility.ar.mode.2": "반전", // AI翻译
+  "facility.ar.warp": "대상 %s  연료 %s  비용 %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "준비됨", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "서버 대기 중", // AI翻译
+  "facility.ar.warp.ANCHORED": "우주정거장 고정됨", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "워프 코어 없음", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "이미 워프 중", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "목적지를 선택하세요", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "이미 궤도에 있음", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "잘못된 목적지", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "미발견", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "연료 부족", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "유물 없음", // AI翻译
+  "facility.ar.builder": "왼쪽에 위성 베이와 우주정거장 칩을 넣으세요. 두 출력은 비워 두세요.", // AI翻译
+  "facility.ar.pad": "발사대, 타워, 로드된 청크를 확인하세요", // AI翻译
+  "facility.ar.invalid": "빈 구조물 또는 이동할 수 없는 블록", // AI翻译
+  "facility.ar.scan": "%s × %s × %s, %s 블록", // AI翻译
+  "facility.ar.extension": "확장에는 워프 밖의 유효한 우주정거장과 도킹 포트가 필요합니다", // AI翻译
+  "facility.ar.packed": "포장된 모듈과 칩을 회수하세요", // AI翻译
+  "facility.ar.bay": "위성 또는 포장된 우주정거장 모듈을 넣으세요", // AI翻译
+  "facility.ar.origin": "%s 기록됨", // AI翻译
+  "facility.ar.linked": "연결됨", // AI翻译
+  "facility.ar.failed": "대상, 범위, 로드된 청크를 확인하세요", // AI翻译
+  "facility.ar.online": "연결됨", // AI翻译
+  "facility.ar.offline": "로켓 대기 중", // AI翻译
+  "facility.ar.out": "  출력 %s", // AI翻译
+  "facility.ar.in": "  입력 %s", // AI翻译
+  "facility.ar.rs.0": "끄기", // AI翻译
+  "facility.ar.rs.1": "직접", // AI翻译
+  "facility.ar.rs.2": "반전", // AI翻译
+  "facility.ar.filters": " 자동 %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s m  %s m/t  연료 %s mB", // AI翻译
+  "facility.ar.phase.GROUNDED": "정차 중", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "카운트다운", // AI翻译
+  "facility.ar.phase.ASCENDING": "상승 중", // AI翻译
+  "facility.ar.phase.ORBITING": "공전 중", // AI翻译
+  "facility.ar.phase.DESCENDING": "하강 중", // AI翻译
+  "facility.ar.phase.FALLING": "추락 중", // AI翻译
+  "facility.ar.button.mode": "모드", // AI翻译
+  "facility.ar.button.warp": "워프", // AI翻译
+  "facility.ar.button.scan": "스캔", // AI翻译
+  "facility.ar.button.pack": "포장", // AI翻译
+  "facility.ar.button.output": "출력", // AI翻译
+  "facility.ar.button.input": "입력", // AI翻译
+  "facility.ar.button.launch": "발사", // AI翻译
+  "facility.ar.button.eject": "배출", // AI翻译
+  "facility.ar.button.auto": "자동", // AI翻译
+  "facility.ar.button.planet": "행성", // AI翻译
+  "facility.ar.button.station": "우주정거장", // AI翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "위성 베이", // AI翻译
+  "block.advancedrocketry.rocketloader": "로켓 로더", // AI翻译
+  "block.advancedrocketry.rocketunloader": "로켓 언로더", // AI翻译
+  "block.advancedrocketry.rocketfluidloader": "로켓 유체 로더", // AI翻译
+  "block.advancedrocketry.rocketfluidunloader": "로켓 유체 언로더", // AI翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "유도 컴퓨터 접근 해치", // AI翻译
+  "msg.spaceElevator.recorded": "엘리베이터 위치가 기록되었습니다", // AI翻译
+  "msg.spaceElevator.cleared": "엘리베이터 칩이 비워졌습니다", // AI翻译
+  "msg.spaceElevator.unavailable": "두 엘리베이터 구조와 로드된 청크를 확인하세요", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "우주 엘리베이터 캡슐", // AI翻译
+  "spacelaser.advancedrocketry.reset": "다시 시도", // AI翻译
+  "spacelaser.advancedrocketry.active": "채굴", // AI翻译
+  "spacelaser.advancedrocketry.idle": "대기 중", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "출력 가득 참", // AI翻译
+  "gui.advancedrocketry.research.start": "시작", // AI翻译
+  "gui.advancedrocketry.research.stop": "정지", // AI翻译
+  "gui.advancedrocketry.research.scan": "검색", // AI翻译
+  "gui.advancedrocketry.research.write": "쓰기", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "건설", // AI翻译
+  "gui.advancedrocketry.research.open": "%s 열기", // AI翻译
+  "gui.advancedrocketry.research.closed": "%s 닫기", // AI翻译
+  "gui.advancedrocketry.research.type0": "거리", // AI翻译
+  "gui.advancedrocketry.research.type1": "조성", // AI翻译
+  "gui.advancedrocketry.research.type2": "질량", // AI翻译
+  "gui.advancedrocketry.research.select": "ID는 발사한 위성 목록입니다", // AI翻译
+  "gui.advancedrocketry.research.none": "배치된 위성이 없습니다", // AI翻译
+  "gui.advancedrocketry.research.parts": "코어 · 6 부품 · ID 칩 → 출력", // AI翻译
+  "gui.advancedrocketry.research.research": "칩 + 해당 데이터 유닛", // AI翻译
+  "block.advancedrocketry.advancedmotor": "고급 모터", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "향상된 모터", // AI翻译
+  "block.advancedrocketry.elitemotor": "엘리트 모터", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "항성 궤도, 바이옴 없음", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "비콘 활성", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "끄기", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "테라포밍 비활성화됨", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "연결된 행성이 없습니다", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "위성 칩을 확인하세요", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "압력 한도에 도달했습니다", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "에너지 부족", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "가스 부족", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "테라포밍", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "증가", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "감소", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "압력 %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "안정적인 궤도 없음", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "아래가 막혀 있음", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "가스 행성", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "바이옴 없음", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "워프 연료 %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "정신을 차리니 다시 우주정거장에 있습니다.", // AI翻译
+  "railgun.advancedrocketry.incomplete": "레일건 구조와 포트를 확인하세요", // AI翻译
+  "railgun.advancedrocketry.unlink": "연결 해제", // AI翻译
+  "railgun.advancedrocketry.unbound": "바인딩 안 됨", // AI翻译
+  "railgun.advancedrocketry.minimum": "최소 %s", // AI翻译
+  "railgun.advancedrocketry.send": "송신", // AI翻译
+  "railgun.advancedrocketry.receive": "수신", // AI翻译
+  "gravity.advancedrocketry.incomplete": "중력 컨트롤러 구조와 설정을 확인하세요", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "레드스톤 무시", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "높은 신호", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "낮은 신호", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "끄기", // AI翻译
+  "gravity.advancedrocketry.mode.1": "설정", // AI翻译
+  "gravity.advancedrocketry.mode.2": "추가", // AI翻译
+  "gravity.advancedrocketry.down": "아래", // AI翻译
+  "gravity.advancedrocketry.up": "위", // AI翻译
+  "gravity.advancedrocketry.north": "북쪽", // AI翻译
+  "gravity.advancedrocketry.south": "남쪽", // AI翻译
+  "gravity.advancedrocketry.west": "서쪽", // AI翻译
+  "gravity.advancedrocketry.east": "동쪽", // AI翻译
+  "gravity.advancedrocketry.radius": "반경 %s 블록", // AI翻译
+  "gravity.advancedrocketry.power": "목표 강도 %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "현재 강도 %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "발전기 구조와 포트를 확인하세요", // AI翻译
+  "item.advancedrocketry.steel_fan": "강철 팬", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "고급 구조 블록", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "원심분리기 구조와 포트를 확인하세요", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "화학 반응로 모터와 포트를 확인하세요", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "입력 %s: %s mB", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "출력 %s: %s mB", // AI翻译
+  "item.advancedrocketry.user_interface": "사용자 인터페이스", // AI翻译
+  "item.advancedrocketry.iron_saw_blade": "철 톱날", // AI翻译
+  "item.advancedrocketry.carbon_brick": "탄소 벽돌", // AI翻译
+  "item.advancedrocketry.basic_solar_panel": "기본 태양광 패널", // AI翻译
+  "item.advancedrocketry.large_solar_panel": "대형 태양광 패널", // AI翻译
+  "item.advancedrocketry.optical_sensor": "광학 센서", // AI翻译
+  "item.advancedrocketry.composition_sensor": "조성 센서", // AI翻译
+  "item.advancedrocketry.mass_detector": "질량 감지기", // AI翻译
+  "item.advancedrocketry.microwave_transmitter": "마이크로파 송신기", // AI翻译
+  "item.advancedrocketry.ore_mapper": "광물 매퍼", // AI翻译
+  "item.advancedrocketry.biome_changer_satellite": "바이옴 변환기", // AI翻译
+  "item.advancedrocketry.advanced_battery": "고급 배터리", // AI翻译
+  "item.advancedrocketry.basic_battery": "기본 배터리", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "아크 용광로 벽돌, 코일, 포트를 확인하세요", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "조립기 구조, 전력 입력, 아이템 입력, 아이템 출력을 확인하세요", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "추적 회로", // AI翻译
+  "item.advancedrocketry.control_io_circuit": "제어 I/O 회로", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "아이템 I/O 회로", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "액체 I/O 회로", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "정밀 레이저 에칭기 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "속도", // AI翻译
+  "gui.advancedrocketry.etcher.power": "전력", // AI翻译
+  "item.advancedrocketry.lens": "렌즈", // AI翻译
+  "item.advancedrocketry.wafer": "실리콘 웨이퍼", // AI翻译
+  "item.advancedrocketry.basic_circuit_plate": "기본 회로판", // AI翻译
+  "item.advancedrocketry.advanced_circuit_plate": "고급 회로판", // AI翻译
+  "item.advancedrocketry.basic_circuit": "기본 회로", // AI翻译
+  "item.advancedrocketry.advanced_circuit": "고급 회로", // AI翻译
+  "block.advancedrocketry.steel_block": "강철 블록", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "압연기 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "유체 %s mB", // AI翻译
+  "item.advancedrocketry.iron_plate": "철 판", // AI翻译
+  "item.advancedrocketry.iron_sheet": "철 시트", // AI翻译
+  "item.advancedrocketry.gold_plate": "금 판", // AI翻译
+  "item.advancedrocketry.silicon_plate": "규소 판", // AI翻译
+  "item.advancedrocketry.copper_plate": "구리 판", // AI翻译
+  "item.advancedrocketry.copper_sheet": "구리 시트", // AI翻译
+  "item.advancedrocketry.tin_plate": "주석 판", // AI翻译
+  "item.advancedrocketry.steel_plate": "강철 판", // AI翻译
+  "item.advancedrocketry.steel_sheet": "강철 시트", // AI翻译
+  "item.advancedrocketry.titanium_plate": "티타늄 판", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "티타늄 시트", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "알루미늄 판", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "알루미늄 시트", // AI翻译
+  "item.advancedrocketry.iridium_plate": "이리듐 판", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "티타늄 알루미나이드 판", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "티타늄 알루미나이드 시트", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "티타늄-이리듐 판", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "티타늄-이리듐 시트", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "전기분해기 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "block.advancedrocketry.copper_coil": "구리 코일", // AI翻译
+  "block.advancedrocketry.gold_coil": "금 코일", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "알루미늄 코일", // AI翻译
+  "block.advancedrocketry.titanium_coil": "티타늄 코일", // AI翻译
+  "block.advancedrocketry.iridium_coil": "이리듐 코일", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "입력 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "출력 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "출력 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "실리콘 보울", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "규소 조각", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "규소 주괴", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "딜리튬 보석", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "딜리튬 가루", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "입력 %s / 출력 %s mB", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "유체 입력 포트", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "유체 출력 포트", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "결정화기 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "중력이 너무 높습니다", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "알 수 없는 차원 중력", // AI翻译
+  "itemGroup.advancedRocketry": "Advanced Rocketry", // AI翻译
+  "itemGroup.advancedRocketryOres": "Advanced Rocketry – 광물", // AI翻译
+  "death.attack.Vacuum": "%1$s의 기압이 빠졌습니다", // AI翻译
+  "death.attack.Vacuum.player": "%1$s의 기압이 빠졌습니다", // AI翻译
+  "death.attack.OxygenToxicity": "%1$s이(가) 산소 중독으로 사망했습니다", // AI翻译
+  "death.attack.OxygenToxicity.player": "%1$s이(가) 산소 중독으로 사망했습니다", // AI翻译
+  "death.attack.LowOxygen": "%1$s이(가) 산소 부족으로 사망했습니다", // AI翻译
+  "death.attack.LowOxygen.player": "%1$s이(가) 산소 부족으로 사망했습니다", // AI翻译
+  "death.attack.Heat": "%1$s이(가) 과열로 사망했습니다", // AI翻译
+  "death.attack.Heat.player": "%1$s이(가) 과열로 사망했습니다", // AI翻译
+  "entity.advancedRocketry.rocket.name": "로켓", // AI翻译
+  "entity.rocket.name": "로켓", // AI翻译
+  "entity.hovercraft.name": "호버크래프트", // AI翻译
+  "tile.landingPad.name": "착륙 패드", // AI翻译
+  "tile.seat.name": "좌석", // AI翻译
+  "tile.pad.name": "발사대", // AI翻译
+  "tile.structuretower.name": "구조 타워", // AI翻译
+  "tile.rocketAssembler.name": "로켓 조립기", // AI翻译
+  "tile.turf.name": "달 잔디", // AI翻译
+  "tile.turfDark.name": "어두운 달 잔디", // AI翻译
+  "tile.cuttingMachine.name": "절단기", // AI翻译
+  "tile.sawBlade.name": "톱날 조립체", // AI翻译
+  "tile.controlComp.name": "임무 제어 컴퓨터", // AI翻译
+  "tile.precisionAssemblingMachine.name": "정밀 조립기", // AI翻译
+  "tile.spaceLaser.name": "궤도 레이저 드릴", // AI翻译
+  "block.advancedrocketry.spacelaser": "궤도 레이저 드릴", // AI翻译
+  "tile.Crystallizer.name": "결정화기", // AI翻译
+  "tile.blastBrick.name": "내열 벽돌", // AI翻译
+  "tile.blastFurnaceController.name": "내열 용광로 컨트롤러", // AI翻译
+  "tile.fuelStation.name": "급유소", // AI翻译
+  "tile.loader.0.name": "데이터 버스", // AI翻译
+  "tile.loader.1.name": "위성 베이", // AI翻译
+  "tile.loader.2.name": "로켓 언로더", // AI翻译
+  "tile.loader.3.name": "로켓 로더", // AI翻译
+  "tile.loader.4.name": "로켓 유체 언로더", // AI翻译
+  "tile.loader.5.name": "로켓 유체 로더", // AI翻译
+  "tile.loader.6.name": "유도 컴퓨터 접근 해치", // AI翻译
+  "tile.observatory.name": "천문대", // AI翻译
+  "tile.satelliteBuilder.name": "위성 제작기", // AI翻译
+  "tile.rocket.name": "단일 추진제 로켓 엔진", // AI翻译
+  "tile.bipropellantrocket.name": "이원 추진제 로켓 엔진", // AI翻译
+  "tile.nuclearrocket.name": "핵 열 로켓 엔진", // AI翻译
+  "tile.fuelTank.name": "단일 추진제 연료 탱크", // AI翻译
+  "tile.bipropellantfueltank.name": "이원 추진제 연료 탱크", // AI翻译
+  "tile.oxidizerfueltank.name": "산화제 탱크", // AI翻译
+  "tile.nuclearfueltank.name": "핵 열 작동 유체 탱크", // AI翻译
+  "tile.nuclearcore.name": "핵 열 핵분열 노심", // AI翻译
+  "tile.monitoringstation.name": "로켓 모니터링 스테이션", // AI翻译
+  "tile.satelliteMonitor.name": "위성 터미널", // AI翻译
+  "tile.lightwoodlog.name": "라이트우드 목재", // AI翻译
+  "tile.lightwoodsapling.name": "라이트우드 묘목", // AI翻译
+  "tile.lightwoodleaves.name": "라이트우드 잎", // AI翻译
+  "tile.lightwoodplanks.name": "라이트우드 판자", // AI翻译
+  "tile.chipStorage.name": "위성 ID 저장소", // AI翻译
+  "tile.planetanalyser.name": "천체 데이터 프로세서", // AI翻译
+  "tile.lunaranalyser.name": "달 분석기", // AI翻译
+  "tile.guidanceComputer.name": "유도 컴퓨터", // AI翻译
+  "tile.electricArcFurnace.name": "전기 아크 용광로", // AI翻译
+  "tile.hotDryturf.name": "산화 철 모래", // AI翻译
+  "tile.concrete.name": "콘크리트", // AI翻译
+  "tile.lathe.name": "선반", // AI翻译
+  "tile.rollingMachine.name": "압연기", // AI翻译
+  "tile.planetSelector.name": "행성 선택기", // AI翻译
+  "tile.blockHandPress.name": "소형 판 프레스", // AI翻译
+  "tile.placeHolder.name": "기계", // AI翻译
+  "tile.stationAssembler.name": "우주정거장 조립기", // AI翻译
+  "tile.electrolyser.name": "전기분해기", // AI翻译
+  "tile.chemreactor.name": "화학 반응로", // AI翻译
+  "tile.scrubber.name": "CO2 스크러버", // AI翻译
+  "tile.oxygenVent.name": "산소 통풍구", // AI翻译
+  "tile.liquidHatch.name": "유체 해치", // AI翻译
+  "tile.rocketFuelBlock.name": "로켓 연료", // AI翻译
+  "tile.hydrogenFluidBlock.name": "수소", // AI翻译
+  "tile.oxygenFluidBlock.name": "산소", // AI翻译
+  "tile.nitrogenFluidBlock.name": "질소", // AI翻译
+  "tile.oxygenCharger.name": "가스 충전 패드", // AI翻译
+  "tile.dockingPad.name": "도킹 패드", // AI翻译
+  "tile.stationmonitor.name": "워프 컨트롤러", // AI翻译
+  "tile.warpCore.name": "워프 코어", // AI翻译
+  "tile.atmosphereDetector.name": "대기 감지기", // AI翻译
+  "tile.unlittorch.name": "꺼진 횃불", // AI翻译
+  "tile.geode.name": "정동석 블록", // AI翻译
+  "tile.electricMushroom.name": "전기 버섯", // AI翻译
+  "tile.charcoallog.name": "숯 원목", // AI翻译
+  "tile.vitrifiedSand.name": "유리화된 모래", // AI翻译
+  "block.advancedrocketry.crystal": "수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.ruby": "빨간 수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.emerald": "초록 수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.sapphire": "파란 수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.citrine": "노란 수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.wulfentite": "주황 수정 블록", // AI翻译
+  "block.advancedrocketry.crystal.amethyst": "보라 수정 블록", // AI翻译
+  "tile.gravityControl.name": "우주정거장 중력 컨트롤러", // AI翻译
+  "tile.drill.name": "드릴", // AI翻译
+  "tile.dataPipe.name": "데이터 케이블(사용 중단됨)", // AI翻译
+  "tile.liquidPipe.name": "액체 파이프(사용 중단됨)", // AI翻译
+  "tile.rfOutput.name": "레드스톤 플럭스 출력 플러그", // AI翻译
+  "tile.microwaveReciever.name": "마이크로파 수신기", // AI翻译
+  "tile.solarPanel.name": "태양광 패널", // AI翻译
+  "tile.suitWorkStation.name": "슈트 작업대", // AI翻译
+  "tile.orientationControl.name": "방향 컨트롤러", // AI翻译
+  "tile.biomeScanner.name": "바이옴 스캐너", // AI翻译
+  "tile.atmoshereTerraformer.name": "대기 테라포머", // AI翻译
+  "tile.deployableRocketAssembler.name": "무인 기체 조립기", // AI翻译
+  "tile.pressurizedTank.name": "가압 탱크", // AI翻译
+  "tile.gasIntake.name": "가스 흡입구", // AI翻译
+  "tile.atmosphereTerraformer.name": "대기 테라포머", // AI翻译
+  "tile.circleLight.name": "우주정거장 조명", // AI翻译
+  "tile.energyPipe.name": "에너지 파이프(사용 중단됨)", // AI翻译
+  "tile.solarGenerator.name": "태양광 발전기", // AI翻译
+  "tile.stationMarker.name": "우주정거장 도킹 포트", // AI翻译
+  "tile.qcrucible.name": "석영 도가니", // AI翻译
+  "tile.altitudeController.name": "고도 컨트롤러", // AI翻译
+  "tile.railgun.name": "레일건", // AI翻译
+  "tile.advRocket.name": "고급 단일 추진제 로켓 엔진", // AI翻译
+  "tile.advbipropellantRocket.name": "고급 이원 추진제 로켓 엔진", // AI翻译
+  "tile.planetHoloSelector.name": "홀로그램 행성 선택기", // AI翻译
+  "tile.lens.name": "렌즈", // AI翻译
+  "tile.forceField.name": "역장", // AI翻译
+  "tile.forceFieldProjector.name": "역장 투사기", // AI翻译
+  "tile.vacuumLaser.name": "진공 챔버 고출력 레이저 방출기", // AI翻译
+  "tile.gravityMachine.name": "영역 중력 컨트롤러", // AI翻译
+  "tile.pipeSeal.name": "파이프 씰", // AI翻译
+  "tile.spaceElevatorController.name": "우주 엘리베이터", // AI翻译
+  "tile.beacon.name": "비콘", // AI翻译
+  "tile.thermiteTorch.name": "테르밋 횃불", // AI翻译
+  "tile.wirelessTransciever.name": "무선 송수신기", // AI翻译
+  "tile.blackholegenerator.name": "블랙홀 생성기", // AI翻译
+  "tile.pump.name": "유체 펌프", // AI翻译
+  "tile.centrifuge.name": "원심분리기", // AI翻译
+  "tile.precisionlaseretcher.name": "정밀 레이저 에칭기", // AI翻译
+  "tile.enrichedLavaBlock.name": "농축 용암 블록", // AI翻译
+  "tile.landingfloat.name": "착륙 플로트", // AI翻译
+  "tile.solararray.name": "태양광 배열", // AI翻译
+  "tile.solararraypanel.name": "태양광 배열 패널", // AI翻译
+  "item.lens.0.name": "기본 렌즈", // AI翻译
+  "item.wafer.0.name": "실리콘 웨이퍼", // AI翻译
+  "item.circuitplate.0.name": "기본 회로판", // AI翻译
+  "item.circuitplate.1.name": "고급 회로판", // AI翻译
+  "item.circuitIC.0.name": "기본 회로", // AI翻译
+  "item.circuitIC.1.name": "추적 회로", // AI翻译
+  "item.circuitIC.2.name": "고급 회로", // AI翻译
+  "item.circuitIC.3.name": "제어 회로 기판", // AI翻译
+  "item.circuitIC.4.name": "아이템 I/O 회로 기판", // AI翻译
+  "item.circuitIC.5.name": "액체 I/O 회로 기판", // AI翻译
+  "item.OreScanner.name": "광물 스캐너", // AI翻译
+  "item.dataUnit.0.name": "데이터 저장 장치", // AI翻译
+  "item.sawBlade.0.name": "철 톱날", // AI翻译
+  "item.satellite.name": "위성", // AI翻译
+  "item.satellitePowerSource.0.name": "기본 태양광 패널", // AI翻译
+  "item.satellitePowerSource.1.name": "대형 태양광 패널", // AI翻译
+  "item.satellitePrimaryFunction.0.name": "광학 센서", // AI翻译
+  "item.satellitePrimaryFunction.1.name": "조성 센서", // AI翻译
+  "item.satellitePrimaryFunction.2.name": "질량 감지기", // AI翻译
+  "item.satellitePrimaryFunction.3.name": "마이크로파 송신기", // AI翻译
+  "item.satellitePrimaryFunction.4.name": "광물 매퍼", // AI翻译
+  "item.satellitePrimaryFunction.5.name": "바이옴 변환기", // AI翻译
+  "item.satelliteIdChip.name": "위성 ID 칩", // AI翻译
+  "item.planetIdChip.name": "행성 ID 칩", // AI翻译
+  "item.asteroidChip.name": "소행성 칩", // AI翻译
+  "item.miscpart.0.name": "사용자 인터페이스", // AI翻译
+  "item.miscpart.1.name": "탄소 벽돌", // AI翻译
+  "item.station.name": "우주정거장 컨테이너", // AI翻译
+  "item.stationChip.name": "우주정거장 ID 칩", // AI翻译
+  "item.stationchip.openmenu": "웅크린 채 우클릭하면 설정 메뉴가 열립니다", // AI翻译
+  "item.spaceHelmet.name": "우주복 헬멧", // AI翻译
+  "item.spaceChest.name": "우주복 상체", // AI翻译
+  "item.spaceLeggings.name": "우주복 레깅스", // AI翻译
+  "item.spaceBoots.name": "우주복 부츠", // AI翻译
+  "item.smallAirlock.name": "소형 에어록 문", // AI翻译
+  "item.carbonScrubberCartridge.name": "탄소 수집 카트리지", // AI翻译
+  "item.jackhammer.name": "착암기", // AI翻译
+  "item.sealDetector.name": "밀폐 감지기", // AI翻译
+  "item.itemUpgrade.0.name": "호버 업그레이드", // AI翻译
+  "item.itemUpgrade.1.name": "비행 속도 제어 업그레이드", // AI翻译
+  "item.itemUpgrade.2.name": "바이오닉 다리 업그레이드", // AI翻译
+  "item.itemUpgrade.3.name": "완충 착륙 부츠", // AI翻译
+  "item.itemUpgrade.4.name": "김서림 방지 바이저", // AI翻译
+  "item.itemUpgrade.5.name": "어스브라이트 바이저", // AI翻译
+  "item.atmAnalyser.name": "대기 분석기", // AI翻译
+  "item.biomeChanger.name": "바이옴 변환기 리모컨", // AI翻译
+  "item.basicLaserGun.name": "기본 레이저 총", // AI翻译
+  "item.beaconFinder.name": "비콘 탐지기", // AI翻译
+  "item.thermite.name": "테르밋", // AI翻译
+  "item.hovercraft.name": "호버크래프트", // AI翻译
+  "item.hovercraft.tooltip": "오래가는 딜리튬 전원입니다.  아마 당신보다 오래 살 것입니다.", // AI翻译
+  "item.jetPack.name": "슈트 제트팩", // AI翻译
+  "item.pressureTank.0.name": "저압 탱크", // AI翻译
+  "item.pressureTank.1.name": "압력 탱크", // AI翻译
+  "item.pressureTank.2.name": "고압 탱크", // AI翻译
+  "item.pressureTank.3.name": "초고압 탱크", // AI翻译
+  "item.elevatorChip.name": "우주 엘리베이터 칩", // AI翻译
+  "container.satellite": "위성 베이", // AI翻译
+  "container.monitoringstation": "모니터링 스테이션", // AI翻译
+  "material.TitaniumAluminide.name": "티타늄 알루미나이드", // AI翻译
+  "material.TitaniumIridium.name": "티타늄-이리듐 합금", // AI翻译
+  "enchantment.spaceBreathing": "기밀 씰", // AI翻译
+  "data.undefined.name": "임의의 데이터", // AI翻译
+  "data.distance.name": "거리", // AI翻译
+  "data.humidity.name": "습도", // AI翻译
+  "data.temperature.name": "온도", // AI翻译
+  "data.composition.name": "조성", // AI翻译
+  "data.atmospheredensity.name": "대기 밀도", // AI翻译
+  "data.mass.name": "질량", // AI翻译
+  "fluid.oxygen": "산소", // AI翻译
+  "fluid.hydrogen": "수소", // AI翻译
+  "fluid.nitrogen": "질소", // AI翻译
+  "fluid.rocketFuel": "로켓 연료", // AI翻译
+  "fluid.enrichedLava": "농축 용암", // AI翻译
+  "mission.asteroidmining.name": "소행성 채굴", // AI翻译
+  "mission.gascollection.name": "가스 수집", // AI翻译
+  "error.rocket.cannotGetThere": "목적지에 도달할 수 없음", // AI翻译
+  "error.rocket.destinationNotExist": "발사할 수 없습니다: 목적지가 존재하지 않습니다", // AI翻译
+  "error.rocket.notSameSystem": "발사할 수 없습니다: 목적지가 같은 행성계에 있지 않습니다", // AI翻译
+  "advancement.holographic": "홀로그램", // AI翻译
+  "advancement.holographic.desc": "홀로 프로젝터 제작", // AI翻译
+  "advancement.flattening": "평탄화", // AI翻译
+  "advancement.flattening.desc": "소형 판 프레스 제작", // AI翻译
+  "advancement.feelTheHeat": "열기를 느껴 보세요!", // AI翻译
+  "advancement.feelTheHeat.desc": "아크 용광로 제작", // AI翻译
+  "advancement.electrifying": "짜릿하네요!", // AI翻译
+  "advancement.electrifying.desc": "전기분해기 제작", // AI翻译
+  "advancement.spinDoctor": "회전의 달인", // AI翻译
+  "advancement.spinDoctor.desc": "선반 제작", // AI翻译
+  "advancement.rollin": "롤링!", // AI翻译
+  "advancement.rollin.desc": "압연기 제작", // AI翻译
+  "advancement.crystalline": "결정질", // AI翻译
+  "advancement.crystalline.desc": "결정화기 제작", // AI翻译
+  "advancement.warp": "워프", // AI翻译
+  "advancement.warp.desc": "워프 코어 건설", // AI翻译
+  "advancement.moonLanding": "달 착륙!", // AI翻译
+  "advancement.moonLanding.desc": "달에 착륙하세요", // AI翻译
+  "advancement.oneSmallStep": "작은 한 걸음...", // AI翻译
+  "advancement.oneSmallStep.desc": "달에 가장 먼저 착륙하세요!", // AI翻译
+  "advancement.weReallyWentToTheMoon": "우리는 정말 달에 갔습니다!", // AI翻译
+  "advancement.weReallyWentToTheMoon.desc": "달에서 아폴로 11호 착륙지를 찾으세요", // AI翻译
+  "advancement.dilithium": "딜리튬", // AI翻译
+  "advancement.dilithium.desc": "딜리튬 원석을 찾으세요", // AI翻译
+  "advancement.givingItAllShesGot": "최선을 다합니다!", // AI翻译
+  "advancement.givingItAllShesGot.desc": "우주정거장이 워프를 시작할 때 탑승하고 있으세요", // AI翻译
+  "advancement.flightOfThePhoenix": "피닉스의 비행", // AI翻译
+  "advancement.flightOfThePhoenix.desc": "이 월드의 첫 유인 우주정거장 워프에 참여하세요", // AI翻译
+  "advancement.beerOnTheSun": "태양에서 성인 음료", // AI翻译
+  "advancement.beerOnTheSun.desc": "궤도에 오르려면 TNT가 더 필요합니다", // AI翻译
+  "advancement.suitedUp": "슈트 착용", // AI翻译
+  "advancement.suitedUp.desc": "우주복 한 벌을 착용하세요", // AI翻译
+  "key.controls.advancedrocketry": "Advanced Rocketry", // AI翻译
+  "key.openRocketUI": "로켓 GUI 열기", // AI翻译
+  "key.toggleJetpack": "제트팩 전환 / 호버크래프트 하강", // AI翻译
+  "key.togglercs": "RCS 전환", // AI翻译
+  "key.turnRocketLeft": "기체 왼쪽 회전", // AI翻译
+  "key.turnRocketRight": "기체 오른쪽 회전", // AI翻译
+  "key.turnRocketUp": "기체 위로 이동", // AI翻译
+  "key.turnRocketDown": "기체 아래로 이동", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing.desc": "방어구 부위가 기밀 씰을 형성할 수 있게 합니다", // AI翻译
+  "machine.tooltip.smallplatepress": "작동하려면 두 블록 아래에 흑요석이 필요합니다", // AI翻译
+  "msg.crystalliser.gravityTooHigh": "중력이 충분히 낮지 않습니다!", // AI翻译
+  "msg.observetory.scan.tooltip": "새로운 소행성을 스캔하며 거리 데이터 100을 소모합니다", // AI翻译
+  "msg.observetory.scan.button": "스캔!", // AI翻译
+  "msg.observetory.text.asteroids": "소행성", // AI翻译
+  "msg.observetory.text.composition": "조성", // AI翻译
+  "msg.observetory.text.processdiscovery": "발견 처리", // AI翻译
+  "msg.observetory.text.observabledistance": "관측 가능 거리:", // AI翻译
+  "msg.observetory.text.missionTime": "임무 시간:", // AI翻译
+  "msg.tooltip.data": "데이터", // AI翻译
+  "msg.tooltip.asteroidselection": "소행성 선택", // AI翻译
+  "msg.label.name": "이름", // AI翻译
+  "msg.label.clear": "지우기", // AI翻译
+  "msg.label.add": "새로 추가", // AI翻译
+  "msg.label.rename": "이름 변경", // AI翻译
+  "msg.label.delete": "삭제", // AI翻译
+  "msg.label.noneSelected": "선택된 목적지 없음", // AI翻译
+  "msg.label.selectDst": "목적지 선택", // AI翻译
+  "msg.label.destName": "목적지 이름", // AI翻译
+  "msg.label.coords": "좌표", // AI翻译
+  "msg.spaceElevator.button.summon": "캡슐 소환", // AI翻译
+  "msg.spaceElevator.sameDimensionError": "같은 행성의 엘리베이터 두 개를 연결할 수 없습니다!", // AI翻译
+  "msg.spaceElevator.linkNotGeostationaryError": "우주정거장이 정지 궤도에 있지 않습니다!", // AI翻译
+  "msg.spaceElevator.tetherWouldBreakError": "테더를 받으려면 우주정거장이 똑바로 서 있고 정지해 있어야 합니다!", // AI翻译
+  "msg.spaceElevator.linkCannotChangeError": "엘리베이터 테더는 이미 연결된 동안 위치를 바꿀 수 없습니다!", // AI翻译
+  "msg.spaceElevator.newDstAdded": "엘리베이터 테더 연결됨!", // AI翻译
+  "msg.spaceElevator.ascentReady": "상승 준비 중", // AI翻译
+  "msg.spaceElevator.warning.anchored0": "이 엘리베이터 테더는", // AI翻译
+  "msg.spaceElevator.warning.anchored1": "우주정거장이 고정되어 있습니다!", // AI翻译
+  "msg.spaceElevator.warning.unanchored": "이 엘리베이터에는 테더가 없습니다", // AI翻译
+  "msg.spaceElevator.turnedOff": "엘리베이터가 꺼져 있습니다", // AI翻译
+  "msg.fuelingStation.link": "급유소에서 링커를 설정합니다:", // AI翻译
+  "msg.monitoringStation.missionProgressNA": "임무 진행률: N/A", // AI翻译
+  "msg.monitoringStation.link": "모니터링 스테이션에서 링커를 설정합니다:", // AI翻译
+  "msg.monitoringStation.progress": "진행률:", // AI翻译
+  "msg.guidanceComputerHatch.loadingState": "로딩 상태:", // AI翻译
+  "msg.guidanceComputerHatch.ejectonlanding": "착륙 시 자동 배출", // AI翻译
+  "msg.guidanceComputerHatch.ejectonsatlanding": "위성 칩 배출 허용", // AI翻译
+  "msg.guidanceComputerHatch.ejectonplanetlanding": "행성 칩 배출 허용", // AI翻译
+  "msg.guidanceComputerHatch.ejectonstationlanding": "우주정거장 칩 배출 허용", // AI翻译
+  "msg.guidanceComputerHatch.link": "유체 로더에서 링커를 설정합니다:", // AI翻译
+  "msg.fluidLoader.loadingState": "로딩 상태:", // AI翻译
+  "msg.fluidLoader.allowLoading": "적재 허용:", // AI翻译
+  "msg.fluidLoader.allowredstoneinput": "레드스톤 입력 허용", // AI翻译
+  "msg.fluidLoader.allowredstoneoutput": "레드스톤 출력 허용", // AI翻译
+  "msg.fluidLoader.none": "없음", // AI翻译
+  "msg.fluidLoader.link": "유체 로더에서 링커를 설정합니다:", // AI翻译
+  "msg.rocketLoader.loadingState": "로딩 상태:", // AI翻译
+  "msg.rocketLoader.allowLoading": "적재 허용:", // AI翻译
+  "msg.rocketLoader.allowredstoneinput": "레드스톤 입력 허용", // AI翻译
+  "msg.rocketLoader.allowredstoneoutput": "레드스톤 출력 허용", // AI翻译
+  "msg.rocketLoader.none": "없음", // AI翻译
+  "msg.rocketLoader.link": "로켓 로더에서 링커를 설정합니다:", // AI翻译
+  "msg.microwaverec.notgenerating": "발전 중 0 FE/t", // AI翻译
+  "msg.microwaverec.generating": "발전 중", // AI翻译
+  "msg.abdp.compositionresearch": "조성 연구", // AI翻译
+  "msg.abdp.distanceresearch": "거리 연구", // AI翻译
+  "msg.abdp.massresearch": "질량 연구", // AI翻译
+  "msg.terraformer.atminc": "대기 증가", // AI翻译
+  "msg.terraformer.atmdec": "대기 감소", // AI翻译
+  "msg.terraformer.running": "실행 중", // AI翻译
+  "msg.terraformer.missingbiome": "바이옴 변환기 연결 없음", // AI翻译
+  "msg.terraformer.outofgas": "중단됨: 가스가 소진되었습니다", // AI翻译
+  "msg.terraformer.notrunning": "실행 중 아님", // AI翻译
+  "msg.terraformer.status": "상태", // AI翻译
+  "msg.terraformer.pressure": "압력", // AI翻译
+  "msg.biomescanner.gas": "으음, 가스가 많네요?", // AI翻译
+  "msg.biomescanner.star": "센서에 차양이 있었으면 좋겠네요", // AI翻译
+  "msg.gravitycontroller.radius": "반경:", // AI翻译
+  "msg.gravitycontroller.targetgrav": "목표 중력:", // AI翻译
+  "msg.gravitycontroller.none": "설정 안 됨", // AI翻译
+  "msg.gravitycontroller.activeset": "활성: 설정", // AI翻译
+  "msg.gravitycontroller.activeadd": "활성: 추가", // AI翻译
+  "msg.gravitycontroller.targetdir.1": "대상->", // AI翻译
+  "msg.gravitycontroller.targetdir.2": "방향", // AI翻译
+  "msg.railgun.transfermin": "최소 전송 크기", // AI翻译
+  "msg.spacelaser.reset": "초기화", // AI翻译
+  "msg.satctrlcenter.toofar": "너무 멂", // AI翻译
+  "msg.satctrlcenter.nolink": "연결 없음...", // AI翻译
+  "msg.satctrlcenter.info": "정보:", // AI翻译
+  "msg.satctrlcenter.destroysat": "위성 파괴", // AI翻译
+  "msg.satctrlcenter.connect": "연결!", // AI翻译
+  "msg.satbuilder.writesecondchip": "보조 칩에 쓰기", // AI翻译
+  "msg.dockingport.target": "대상 ID", // AI翻译
+  "msg.dockingport.me": "내 ID", // AI翻译
+  "msg.planetholo.size": "홀로그램 크기:", // AI翻译
+  "msg.stationaltctrl.maxaltrate": "최대 고도 변화율:", // AI翻译
+  "msg.stationaltctrl.tgtalt": "목표 고도:", // AI翻译
+  "msg.stationaltctrl.alt": "고도:", // AI翻译
+  "msg.stationgravctrl.maxaltrate": "최대 중력 변화율:", // AI翻译
+  "msg.stationgravctrl.tgtalt": "목표 중력:", // AI翻译
+  "msg.stationgravctrl.alt": "인공 중력:", // AI翻译
+  "msg.stationorientctrl.alt": "각속도:", // AI翻译
+  "msg.stationorientctrl.tgtalt": "목표 각속도:", // AI翻译
+  "msg.warpmon.tab.warp": "워프 선택", // AI翻译
+  "msg.warpmon.tab.data": "데이터", // AI翻译
+  "msg.warpmon.tab.tracking": "행성 추적", // AI翻译
+  "msg.warpmon.selectplanet": "행성 선택", // AI翻译
+  "msg.warpmon.corestatus": "코어 상태:", // AI翻译
+  "msg.warpmon.anchored": "우주정거장이 고정되었습니다!", // AI翻译
+  "msg.warpmon.nowhere": "갈 곳이 없습니다", // AI翻译
+  "msg.warpmon.missingart": "유물 없음", // AI翻译
+  "msg.warpmon.ready": "준비됨!", // AI翻译
+  "msg.warpmon.notready": "준비 안 됨", // AI翻译
+  "msg.warpmon.warp": "워프!", // AI翻译
+  "msg.warpmon.fuelcost": "연료 비용:", // AI翻译
+  "msg.warpmon.fuel": "연료:", // AI翻译
+  "msg.warpmon.dest": "목적지:", // AI翻译
+  "msg.warpmon.na": "N/A", // AI翻译
+  "msg.warpmon.search": "행성 검색", // AI翻译
+  "msg.warpmon.chip": "칩에서 설정", // AI翻译
+  "msg.warpmon.datareq": "각 데이터 유형 100개가 필요합니다", // AI翻译
+  "msg.warpmon.artifact": "유물", // AI翻译
+  "msg.rocketbuilder.success": "이륙 준비 완료!", // AI翻译
+  "msg.rocketbuilder.nofuel": "연료 용량이 부족합니다!", // AI翻译
+  "msg.rocketbuilder.noseat": "좌석 또는 위성 베이가 없습니다!", // AI翻译
+  "msg.rocketbuilder.noengines": "추력이 부족합니다!", // AI翻译
+  "msg.rocketbuilder.noguidance": "유도 컴퓨터 없음", // AI翻译
+  "msg.rocketbuilder.unscanned": "로켓 스캔 안 됨", // AI翻译
+  "msg.rocketbuilder.success_station": "준비됨!", // AI翻译
+  "msg.rocketbuilder.empty": "여기에는 아무것도 없습니다", // AI翻译
+  "msg.rocketbuilder.finished": "건설 완료!", // AI翻译
+  "msg.rocketbuild.invalidblock": "잘못된 블록!", // AI翻译
+  "msg.rocketbuilder.incompletestructure": "잘못된 발사대 구조!", // AI翻译
+  "msg.rocketbuilder.nosatellitehatch": "위성 베이 없음", // AI翻译
+  "msg.rocketbuilder.nosatellitechip": "칩 없음", // AI翻译
+  "msg.rocketbuilder.outputblocked": "출력 슬롯이 막혀 있음", // AI翻译
+  "msg.rocketbuilder.thrust": "추력", // AI翻译
+  "msg.rocketbuilder.weight": "무게", // AI翻译
+  "msg.rocketbuilder.fuel": "연료", // AI翻译
+  "msg.rocketbuilder.acc": "가속도", // AI翻译
+  "msg.rocketbuilder.build": "건설", // AI翻译
+  "msg.rocketbuilder.scan": "스캔", // AI翻译
+  "msg.rocketbuild.combinedthrust": "연료 유형은 혼합할 수 없습니다!", // AI翻译
+  "msg.solar.collectingEnergy": "에너지 수집 중:", // AI翻译
+  "msg.solar.cannotcollectEnergy": "에너지를 수집할 수 없습니다", // AI翻译
+  "msg.asteroidChip.asteroid": "소행성", // AI翻译
+  "msg.atmanal.atmtype": "대기 유형:", // AI翻译
+  "msg.atmanal.canbreathe": "호흡 가능:", // AI翻译
+  "msg.biomechanger.scan": "바이옴 스캔", // AI翻译
+  "msg.biomechanger.nosat": "위성이 아직 발사되지 않았습니다", // AI翻译
+  "msg.biomechanger.selBiome": "선택한 바이옴:", // AI翻译
+  "msg.biomechanger.numBiome": "스캔한 바이옴 수:", // AI翻译
+  "msg.itemorescanner.nosat": "위성이 아직 발사되지 않았습니다", // AI翻译
+  "msg.itemorescanner.maxzoom": "최대 확대:", // AI翻译
+  "msg.itemorescanner.filter": "광물 필터 가능:", // AI翻译
+  "msg.itemorescanner.value": "값:", // AI翻译
+  "msg.itemplanetidchip.planetname": "행성 이름:", // AI翻译
+  "msg.itemplanetidchip.stationid": "우주정거장 ID:", // AI翻译
+  "msg.itemplanetidchip.artifacts": "유물:", // AI翻译
+  "msg.vent.trace": "산소 추적", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "산소 공급과 누출 추적은 아직 사용할 수 없습니다", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "레드스톤: 높음", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "레드스톤: 무시", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "레드스톤: 낮음", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "에너지: %s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "산소: %s / %s mB", // AI翻译
+  "msg.itemsatellite.pwr": "전력 저장:", // AI翻译
+  "msg.itemsatellite.nopwr": "전력 저장 없음", // AI翻译
+  "msg.itemsatellite.pwrgen": "전력 생산:", // AI翻译
+  "msg.itemsatellite.nopwrgen": "전력 생산 없음!", // AI翻译
+  "msg.itemsatellite.microwavestatus": "전력 수집 중", // AI翻译
+  "msg.itemsatellite.data": "데이터 저장소:", // AI翻译
+  "msg.itemsatellite.nodata": "데이터 저장소 없음!", // AI翻译
+  "msg.itemsatellite.empty": "빈 섀시", // AI翻译
+  "msg.itemsatchip.id": "ID:", // AI翻译
+  "msg.itemsatchip.planet": "행성:", // AI翻译
+  "msg.itemsatchip.planetunk": "행성: 알 수 없음", // AI翻译
+  "msg.itemsatchip.sat": "위성:", // AI翻译
+  "msg.itemsatchip.satlost": "위성: 통신 두절", // AI翻译
+  "msg.sealdetector.unavailable": "이 위치를 확인할 수 없습니다.", // AI翻译
+  "msg.sealdetector.sealed": "잘 밀폐되어야 합니다.", // AI翻译
+  "msg.sealdetector.notsealmat": "이 재료는 밀폐를 유지하지 못합니다.", // AI翻译
+  "msg.sealdetector.notsealblock": "이 블록은 밀폐를 유지하지 못합니다.", // AI翻译
+  "msg.sealdetector.notfullblock": "공기가 이 블록 주위로 통과합니다.", // AI翻译
+  "msg.sealdetector.fluid": "공기가 이 블록을 통해 뚫고 지나갑니다.", // AI翻译
+  "msg.sealdetector.other": "공기가 이 블록으로 새어 나갑니다.", // AI翻译
+  "msg.stationchip.sation": "우주정거장", // AI翻译
+  "msg.entity.rocket.descend.1": "Space를 눌러 하강하세요!", // AI翻译
+  "msg.entity.rocket.descend.2": "자동 하강까지", // AI翻译
+  "msg.entity.rocket.ascend.1": "Space를 눌러 이륙하세요!", // AI翻译
+  "msg.entity.rocket.ascend.2": "목적지:", // AI翻译
+  "msg.entity.rocket.launch": "발사까지 T-", // AI翻译
+  "msg.entity.rocket.launch2": "[Space]로 중단", // AI翻译
+  "msg.entity.rocket.station": "우주정거장", // AI翻译
+  "msg.entity.rocket.pad": "패드:", // AI翻译
+  "msg.entity.rocket.disass": "분해", // AI翻译
+  "msg.entity.rocket.seldst": "목적지 선택", // AI翻译
+  "msg.entity.rocket.clear": "지우기", // AI翻译
+  "msg.entity.rocket.rcs": "RCS 모드", // AI翻译
+  "msg.entity.rocket.none": "선택 없음", // AI翻译
+  "msg.wirelessTransciever.extract": "추출", // AI翻译
+  "msg.powerunit.rfpertick": "FE/t", // AI翻译
+  "msg.linker.error.firstMachine": "이것이 가장 먼저 연결할 기계여야 합니다!", // AI翻译
+  "msg.linker.program": "좌표가 링커에 설정되었습니다", // AI翻译
+  "msg.linker.success": "연결 성공", // AI翻译
+  "msg.notenoughpower": "전력이 부족합니다!", // AI翻译
+  "msg.empty": "비어 있음", // AI翻译
+  "msg.yes": "예", // AI翻译
+  "msg.no": "아니요", // AI翻译
+  "msg.connected": "연결됨", // AI翻译
+  "msg.notconnected": "연결 안 됨", // AI翻译
+  "msg.unprogrammed": "설정 안 됨", // AI翻译
+  "msg.programfail": "설정 실패", // AI翻译
+  "msg.modules": "모듈", // AI翻译
+  "msg.na": "N/A", // AI翻译
+  "msg.entityDeployedRocket.notGasGiant": "여기에 가스가 없습니다", // AI翻译
+  "msg.noOxygen": "경고: 대기에 산소가 없습니다!", // AI翻译
+  "msg.tooHot": "경고: 대기가 너무 뜨겁습니다!", // AI翻译
+  "msg.tooDense": "경고: 대기 압력이 너무 높습니다!", // AI翻译
+  "msg.muchTooDense": "경고: 대기 압력이 임계 수준으로 높습니다!", // AI翻译
+  "msg.chat.nostation1": "우주정거장에서 깨어나자, 당신의 먼 우주 유영이 모종의 고대 여우 신의 미움을 샀다는 지워지지 않는 느낌이 들고, 다시 시도해서 다른 결과를 기대하는 것은 어리석다는 생각이 듭니다", // AI翻译
+  "msg.chat.nostation2": "명백히 논리적이고 절대적인 경계를 다시 넘고 나서 좋은 생각이었다고 결정하고 일이 잘못되면 자신의 잘못이 아니라고 하기 전에 한 번쯤 생각해 보는 게 좋겠습니다", // AI翻译
+  "msg.chat.nostation3": "이 차원에 있으려면 우주정거장에 있어야 하는데, 아직 하나도 만들어지지 않았습니다!", // AI翻译
+  "entity.advancedrocketry.rocket": "로켓", // AI翻译
+  "entity.advancedrocketry.arhovercraft": "호버크래프트", // AI翻译
+  "block.advancedrocketry.seat": "좌석", // AI翻译
+  "block.advancedrocketry.launchpad": "발사대", // AI翻译
+  "block.advancedrocketry.structuretower": "구조 타워", // AI翻译
+  "message.advancedrocketry.scan.summary": "로켓 %s × %s, 높이 %s. 질량 %s, 추력 %s, 엔진 %s, 좌석 %s, 가속도 %s, 굴착력 %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s 용량 %s mB, 소비 %s mB/t, 궤도 도달 필요량 %s mB", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "단일 추진제", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "이원 추진제", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "산화제", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "핵 작동 유체", // AI翻译
+  "message.advancedrocketry.scan.empty": "발사대에 로켓이 없습니다", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "첫 번째 금지 블록 위치", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "엔진 또는 탱크 연료 유형을 인식할 수 없습니다", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "추진 방식 또는 연료 유형이 혼합되어 있습니다", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "유효 추력이 부족합니다", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "연료 또는 작동 유체 용량이 부족합니다", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "산화제 용량이 부족합니다", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "조립에는 유도 컴퓨터 또는 위성 해치가 필요합니다", // AI翻译
+  "message.advancedrocketry.flight.assembled": "로켓이 조립되었습니다", // AI翻译
+  "message.advancedrocketry.flight.failed": "조립에 실패했습니다. 웅크리고 빈손으로 스캔하세요.", // AI翻译
+  "message.advancedrocketry.flight.boarded": "조종사는 점프를 눌러 점화하거나 카운트다운을 취소할 수 있습니다", // AI翻译
+  "message.advancedrocketry.flight.countdown": "%s초 후 발사", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "발사가 취소되었습니다", // AI翻译
+  "message.advancedrocketry.flight.destination": "내비게이션 칩, 사거리 또는 탑재물을 확인하세요", // AI翻译
+  "message.advancedrocketry.flight.thrust": "추력 부족 또는 잘못된 발사 고도", // AI翻译
+  "message.advancedrocketry.flight.fuel": "연료 또는 산화제가 부족합니다", // AI翻译
+  "message.advancedrocketry.flight.crashed": "로켓이 추락했습니다", // AI翻译
+  "message.advancedrocketry.flight.landed": "로켓이 착륙했습니다", // AI翻译
+  "message.advancedrocketry.flight.return": "목적지를 사용할 수 없습니다. 발사장으로 귀환합니다.", // AI翻译
+  "message.advancedrocketry.flight.status": "고도 %s  연료 %s mB  산화제 %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "탑재물이 ID %s로 전개되었습니다", // AI翻译
+  "message.advancedrocketry.flight.retained": "전개에 실패했습니다. 탑재물이 유지됩니다.", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "분해할 수 없습니다. 추진제를 배출하고 로켓이 정지 상태이며 주변에 장애물이 없고 여기에 건설할 수 있는지 확인하세요.", // AI翻译
+  "message.advancedrocketry.pad_invalid": "잘못되었거나 사용 중인 발사대", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "발사대 청크가 로드되지 않았습니다", // AI翻译
+  "message.advancedrocketry.pad_ready": "발사대 준비 완료. 건설 영역 %s × %s, 높이 %s. 웅크리고 빈손으로 우클릭하여 스캔", // AI翻译
+  "block.advancedrocketry.rocketbuilder": "로켓 조립기", // AI翻译
+  "block.advancedrocketry.moonturf": "달 잔디", // AI翻译
+  "block.advancedrocketry.moonturf_dark": "어두운 달 잔디", // AI翻译
+  "block.advancedrocketry.cuttingmachine": "절단기", // AI翻译
+  "block.advancedrocketry.sawblade": "톱날 조립체", // AI翻译
+  "block.advancedrocketry.precisionassemblingmachine": "정밀 조립기", // AI翻译
+  "block.advancedrocketry.crystallizer": "결정화기", // AI翻译
+  "block.advancedrocketry.blastbrick": "내열 벽돌", // AI翻译
+  "block.advancedrocketry.fuelingstation": "급유소", // AI翻译
+  "block.advancedrocketry.observatory": "천문대", // AI翻译
+  "block.advancedrocketry.satellitebuilder": "위성 제작기", // AI翻译
+  "block.advancedrocketry.rocketmotor": "단일 추진제 로켓 엔진", // AI翻译
+  "block.advancedrocketry.bipropellantrocketmotor": "이원 추진제 로켓 엔진", // AI翻译
+  "block.advancedrocketry.nuclearrocketmotor": "핵 열 로켓 엔진", // AI翻译
+  "block.advancedrocketry.fueltank": "단일 추진제 연료 탱크", // AI翻译
+  "block.advancedrocketry.bipropellantfueltank": "이원 추진제 연료 탱크", // AI翻译
+  "block.advancedrocketry.oxidizerfueltank": "산화제 탱크", // AI翻译
+  "block.advancedrocketry.nuclearfueltank": "핵 열 작동 유체 탱크", // AI翻译
+  "block.advancedrocketry.nuclearcore": "핵 열 핵분열 노심", // AI翻译
+  "block.advancedrocketry.monitoringstation": "로켓 모니터링 스테이션", // AI翻译
+  "block.advancedrocketry.satellitecontrolcenter": "위성 터미널", // AI翻译
+  "block.advancedrocketry.alienwood": "라이트우드 목재", // AI翻译
+  "block.advancedrocketry.aliensapling": "라이트우드 묘목", // AI翻译
+  "block.advancedrocketry.alienleaves": "라이트우드 잎", // AI翻译
+  "block.advancedrocketry.planks": "라이트우드 판자", // AI翻译
+  "block.advancedrocketry.planetanalyser": "천체 데이터 프로세서", // AI翻译
+  "block.advancedrocketry.guidancecomputer": "유도 컴퓨터", // AI翻译
+  "block.advancedrocketry.arcfurnace": "전기 아크 용광로", // AI翻译
+  "block.advancedrocketry.hotturf": "산화 철 모래", // AI翻译
+  "block.advancedrocketry.concrete": "콘크리트", // AI翻译
+  "block.advancedrocketry.lathe": "선반", // AI翻译
+  "block.advancedrocketry.rollingmachine": "압연기", // AI翻译
+  "block.advancedrocketry.planetselector": "행성 선택기", // AI翻译
+  "block.advancedrocketry.platepress": "소형 판 프레스", // AI翻译
+  "block.advancedrocketry.stationbuilder": "우주정거장 조립기", // AI翻译
+  "block.advancedrocketry.electrolyser": "전기분해기", // AI翻译
+  "block.advancedrocketry.chemicalreactor": "화학 반응로", // AI翻译
+  "block.advancedrocketry.oxygenscrubber": "CO2 스크러버", // AI翻译
+  "block.advancedrocketry.oxygenvent": "산소 통풍구", // AI翻译
+  "block.advancedrocketry.rocketfuel": "로켓 연료", // AI翻译
+  "block.advancedrocketry.hydrogenfluid": "수소", // AI翻译
+  "block.advancedrocketry.oxygenfluid": "산소", // AI翻译
+  "block.advancedrocketry.nitrogenfluid": "질소", // AI翻译
+  "block.advancedrocketry.oxygencharger": "가스 충전 패드", // AI翻译
+  "block.advancedrocketry.landingpad": "도킹 패드", // AI翻译
+  "block.advancedrocketry.warpmonitor": "워프 컨트롤러", // AI翻译
+  "block.advancedrocketry.warpcore": "워프 코어", // AI翻译
+  "block.advancedrocketry.oxygendetection": "대기 감지기", // AI翻译
+  "block.advancedrocketry.unlittorch": "꺼진 횃불", // AI翻译
+  "block.advancedrocketry.geode": "정동석 블록", // AI翻译
+  "block.advancedrocketry.electricmushroom": "전기 버섯", // AI翻译
+  "block.advancedrocketry.charcoallog": "숯 원목", // AI翻译
+  "block.advancedrocketry.vitrifiedsand": "유리화된 모래", // AI翻译
+  "block.advancedrocketry.gravitycontroller": "우주정거장 중력 컨트롤러", // AI翻译
+  "block.advancedrocketry.drill": "드릴", // AI翻译
+  "block.advancedrocketry.microwavereciever": "마이크로파 수신기", // AI翻译
+  "block.advancedrocketry.solarpanel": "태양광 패널", // AI翻译
+  "block.advancedrocketry.suitworkstation": "슈트 작업대", // AI翻译
+  "block.advancedrocketry.orientationcontroller": "방향 컨트롤러", // AI翻译
+  "block.advancedrocketry.biomescanner": "바이옴 스캐너", // AI翻译
+  "block.advancedrocketry.deployablerocketbuilder": "무인 기체 조립기", // AI翻译
+  "block.advancedrocketry.liquidtank": "가압 탱크", // AI翻译
+  "block.advancedrocketry.intake": "가스 흡입구", // AI翻译
+  "block.advancedrocketry.terraformer": "대기 테라포머", // AI翻译
+  "block.advancedrocketry.circlelight": "우주정거장 조명", // AI翻译
+  "block.advancedrocketry.solargenerator": "태양광 발전기", // AI翻译
+  "block.advancedrocketry.stationmarker": "우주정거장 도킹 포트", // AI翻译
+  "block.advancedrocketry.quartzcrucible": "석영 도가니", // AI翻译
+  "block.advancedrocketry.altitudecontroller": "고도 컨트롤러", // AI翻译
+  "block.advancedrocketry.railgun": "레일건", // AI翻译
+  "block.advancedrocketry.advrocketmotor": "고급 단일 추진제 로켓 엔진", // AI翻译
+  "block.advancedrocketry.advbipropellantrocketmotor": "고급 이원 추진제 로켓 엔진", // AI翻译
+  "block.advancedrocketry.planetholoselector": "홀로그램 행성 선택기", // AI翻译
+  "block.advancedrocketry.blocklens": "렌즈", // AI翻译
+  "block.advancedrocketry.forcefield": "역장", // AI翻译
+  "block.advancedrocketry.forcefieldprojector": "역장 투사기", // AI翻译
+  "block.advancedrocketry.vacuumlaser": "진공 챔버 고출력 레이저 방출기", // AI翻译
+  "block.advancedrocketry.gravitymachine": "영역 중력 컨트롤러", // AI翻译
+  "block.advancedrocketry.pipesealer": "파이프 씰", // AI翻译
+  "block.advancedrocketry.spaceelevatorcontroller": "우주 엘리베이터", // AI翻译
+  "block.advancedrocketry.beacon": "비콘", // AI翻译
+  "block.advancedrocketry.thermitetorch": "테르밋 횃불", // AI翻译
+  "block.advancedrocketry.wall_thermite_torch": "테르밋 횃불", // AI翻译
+  "block.advancedrocketry.wirelesstransciever": "무선 송수신기", // AI翻译
+  "block.advancedrocketry.blackholegenerator": "블랙홀 생성기", // AI翻译
+  "block.advancedrocketry.blockpump": "유체 펌프", // AI翻译
+  "block.advancedrocketry.centrifuge": "원심분리기", // AI翻译
+  "block.advancedrocketry.precisionlaseretcher": "정밀 레이저 에칭기", // AI翻译
+  "block.advancedrocketry.enrichedlavafluid": "농축 용암 블록", // AI翻译
+  "block.advancedrocketry.landingfloat": "착륙 플로트", // AI翻译
+  "block.advancedrocketry.solararray": "태양광 배열", // AI翻译
+  "block.advancedrocketry.solararraypanel": "태양광 배열 패널", // AI翻译
+  "item.advancedrocketry.orescanner": "광물 스캐너", // AI翻译
+  "item.advancedrocketry.satellite": "위성", // AI翻译
+  "item.advancedrocketry.satelliteidchip": "위성 ID 칩", // AI翻译
+  "item.advancedrocketry.planetidchip": "행성 ID 칩", // AI翻译
+  "tooltip.advancedrocketry.research": "%s 데이터: %s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "저압 탱크", // AI翻译
+  "item.advancedrocketry.pressure_tank": "압력 탱크", // AI翻译
+  "item.advancedrocketry.high_pressure_tank": "고압 탱크", // AI翻译
+  "item.advancedrocketry.super_high_pressure_tank": "초고압 탱크", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "비어 있음 (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s: %s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "호버 업그레이드", // AI翻译
+  "item.advancedrocketry.flight_speed_upgrade": "비행 속도 제어 업그레이드", // AI翻译
+  "item.advancedrocketry.bionic_legs": "바이오닉 다리 업그레이드", // AI翻译
+  "item.advancedrocketry.landing_boots": "완충 착륙 부츠", // AI翻译
+  "item.advancedrocketry.anti_fog_visor": "김서림 방지 바이저", // AI翻译
+  "item.advancedrocketry.earthbright_visor": "어스브라이트 바이저", // AI翻译
+  "item.advancedrocketry.dataunit": "데이터 저장 장치", // AI翻译
+  "tooltip.advancedrocketry.dataunit.empty": "비어 있음 (0 / %s)", // AI翻译
+  "item.advancedrocketry.asteroidchip": "소행성 칩", // AI翻译
+  "item.advancedrocketry.spacestation": "우주정거장 컨테이너", // AI翻译
+  "item.advancedrocketry.spacestationchip": "우주정거장 ID 칩", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "설치된 모듈", // AI翻译
+  "item.advancedrocketry.spacehelmet": "우주복 헬멧", // AI翻译
+  "item.advancedrocketry.spacechestplate": "우주복 상체", // AI翻译
+  "item.advancedrocketry.spaceleggings": "우주복 레깅스", // AI翻译
+  "item.advancedrocketry.spaceboots": "우주복 부츠", // AI翻译
+  "item.advancedrocketry.smallairlockdoor": "소형 에어록 문", // AI翻译
+  "item.advancedrocketry.carbonscrubbercartridge": "탄소 수집 카트리지", // AI翻译
+  "item.advancedrocketry.jackhammer": "착암기", // AI翻译
+  "item.advancedrocketry.sealdetector": "밀폐 감지기", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "대기: %s (%s, 밀도 %s)", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "호흡 가능: %s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "예", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "아니요", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "이 대기를 분석할 수 없습니다.", // AI翻译
+  "atmosphere.pressure.vacuum": "진공", // AI翻译
+  "atmosphere.pressure.normal": "정상 기압", // AI翻译
+  "atmosphere.pressure.low": "낮은 기압", // AI翻译
+  "atmosphere.pressure.high": "높은 기압", // AI翻译
+  "atmosphere.pressure.super_high": "매우 높은 기압", // AI翻译
+  "item.advancedrocketry.atmanalyser": "대기 분석기", // AI翻译
+  "item.advancedrocketry.biomechanger": "바이옴 변환기 리모컨", // AI翻译
+  "item.advancedrocketry.basiclasergun": "기본 레이저 총", // AI翻译
+  "item.advancedrocketry.beaconfinder": "비콘 탐지기", // AI翻译
+  "item.advancedrocketry.thermite": "테르밋", // AI翻译
+  "item.advancedrocketry.hovercraft": "호버크래프트", // AI翻译
+  "item.advancedrocketry.jetpack": "슈트 제트팩", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "비어 있음", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "위치: %s", // AI翻译
+  "item.advancedrocketry.elevatorchip": "우주 엘리베이터 칩", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing": "기밀 씰", // AI翻译
+  "fluid.advancedrocketry.oxygen": "산소", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "액체 산소", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "액체 산소", // AI翻译
+  "fluid.advancedrocketry.hydrogen": "수소", // AI翻译
+  "fluid.advancedrocketry.nitrogen": "질소", // AI翻译
+  "fluid.advancedrocketry.rocket_fuel": "로켓 연료", // AI翻译
+  "fluid.advancedrocketry.enriched_lava": "농축 용암", // AI翻译
+  "biome.advancedrocketry.space": "우주", // AI翻译
+  "biome.advancedrocketry.moon": "레골리스 고지", // AI翻译
+  "biome.advancedrocketry.moondark": "레골리스 저지", // AI翻译
+  "biome.advancedrocketry.alien_forest": "외계 숲", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "철질 레골리스 황무지", // AI翻译
+  "biome.advancedrocketry.stormland": "폭풍의 땅", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "수정 협곡", // AI翻译
+  "biome.advancedrocketry.deepswamp": "깊은 늪", // AI翻译
+  "biome.advancedrocketry.marsh": "습지", // AI翻译
+  "biome.advancedrocketry.oceanspires": "바다 첨탑", // AI翻译
+  "biome.advancedrocketry.volcanic": "화산 지대", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "화산 저지", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "라이트우드 목재", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_log": "벗겨진 라이트우드 원목", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "벗겨진 라이트우드 목재", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "라이트우드 계단", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "라이트우드 반 블록", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "라이트우드 울타리", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "라이트우드 울타리 문", // AI翻译
+  "block.advancedrocketry.lightwood_door": "라이트우드 문", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "라이트우드 다락문", // AI翻译
+  "block.advancedrocketry.lightwood_button": "라이트우드 버튼", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "라이트우드 압력판", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "라이트우드 표지판", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "라이트우드 벽 표지판", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "라이트우드 매다는 표지판", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "라이트우드 벽 매다는 표지판", // AI翻译
+  "death.attack.advancedrocketry.vacuum": "%1$s의 기압이 빠졌습니다", // AI翻译
+  "death.attack.advancedrocketry.vacuum.player": "%1$s의 기압이 빠졌습니다", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen": "%1$s이(가) 산소 부족으로 사망했습니다", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen.player": "%1$s이(가) 산소 부족으로 사망했습니다", // AI翻译
+  "death.attack.advancedrocketry.heat": "%1$s이(가) 과열로 사망했습니다", // AI翻译
+  "death.attack.advancedrocketry.heat.player": "%1$s이(가) 과열로 사망했습니다", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity": "%1$s이(가) 산소 중독으로 사망했습니다", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s이(가) 산소 중독으로 사망했습니다", // AI翻译
+  "msg.lowOxygen": "경고: 대기에 산소가 없습니다!", // AI翻译
+  "atmosphere.air": "공기", // AI翻译
+  "atmosphere.PressurizedAir": "가압 공기", // AI翻译
+  "atmosphere.vacuum": "진공", // AI翻译
+  "atmosphere.lowO2": "저산소", // AI翻译
+  "atmosphere.HighPressure": "높은 기압", // AI翻译
+  "atmosphere.SuperHighPressure": "초고압", // AI翻译
+  "atmosphere.VeryHot": "매우 뜨거움", // AI翻译
+  "atmosphere.Superheated": "과열", // AI翻译
+  "atmosphere.NoO2": "산소 없음", // AI翻译
+  "atmosphere.HighPressureNoO2": "높은 기압, 산소 없음", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "초고압, 산소 없음", // AI翻译
+  "atmosphere.VeryHotNoO2": "매우 뜨거움, 산소 없음", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "과열, 산소 없음", // AI翻译
+  "block.advancedrocketry.airlock_door": "소형 에어록 문", // AI翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "햇빛 없음", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "에너지 생성 중", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "에너지 버퍼가 가득 찼습니다", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "생성 속도가 0입니다", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "일사량 데이터를 사용할 수 없습니다", // AI翻译
+  "block.advancedrocketry.rocketfire": "로켓 불꽃", // AI翻译
+  "block.advancedrocketry.motor": "기계 모터", // AI翻译
+  "block.advancedrocketry.structure_block": "기계 구조 블록", // AI翻译
+  "block.advancedrocketry.item_input_port": "아이템 입력 포트", // AI翻译
+  "block.advancedrocketry.item_output_port": "아이템 출력 포트", // AI翻译
+  "block.advancedrocketry.energy_input_port": "에너지 입력 포트", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "일시정지", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "재개", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "진행률: %s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "선반이 조립되었습니다", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "선반 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "절단기 구조가 불완전하거나 사용할 수 없습니다", // AI翻译
+  "item.advancedrocketry.iron_rod": "철 막대", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "로켓 연료", // AI翻译
+  "viewer.advancedrocketry.category.gas": "가스 행성 채집", // AI翻译
+  "viewer.advancedrocketry.category.laser": "궤도 레이저 채굴", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "소행성 채굴", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "위성 조립", // AI翻译
+  "viewer.advancedrocketry.category.bind": "위성 칩과 장치 연결", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "블랙홀 발전", // AI翻译
+  "viewer.advancedrocketry.category.data": "연구 데이터 전송", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "마이크로파 전력", // AI翻译
+  "viewer.advancedrocketry.category.warp": "정거장 워프 연료", // AI翻译
+  "viewer.advancedrocketry.tool": "재사용 가능", // AI翻译
+  "viewer.advancedrocketry.press": "레드스톤 펄스로 블록을 흑요석에 밀착시키세요", // AI翻译
+  "viewer.advancedrocketry.gravity": "중력이 %s g 미만이어야 합니다", // AI翻译
+  "viewer.advancedrocketry.seal": "밀폐 가공 시 장비 데이터가 보존됩니다", // AI翻译
+  "viewer.advancedrocketry.rolls": "독립 추첨 %s회 · 확률은 마우스를 올려 확인", // AI翻译
+  "viewer.advancedrocketry.chance": "1회당 %s · 평균 %s · 최소 한 번 %s", // AI翻译
+  "viewer.advancedrocketry.missing": "재료, 커서 아이템, 인벤토리 여유 공간을 확인하세요", // AI翻译
+  "viewer.advancedrocketry.fill": "아이템 입력 칸 채우기", // AI翻译
+  "viewer.advancedrocketry.fluid": "%s을(를) 수동으로 공급 (%s mB)", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "단일 추진제", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "이액식 추진제", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "이액식 산화제", // AI翻译
+  "viewer.advancedrocketry.nuclear": "핵 작동 유체", // AI翻译
+  "viewer.advancedrocketry.multiplier": "소비량 ×%s · 예시 1 양동이", // AI翻译
+  "viewer.advancedrocketry.survey": "거리는 성공률에, 질량과 조성은 산출량에 영향을 줍니다", // AI翻译
+  "viewer.advancedrocketry.possible": "가능한 자원, 산출량 변동", // AI翻译
+  "viewer.advancedrocketry.data": "단위당 최대 %s포인트 가져오기 또는 내보내기", // AI翻译
+  "viewer.advancedrocketry.solar": "칩으로 로컬 발전 위성을 연결", // AI翻译
+  "viewer.advancedrocketry.solar_power": "전력 = 전송량 × 최대 일사량 × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "딜리튬 보석당 %s 연료", // AI翻译
+  "viewer.advancedrocketry.travel": "은하 내 거리 비례 소모 · 성간 500", // AI翻译
+  "viewer.advancedrocketry.burn": "%s틱, %s FE/t", // AI翻译
+  "viewer.advancedrocketry.black_hole": "블랙홀 궤도가 필요합니다", // AI翻译
+  "viewer.advancedrocketry.other": "기타 아이템은 기본 연소 시간을 사용", // AI翻译
+  "viewer.advancedrocketry.gas": "가스 한 종류 선택 · 산출량은 탱크 용량에 좌우", // AI翻译
+  "viewer.advancedrocketry.default_loot": "우주 레이저 기본 전리품 표", // AI翻译
+  "viewer.advancedrocketry.ore": "광석 풀 비중 %s · 채굴 시 드롭 방식", // AI翻译
+  "viewer.advancedrocketry.empty": "광석 풀 비어 있음 · 조약돌만", // AI翻译
+  "viewer.advancedrocketry.laser": "기본 확률 · 조약돌 90%%, 광석 10%%", // AI翻译
+  "viewer.advancedrocketry.loot": "인챈트 없는 다이아몬드 곡괭이 · 전리품 표 적용", // AI翻译
+  "viewer.advancedrocketry.panel": "기본 +4 FE/t · 대형 +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "선택 사항인 배터리 또는 호환되는 빈 데이터 유닛", // AI翻译
+  "viewer.advancedrocketry.modules": "최대 6개 모듈, 태양광 패널 최소 1개 포함", // AI翻译
+  "viewer.advancedrocketry.example": "기본 태양광 패널 1개 예시", // AI翻译
+  "viewer.advancedrocketry.bound": "선택한 위성에 연결됨", // AI翻译
+  "viewer.advancedrocketry.binding": "소유한 위성을 선택하세요", // AI翻译
+  "viewer.advancedrocketry.chip": "위성 ID를 칩에 기록하세요", // AI翻译
+  "viewer.advancedrocketry.scanner": "광물 탐사 위성이 필요합니다", // AI翻译
+  "viewer.advancedrocketry.biome": "바이오미 변경 위성이 필요합니다", // AI翻译
+  "block.advancedrocketry.enriched_lava": "농축 용암" // AI翻译
+}

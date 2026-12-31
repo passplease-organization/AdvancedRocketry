@@ -19,6 +19,7 @@ import passplease.advancedRocketry.event.EventRegister;
 import passplease.advancedRocketry.item.ItemRegister;
 import passplease.advancedRocketry.multiblock.MultiBlockRegister;
 import passplease.advancedRocketry.network.NetworkRegister;
+import passplease.advancedRocketry.ponder.PonderBootstrap;
 import passplease.advancedRocketry.recipe.RecipeRegister;
 import passplease.advancedRocketry.world.biome.BiomeRegister;
 import passplease.advancedRocketry.world.gen.WorldGenAlienTree;
@@ -47,6 +48,7 @@ public class AdvancedRocketry {
 		EventRegister.register(modBus);
 		DataGeneratorRegister.register(modBus);
 		MultiBlockRegister.register(modBus);
+		PonderBootstrap.register(modBus);
 		ARCommand.register();
 	}
 }

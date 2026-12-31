@@ -11,8 +11,8 @@ import passplease.advancedRocketry.stations.StationModule;
 public final class ItemPackedStructure extends Item {
     public ItemPackedStructure(Properties properties) { super(properties.stacksTo(1)); }
     @Override public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> lines, TooltipFlag flag) {
-        StationModule.read(stack, DimensionManager.SPACE_STATION).ifPresent(module ->
-                lines.add(module.stationId() == 0 ? Component.translatable("facility.ar.new_station")
-                        : Component.translatable("facility.ar.station", module.stationId())));
+        StationModule.stationId(stack, DimensionManager.SPACE_STATION).ifPresent(id ->
+                lines.add(id == 0 ? Component.translatable("facility.ar.new_station")
+                        : Component.translatable("facility.ar.station", id)));
     }
 }

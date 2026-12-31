@@ -360,6 +360,51 @@ public class RocketAssemblerFinishGameTests {
         helper.succeed();
     }
 
+    @GameTest(template = "large", timeoutTicks = 60)
+    public static void scanShowsParkedRocketStats(GameTestHelper helper) {
+        prepareUnitConfig(helper);
+        ARConfiguration.getCurrentConfig().orbit = 100; // Within the compact fixture's fuel capacity.
+        var level = helper.getLevel();
+        var builder = helper.absolutePos(BUILDER);
+        var tile = placeAssemblerPad(level, builder);
+        placeCompactRocket(level, builder, ItemStack.EMPTY);
+        var player = spawnPlayer(helper, level, builder);
+        var rocket = RocketGameTestSupport.assemble(level, builder, player);
+        GameTestSupport.onFinish(helper, rocket::discard);
+        var stats = rocket.stats();
+        GameTestSupport.charge(energyCapability(helper, level, builder), 100000);
+        helper.assertTrue(tile.begin(player, 0), "scan must be available on an occupied pad");
+        for (int i = 0; i < 17; i++) tile.process(level);
+        assertDisplayNumber(helper, tile, 7, 8, stats.mass(), "parked rocket mass");
+        assertDisplayNumber(helper, tile, 9, 10, stats.thrust(), "parked rocket thrust");
+        helper.assertTrue(tile.display(11) == 3 && stats.canAssemble(), "occupied status must not modify flight stats");
+        helper.succeed();
+    }
+
+    @GameTest(template = "large", timeoutTicks = 60)
+    public static void parkedRocketBlocksDuplicateAssemblyUntilClear(GameTestHelper helper) {
+        prepareUnitConfig(helper);
+        ARConfiguration.getCurrentConfig().orbit = 100; // Within the compact fixture's fuel capacity.
+        var level = helper.getLevel();
+        var builder = helper.absolutePos(BUILDER);
+        var tile = placeAssemblerPad(level, builder);
+        placeCompactRocket(level, builder, ItemStack.EMPTY);
+        var player = spawnPlayer(helper, level, builder);
+        var rocket = RocketGameTestSupport.assemble(level, builder, player);
+        GameTestSupport.onFinish(helper, rocket::discard);
+        // A second, independently valid rocket makes this stronger than checking an empty pad.
+        placeCompactRocket(level, builder.east(), ItemStack.EMPTY);
+        helper.assertFalse(tile.begin(player, 1), "occupied pad must reject build before spending energy");
+        helper.assertTrue(passplease.advancedRocketry.entity.RocketEntity.assemble(player, tile).isEmpty(),
+                "final assembly must recheck pad occupancy");
+        assertCompactRocketStructure(helper, level, builder.east());
+        helper.assertTrue(RocketGameTestSupport.rockets(level, builder).size() == 1, "no duplicate entity");
+        rocket.setPos(rocket.getX() + 5, rocket.getY(), rocket.getZ());
+        helper.assertTrue(RocketScanner.scan(level, builder, tile.pad()).canAssemble(),
+                "moving the rocket off the pad must release the remaining build");
+        helper.succeed();
+    }
+
     @GameTest(template = "large", timeoutTicks = 40)
     public static void creativeEngineReportsFullThrustAndNoFuel(GameTestHelper helper) {
         prepareUnitConfig(helper);

@@ -463,6 +463,9 @@ public class StationFacilityGameTests {
     public static void stationChipWritesAndClears(GameTestHelper helper) {
         StationFixture fixture = stationFixture(helper, "sf_chip");
         ServerPlayer player = stationPlayer(helper, fixture);
+        var saved = fixture.station.serializeNBT(fixture.level.registryAccess());
+        saved.putUUID("owner", player.getUUID());
+        fixture.station.deserializeNBT(fixture.level.registryAccess(), saved);
         ItemStack chip = new ItemStack(ItemRegister.STATION_CHIP.get());
         player.setItemInHand(InteractionHand.MAIN_HAND, chip);
         chip.use(fixture.level, player, InteractionHand.MAIN_HAND);

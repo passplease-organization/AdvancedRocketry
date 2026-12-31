@@ -171,6 +171,7 @@ public class AtmosphereRegister {
         NeoForge.EVENT_BUS.addListener(AtmosphereHandler::onChunkLoad);
         NeoForge.EVENT_BUS.addListener(AtmosphereHandler::onChunkUnload);
         NeoForge.EVENT_BUS.addListener(AtmosphereHandler::onServerStopped);
+        NeoForge.EVENT_BUS.addListener(AtmosphereHandler::oxygenTicker);
         // DamageType 是数据包注册表，由 registerToData 和 JSON 加载，不挂普通 DeferredRegister。
         pressurizedAir();
     }

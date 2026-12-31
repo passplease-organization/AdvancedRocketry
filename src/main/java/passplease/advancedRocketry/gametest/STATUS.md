@@ -504,7 +504,7 @@ _可选方案：_ A. 批准注册 2~3 个测试方块（车床多类型测试零
 5. **缺失生成资源**：`iron_rod`、`blastbrick`、`quartzcrucible` 生成配方，`lightwood` 全家配方/掉落、`alien_tree` configured feature、`rocketfire` 与普通方块/流体罐/晶体掉落表均未生成；此外 `DataGeneratorRegister` 已声明但输出缺失 `recipe/suitworkstation.json`、`recipe/jetpack.json`、`loot_table/blocks/suitworkstation.json`。请确认由你先生成 datagen，还是允许我补测试资源/生成文件。
 6. **精密激光蚀刻机空气格数量（已核对）**：默认 JSON 为五处空气格，已同步 TODO。
 7. **`BlockCrystal.EnumCrystal` 六种颜色**：注释“紫色用途待定”，TODO 与掉落颜色回填方案需确认。
-8. **主源码实现缺口**：`BlockElectricMushroom.isStormland` 恒 false、`playElectricEffects` 为空（随机 tick 不扩散/不放蘑菇）；`AtmosphereHandler.tickEntity` 无调用点（测试直接调用）；泵从 waterlogged 台阶抽液是否接受其能力暴露；`TileGuidanceComputer` 槽位合法性与注册迁移方案；`TileElectricArcFurnace` 加工配方/输出/流体方案。以上均需你决定，未擅自改主源码。
+8. **主源码实现缺口**：`BlockElectricMushroom.isStormland` 恒 false、`playElectricEffects` 为空（随机 tick 不扩散/不放蘑菇）；泵从 waterlogged 台阶抽液是否接受其能力暴露；`TileGuidanceComputer` 槽位合法性与注册迁移方案；`TileElectricArcFurnace` 加工配方/输出/流体方案。以上均需你决定，未擅自改主源码。
 9. **`makeMockServerPlayerInLevel`**：当前 NeoForge 版本标记 deprecated for removal；升级时需替换菜单/玩家夹具。
 10. **气密检测器/大气分析器消息捕获夹具**：尚未编写或验证捕获服务端系统消息（`ServerPlayer.sendSystemMessage`）的测试玩家夹具，且需要客户端同步环境；相关 TODO 条目保持未实现。
 11. **`GravityMachineGameTests` 反射设置 `strength`**：为避免原版移动/阻力影响单次采样，测试内用反射将私有 `strength` 设为 1000；渐变用例仍使用真实 `machine.tick(level)` 累积。若需改为纯公开接口验证请告知。

@@ -2,6 +2,26 @@
 
 从 [TODO.md](TODO.md) 移入已实际验证通过的条目，保留测试类与方法名、验证环境及结果。
 
+## 2026-12-31 火箭拆解确认
+
+NeoForge 21.1.252 独立副本定向运行 18 项，全部通过。下列方法是副本内 RocketEventGameTests 的临时验证，未加入正式测试源。通过服务端潜行空手交互验证，未检查客户端提示画面。
+
+- `probenormalClick` 在发射台空油单击后实体移除，触发一次拆解事件。
+- `probethreeClicks` 在发射台带油时甲点击两次，期间乙点击一次，火箭仍保留燃料。甲第三次点击后实体移除、推进剂清零、拆解事件一次。
+- `probefieldTen`、`probefieldFueled` 将中心支撑换成石头，空油与带油均不能直接调用普通拆解绕过确认。每隔五刻交互一次，前九次保留火箭，第十次移除实体，推进剂为空且仅一次事件。
+- `probeheldAndTimeout` 在平台带油状态下，第 0、4、8、12、17、78、83、88 刻交互，最后一次才完成拆解。
+- `probeblockedFuel` 在还原位置放石头，三次确认后实体和推进剂仍保留。
+
+## 2026-12-30 投影仪、蓝图大炮与已组装火箭
+
+NeoForge 21.1.252 专服启用 Create，使用全新测试世界定向运行 23 项，全部通过。下列 5 项为新增回归用例。画面和音效仍在客户端待办中。
+
+- `CreateProjectorGameTests.Cases.projectorPreviewContainsLatheMembers` 选择车床，解码普通和两种镜像预览。每种保留七个非空气方块，控制器和电机位于对应坐标。
+- `CreateProjectorGameTests.Cases.cannonReturnsConfiguredProjectorOnce` 部署车床投影并提前搭好全部目标，在大炮加载后启动打印。等待十刻，断言停机、输入清空、输出与原投影仪组件及数量一致，打印机未重载。
+- `CreateProjectorGameTests.Cases.cannonWaitsForFreeProjectorOutput` 输出已有空蓝图时调用打印收尾，输入与输出都不变。清空输出再收尾，确认返还原投影仪。
+- `RocketAssemblerFinishGameTests.scanShowsParkedRocketStats` 在五乘五平台组装紧凑火箭，给组装机充电后扫描十七刻。面板质量、推力与实体一致，状态为占用，原飞行参数未被标记为无效。
+- `RocketAssemblerFinishGameTests.parkedRocketBlocksDuplicateAssemblyUntilClear` 在已有火箭旁再搭一枚满足条件的火箭。拒绝启动组装和直接提交组装，保留第二枚的全部方块。将第一枚移出平台后重新扫描，允许组装。
+
 ## 2026-12-30 重力控制与月球进度
 
 NeoForge GameTest 专服定向运行以下两个测试类，34 项全部通过。

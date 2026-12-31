@@ -4,7 +4,9 @@ import java.util.*;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.MinecraftServer;
+import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
@@ -777,7 +779,7 @@ public final class AtmosphereHandler implements IAtmosphereDetector {
         return Optional.ofNullable(defaultAtmospheres.get(level)).filter(holder -> holder.atmosphere.supportsLevel(level));
     }
 
-    public static Optional<IAtmosphere.IAtmosphereHolder> getAtmosphere(net.minecraft.world.entity.LivingEntity entity) {
+    public static Optional<IAtmosphere.IAtmosphereHolder> getAtmosphere(LivingEntity entity) {
         Level level = entity.level();
         if (level.isClientSide || !isLevelSupported(level)) return Optional.empty();
         net.minecraft.world.phys.Vec3 eye = entity.getEyePosition();
@@ -785,15 +787,17 @@ public final class AtmosphereHandler implements IAtmosphereDetector {
         return getEffectiveAtmosphere(new AtmospherePosition(level, BlockPos.containing(eye)), eye.y);
     }
 
+    public static void oxygenTicker(EntityTickEvent.Post event) {
+        if (event.getEntity() instanceof LivingEntity living) tickEntity(living);
+    }
+
     /**
-     * 由实体的 tick 主动调用，服务器主线程每 tick 一次；本方法不注册全局实体事件。
+     * 由 oxygenTicker 在实体更新后调用，只有服务端处理大气效果。
      * 环境方法可能耗氧或产生其他效果，因此只调用一次，并由这里施加返回的伤害。
      * 返回本次评估结果供调用者查看，调用者不要重复施加伤害。
      */
-    public static List<IAtmosphere.EntityDamage> tickEntity(net.minecraft.world.entity.LivingEntity entity) {
-        if (entity.level().isClientSide || !entity.isAlive() || entity.isRemoved()
-                || !passplease.advancedRocketry.api.ARConfiguration.getCurrentConfig().enableOxygen
-                || !isLevelSupported(entity.level())) return List.of();
+    public static List<IAtmosphere.EntityDamage> tickEntity(LivingEntity entity) {
+        if (entity.level().isClientSide || !entity.isAlive() || entity.isRemoved()) return List.of();
         var environment = getAtmosphere(entity);
         if (entity instanceof net.minecraft.server.level.ServerPlayer player) {
             long data = environment.map(IAtmosphere.IAtmosphereHolder::toLong).orElse(EMPTY_ATMOSPHERE_DATA);

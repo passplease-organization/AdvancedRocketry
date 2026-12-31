@@ -1,0 +1,1522 @@
+// 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
+// 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
+{
+  "advancedrocketry.ponder.tag.industry": "工業処理", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "金属を加工し、プレートを圧延し、ウェハーを回路に変える。", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "流体と推進剤", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "水を汲み上げ、気体を分離し、さまざまなロケットエンジンに燃料を供給する。", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "大気と生存", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "キャビンを密閉し、酸素を補給し、真空や嵐に備える。", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "ロケットの設計と組み立て", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "モーターとタンクを選び、誘導装置と座席を取り付け、発射台を確認する。", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "打ち上げと物流", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "発射設備を接続し、ロケットを打ち上げ、貨物と乗客を輸送する。", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "ペイロードと無人ミッション", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "衛星やステーションのモジュールを展開するか、採掘船やガス収集船を送り出す。", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "宇宙ステーションの建設", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "モジュールを梱包してドッキングし、軌道・重力・回転を調整する。", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "星図とワープ", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "天体を発見し、目的地を設定し、ステーションをワープさせる。", // AI翻译
+  "advancedrocketry.ponder.tag.research": "衛星と研究", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "研究を収集・送信し、衛星を運用し、軌道から採掘し、惑星をテラフォーミングする。", // AI翻译
+  "advancedrocketry.ponder.tag.power": "発電", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "太陽光、衛星、またはブラックホールで拠点に電力を供給する。", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "最初のプレートをプレスする", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "黒曜石、アルミニウムブロック、プレートプレスを積み重ねる。", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "レバーでプレスに電力を供給すると、下のブロックがプレスされる。", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "アルミニウムブロック1個からプレート4枚ができる。土台には黒曜石を使う。", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "鉄インゴットを棒に加工する", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "両方のポートは同じ端にある。上側のポートに投入し、下側から取り出す。", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "入力側から鉄インゴットを入れて電力を供給する。", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "旋盤はインゴットを消費し、鉄の棒を2本出力する。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "回路プレートを切断する", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "切断機の内部では、のこ刃が切断を担当する。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "アイテム入力に上級回路プレートを1枚入れる。", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "切断すると上級回路が1個ではなく4個できる。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "シリコン単結晶を成長させる", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "入力にシリコンインゴットとシリコンナゲットの両方を用意する。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "入力にシリコンインゴット1個とシリコンナゲット1個を入れて電力を供給する。", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "結晶が成長し、出力にシリコン単結晶が1個現れる。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "水素と酸素を分離する", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "電解装置の背面にある流体入力に水を入れる。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "電力を供給して水を水素と酸素に分解する。", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "気体は別々に回収する。配管を接続する前に、各ポートにどの気体が入っているか確認する。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "水を使った圧延", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "流体ポートが空の状態で、アイテムポートからアルミニウムインゴットを入れる。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "流体ポートに水を供給する。圧延には水とアルミニウムインゴットの両方が必要。", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "アルミニウムプレートが現れるにつれて水が消費される。停止したら流体ゲージを確認する。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "エッチング用レンズを見つける", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "構造物にあるレーザーはレシピ用のレンズではない。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "金プレート、レッドストーンダスト、ウェハー4枚を用意する。", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "レシピに適合したレンズを触媒スロットに入れると、基本回路プレートが2枚できる。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "回路プレートを組み立てる", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "必要な素材は3つ：金インゴット、レッドストーンブロック、ウェハー。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "このレシピにはレッドストーンブロックを1個使う。レッドストーンダストでは動作しない。", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "組み立てると上級回路プレートができ、切断機に渡せる。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "ロケット燃料を作る", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "水素ライン、酸素ライン、空の燃料タンクを用意する。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "両方の気体をそれぞれの流体入力に流し込み、出力用の余裕を残しておく。", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "水素10 mBと酸素10 mBからロケット燃料20 mBができる。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "濃縮溶岩を処理する", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "濃縮溶岩1バケツを流体入力に入れる。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "処理したバケツ1杯につき、通常の溶岩1バケツが流体出力から戻る。", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "デフォルトのレシピではナゲットを4回抽選する。金より鉄の方が出やすい。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "最初の鋼を製錬する", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "爆破レンガで外殻を作る。上部から電力を供給し、入出力用のアイテムポートを取り付ける。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "鉄インゴット1個と木炭1個を入れる。石炭では動作しない。", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "製錬が終わったらアイテム出力から鋼インゴットを1個回収する。", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "池から流体を汲み上げる", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "ポンプは水たまりの上にあり、近くに受け取り用タンクがある。", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "ポンプに電力を供給し、真下に液体があることを確認する。", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "液体は上へ吸い上げられ、ポンプ内に一時保存され、タンクへ送られる。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "加圧タンクの充填と排出", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "空手でタンクを右クリックして開く。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "上のスロットに水入りバケツを置く。下で空のバケツを受け取る。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "左側のゲージにカーソルを合わせ、流体の種類と量を確認する。", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "メニューを閉じ、空のバケツでタンクを右クリックして水を汲み出す。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "密閉されたキャビンに酸素を供給する", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "真空中の密閉キャビンの壁の1つに酸素ベントが設置されている。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "ベントに電力と酸素を供給して有効にし、空間の検査が終わるのを待つ。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "ベントが動作している間、強調表示された内部の空気セルは呼吸可能なままになる。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "キャビンの漏れを見つける", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "電源と十分な酸素がある同じキャビンから始める。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "この壁はキャビンの空気に接している。取り除くと真空への通り道が開く。", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "隙間を塞いで新しい検査を待つ。キャビンに空気が戻らない場合は、電力と酸素を確認する。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "スクラバーの維持", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "スクラバー用に酸素ベントの隣を1マス空けておく。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "スクラバーをベントに密着させ、使用可能な炭素カートリッジを入れる。", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "使い切ったカートリッジを交換する。サーバー側で消耗品要件を無効にもできる。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "大気の変化でレッドストーンを出力する", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "検出器は周囲の空気を監視し、レッドストーンランプの隣に置かれている。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "インターフェースで目標の大気を選ぶ。一致する空気でランプが点灯する。", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "目標を変えるとランプも追従し、選択した気体が正しいことを示す。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "壁を通るダクトを密閉する", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "ガラスは配管が壁を貫通する場所を示す。このセルの周囲にシーラーを取り付ける。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "配管シーラーは中心の上下左右に置き、向かい合う2組のペアを作る。", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "片側を外すと中央のすき間が密閉されなくなる。戻すと再び壁が密閉される。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "エアロックドアが向きを変えたときの密閉方法", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "2ブロック構成の完成したエアロックドアが真っ直ぐな壁に設置されている。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "閉じているときは、ドアの左右にある壁ブロックを密閉判定に使う。", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "開くと判定は前後に移る。角の壁やずれた枠では結果が異なる。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "スーツ部品を取り付ける", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "スーツの部位を作業台に置き、表示されるコンポーネントスロットを確認する。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "その部位に対応するコンポーネントを入れ、スーツを再び取り出す。", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "スーツを戻すとコンポーネントは残り、非対応の部位にはスロットが表示されない。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "パッドでスーツを充填する", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "スーツを補充する前に、充填パッドへ酸素を入れておく。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "まずパッドに酸素を供給し、充填可能な装備を着けてその上に立つ。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "パッドの予備が減りスーツの酸素が増える。満タンになったら降りる。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "フォースフィールドを伸ばす", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "投影機は、頑丈な壁で行き止まりになる開いた通路の方を向いている。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "レッドストーン信号を加えると、フィールドは壁に届くまで前方へ伸びる。", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "信号を切ると、フィールドは奥の端から縮んでいく。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "テルミットトーチを再点火する", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "この立っているテルミットトーチは消えており、光を放っていない。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "消えたトーチに火打ち石と打ち金を使うと、炎と光が戻る。", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "壁付けのテルミットトーチも火打ち石と打ち金で再点火できる。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "電気キノコの嵐の光", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "嵐のバイオームの熱い地面で、電気キノコは悪天候を待っている。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "植物の周りの電弧を観察する。植物の雷が有効なら、雨のときにも落雷が現れることがある。", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "これらの閃光はキノコの近くのランダムな場所に落ち、ダメージを与えない。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "スキャン範囲を定義する", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "長方形の台を埋める。組立機は床の1ブロック上に、背面を台に向けて置く。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "台の内側に穴が1つでもあると、有効なスキャンにならない。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "台の横に床の高さから塔を建てる。高さは少なくとも4ブロック。最も高い塔がスキャンの上限を決める。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "スキャンからロケット完成まで", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "下から上へ、モーター、燃料タンク、誘導コンピューター、座席を取り付ける。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "組立機に電力を供給してスキャンする。「建設」を選ぶ前に推力と燃料容量を確認する。", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "空手で搭乗する。再スキャンすると駐機中のロケットの性能が表示される。再び組み立てる前に台を片付ける。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "単一推進剤推進", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "ノズルを下に向け、スキャン範囲内でエンジンと対応する燃料タンクを組み合わせる。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "モーターを交換して再スキャンし、推力と燃料の数値を比較する。", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "組み立てたロケットにロケット燃料を入れる。モーターの下は空気か発射台にしておく。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "二液推進剤用の2つの別々のタンク", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "二液エンジンには2種類の推進剤が必要だ。まず水素用の燃料タンクを用意する。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "酸素用の酸化剤タンクを別に追加する。", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "上級二液エンジンにも両方のタンクが必要だ。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "核推進の推力限界", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "核熱エンジンは水素で動く。モーターの真上に原子炉コアを積む。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "コアはモーターまたは別のコアの真上にあるときだけ寄与する。", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "原子炉タンクを取り付ける。追加のコアは、モーターが自身の推力限界に達するまでしか役立たない。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "クリエイティブモードでのテスト飛行", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "テストパッドの上で、クリエイティブモーターが通常のモーターの隣に置かれている。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "クリエイティブタブからクリエイティブモーターを選び、スキャン前に取り付けたモデルを確認する。", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "スキャン行に燃料消費は表示されない。クリエイティブでのテスト専用だ。", // AI翻译
+  "advancedrocketry.ponder.seat.header": "乗員用の座席を残す", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "地上で座席を右クリックして座ってみる。", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "有人ロケットの中に座席を置き、スキャン時に乗員位置を確認する。", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "空手で組み立て済みのロケットを右クリックして搭乗する。最初の乗客がジャンプを押すとカウントダウンが始まる。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "誘導コンピューターで目的地を読み取る", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "誘導コンピューターはチップから目的地を読み取る。空の惑星チップには座標がない。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "チップを入れて目的地の名前を読む。チップを入れ替えて目標を再確認する。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "局所軌道への配送では、誘導コンピューターを残し、チップスロットを空にしておく。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "衛星ベイにペイロードを積み込む", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "組み立て前は、ロケットの積み重ねの中に衛星ベイが見える。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "ベイを開けて完成した衛星を積み込み、対応する制御チップは地上に残しておく。", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "軌道でペイロードを切り離し、地上の対応するチップのところへ戻る。", // AI翻译
+  "advancedrocketry.ponder.drill.header": "小惑星採掘ビークルを設定する", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "採掘船にドリル、誘導コンピューター、貨物スペースを装備させる。", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "ドリルを取り付け、貨物スペースを残し、誘導コンピューターに有効な小惑星の目標を設定する。", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "小惑星チップを確認し、帰路用に十分な貨物容量を残す。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "展開式スカウトのフレームを組み立てる", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "幅を確保するため、組立機の両側にタワーブロックを伸ばす。真上には縦の柱を建てる。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "少なくとも3ブロック上へ建てる。頂上から少なくとも2ブロック後方へ連続した梁を伸ばす。", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "側面の腕は合計で少なくとも2ブロック必要。梁の下、組立機の後ろに乗り物を造る。", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "収集するガスを選ぶ", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "ガス惑星の軌道上では、フレームに吸入口と貯蔵スペースが含まれる。", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "収集可能な気体をページ送りし、名前を確認してからスキャンと組み立てを行う。", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "リストが空なら、ステーションがガス惑星を周回しているか確認する。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "ステーションモジュールを梱包する", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "発射台の上でモジュールを建てる。スキャンして寸法とブロック数を確認する。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "新しいステーションには衛星ベイと空のステーションチップを入れる。両方の出力スロットは空にしておく。", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "梱包すると構造物は台から取り除かれる。できたモジュールをロケットに積んで届ける。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "ロケットへ燃料を送る", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "組み立て済みのロケットが燃料補給ステーションの近くで待機し、そこに対応する燃料がある。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "設備をロケットに接続し、電力と燃料の種類を確認してから給油を始める。", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "ロケットのゲージが上がる間にステーションが減っていくのを確認する。出力信号は設定可能だ。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "監視ステーションから打ち上げる", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "監視ステーションは打ち上げ準備ができたロケットに接続されている。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "接続されたロケットを確認し、レッドストーン入力設定をチェックし、台の周囲を空けておく。", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "監視ステーションから打ち上げ指令を送る前に、発射エリアを片付ける。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "貨物の積み下ろし方向", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "ロケット内のチェストや樽は貨物を保管する。衛星ベイは展開するペイロード用だ。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "ローダーがアイテムをロケットへ押し込み、アンローダーが取り出す。", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "転送側を設定し、ロケットと目的地に空きスロットがあるか確認する。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "流体貨物を輸送する", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "流体貨物を運ぶためにロケットへ加圧タンクを取り付ける。ここでは水を輸送する。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "地上のタンクから貨物室へ積み込み、到着後に別のタンクへ降ろす。", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "流体貨物にはこれらのローダーを使う。推進タンクへは燃料補給ステーションで給油する。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "ナビゲーションチップを自動で取り外す", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "アクセスハッチは回収コンテナの隣にある誘導コンピューターと接続する。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "チップのカテゴリを選び、自動モードと出力面を確認してから、取り出しボタンを試す。", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "設定した側に回収コンテナを置き、排出されたチップを受け取る。", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "着陸パッドに名前を付ける", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "比較用に2つの着陸パッドが同じステーションにある。", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "片方のパッドの画面を開き、分かりやすい名前を付ける。", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "目的地を選ぶときに見分けられるよう、各パッドに別々の名前を付ける。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "スペースエレベーターを呼び出す", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "両端、つまり地上とステーションの両方に完全なエレベーター端末を建てる。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "両端をペアリングし、電力とキャビンチャンネルを確認してから呼び出しボタンを押す。", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "乗る前にキャビンが到着するのを待ち、そのまま反対側の端まで移動する。", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "バッチ打ち上げの条件を設定する", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "送信側を、搬入貨物の空きがある受信側に接続する。", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "目的地を接続し、最小バッチ数とレッドストーン条件を設定する。", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "送信側はバッチ分のアイテムがたまるまで待機する。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "番号で2つのモジュールをドッキングする", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "ステーションを拡張する前に、新しいモジュールへドッキングポートを取り付ける。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "取り付けたポート自身の番号を書き留め、その番号を搬入モジュールの目標欄に入力する。", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "継ぎ目が合うまでポートの法線方向に沿って位置を合わせる。目標番号が違うとドッキングは拒否される。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "ステーションの高度を変更する", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "パネルにはステーションの初期軌道高度が表示される。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "まず小さな刻みで目標を調整し、次に大きな刻みで差を広げる。", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "初期高度、目標高度、実際の高度を比較する。1回のクリックでステーションが即座に動くわけではない。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "ステーションの重力を調整する", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "重力コントローラーはステーション全体の重力を設定する。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "現在値を読み取り、プラスとマイナスで目標を設定し、モードを確認して表示を見守る。", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "調整後の現在の表示を見守る。重力は徐々に目標へ近づく。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "ステーションの向きを調整する", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "固定されていないステーションは3軸で回転できる。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "各軸の操作で1時間あたりの回転数を設定する。符号を変えると回転方向が逆になる。", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "リセットで3つの目標速度がすべて0になる。ステーションは徐々に回転を止める。", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "ワープコアへ燃料を補給する", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "ステーションのワープコアは形成されているが、共有燃料備蓄は満タンではない。", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "タグ対応のジリチウムをアイテム入力から入れて、共有備蓄を見守る。", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "モニターで増加量を確認する。1回分も入らない場合は入力が保持される。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "ワープ目標を選択して確認する", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "ステーションには充填済みのワープコアと、目的地の設定を待つモニターがある。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "星図で既知の目標を選び、現在の天体、目標、燃料を確認する。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "ジャンプを確定する。モニターで遷移状態と到着後の新しい軌道を確認する。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "ワープ目標を検索して学習する", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "距離・質量・組成データを集めて新しい惑星を探す。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "データユニットから研究をロードする。検索を始める前に空の惑星チップを入れる。", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "目的地入りの惑星チップをすでに持っている場合は、「学習」で既知の目標に追加できる。", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "星図で天体を選ぶ", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "右クリックで星図を開き、惑星や衛星を見て回る。", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "天体を開いて名前を確認し選択する。上へ戻って別の目標を選ぶ。", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "目的地を選ぶだけではジャンプは始まらない。ワープモニターでジャンプを確定する。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "ホログラフィック星系を見て回る", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "右クリックでホログラフィックマップの操作を開く。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "表示をズームしてモードを切り替え、「戻る」で上の階層へ戻り、一覧から星を探す。", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "1階層戻って別の天体を選ぶ。", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "惑星にビーコンを設置する", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "有効な惑星にビーコンを建て、座標を手元に用意しておく。", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "ビーコンを作動させて惑星上の位置を登録する。", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "ビーコンを無効にすると登録位置が削除される。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "局所重力エリアを見る", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "重力装置を使って、装置の近くに低重力エリアを作る。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "範囲と重力値を設定し、1つを範囲内へ、もう1つを範囲外に置く。", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "設定した範囲の外では、再び現地の重力が適用される。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "観測衛星を組み立てる", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "機能スロットに光学センサーを入れて衛星の用途を選ぶ。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "電力・記憶・データ部品を追加し、出力スロットは空けておく。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "組み立てたら、点灯した特性を確認し、衛星の種類とIDを読み取る。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "衛星の識別情報を書き込む", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "完成した衛星と適切な空のキャリアを用意する。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "衛星IDをキャリア一覧と照合し、書き込み機能を使う。", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "両方のアイテムで識別情報を確認し、打ち上げ前に地上管制媒体を手元に残す。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "展開済み衛星を接続する", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "電力のある端末が、展開済み衛星のチップを近くに置いて待機している。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "対応するチップを入れて接続し、目標と状態を読み取る。", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "研究を保存する前にデータユニットを用意する。「破壊」は衛星を失うため慎重に使う。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "天文台の建設地を探す", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "地上の天文台には開けた空が必要だ。この屋根はコントローラーの上の視界を遮っている。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "上の空を確保し、雨のない夜に装置を動かす。宇宙ステーションには独自の条件がある。", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "開けた天文台は距離・質量・組成データを集める。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "小惑星の目標をチップに書き込む", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "研究データと空の小惑星チップを用意する。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "候補の目標をスキャンし、矢印でページを送り、1つ選んで出力を空けておく。", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "目標を小惑星チップに書き込み、惑星アナライザーへ持っていく。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "小惑星研究データを完成させる", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "書き込み済みチップをメインスロットに置き、3種類のデータユニットを用意する。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "データユニットを対応するチャンネルに割り当て、各チャンネルを順に有効にする。", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "3本の研究バーがすべて埋まるのを待ち、出力スロットからチップを取り出す。", // AI翻译
+  "advancedrocketry.ponder.databus.header": "研究ポイントを保存してロードする", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "データバスとデータユニットは、それぞれの研究ポイント値から始まる。", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "「ロード」でポイントをバスへ移し、「保存」でユニットへ書き戻す。", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "転送が止まったら、データ型と受け取り側の空き容量を確認する。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "研究データを無線で転送する", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "同じワールドに2台のトランシーバーが置かれ、それぞれ研究インターフェースが接続されている。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "ネットワークをペアリングし、送信元を送信、宛先を受信に設定してから両方を有効にする。", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "送信側は背面ポートからデータを取り出す。受信側は自身の背面ポートからデータを出力する。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "軌道からバイオームを読み取る", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "惑星軌道上のステーションがバイオームスキャナーで下を見下ろす。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "コントローラーの4ブロック下から縦の列を空けておく。スキャン前にワープ完了を待つ。", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "通り道を塞ぐと遮断メッセージが表示される。ガス惑星ではスキャンが対象外だと表示される。", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "惑星大気を調整する", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "テラフォーミング可能な惑星を選び、構造物に電力を供給し、チェンジャー衛星チップを用意する。", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "対応するバイオームチェンジャーチップを入れ、設定に従って窒素と酸素を流し、上昇か下降を選ぶ。", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "各サイクル後に気圧を確認する。進まなくなったら流体の供給と気圧上限を確認する。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "軌道レーザー採掘を再開する", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "ステーションに軌道レーザードリルを建て、出力に鉱石用の空きを残す。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "目標、電力、出力先の空きを確認し、停止理由を解消する。", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "ドリルをリセットする前に詰まった出力を片付ける。入手できる鉱石は目標によって決まる。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "発電されない原因を探る", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "このソーラー発電機の上にある石が日光を遮り、発電を妨げています。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "パネルを開いて発電状況を確認し、屋根を取り除いて日光を待ってください。", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "空が晴れていれば、発電機は昼間に電力を生み出します。蓄えたエネルギーは夜間も利用できます。", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "有効なアレイパネルをカウントしています", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "コントローラーの後方へパネルを延長してください。構成されたアレイ内のパネルのみがカウントされます。", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "有効な配置でパネルを延長し、コントローラーを有効にして日光を遮らないようにしてください。", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "出力が低い場合は、検出されたパネルの数と日光が当たっているかを確認してください。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "衛星からの電力を受信中", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "この天体向けのマイクロ波衛星チップと受信アレイを用意してください。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "対応するチップを挿入して受信機を有効にし、受信エリアを空けてください。", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "電力が届かない場合は、チップにリンクされた衛星がこの天体を周回しているか確認してください。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "ブラックホール軌道での発電", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "ブラックホール軌道にあるステーションには、発電したエネルギーを貯める余地があります。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "消耗アイテムを入力に供給し、装置を有効にして消費量と持続時間を確認してください。", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "通常の軌道では出力はありません。燃焼時間は現在の設定に依存します。", // AI翻译
+  "item.advancedrocketry.holoprojector": "ホロプロジェクター", // AI翻译
+  "gui.advancedrocketry.projector.hint": "しゃがんで空気を右クリックしてマシンを選択してください", // AI翻译
+  "gui.advancedrocketry.projector.materials": "素材", // AI翻译
+  "gui.advancedrocketry.projector.machines": "マシン", // AI翻译
+  "gui.advancedrocketry.projector.choice": "1スロットにつき1個。上位のティアから順に。", // AI翻译
+  "gui.advancedrocketry.projector.missing": "テンプレートに利用不可の部品があります", // AI翻译
+  "gui.advancedrocketry.projector.layer": "レイヤー %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "すべてのレイヤー", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "クリエイティブ用ロケットエンジン", // AI翻译
+  "gui.advancedrocketry.builder.scan": "スキャン", // AI翻译
+  "gui.advancedrocketry.builder.build": "組み立て", // AI翻译
+  "gui.advancedrocketry.builder.size": "建造範囲  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "質量 %s   推力 %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "組み立て準備完了", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "発射台上にロケットがあります。組み立てるには移動してください。", // AI翻译
+  "message.advancedrocketry.scan.occupied": "発射台が使用中です。組み立てられたロケットの性能を表示しています。", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "スキャンに失敗しました。チャットを確認してください。", // AI翻译
+  "gui.advancedrocketry.builder.idle": "待機中", // AI翻译
+  "gui.advancedrocketry.builder.paused": "電力不足", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "速度 ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "%s のパックを作成しました。子を追加する前に再起動してください。", // AI翻译
+  "commands.advancedrocketry.body.restored": "%s を復元しました。パックを読み込むには再起動してください。", // AI翻译
+  "commands.advancedrocketry.body.undone": "%s の削除をキャンセルしました。", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s は正常終了時に完全に削除されます。キャンセルするには終了前に delete <id> undo を使用してください。変更には追加の再起動が必要な場合があります。", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s は正常終了時にアーカイブされます。キャンセルするには終了前に delete <id> undo を使用してください。変更には追加の再起動が必要な場合があります。", // AI翻译
+  "commands.advancedrocketry.body.error": "%2$s のため %1$s を処理できませんでした", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "天体管理は利用できません。", // AI翻译
+  "commands.advancedrocketry.delete.warn": "%s を削除する前にこのディメンションを離れてください。ログアウトまたはシャットダウン時にスポーン地点へ戻ります。", // AI翻译
+  "commands.advancedrocketry.delete.purge": "%s を削除するとこのワールドは消去されます。アイテムを持って離れてください。ログアウトまたはシャットダウン時にスポーン地点へ戻ります。", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — ブロックを持ってください。既定では密閉を強制します。deny で非密閉を強制し、reset で通常の判定に戻します。このセーブ内のすべてのディメンションでこのルールが共有されます。通気口はサーバーティックごとに1つずつ段階的に更新されます。", // AI翻译
+  "commands.advancedrocketry.seal.hold": "メインハンドにブロックアイテムを持ってください。", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "このセーブの密閉ルールは読み込まれていません。", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "このブロックのルールに変更はありません。更新は不要です。", // AI翻译
+  "commands.advancedrocketry.seal.allow": "密閉を強制", // AI翻译
+  "commands.advancedrocketry.seal.deny": "非密閉を強制", // AI翻译
+  "commands.advancedrocketry.seal.reset": "通常の判定に戻す", // AI翻译
+  "commands.advancedrocketry.seal.changed": "このセーブのすべてのディメンションで %1$s を更新しました（%2$s）。密閉された部屋はサーバーティックごとに1つずつ更新されます。開放空間や移動する空間の通気口は自動的に再判定されます。", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — 既定では自分自身に適用されます。0 を使うと環境の重力に戻ります。", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — サーバーの作業ディレクトリにある BiomeDump.txt を、並べ替えたバイオーム ID で上書きします。", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — 手に持ったデータユニットまたは小惑星チップにデータを設定します。amount を省略すると満杯にします。\n種類: %2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — オンラインのプレイヤー1人をあなたのディメンションと位置へ連れてきます。", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — 現在の高さから上方向に空気ブロックが2つ並ぶ場所を探します。\n/%1$s goto station <dimension ID> <station ID> — そのディメンション内の完成したステーションへ移動します。", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — 完成したステーションのナビゲーションチップを渡します。既定では自分自身です。", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — 惑星とそのディメンションの紐付けを表示します。ハイフンは未紐付けを意味します。\n/%1$s planet get [planet ID] <property> — 既定ではこのディメンションに紐付けられた惑星です。\n読み取り専用プロパティ: %2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\nレベル 4 が必要です。スラッシュなしの namespace:path を使用してください。force は子を含みます。force force はこのセーブの外部依存も無効にします。purge は管理データを完全に削除します。", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — 恒星の ID、名前、惑星数を表示します。\n/%1$s star get <temp|pos|planets> <star ID> — 温度、座標、または直接周回する惑星を表示します。\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — 空白を含む名前は引用符で囲んでください。太陽は 100 です。\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\nレベル 4 が必要です。スラッシュなしの namespace:path を使用してください。force は子を含みます。force force はこのセーブの外部依存も無効にします。purge は管理データを完全に削除します。", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  惑星: %3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "このアイテムには研究データの容量がありません", // AI翻译
+  "commands.advancedrocketry.travel.failed": "テレポートに失敗しました", // AI翻译
+  "block.advancedrocketry.unlit_torch": "消えたたいまつ", // AI翻译
+  "block.advancedrocketry.unlit_wall_torch": "消えたたいまつ", // AI翻译
+  "item.advancedrocketry.unlit_torch": "消えたたいまつ", // AI翻译
+  "block.advancedrocketry.unlit_lantern": "消えたランタン", // AI翻译
+  "commands.advancedrocketry.torch.changed": "このセーブの %2$s の酸素ルール（%1$s）を更新しました。読み込み済みのチャンクはバッチで確認されます。", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — 手に持ったブロックの酸素ルールを設定します。既定は add、remove で除外、reset でタグと設定を復元します。", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — 手に持ったブロックの酸素ルールを設定します。既定は add、remove で除外、reset でタグと設定を復元します。\n/%1$s addsolidblockoverride [allow|deny|reset] — このセーブで手に持ったブロックの密閉ルールを設定します\n/%1$s help — ヘルプを表示します\n/%1$s setgravity <multiplier> [target] — 0 で環境の重力に戻します\n/%1$s filldata <type> [amount] — 既定では容量まで\n/%1$s dumpbiomes — BiomeDump.txt へ出力します\n/%1$s fetch <player> — プレイヤーをあなたの元へ連れてきます\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — ナビゲーションチップを渡します\n/%1$s planet list | get [planet] <property>（/%1$s planet help を参照）\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — 天体の生成、削除、復元を行います", // AI翻译
+  "commands.advancedrocketry.data.hold": "メインハンドにデータユニットまたは小惑星チップを持ってください", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "このアイテムはそのデータ型を保存できません", // AI翻译
+  "commands.advancedrocketry.data.set": "%s を %s に設定しました", // AI翻译
+  "commands.advancedrocketry.dump.failed": "BiomeDump.txt に書き込めませんでした", // AI翻译
+  "commands.advancedrocketry.dump.done": "%s 個のバイオーム ID を BiomeDump.txt に書き込みました", // AI翻译
+  "commands.advancedrocketry.planet.missing": "不明な惑星、またはこのディメンションに紐付けられた惑星がありません", // AI翻译
+  "commands.advancedrocketry.star.missing": "不明な恒星", // AI翻译
+  "commands.advancedrocketry.station.missing": "このディメンションにその ID の完成したステーションはありません", // AI翻译
+  "commands.advancedrocketry.station.full": "受け取り側のインベントリがいっぱいです", // AI翻译
+  "commands.advancedrocketry.station.given": "%s にステーション %s（%s）のチップを渡しました", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "目的地が範囲外、またはテレポートする空間がありません", // AI翻译
+  "commands.advancedrocketry.travel.done": "%s を %s へテレポートしました", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "%s の環境重力を復元しました", // AI翻译
+  "commands.advancedrocketry.gravity.set": "%s の重力倍率を %s に設定しました", // AI翻译
+  "item.advancedrocketry.torch": "テルミットたいまつ", // AI翻译
+  "item.advancedrocketry.oxygen_bucket": "酸素入りバケツ", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "液体酸素入りバケツ", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "水素入りバケツ", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "窒素入りバケツ", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "ロケット燃料入りバケツ", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "濃縮溶岩入りバケツ", // AI翻译
+  "item.advancedrocketry.iron_dust": "鉄の粉", // AI翻译
+  "item.advancedrocketry.gold_dust": "金の粉", // AI翻译
+  "item.advancedrocketry.silicon_dust": "ケイ素の粉", // AI翻译
+  "item.advancedrocketry.copper_dust": "銅の粉", // AI翻译
+  "item.advancedrocketry.copper_nugget": "銅の塊", // AI翻译
+  "item.advancedrocketry.copper_rod": "銅の棒", // AI翻译
+  "item.advancedrocketry.tin_dust": "スズの粉", // AI翻译
+  "item.advancedrocketry.tin_ingot": "スズインゴット", // AI翻译
+  "item.advancedrocketry.tin_nugget": "スズの塊", // AI翻译
+  "item.advancedrocketry.steel_dust": "鋼の粉", // AI翻译
+  "item.advancedrocketry.steel_ingot": "鋼インゴット", // AI翻译
+  "item.advancedrocketry.steel_nugget": "鋼の塊", // AI翻译
+  "item.advancedrocketry.steel_rod": "鋼の棒", // AI翻译
+  "item.advancedrocketry.steel_gear": "鋼の歯車", // AI翻译
+  "item.advancedrocketry.titanium_dust": "チタンの粉", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "チタンインゴット", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "チタンの塊", // AI翻译
+  "item.advancedrocketry.titanium_rod": "チタンの棒", // AI翻译
+  "item.advancedrocketry.titanium_gear": "チタンの歯車", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "アルミニウムの粉", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "アルミニウムインゴット", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "アルミニウムの塊", // AI翻译
+  "item.advancedrocketry.iridium_dust": "イリジウムの粉", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "イリジウムインゴット", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "イリジウムの塊", // AI翻译
+  "item.advancedrocketry.iridium_rod": "イリジウムの棒", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "チタンアルミナイドの粉", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "チタンアルミナイドインゴット", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "チタンアルミナイドの塊", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "チタンアルミナイドの棒", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "チタンアルミナイドの歯車", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "チタン-イリジウムの粉", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "チタン-イリジウムインゴット", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "チタン-イリジウムの塊", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "チタン-イリジウムの棒", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "チタン-イリジウムの歯車", // AI翻译
+  "block.advancedrocketry.tin_block": "スズブロック", // AI翻译
+  "block.advancedrocketry.titanium_block": "チタンブロック", // AI翻译
+  "block.advancedrocketry.aluminum_block": "アルミニウムブロック", // AI翻译
+  "block.advancedrocketry.iridium_block": "イリジウムブロック", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "チタンアルミナイドブロック", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "チタン-イリジウムブロック", // AI翻译
+  "block.advancedrocketry.tin_ore": "スズ鉱石", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "深層岩のスズ鉱石", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "アルミニウム鉱石", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "深層岩のアルミニウム鉱石", // AI翻译
+  "block.advancedrocketry.iridium_ore": "イリジウム鉱石", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "深層岩のイリジウム鉱石", // AI翻译
+  "block.advancedrocketry.rutile_ore": "ルチル鉱石", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "深層岩のルチル鉱石", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "ジリチウム鉱石", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "深層岩のジリチウム鉱石", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "長持ちするジリチウム動力源。おそらくあなたより長生きします。", // AI翻译
+  "entity.advancedrocketry.hovercraft": "ホバークラフト", // AI翻译
+  "facility.ar.button.power_toggle": "オン / オフ", // AI翻译
+  "facility.ar.button.direction": "送信 / 受信", // AI翻译
+  "facility.ar.off": "オフ", // AI翻译
+  "facility.ar.on": "オン", // AI翻译
+  "facility.ar.receive": "受信", // AI翻译
+  "facility.ar.send": "送信", // AI翻译
+  "facility.ar.radio": "ネットワーク %s  %s  %s\n背面に研究ポート", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\nデータユニットを左に挿入し、右から取り出します。", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\nパッドの上に立って酸素または水素を補給してください。", // AI翻译
+  "block.advancedrocketry.databus": "データバス", // AI翻译
+  "facility.ar.recover": "衛星 #%s を回収（空きベイが必要）", // AI翻译
+  "facility.ar.biome_failed": "開始できません。選択したバイオーム、衛星のチャージ、実行中のジョブを確認してください。", // AI翻译
+  "facility.ar.biome_done": "接続されたバイオーム変換を開始しました。置き換えた地形ブロック1つにつき 1 FE を消費します。", // AI翻译
+  "facility.ar.biome_excluded": "このバイオームは記録できません", // AI翻译
+  "facility.ar.biome_scan": "目の高さでバイオームをスキャン", // AI翻译
+  "facility.ar.biome_link": "テラフォーミングを有効にし、衛星ビルダーでローカルバイオーム衛星を紐付けてください", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "この衛星を破壊できるのはオペレーターのみです", // AI翻译
+  "facility.ar.confirm_destroy": "3秒以内にもう一度「破壊」を押すと、衛星を削除してチップを空にします", // AI翻译
+  "facility.ar.empty_buffer": "先に保存された研究をエクスポートしてください", // AI翻译
+  "facility.ar.passive": "この衛星用の専用装置を使用してください", // AI翻译
+  "facility.ar.no_link": "リンクされた衛星チップを挿入してください", // AI翻译
+  "facility.ar.too_far": "  範囲外", // AI翻译
+  "facility.ar.power": "  電力なし", // AI翻译
+  "facility.ar.buffer": "バッファー %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "距離", // AI翻译
+  "facility.ar.research.mass": "質量", // AI翻译
+  "facility.ar.research.composition": "組成", // AI翻译
+  "facility.ar.research.atmospheredensity": "大気密度", // AI翻译
+  "facility.ar.research.humidity": "湿度", // AI翻译
+  "facility.ar.research.temperature": "温度", // AI翻译
+  "facility.ar.sat.optical": "光学", // AI翻译
+  "facility.ar.sat.density": "密度", // AI翻译
+  "facility.ar.sat.composition": "組成", // AI翻译
+  "facility.ar.sat.mass": "質量", // AI翻译
+  "facility.ar.sat.solar_energy": "太陽", // AI翻译
+  "facility.ar.sat.ore_scanner": "鉱石マッパー", // AI翻译
+  "facility.ar.sat.biome_changer": "バイオームチェンジャー", // AI翻译
+  "facility.ar.scanner_link": "この惑星を周回する鉱石マッパーにリンク", // AI翻译
+  "facility.ar.bind_scanner": "衛星ビルダーで周回中の鉱石マッパーにバインド", // AI翻译
+  "facility.ar.map": "軌道鉱石調査", // AI翻译
+  "facility.ar.center": "中心に戻す", // AI翻译
+  "facility.ar.all_ores": "すべての鉱石", // AI翻译
+  "facility.ar.scan.0": "範囲を設定して「スキャン」を押してください", // AI翻译
+  "facility.ar.scan.1": "地形を調査中…", // AI翻译
+  "facility.ar.scan.3": "スキャンできません。バッテリー、読み込み済みチャンク、サンプル、または別の実行中のスキャンを確認してください。", // AI翻译
+  "facility.ar.sample": "1–9  スロットで絞り込み", // AI翻译
+  "facility.ar.chart": "星図", // AI翻译
+  "facility.ar.back": "戻る", // AI翻译
+  "facility.ar.stars": "すべての恒星", // AI翻译
+  "facility.ar.selected": "%s を選択中", // AI翻译
+  "facility.ar.rejected": "%s を選択できません。チップと目的地を確認してください。", // AI翻译
+  "facility.ar.choose.NAVIGATION": "惑星チップに書き込み", // AI翻译
+  "facility.ar.choose.VIEW": "選択", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "投影", // AI翻译
+  "facility.ar.choose.WARP": "ワープ先を設定", // AI翻译
+  "facility.ar.planet_info": "重力 %s%%   軌道 %s", // AI翻译
+  "facility.ar.chart_help": "ドラッグで移動 · スクロールでズーム · ダブルクリックで入る", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s ティック", // AI翻译
+  "facility.ar.search_help": "先に惑星の発見を有効にしてください。検索には空の惑星チップと各データ型100が必要です。学習には書き込み済みのチップが必要です。", // AI翻译
+  "facility.ar.projection": "半径 %s  信号 %s  目標 %s", // AI翻译
+  "facility.ar.button.chart": "星図", // AI翻译
+  "facility.ar.button.load": "読み込み", // AI翻译
+  "facility.ar.button.store": "エクスポート", // AI翻译
+  "facility.ar.button.search": "検索", // AI翻译
+  "facility.ar.button.learn": "学習", // AI翻译
+  "facility.ar.button.connect": "接続", // AI翻译
+  "facility.ar.button.destroy": "破壊", // AI翻译
+  "facility.ar.button.back": "戻る", // AI翻译
+  "facility.ar.button.stars": "恒星", // AI翻译
+  "facility.ar.sat_chip": "リンクされた衛星チップ", // AI翻译
+  "facility.ar.unit": "データユニット", // AI翻译
+  "facility.ar.unit0": "距離データユニット", // AI翻译
+  "facility.ar.unit1": "質量データユニット", // AI翻译
+  "facility.ar.unit2": "組成データユニット", // AI翻译
+  "facility.ar.planet_chip": "惑星チップを挿入してから星図を開いてください", // AI翻译
+  "facility.ar.artifact": "ワープまたは発見のアーティファクト", // AI翻译
+  "facility.ar.button.assemble": "組み立て", // AI翻译
+  "facility.ar.button.asteroid": "小惑星", // AI翻译
+  "facility.ar.gas": "ガス %s", // AI翻译
+  "facility.ar.no_gas": "採取可能なガスを持つガス惑星を周回", // AI翻译
+  "facility.ar.frame": "吊り下げフレームを確認", // AI翻译
+  "facility.ar.craft": "質量 %s  推力 %s", // AI翻译
+  "facility.ar.asteroidminer": "採掘", // AI翻译
+  "facility.ar.gasmining": "ガス採取", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s 秒", // AI翻译
+  "facility.ar.returning": "帰還待ち", // AI翻译
+  "item.advancedrocketry.linker": "リンカー", // AI翻译
+  "facility.ar.cleared": "クリア済み", // AI翻译
+  "facility.ar.station": "宇宙ステーション #%s", // AI翻译
+  "facility.ar.new_station": "新しいステーション（配置時に ID が割り当てられます）", // AI翻译
+  "facility.ar.blank": "空のチップ。ステーション内で使用すると ID を記録できます。", // AI翻译
+  "facility.ar.no_station": "ここに宇宙ステーションはありません", // AI翻译
+  "facility.ar.warping": "ワープ中、残り %s ティック", // AI翻译
+  "facility.ar.altitude": "高度 %s km → %s km  %s", // AI翻译
+  "facility.ar.gravity": "重力 %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s 回転/時", // AI翻译
+  "facility.ar.mode.0": "手動", // AI翻译
+  "facility.ar.mode.1": "直接", // AI翻译
+  "facility.ar.mode.2": "反転", // AI翻译
+  "facility.ar.warp": "目標 %s  燃料 %s  コスト %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "準備完了", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "サーバーを待機中", // AI翻译
+  "facility.ar.warp.ANCHORED": "ステーション固定済み", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "ワープコアがありません", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "すでにワープ中", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "目的地を選択してください", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "すでに軌道上", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "無効な目的地", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "未発見", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "燃料不足", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "アーティファクトがありません", // AI翻译
+  "facility.ar.builder": "左側に衛星ベイとステーション用チップを挿入してください。両方の出力は空のままにしてください。", // AI翻译
+  "facility.ar.pad": "発射台、塔、読み込み済みチャンクを確認してください", // AI翻译
+  "facility.ar.invalid": "空の構造物または移動不能なブロック", // AI翻译
+  "facility.ar.scan": "%s × %s × %s、%s ブロック", // AI翻译
+  "facility.ar.extension": "拡張にはワープ外の有効なステーションとドッキングポートが必要です", // AI翻译
+  "facility.ar.packed": "梱包されたモジュールとチップを受け取ってください", // AI翻译
+  "facility.ar.bay": "衛星または梱包されたステーションモジュールを挿入してください", // AI翻译
+  "facility.ar.origin": "%s を記録しました", // AI翻译
+  "facility.ar.linked": "リンク済み", // AI翻译
+  "facility.ar.failed": "目標、範囲、読み込み済みチャンクを確認してください", // AI翻译
+  "facility.ar.online": "リンク済み", // AI翻译
+  "facility.ar.offline": "ロケットを待機中", // AI翻译
+  "facility.ar.out": "  出力 %s", // AI翻译
+  "facility.ar.in": "  入力 %s", // AI翻译
+  "facility.ar.rs.0": "オフ", // AI翻译
+  "facility.ar.rs.1": "直接", // AI翻译
+  "facility.ar.rs.2": "反転", // AI翻译
+  "facility.ar.filters": " 自動 %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s m  %s m/t  燃料 %s mB", // AI翻译
+  "facility.ar.phase.GROUNDED": "駐機中", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "カウントダウン", // AI翻译
+  "facility.ar.phase.ASCENDING": "上昇中", // AI翻译
+  "facility.ar.phase.ORBITING": "周回中", // AI翻译
+  "facility.ar.phase.DESCENDING": "下降中", // AI翻译
+  "facility.ar.phase.FALLING": "落下中", // AI翻译
+  "facility.ar.button.mode": "モード", // AI翻译
+  "facility.ar.button.warp": "ワープ", // AI翻译
+  "facility.ar.button.scan": "スキャン", // AI翻译
+  "facility.ar.button.pack": "梱包", // AI翻译
+  "facility.ar.button.output": "出力", // AI翻译
+  "facility.ar.button.input": "入力", // AI翻译
+  "facility.ar.button.launch": "打ち上げ", // AI翻译
+  "facility.ar.button.eject": "排出", // AI翻译
+  "facility.ar.button.auto": "自動", // AI翻译
+  "facility.ar.button.planet": "惑星", // AI翻译
+  "facility.ar.button.station": "ステーション", // AI翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "衛星ベイ", // AI翻译
+  "block.advancedrocketry.rocketloader": "ロケットローダー", // AI翻译
+  "block.advancedrocketry.rocketunloader": "ロケットアンローダー", // AI翻译
+  "block.advancedrocketry.rocketfluidloader": "ロケット液体ローダー", // AI翻译
+  "block.advancedrocketry.rocketfluidunloader": "ロケット液体アンローダー", // AI翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "誘導コンピューターのアクセスハッチ", // AI翻译
+  "msg.spaceElevator.recorded": "エレベーターの位置を記録しました", // AI翻译
+  "msg.spaceElevator.cleared": "エレベーターチップをクリアしました", // AI翻译
+  "msg.spaceElevator.unavailable": "両方のエレベーター構造と読み込み済みチャンクを確認してください", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "宇宙エレベーターカプセル", // AI翻译
+  "spacelaser.advancedrocketry.reset": "再試行", // AI翻译
+  "spacelaser.advancedrocketry.active": "採掘", // AI翻译
+  "spacelaser.advancedrocketry.idle": "待機中", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "出力がいっぱい", // AI翻译
+  "gui.advancedrocketry.research.start": "開始", // AI翻译
+  "gui.advancedrocketry.research.stop": "停止", // AI翻译
+  "gui.advancedrocketry.research.scan": "検索", // AI翻译
+  "gui.advancedrocketry.research.write": "書き込み", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "組み立て", // AI翻译
+  "gui.advancedrocketry.research.open": "%s を開く", // AI翻译
+  "gui.advancedrocketry.research.closed": "%s を閉じる", // AI翻译
+  "gui.advancedrocketry.research.type0": "距離", // AI翻译
+  "gui.advancedrocketry.research.type1": "組成", // AI翻译
+  "gui.advancedrocketry.research.type2": "質量", // AI翻译
+  "gui.advancedrocketry.research.select": "ID は打ち上げた衛星の一覧です", // AI翻译
+  "gui.advancedrocketry.research.none": "配置済みの衛星はありません", // AI翻译
+  "gui.advancedrocketry.research.parts": "コア · 6 パーツ · ID チップ → 出力", // AI翻译
+  "gui.advancedrocketry.research.research": "チップ＋対応するデータユニット", // AI翻译
+  "block.advancedrocketry.advancedmotor": "発展型モーター", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "強化型モーター", // AI翻译
+  "block.advancedrocketry.elitemotor": "エリートモーター", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "恒星軌道、バイオームなし", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "ビーコン作動中", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "オフ", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "テラフォーミング無効", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "紐付けられた惑星がありません", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "衛星チップを確認してください", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "圧力上限に達しました", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "エネルギー不足", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "ガス不足", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "テラフォーミング", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "増加", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "減少", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "圧力 %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "安定した軌道がありません", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "下方が遮られています", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "ガス惑星", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "バイオームなし", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "ワープ燃料 %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "気がつくとステーションに戻っています。", // AI翻译
+  "railgun.advancedrocketry.incomplete": "レールガンの構造とポートを確認してください", // AI翻译
+  "railgun.advancedrocketry.unlink": "リンク解除", // AI翻译
+  "railgun.advancedrocketry.unbound": "未バインド", // AI翻译
+  "railgun.advancedrocketry.minimum": "最小 %s", // AI翻译
+  "railgun.advancedrocketry.send": "送信", // AI翻译
+  "railgun.advancedrocketry.receive": "受信", // AI翻译
+  "gravity.advancedrocketry.incomplete": "重力コントローラーの構造と設定を確認してください", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "レッドストーンを無視", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "高信号", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "低信号", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "オフ", // AI翻译
+  "gravity.advancedrocketry.mode.1": "設定", // AI翻译
+  "gravity.advancedrocketry.mode.2": "追加", // AI翻译
+  "gravity.advancedrocketry.down": "下", // AI翻译
+  "gravity.advancedrocketry.up": "上", // AI翻译
+  "gravity.advancedrocketry.north": "北", // AI翻译
+  "gravity.advancedrocketry.south": "南", // AI翻译
+  "gravity.advancedrocketry.west": "西", // AI翻译
+  "gravity.advancedrocketry.east": "東", // AI翻译
+  "gravity.advancedrocketry.radius": "半径 %s ブロック", // AI翻译
+  "gravity.advancedrocketry.power": "目標強度 %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "現在の強度 %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "発電機の構造とポートを確認してください", // AI翻译
+  "item.advancedrocketry.steel_fan": "鋼のファン", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "発展型構造ブロック", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "遠心分離機の構造とポートを確認してください", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "化学反応炉のモーターとポートを確認してください", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "入力 %s: %s mB", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "出力 %s: %s mB", // AI翻译
+  "item.advancedrocketry.user_interface": "ユーザーインターフェース", // AI翻译
+  "item.advancedrocketry.iron_saw_blade": "鉄ののこぎり刃", // AI翻译
+  "item.advancedrocketry.carbon_brick": "カーボンレンガ", // AI翻译
+  "item.advancedrocketry.basic_solar_panel": "基本ソーラーパネル", // AI翻译
+  "item.advancedrocketry.large_solar_panel": "大型ソーラーパネル", // AI翻译
+  "item.advancedrocketry.optical_sensor": "光学センサー", // AI翻译
+  "item.advancedrocketry.composition_sensor": "組成センサー", // AI翻译
+  "item.advancedrocketry.mass_detector": "質量検出器", // AI翻译
+  "item.advancedrocketry.microwave_transmitter": "マイクロ波送信機", // AI翻译
+  "item.advancedrocketry.ore_mapper": "鉱石マッパー", // AI翻译
+  "item.advancedrocketry.biome_changer_satellite": "バイオームチェンジャー", // AI翻译
+  "item.advancedrocketry.advanced_battery": "発展型バッテリー", // AI翻译
+  "item.advancedrocketry.basic_battery": "基本バッテリー", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "アーク炉のレンガ、コイル、ポートを確認してください", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "組み立て機の構造、電力入力、アイテム入力、アイテム出力を確認してください", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "追跡回路", // AI翻译
+  "item.advancedrocketry.control_io_circuit": "制御I/O回路", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "アイテムI/O回路", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "液体I/O回路", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "精密レーザーエッチャーの構造が不完全または利用できません", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "速度", // AI翻译
+  "gui.advancedrocketry.etcher.power": "電力", // AI翻译
+  "item.advancedrocketry.lens": "レンズ", // AI翻译
+  "item.advancedrocketry.wafer": "シリコンウェハー", // AI翻译
+  "item.advancedrocketry.basic_circuit_plate": "基本回路プレート", // AI翻译
+  "item.advancedrocketry.advanced_circuit_plate": "発展型回路プレート", // AI翻译
+  "item.advancedrocketry.basic_circuit": "基本回路", // AI翻译
+  "item.advancedrocketry.advanced_circuit": "発展型回路", // AI翻译
+  "block.advancedrocketry.steel_block": "鋼ブロック", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "圧延機の構造が不完全または利用できません", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "液体 %s mB", // AI翻译
+  "item.advancedrocketry.iron_plate": "鉄プレート", // AI翻译
+  "item.advancedrocketry.iron_sheet": "鉄シート", // AI翻译
+  "item.advancedrocketry.gold_plate": "金プレート", // AI翻译
+  "item.advancedrocketry.silicon_plate": "ケイ素プレート", // AI翻译
+  "item.advancedrocketry.copper_plate": "銅プレート", // AI翻译
+  "item.advancedrocketry.copper_sheet": "銅シート", // AI翻译
+  "item.advancedrocketry.tin_plate": "スズプレート", // AI翻译
+  "item.advancedrocketry.steel_plate": "鋼プレート", // AI翻译
+  "item.advancedrocketry.steel_sheet": "鋼シート", // AI翻译
+  "item.advancedrocketry.titanium_plate": "チタンプレート", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "チタンシート", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "アルミニウムプレート", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "アルミニウムシート", // AI翻译
+  "item.advancedrocketry.iridium_plate": "イリジウムプレート", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "チタンアルミナイドプレート", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "チタンアルミナイドシート", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "チタン-イリジウムプレート", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "チタン-イリジウムシート", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "電解槽の構造が不完全または利用できません", // AI翻译
+  "block.advancedrocketry.copper_coil": "銅コイル", // AI翻译
+  "block.advancedrocketry.gold_coil": "金コイル", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "アルミニウムコイル", // AI翻译
+  "block.advancedrocketry.titanium_coil": "チタンコイル", // AI翻译
+  "block.advancedrocketry.iridium_coil": "イリジウムコイル", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "入力 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "出力 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "出力 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "シリコンブール", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "ケイ素の塊", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "ケイ素インゴット", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "ジリチウムの宝石", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "ジリチウムの粉", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "入力 %s / 出力 %s mB", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "液体入力ポート", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "液体出力ポート", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "結晶化装置の構造が不完全または利用できません", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "重力が高すぎます", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "不明なディメンションの重力", // AI翻译
+  "itemGroup.advancedRocketry": "Advanced Rocketry", // AI翻译
+  "itemGroup.advancedRocketryOres": "Advanced Rocketry – 鉱石", // AI翻译
+  "death.attack.Vacuum": "%1$s の減圧が発生しました", // AI翻译
+  "death.attack.Vacuum.player": "%1$s の減圧が発生しました", // AI翻译
+  "death.attack.OxygenToxicity": "%1$s は酸素中毒で死亡しました", // AI翻译
+  "death.attack.OxygenToxicity.player": "%1$s は酸素中毒で死亡しました", // AI翻译
+  "death.attack.LowOxygen": "%1$s は酸素不足で死亡しました", // AI翻译
+  "death.attack.LowOxygen.player": "%1$s は酸素不足で死亡しました", // AI翻译
+  "death.attack.Heat": "%1$s は過熱で死亡しました", // AI翻译
+  "death.attack.Heat.player": "%1$s は過熱で死亡しました", // AI翻译
+  "entity.advancedRocketry.rocket.name": "ロケット", // AI翻译
+  "entity.rocket.name": "ロケット", // AI翻译
+  "entity.hovercraft.name": "ホバークラフト", // AI翻译
+  "tile.landingPad.name": "着陸パッド", // AI翻译
+  "tile.seat.name": "座席", // AI翻译
+  "tile.pad.name": "発射台", // AI翻译
+  "tile.structuretower.name": "構造タワー", // AI翻译
+  "tile.rocketAssembler.name": "ロケット組み立て機", // AI翻译
+  "tile.turf.name": "月の芝", // AI翻译
+  "tile.turfDark.name": "暗い月の芝", // AI翻译
+  "tile.cuttingMachine.name": "切断機", // AI翻译
+  "tile.sawBlade.name": "のこぎり刃アセンブリ", // AI翻译
+  "tile.controlComp.name": "ミッションコントロールコンピューター", // AI翻译
+  "tile.precisionAssemblingMachine.name": "精密組み立て機", // AI翻译
+  "tile.spaceLaser.name": "軌道レーザードリル", // AI翻译
+  "block.advancedrocketry.spacelaser": "軌道レーザードリル", // AI翻译
+  "tile.Crystallizer.name": "結晶化装置", // AI翻译
+  "tile.blastBrick.name": "耐熱レンガ", // AI翻译
+  "tile.blastFurnaceController.name": "耐熱炉コントローラー", // AI翻译
+  "tile.fuelStation.name": "燃料補給ステーション", // AI翻译
+  "tile.loader.0.name": "データバス", // AI翻译
+  "tile.loader.1.name": "衛星ベイ", // AI翻译
+  "tile.loader.2.name": "ロケットアンローダー", // AI翻译
+  "tile.loader.3.name": "ロケットローダー", // AI翻译
+  "tile.loader.4.name": "ロケット液体アンローダー", // AI翻译
+  "tile.loader.5.name": "ロケット液体ローダー", // AI翻译
+  "tile.loader.6.name": "誘導コンピューターのアクセスハッチ", // AI翻译
+  "tile.observatory.name": "天文台", // AI翻译
+  "tile.satelliteBuilder.name": "衛星ビルダー", // AI翻译
+  "tile.rocket.name": "単一推進剤ロケットエンジン", // AI翻译
+  "tile.bipropellantrocket.name": "二液式ロケットエンジン", // AI翻译
+  "tile.nuclearrocket.name": "核熱ロケットエンジン", // AI翻译
+  "tile.fuelTank.name": "単一推進剤燃料タンク", // AI翻译
+  "tile.bipropellantfueltank.name": "二液式燃料タンク", // AI翻译
+  "tile.oxidizerfueltank.name": "酸化剤タンク", // AI翻译
+  "tile.nuclearfueltank.name": "核熱作動流体タンク", // AI翻译
+  "tile.nuclearcore.name": "核熱分裂炉心", // AI翻译
+  "tile.monitoringstation.name": "ロケット監視ステーション", // AI翻译
+  "tile.satelliteMonitor.name": "衛星ターミナル", // AI翻译
+  "tile.lightwoodlog.name": "ライトウッドの木材", // AI翻译
+  "tile.lightwoodsapling.name": "ライトウッドの苗木", // AI翻译
+  "tile.lightwoodleaves.name": "ライトウッドの葉", // AI翻译
+  "tile.lightwoodplanks.name": "ライトウッドの板材", // AI翻译
+  "tile.chipStorage.name": "衛星 ID ストレージ", // AI翻译
+  "tile.planetanalyser.name": "天体データプロセッサー", // AI翻译
+  "tile.lunaranalyser.name": "月分析装置", // AI翻译
+  "tile.guidanceComputer.name": "誘導コンピューター", // AI翻译
+  "tile.electricArcFurnace.name": "電気アーク炉", // AI翻译
+  "tile.hotDryturf.name": "酸化鉄砂", // AI翻译
+  "tile.concrete.name": "コンクリート", // AI翻译
+  "tile.lathe.name": "旋盤", // AI翻译
+  "tile.rollingMachine.name": "圧延機", // AI翻译
+  "tile.planetSelector.name": "惑星セレクター", // AI翻译
+  "tile.blockHandPress.name": "小型プレートプレス", // AI翻译
+  "tile.placeHolder.name": "マシン", // AI翻译
+  "tile.stationAssembler.name": "宇宙ステーション組み立て機", // AI翻译
+  "tile.electrolyser.name": "電解槽", // AI翻译
+  "tile.chemreactor.name": "化学反応炉", // AI翻译
+  "tile.scrubber.name": "CO2 スクラバー", // AI翻译
+  "tile.oxygenVent.name": "酸素ベント", // AI翻译
+  "tile.liquidHatch.name": "液体ハッチ", // AI翻译
+  "tile.rocketFuelBlock.name": "ロケット燃料", // AI翻译
+  "tile.hydrogenFluidBlock.name": "水素", // AI翻译
+  "tile.oxygenFluidBlock.name": "酸素", // AI翻译
+  "tile.nitrogenFluidBlock.name": "窒素", // AI翻译
+  "tile.oxygenCharger.name": "ガス充填パッド", // AI翻译
+  "tile.dockingPad.name": "ドッキングパッド", // AI翻译
+  "tile.stationmonitor.name": "ワープコントローラー", // AI翻译
+  "tile.warpCore.name": "ワープコア", // AI翻译
+  "tile.atmosphereDetector.name": "大気検出器", // AI翻译
+  "tile.unlittorch.name": "消えたたいまつ", // AI翻译
+  "tile.geode.name": "ジオードブロック", // AI翻译
+  "tile.electricMushroom.name": "電気キノコ", // AI翻译
+  "tile.charcoallog.name": "木炭の原木", // AI翻译
+  "tile.vitrifiedSand.name": "ガラス化した砂", // AI翻译
+  "block.advancedrocketry.crystal": "クリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.ruby": "赤いクリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.emerald": "緑のクリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.sapphire": "青いクリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.citrine": "黄色いクリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.wulfentite": "オレンジ色のクリスタルブロック", // AI翻译
+  "block.advancedrocketry.crystal.amethyst": "すみれ色のクリスタルブロック", // AI翻译
+  "tile.gravityControl.name": "ステーション重力コントローラー", // AI翻译
+  "tile.drill.name": "ドリル", // AI翻译
+  "tile.dataPipe.name": "データケーブル（非推奨）", // AI翻译
+  "tile.liquidPipe.name": "液体パイプ（非推奨）", // AI翻译
+  "tile.rfOutput.name": "Redstone Flux 出力プラグ", // AI翻译
+  "tile.microwaveReciever.name": "マイクロ波受信機", // AI翻译
+  "tile.solarPanel.name": "ソーラーパネル", // AI翻译
+  "tile.suitWorkStation.name": "スーツ作業台", // AI翻译
+  "tile.orientationControl.name": "姿勢コントローラー", // AI翻译
+  "tile.biomeScanner.name": "バイオームスキャナー", // AI翻译
+  "tile.atmoshereTerraformer.name": "大気テラフォーマー", // AI翻译
+  "tile.deployableRocketAssembler.name": "無人機組み立て機", // AI翻译
+  "tile.pressurizedTank.name": "加圧タンク", // AI翻译
+  "tile.gasIntake.name": "ガス吸入口", // AI翻译
+  "tile.atmosphereTerraformer.name": "大気テラフォーマー", // AI翻译
+  "tile.circleLight.name": "ステーションライト", // AI翻译
+  "tile.energyPipe.name": "エネルギーパイプ（非推奨）", // AI翻译
+  "tile.solarGenerator.name": "ソーラー発電機", // AI翻译
+  "tile.stationMarker.name": "ステーションドッキングポート", // AI翻译
+  "tile.qcrucible.name": "石英るつぼ", // AI翻译
+  "tile.altitudeController.name": "高度コントローラー", // AI翻译
+  "tile.railgun.name": "レールガン", // AI翻译
+  "tile.advRocket.name": "発展型単一推進剤ロケットエンジン", // AI翻译
+  "tile.advbipropellantRocket.name": "発展型二液式ロケットエンジン", // AI翻译
+  "tile.planetHoloSelector.name": "ホログラフィック惑星セレクター", // AI翻译
+  "tile.lens.name": "レンズ", // AI翻译
+  "tile.forceField.name": "フォースフィールド", // AI翻译
+  "tile.forceFieldProjector.name": "フォースフィールドプロジェクター", // AI翻译
+  "tile.vacuumLaser.name": "真空チャンバー付き高出力レーザーエミッター", // AI翻译
+  "tile.gravityMachine.name": "エリア重力コントローラー", // AI翻译
+  "tile.pipeSeal.name": "パイプシール", // AI翻译
+  "tile.spaceElevatorController.name": "宇宙エレベーター", // AI翻译
+  "tile.beacon.name": "ビーコン", // AI翻译
+  "tile.thermiteTorch.name": "テルミットたいまつ", // AI翻译
+  "tile.wirelessTransciever.name": "ワイヤレストランシーバー", // AI翻译
+  "tile.blackholegenerator.name": "ブラックホール発生器", // AI翻译
+  "tile.pump.name": "液体ポンプ", // AI翻译
+  "tile.centrifuge.name": "遠心分離機", // AI翻译
+  "tile.precisionlaseretcher.name": "精密レーザーエッチャー", // AI翻译
+  "tile.enrichedLavaBlock.name": "濃縮溶岩ブロック", // AI翻译
+  "tile.landingfloat.name": "着陸フロート", // AI翻译
+  "tile.solararray.name": "ソーラーアレイ", // AI翻译
+  "tile.solararraypanel.name": "ソーラーアレイパネル", // AI翻译
+  "item.lens.0.name": "基本レンズ", // AI翻译
+  "item.wafer.0.name": "シリコンウェハー", // AI翻译
+  "item.circuitplate.0.name": "基本回路プレート", // AI翻译
+  "item.circuitplate.1.name": "発展型回路プレート", // AI翻译
+  "item.circuitIC.0.name": "基本回路", // AI翻译
+  "item.circuitIC.1.name": "追跡回路", // AI翻译
+  "item.circuitIC.2.name": "発展型回路", // AI翻译
+  "item.circuitIC.3.name": "制御回路基板", // AI翻译
+  "item.circuitIC.4.name": "アイテムI/O回路基板", // AI翻译
+  "item.circuitIC.5.name": "液体I/O回路基板", // AI翻译
+  "item.OreScanner.name": "鉱石スキャナー", // AI翻译
+  "item.dataUnit.0.name": "データストレージユニット", // AI翻译
+  "item.sawBlade.0.name": "鉄ののこぎり刃", // AI翻译
+  "item.satellite.name": "衛星", // AI翻译
+  "item.satellitePowerSource.0.name": "基本ソーラーパネル", // AI翻译
+  "item.satellitePowerSource.1.name": "大型ソーラーパネル", // AI翻译
+  "item.satellitePrimaryFunction.0.name": "光学センサー", // AI翻译
+  "item.satellitePrimaryFunction.1.name": "組成センサー", // AI翻译
+  "item.satellitePrimaryFunction.2.name": "質量検出器", // AI翻译
+  "item.satellitePrimaryFunction.3.name": "マイクロ波送信機", // AI翻译
+  "item.satellitePrimaryFunction.4.name": "鉱石マッパー", // AI翻译
+  "item.satellitePrimaryFunction.5.name": "バイオームチェンジャー", // AI翻译
+  "item.satelliteIdChip.name": "衛星 ID チップ", // AI翻译
+  "item.planetIdChip.name": "惑星 ID チップ", // AI翻译
+  "item.asteroidChip.name": "小惑星チップ", // AI翻译
+  "item.miscpart.0.name": "ユーザーインターフェース", // AI翻译
+  "item.miscpart.1.name": "カーボンレンガ", // AI翻译
+  "item.station.name": "宇宙ステーションコンテナ", // AI翻译
+  "item.stationChip.name": "宇宙ステーション ID チップ", // AI翻译
+  "item.stationchip.openmenu": "しゃがんで右クリックすると設定メニューが開きます", // AI翻译
+  "item.spaceHelmet.name": "宇宙服ヘルメット", // AI翻译
+  "item.spaceChest.name": "宇宙服チェストピース", // AI翻译
+  "item.spaceLeggings.name": "宇宙服レギンス", // AI翻译
+  "item.spaceBoots.name": "宇宙服ブーツ", // AI翻译
+  "item.smallAirlock.name": "小型エアロックドア", // AI翻译
+  "item.carbonScrubberCartridge.name": "炭素回収カートリッジ", // AI翻译
+  "item.jackhammer.name": "ジャックハンマー", // AI翻译
+  "item.sealDetector.name": "密閉検出器", // AI翻译
+  "item.itemUpgrade.0.name": "ホバーアップグレード", // AI翻译
+  "item.itemUpgrade.1.name": "飛行速度制御アップグレード", // AI翻译
+  "item.itemUpgrade.2.name": "バイオニック脚アップグレード", // AI翻译
+  "item.itemUpgrade.3.name": "パッド付き着陸ブーツ", // AI翻译
+  "item.itemUpgrade.4.name": "曇り止めバイザー", // AI翻译
+  "item.itemUpgrade.5.name": "アースブライトバイザー", // AI翻译
+  "item.atmAnalyser.name": "大気分析器", // AI翻译
+  "item.biomeChanger.name": "バイオームチェンジャーリモート", // AI翻译
+  "item.basicLaserGun.name": "基本レーザーガン", // AI翻译
+  "item.beaconFinder.name": "ビーコンファインダー", // AI翻译
+  "item.thermite.name": "テルミット", // AI翻译
+  "item.hovercraft.name": "ホバークラフト", // AI翻译
+  "item.hovercraft.tooltip": "長持ちするジリチウム動力源。  おそらくあなたより長生きします。", // AI翻译
+  "item.jetPack.name": "スーツ用ジェットパック", // AI翻译
+  "item.pressureTank.0.name": "低圧タンク", // AI翻译
+  "item.pressureTank.1.name": "圧力タンク", // AI翻译
+  "item.pressureTank.2.name": "高圧タンク", // AI翻译
+  "item.pressureTank.3.name": "超高圧タンク", // AI翻译
+  "item.elevatorChip.name": "宇宙エレベーターチップ", // AI翻译
+  "container.satellite": "衛星ベイ", // AI翻译
+  "container.monitoringstation": "監視ステーション", // AI翻译
+  "material.TitaniumAluminide.name": "チタンアルミナイド", // AI翻译
+  "material.TitaniumIridium.name": "チタン-イリジウム合金", // AI翻译
+  "enchantment.spaceBreathing": "気密シール", // AI翻译
+  "data.undefined.name": "適当なデータ", // AI翻译
+  "data.distance.name": "距離", // AI翻译
+  "data.humidity.name": "湿度", // AI翻译
+  "data.temperature.name": "温度", // AI翻译
+  "data.composition.name": "組成", // AI翻译
+  "data.atmospheredensity.name": "大気密度", // AI翻译
+  "data.mass.name": "質量", // AI翻译
+  "fluid.oxygen": "酸素", // AI翻译
+  "fluid.hydrogen": "水素", // AI翻译
+  "fluid.nitrogen": "窒素", // AI翻译
+  "fluid.rocketFuel": "ロケット燃料", // AI翻译
+  "fluid.enrichedLava": "濃縮溶岩", // AI翻译
+  "mission.asteroidmining.name": "小惑星採掘", // AI翻译
+  "mission.gascollection.name": "ガス採取", // AI翻译
+  "error.rocket.cannotGetThere": "目的地に到達できません", // AI翻译
+  "error.rocket.destinationNotExist": "打ち上げできません：目的地が存在しません", // AI翻译
+  "error.rocket.notSameSystem": "打ち上げできません：目的地が同じ惑星系にありません", // AI翻译
+  "advancement.holographic": "ホログラフィック", // AI翻译
+  "advancement.holographic.desc": "ホロプロジェクターを作成する", // AI翻译
+  "advancement.flattening": "平坦化", // AI翻译
+  "advancement.flattening.desc": "小型プレートプレスを作成する", // AI翻译
+  "advancement.feelTheHeat": "熱さを感じろ！", // AI翻译
+  "advancement.feelTheHeat.desc": "アーク炉を作成する", // AI翻译
+  "advancement.electrifying": "しびれるね！", // AI翻译
+  "advancement.electrifying.desc": "電解槽を作成する", // AI翻译
+  "advancement.spinDoctor": "回転の達人", // AI翻译
+  "advancement.spinDoctor.desc": "旋盤を作成する", // AI翻译
+  "advancement.rollin": "ローリン！", // AI翻译
+  "advancement.rollin.desc": "圧延機を作成する", // AI翻译
+  "advancement.crystalline": "結晶質", // AI翻译
+  "advancement.crystalline.desc": "結晶化装置を作成する", // AI翻译
+  "advancement.warp": "ワープ", // AI翻译
+  "advancement.warp.desc": "ワープコアを組み立てる", // AI翻译
+  "advancement.moonLanding": "月面着陸！", // AI翻译
+  "advancement.moonLanding.desc": "月に着陸する", // AI翻译
+  "advancement.oneSmallStep": "小さな一歩…", // AI翻译
+  "advancement.oneSmallStep.desc": "月に最初に着陸した人になろう！", // AI翻译
+  "advancement.weReallyWentToTheMoon": "本当に月に行ったんだ！", // AI翻译
+  "advancement.weReallyWentToTheMoon.desc": "月でアポロ11号の着陸地点を見つける", // AI翻译
+  "advancement.dilithium": "ジリチウム", // AI翻译
+  "advancement.dilithium.desc": "ジリチウム鉱石を見つける", // AI翻译
+  "advancement.givingItAllShesGot": "全力を出し切る！", // AI翻译
+  "advancement.givingItAllShesGot.desc": "ステーションがワープを開始するときに搭乗している", // AI翻译
+  "advancement.flightOfThePhoenix": "不死鳥の飛行", // AI翻译
+  "advancement.flightOfThePhoenix.desc": "このワールドで最初の有人ステーションワープに参加する", // AI翻译
+  "advancement.beerOnTheSun": "太陽で大人の飲み物を", // AI翻译
+  "advancement.beerOnTheSun.desc": "軌道に上がるにはもっと TNT が必要です", // AI翻译
+  "advancement.suitedUp": "スーツ着用", // AI翻译
+  "advancement.suitedUp.desc": "宇宙服を一式装備する", // AI翻译
+  "key.controls.advancedrocketry": "Advanced Rocketry", // AI翻译
+  "key.openRocketUI": "ロケットの GUI を開く", // AI翻译
+  "key.toggleJetpack": "ジェットパック切替 / ホバークラフトで下降", // AI翻译
+  "key.togglercs": "RCS 切替", // AI翻译
+  "key.turnRocketLeft": "機体を左へ回転", // AI翻译
+  "key.turnRocketRight": "機体を右へ回転", // AI翻译
+  "key.turnRocketUp": "機体を上へ移動", // AI翻译
+  "key.turnRocketDown": "機体を下へ移動", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing.desc": "この防具パーツが気密シールを形成できるようにします", // AI翻译
+  "machine.tooltip.smallplatepress": "作動には2ブロック下に黒曜石が必要です", // AI翻译
+  "msg.crystalliser.gravityTooHigh": "重力が十分に低くありません！", // AI翻译
+  "msg.observetory.scan.tooltip": "新しい小惑星をスキャンし、距離データを100消費します", // AI翻译
+  "msg.observetory.scan.button": "スキャン！", // AI翻译
+  "msg.observetory.text.asteroids": "小惑星", // AI翻译
+  "msg.observetory.text.composition": "組成", // AI翻译
+  "msg.observetory.text.processdiscovery": "発見を処理", // AI翻译
+  "msg.observetory.text.observabledistance": "観測可能距離:", // AI翻译
+  "msg.observetory.text.missionTime": "ミッション時間:", // AI翻译
+  "msg.tooltip.data": "データ", // AI翻译
+  "msg.tooltip.asteroidselection": "小惑星の選択", // AI翻译
+  "msg.label.name": "名前", // AI翻译
+  "msg.label.clear": "クリア", // AI翻译
+  "msg.label.add": "新規追加", // AI翻译
+  "msg.label.rename": "名前を変更", // AI翻译
+  "msg.label.delete": "削除", // AI翻译
+  "msg.label.noneSelected": "目的地が選択されていません", // AI翻译
+  "msg.label.selectDst": "目的地を選択", // AI翻译
+  "msg.label.destName": "目的地名", // AI翻译
+  "msg.label.coords": "座標", // AI翻译
+  "msg.spaceElevator.button.summon": "カプセルを呼び出す", // AI翻译
+  "msg.spaceElevator.sameDimensionError": "同じ惑星のエレベーター2基は接続できません！", // AI翻译
+  "msg.spaceElevator.linkNotGeostationaryError": "ステーションが静止軌道にありません！", // AI翻译
+  "msg.spaceElevator.tetherWouldBreakError": "テザーを受け取るにはステーションが直立し静止している必要があります！", // AI翻译
+  "msg.spaceElevator.linkCannotChangeError": "エレベーターのテザーはリンク済みの間は位置を変更できません！", // AI翻译
+  "msg.spaceElevator.newDstAdded": "エレベーターテザーをリンクしました！", // AI翻译
+  "msg.spaceElevator.ascentReady": "上昇の準備中", // AI翻译
+  "msg.spaceElevator.warning.anchored0": "このエレベーターテザーは", // AI翻译
+  "msg.spaceElevator.warning.anchored1": "ステーションを固定しています！", // AI翻译
+  "msg.spaceElevator.warning.unanchored": "このエレベーターにはテザーがありません", // AI翻译
+  "msg.spaceElevator.turnedOff": "エレベーターはオフです", // AI翻译
+  "msg.fuelingStation.link": "燃料補給ステーションでリンカーを設定します：", // AI翻译
+  "msg.monitoringStation.missionProgressNA": "ミッション進捗: N/A", // AI翻译
+  "msg.monitoringStation.link": "監視ステーションでリンカーを設定します：", // AI翻译
+  "msg.monitoringStation.progress": "進捗:", // AI翻译
+  "msg.guidanceComputerHatch.loadingState": "読み込み状態:", // AI翻译
+  "msg.guidanceComputerHatch.ejectonlanding": "着陸時に自動排出", // AI翻译
+  "msg.guidanceComputerHatch.ejectonsatlanding": "衛星チップの排出を許可", // AI翻译
+  "msg.guidanceComputerHatch.ejectonplanetlanding": "惑星チップの排出を許可", // AI翻译
+  "msg.guidanceComputerHatch.ejectonstationlanding": "ステーションチップの排出を許可", // AI翻译
+  "msg.guidanceComputerHatch.link": "液体ローダーでリンカーを設定します：", // AI翻译
+  "msg.fluidLoader.loadingState": "読み込み状態:", // AI翻译
+  "msg.fluidLoader.allowLoading": "読み込みを許可:", // AI翻译
+  "msg.fluidLoader.allowredstoneinput": "レッドストーン入力を許可", // AI翻译
+  "msg.fluidLoader.allowredstoneoutput": "レッドストーン出力を許可", // AI翻译
+  "msg.fluidLoader.none": "なし", // AI翻译
+  "msg.fluidLoader.link": "液体ローダーでリンカーを設定します：", // AI翻译
+  "msg.rocketLoader.loadingState": "読み込み状態:", // AI翻译
+  "msg.rocketLoader.allowLoading": "読み込みを許可:", // AI翻译
+  "msg.rocketLoader.allowredstoneinput": "レッドストーン入力を許可", // AI翻译
+  "msg.rocketLoader.allowredstoneoutput": "レッドストーン出力を許可", // AI翻译
+  "msg.rocketLoader.none": "なし", // AI翻译
+  "msg.rocketLoader.link": "ロケットローダーでリンカーを設定します：", // AI翻译
+  "msg.microwaverec.notgenerating": "発電中 0 FE/t", // AI翻译
+  "msg.microwaverec.generating": "発電中", // AI翻译
+  "msg.abdp.compositionresearch": "組成研究", // AI翻译
+  "msg.abdp.distanceresearch": "距離研究", // AI翻译
+  "msg.abdp.massresearch": "質量研究", // AI翻译
+  "msg.terraformer.atminc": "大気を増やす", // AI翻译
+  "msg.terraformer.atmdec": "大気を減らす", // AI翻译
+  "msg.terraformer.running": "稼働中", // AI翻译
+  "msg.terraformer.missingbiome": "バイオームチェンジャーのリンクがありません", // AI翻译
+  "msg.terraformer.outofgas": "中止：ガスが切れました", // AI翻译
+  "msg.terraformer.notrunning": "停止中", // AI翻译
+  "msg.terraformer.status": "状態", // AI翻译
+  "msg.terraformer.pressure": "圧力", // AI翻译
+  "msg.biomescanner.gas": "ふーん、ガスが多いね？", // AI翻译
+  "msg.biomescanner.star": "センサーに日除けがあればなあ", // AI翻译
+  "msg.gravitycontroller.radius": "半径:", // AI翻译
+  "msg.gravitycontroller.targetgrav": "目標重力:", // AI翻译
+  "msg.gravitycontroller.none": "未設定", // AI翻译
+  "msg.gravitycontroller.activeset": "有効: 設定", // AI翻译
+  "msg.gravitycontroller.activeadd": "有効: 追加", // AI翻译
+  "msg.gravitycontroller.targetdir.1": "目標->", // AI翻译
+  "msg.gravitycontroller.targetdir.2": "方向", // AI翻译
+  "msg.railgun.transfermin": "最小転送サイズ", // AI翻译
+  "msg.spacelaser.reset": "リセット", // AI翻译
+  "msg.satctrlcenter.toofar": "遠すぎる", // AI翻译
+  "msg.satctrlcenter.nolink": "リンクなし…", // AI翻译
+  "msg.satctrlcenter.info": "情報:", // AI翻译
+  "msg.satctrlcenter.destroysat": "衛星を破壊", // AI翻译
+  "msg.satctrlcenter.connect": "接続！", // AI翻译
+  "msg.satbuilder.writesecondchip": "セカンダリチップに書き込む", // AI翻译
+  "msg.dockingport.target": "ターゲット ID", // AI翻译
+  "msg.dockingport.me": "自分の ID", // AI翻译
+  "msg.planetholo.size": "ホログラムサイズ:", // AI翻译
+  "msg.stationaltctrl.maxaltrate": "最大高度変化率:", // AI翻译
+  "msg.stationaltctrl.tgtalt": "目標高度:", // AI翻译
+  "msg.stationaltctrl.alt": "高度:", // AI翻译
+  "msg.stationgravctrl.maxaltrate": "最大重力変化率:", // AI翻译
+  "msg.stationgravctrl.tgtalt": "目標重力:", // AI翻译
+  "msg.stationgravctrl.alt": "人工重力:", // AI翻译
+  "msg.stationorientctrl.alt": "角速度:", // AI翻译
+  "msg.stationorientctrl.tgtalt": "目標角速度:", // AI翻译
+  "msg.warpmon.tab.warp": "ワープ選択", // AI翻译
+  "msg.warpmon.tab.data": "データ", // AI翻译
+  "msg.warpmon.tab.tracking": "惑星追跡", // AI翻译
+  "msg.warpmon.selectplanet": "惑星を選択", // AI翻译
+  "msg.warpmon.corestatus": "コア状態:", // AI翻译
+  "msg.warpmon.anchored": "ステーションは固定されています！", // AI翻译
+  "msg.warpmon.nowhere": "行き先がありません", // AI翻译
+  "msg.warpmon.missingart": "アーティファクトがありません", // AI翻译
+  "msg.warpmon.ready": "準備完了！", // AI翻译
+  "msg.warpmon.notready": "準備未完了", // AI翻译
+  "msg.warpmon.warp": "ワープ！", // AI翻译
+  "msg.warpmon.fuelcost": "燃料コスト:", // AI翻译
+  "msg.warpmon.fuel": "燃料:", // AI翻译
+  "msg.warpmon.dest": "目的地:", // AI翻译
+  "msg.warpmon.na": "N/A", // AI翻译
+  "msg.warpmon.search": "惑星を検索", // AI翻译
+  "msg.warpmon.chip": "チップから設定", // AI翻译
+  "msg.warpmon.datareq": "各データ型100が必要です", // AI翻译
+  "msg.warpmon.artifact": "アーティファクト", // AI翻译
+  "msg.rocketbuilder.success": "発進準備完了！", // AI翻译
+  "msg.rocketbuilder.nofuel": "燃料容量が足りません！", // AI翻译
+  "msg.rocketbuilder.noseat": "座席または衛星ベイがありません！", // AI翻译
+  "msg.rocketbuilder.noengines": "推力が足りません！", // AI翻译
+  "msg.rocketbuilder.noguidance": "誘導コンピューターがありません", // AI翻译
+  "msg.rocketbuilder.unscanned": "ロケットがスキャンされていません", // AI翻译
+  "msg.rocketbuilder.success_station": "準備完了！", // AI翻译
+  "msg.rocketbuilder.empty": "ここには何もありません", // AI翻译
+  "msg.rocketbuilder.finished": "組み立て完了！", // AI翻译
+  "msg.rocketbuild.invalidblock": "無効なブロック！", // AI翻译
+  "msg.rocketbuilder.incompletestructure": "無効な発射台構造！", // AI翻译
+  "msg.rocketbuilder.nosatellitehatch": "衛星ベイがありません", // AI翻译
+  "msg.rocketbuilder.nosatellitechip": "チップがありません", // AI翻译
+  "msg.rocketbuilder.outputblocked": "出力スロットが塞がっています", // AI翻译
+  "msg.rocketbuilder.thrust": "推力", // AI翻译
+  "msg.rocketbuilder.weight": "重量", // AI翻译
+  "msg.rocketbuilder.fuel": "燃料", // AI翻译
+  "msg.rocketbuilder.acc": "加速度", // AI翻译
+  "msg.rocketbuilder.build": "組み立て", // AI翻译
+  "msg.rocketbuilder.scan": "スキャン", // AI翻译
+  "msg.rocketbuild.combinedthrust": "燃料の種類は混ぜられません！", // AI翻译
+  "msg.solar.collectingEnergy": "エネルギー収集中:", // AI翻译
+  "msg.solar.cannotcollectEnergy": "エネルギーを収集できません", // AI翻译
+  "msg.asteroidChip.asteroid": "小惑星", // AI翻译
+  "msg.atmanal.atmtype": "大気タイプ:", // AI翻译
+  "msg.atmanal.canbreathe": "呼吸可能:", // AI翻译
+  "msg.biomechanger.scan": "バイオームをスキャン", // AI翻译
+  "msg.biomechanger.nosat": "衛星はまだ打ち上げられていません", // AI翻译
+  "msg.biomechanger.selBiome": "選択中のバイオーム:", // AI翻译
+  "msg.biomechanger.numBiome": "スキャン済みバイオーム数:", // AI翻译
+  "msg.itemorescanner.nosat": "衛星はまだ打ち上げられていません", // AI翻译
+  "msg.itemorescanner.maxzoom": "最大ズーム:", // AI翻译
+  "msg.itemorescanner.filter": "鉱石フィルター:", // AI翻译
+  "msg.itemorescanner.value": "値:", // AI翻译
+  "msg.itemplanetidchip.planetname": "惑星名:", // AI翻译
+  "msg.itemplanetidchip.stationid": "ステーション ID:", // AI翻译
+  "msg.itemplanetidchip.artifacts": "アーティファクト:", // AI翻译
+  "msg.vent.trace": "酸素トレース", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "酸素供給と漏れの追跡はまだ利用できません", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "レッドストーン: 高", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "レッドストーン: 無視", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "レッドストーン: 低", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "エネルギー: %s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "酸素: %s / %s mB", // AI翻译
+  "msg.itemsatellite.pwr": "電力貯蔵:", // AI翻译
+  "msg.itemsatellite.nopwr": "電力貯蔵なし", // AI翻译
+  "msg.itemsatellite.pwrgen": "発電:", // AI翻译
+  "msg.itemsatellite.nopwrgen": "発電なし！", // AI翻译
+  "msg.itemsatellite.microwavestatus": "電力を収集中", // AI翻译
+  "msg.itemsatellite.data": "データストレージ:", // AI翻译
+  "msg.itemsatellite.nodata": "データストレージなし！", // AI翻译
+  "msg.itemsatellite.empty": "空のシャーシ", // AI翻译
+  "msg.itemsatchip.id": "ID:", // AI翻译
+  "msg.itemsatchip.planet": "惑星:", // AI翻译
+  "msg.itemsatchip.planetunk": "惑星: 不明", // AI翻译
+  "msg.itemsatchip.sat": "衛星:", // AI翻译
+  "msg.itemsatchip.satlost": "衛星: 通信途絶", // AI翻译
+  "msg.sealdetector.unavailable": "この位置は確認できません。", // AI翻译
+  "msg.sealdetector.sealed": "しっかり密閉できるはずです。", // AI翻译
+  "msg.sealdetector.notsealmat": "この素材では密閉できません。", // AI翻译
+  "msg.sealdetector.notsealblock": "このブロックでは密閉できません。", // AI翻译
+  "msg.sealdetector.notfullblock": "空気はこのブロックの周囲を通ります。", // AI翻译
+  "msg.sealdetector.fluid": "空気はこのブロックを通り抜けます。", // AI翻译
+  "msg.sealdetector.other": "空気がこのブロックから漏れます。", // AI翻译
+  "msg.stationchip.sation": "ステーション", // AI翻译
+  "msg.entity.rocket.descend.1": "スペースキーで下降！", // AI翻译
+  "msg.entity.rocket.descend.2": "自動下降まで", // AI翻译
+  "msg.entity.rocket.ascend.1": "スペースキーで離陸！", // AI翻译
+  "msg.entity.rocket.ascend.2": "目的地:", // AI翻译
+  "msg.entity.rocket.launch": "打ち上げまで T-", // AI翻译
+  "msg.entity.rocket.launch2": "[スペース]で中止", // AI翻译
+  "msg.entity.rocket.station": "ステーション", // AI翻译
+  "msg.entity.rocket.pad": "パッド:", // AI翻译
+  "msg.entity.rocket.disass": "分解", // AI翻译
+  "msg.entity.rocket.seldst": "目的地を選択", // AI翻译
+  "msg.entity.rocket.clear": "クリア", // AI翻译
+  "msg.entity.rocket.rcs": "RCS モード", // AI翻译
+  "msg.entity.rocket.none": "未選択", // AI翻译
+  "msg.wirelessTransciever.extract": "抽出", // AI翻译
+  "msg.powerunit.rfpertick": "FE/t", // AI翻译
+  "msg.linker.error.firstMachine": "最初にリンクするマシンである必要があります！", // AI翻译
+  "msg.linker.program": "座標をリンカーに設定しました", // AI翻译
+  "msg.linker.success": "リンクしました", // AI翻译
+  "msg.notenoughpower": "電力が足りません！", // AI翻译
+  "msg.empty": "空", // AI翻译
+  "msg.yes": "はい", // AI翻译
+  "msg.no": "いいえ", // AI翻译
+  "msg.connected": "接続済み", // AI翻译
+  "msg.notconnected": "未接続", // AI翻译
+  "msg.unprogrammed": "未設定", // AI翻译
+  "msg.programfail": "設定に失敗しました", // AI翻译
+  "msg.modules": "モジュール", // AI翻译
+  "msg.na": "N/A", // AI翻译
+  "msg.entityDeployedRocket.notGasGiant": "ここにガスはありません", // AI翻译
+  "msg.noOxygen": "警告: 大気に酸素がありません！", // AI翻译
+  "msg.tooHot": "警告: 大気が高温すぎます！", // AI翻译
+  "msg.tooDense": "警告: 大気圧が高すぎます！", // AI翻译
+  "msg.muchTooDense": "警告: 大気圧が臨界密度です！", // AI翻译
+  "msg.chat.nostation1": "宇宙ステーションで目を覚ますと、あなたの遠大な宇宙遊泳が古き狐の神の不興を買ったという消えない感覚があり、同じことを再び試みて違う結果を期待するのは愚かだという気持ちになります", // AI翻译
+  "msg.chat.nostation2": "明らかに論理的で絶対的な境界を再び越え、それから良いアイデアだったと思い込み、何かがうまくいかないと自分のせいではないと決めつける前に、少し考えるべきかもしれません", // AI翻译
+  "msg.chat.nostation3": "このディメンションにいるには宇宙ステーションにいる必要がありますが、まだ1つも作られていません！", // AI翻译
+  "entity.advancedrocketry.rocket": "ロケット", // AI翻译
+  "entity.advancedrocketry.arhovercraft": "ホバークラフト", // AI翻译
+  "block.advancedrocketry.seat": "座席", // AI翻译
+  "block.advancedrocketry.launchpad": "発射台", // AI翻译
+  "block.advancedrocketry.structuretower": "構造タワー", // AI翻译
+  "message.advancedrocketry.scan.summary": "ロケット %s × %s、高さ %s。質量 %s、推力 %s、エンジン %s、座席 %s、加速度 %s、掘削力 %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s 容量 %s mB、消費 %s mB/t、軌道到達に必要 %s mB", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "単一推進剤", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "二液式推進剤", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "酸化剤", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "核作動流体", // AI翻译
+  "message.advancedrocketry.scan.empty": "発射台にロケットがありません", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "最初の禁止ブロック位置", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "エンジンまたはタンクの燃料タイプが認識されません", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "推進方式または燃料タイプが混在しています", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "有効推力が不足しています", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "燃料または作動流体の容量が不足しています", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "酸化剤の容量が不足しています", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "組み立てには誘導コンピューターまたは衛星ハッチが必要です", // AI翻译
+  "message.advancedrocketry.flight.assembled": "ロケットを組み立てました", // AI翻译
+  "message.advancedrocketry.flight.failed": "組み立てに失敗しました。スニークして空手でスキャンしてください。", // AI翻译
+  "message.advancedrocketry.flight.boarded": "パイロットはジャンプを押して点火またはカウントダウンをキャンセルできます", // AI翻译
+  "message.advancedrocketry.flight.countdown": "%s 秒後に発射", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "発射はキャンセルされました", // AI翻译
+  "message.advancedrocketry.flight.destination": "ナビゲーションチップ、航続距離、または積載物を確認してください", // AI翻译
+  "message.advancedrocketry.flight.thrust": "推力不足または無効な発射高度", // AI翻译
+  "message.advancedrocketry.flight.fuel": "燃料または酸化剤が不足しています", // AI翻译
+  "message.advancedrocketry.flight.crashed": "ロケットが墜落しました", // AI翻译
+  "message.advancedrocketry.flight.landed": "ロケットが着陸しました", // AI翻译
+  "message.advancedrocketry.flight.return": "目的地を利用できません。発射地点へ帰還します。", // AI翻译
+  "message.advancedrocketry.flight.status": "高度 %s  燃料 %s mB  酸化剤 %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "積載物を ID %s で展開しました", // AI翻译
+  "message.advancedrocketry.flight.retained": "展開に失敗しました。積載物は保持されています。", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "分解できません。推進剤を排出し、ロケットが静止し、周囲が空いていて、ここに建築できることを確認してください。", // AI翻译
+  "message.advancedrocketry.pad_invalid": "無効な、または使用中の発射台", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "発射台のチャンクがロードされていません", // AI翻译
+  "message.advancedrocketry.pad_ready": "発射台の準備完了。建築範囲 %s × %s、高さ %s。スニークして空手で右クリックしてスキャン", // AI翻译
+  "block.advancedrocketry.rocketbuilder": "ロケット組み立て機", // AI翻译
+  "block.advancedrocketry.moonturf": "月の芝", // AI翻译
+  "block.advancedrocketry.moonturf_dark": "暗い月の芝", // AI翻译
+  "block.advancedrocketry.cuttingmachine": "切断機", // AI翻译
+  "block.advancedrocketry.sawblade": "のこぎり刃アセンブリ", // AI翻译
+  "block.advancedrocketry.precisionassemblingmachine": "精密組み立て機", // AI翻译
+  "block.advancedrocketry.crystallizer": "結晶化装置", // AI翻译
+  "block.advancedrocketry.blastbrick": "耐熱レンガ", // AI翻译
+  "block.advancedrocketry.fuelingstation": "燃料補給ステーション", // AI翻译
+  "block.advancedrocketry.observatory": "天文台", // AI翻译
+  "block.advancedrocketry.satellitebuilder": "衛星ビルダー", // AI翻译
+  "block.advancedrocketry.rocketmotor": "単一推進剤ロケットエンジン", // AI翻译
+  "block.advancedrocketry.bipropellantrocketmotor": "二液式ロケットエンジン", // AI翻译
+  "block.advancedrocketry.nuclearrocketmotor": "核熱ロケットエンジン", // AI翻译
+  "block.advancedrocketry.fueltank": "単一推進剤燃料タンク", // AI翻译
+  "block.advancedrocketry.bipropellantfueltank": "二液式燃料タンク", // AI翻译
+  "block.advancedrocketry.oxidizerfueltank": "酸化剤タンク", // AI翻译
+  "block.advancedrocketry.nuclearfueltank": "核熱作動流体タンク", // AI翻译
+  "block.advancedrocketry.nuclearcore": "核熱分裂炉心", // AI翻译
+  "block.advancedrocketry.monitoringstation": "ロケット監視ステーション", // AI翻译
+  "block.advancedrocketry.satellitecontrolcenter": "衛星ターミナル", // AI翻译
+  "block.advancedrocketry.alienwood": "ライトウッドの木材", // AI翻译
+  "block.advancedrocketry.aliensapling": "ライトウッドの苗木", // AI翻译
+  "block.advancedrocketry.alienleaves": "ライトウッドの葉", // AI翻译
+  "block.advancedrocketry.planks": "ライトウッドの板材", // AI翻译
+  "block.advancedrocketry.planetanalyser": "天体データプロセッサー", // AI翻译
+  "block.advancedrocketry.guidancecomputer": "誘導コンピューター", // AI翻译
+  "block.advancedrocketry.arcfurnace": "電気アーク炉", // AI翻译
+  "block.advancedrocketry.hotturf": "酸化鉄砂", // AI翻译
+  "block.advancedrocketry.concrete": "コンクリート", // AI翻译
+  "block.advancedrocketry.lathe": "旋盤", // AI翻译
+  "block.advancedrocketry.rollingmachine": "圧延機", // AI翻译
+  "block.advancedrocketry.planetselector": "惑星セレクター", // AI翻译
+  "block.advancedrocketry.platepress": "小型プレートプレス", // AI翻译
+  "block.advancedrocketry.stationbuilder": "宇宙ステーション組み立て機", // AI翻译
+  "block.advancedrocketry.electrolyser": "電解槽", // AI翻译
+  "block.advancedrocketry.chemicalreactor": "化学反応炉", // AI翻译
+  "block.advancedrocketry.oxygenscrubber": "CO2 スクラバー", // AI翻译
+  "block.advancedrocketry.oxygenvent": "酸素ベント", // AI翻译
+  "block.advancedrocketry.rocketfuel": "ロケット燃料", // AI翻译
+  "block.advancedrocketry.hydrogenfluid": "水素", // AI翻译
+  "block.advancedrocketry.oxygenfluid": "酸素", // AI翻译
+  "block.advancedrocketry.nitrogenfluid": "窒素", // AI翻译
+  "block.advancedrocketry.oxygencharger": "ガス充填パッド", // AI翻译
+  "block.advancedrocketry.landingpad": "ドッキングパッド", // AI翻译
+  "block.advancedrocketry.warpmonitor": "ワープコントローラー", // AI翻译
+  "block.advancedrocketry.warpcore": "ワープコア", // AI翻译
+  "block.advancedrocketry.oxygendetection": "大気検出器", // AI翻译
+  "block.advancedrocketry.unlittorch": "消えたたいまつ", // AI翻译
+  "block.advancedrocketry.geode": "ジオードブロック", // AI翻译
+  "block.advancedrocketry.electricmushroom": "電気キノコ", // AI翻译
+  "block.advancedrocketry.charcoallog": "木炭の原木", // AI翻译
+  "block.advancedrocketry.vitrifiedsand": "ガラス化した砂", // AI翻译
+  "block.advancedrocketry.gravitycontroller": "ステーション重力コントローラー", // AI翻译
+  "block.advancedrocketry.drill": "ドリル", // AI翻译
+  "block.advancedrocketry.microwavereciever": "マイクロ波受信機", // AI翻译
+  "block.advancedrocketry.solarpanel": "ソーラーパネル", // AI翻译
+  "block.advancedrocketry.suitworkstation": "スーツ作業台", // AI翻译
+  "block.advancedrocketry.orientationcontroller": "姿勢コントローラー", // AI翻译
+  "block.advancedrocketry.biomescanner": "バイオームスキャナー", // AI翻译
+  "block.advancedrocketry.deployablerocketbuilder": "無人機組み立て機", // AI翻译
+  "block.advancedrocketry.liquidtank": "加圧タンク", // AI翻译
+  "block.advancedrocketry.intake": "ガス吸入口", // AI翻译
+  "block.advancedrocketry.terraformer": "大気テラフォーマー", // AI翻译
+  "block.advancedrocketry.circlelight": "ステーションライト", // AI翻译
+  "block.advancedrocketry.solargenerator": "ソーラー発電機", // AI翻译
+  "block.advancedrocketry.stationmarker": "ステーションドッキングポート", // AI翻译
+  "block.advancedrocketry.quartzcrucible": "石英るつぼ", // AI翻译
+  "block.advancedrocketry.altitudecontroller": "高度コントローラー", // AI翻译
+  "block.advancedrocketry.railgun": "レールガン", // AI翻译
+  "block.advancedrocketry.advrocketmotor": "発展型単一推進剤ロケットエンジン", // AI翻译
+  "block.advancedrocketry.advbipropellantrocketmotor": "発展型二液式ロケットエンジン", // AI翻译
+  "block.advancedrocketry.planetholoselector": "ホログラフィック惑星セレクター", // AI翻译
+  "block.advancedrocketry.blocklens": "レンズ", // AI翻译
+  "block.advancedrocketry.forcefield": "フォースフィールド", // AI翻译
+  "block.advancedrocketry.forcefieldprojector": "フォースフィールドプロジェクター", // AI翻译
+  "block.advancedrocketry.vacuumlaser": "真空チャンバー付き高出力レーザーエミッター", // AI翻译
+  "block.advancedrocketry.gravitymachine": "エリア重力コントローラー", // AI翻译
+  "block.advancedrocketry.pipesealer": "パイプシール", // AI翻译
+  "block.advancedrocketry.spaceelevatorcontroller": "宇宙エレベーター", // AI翻译
+  "block.advancedrocketry.beacon": "ビーコン", // AI翻译
+  "block.advancedrocketry.thermitetorch": "テルミットたいまつ", // AI翻译
+  "block.advancedrocketry.wall_thermite_torch": "テルミットたいまつ", // AI翻译
+  "block.advancedrocketry.wirelesstransciever": "ワイヤレストランシーバー", // AI翻译
+  "block.advancedrocketry.blackholegenerator": "ブラックホール発生器", // AI翻译
+  "block.advancedrocketry.blockpump": "液体ポンプ", // AI翻译
+  "block.advancedrocketry.centrifuge": "遠心分離機", // AI翻译
+  "block.advancedrocketry.precisionlaseretcher": "精密レーザーエッチャー", // AI翻译
+  "block.advancedrocketry.enrichedlavafluid": "濃縮溶岩ブロック", // AI翻译
+  "block.advancedrocketry.landingfloat": "着陸フロート", // AI翻译
+  "block.advancedrocketry.solararray": "ソーラーアレイ", // AI翻译
+  "block.advancedrocketry.solararraypanel": "ソーラーアレイパネル", // AI翻译
+  "item.advancedrocketry.orescanner": "鉱石スキャナー", // AI翻译
+  "item.advancedrocketry.satellite": "衛星", // AI翻译
+  "item.advancedrocketry.satelliteidchip": "衛星 ID チップ", // AI翻译
+  "item.advancedrocketry.planetidchip": "惑星 ID チップ", // AI翻译
+  "tooltip.advancedrocketry.research": "%s データ: %s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "低圧タンク", // AI翻译
+  "item.advancedrocketry.pressure_tank": "圧力タンク", // AI翻译
+  "item.advancedrocketry.high_pressure_tank": "高圧タンク", // AI翻译
+  "item.advancedrocketry.super_high_pressure_tank": "超高圧タンク", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "空 (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s: %s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "ホバーアップグレード", // AI翻译
+  "item.advancedrocketry.flight_speed_upgrade": "飛行速度制御アップグレード", // AI翻译
+  "item.advancedrocketry.bionic_legs": "バイオニック脚アップグレード", // AI翻译
+  "item.advancedrocketry.landing_boots": "パッド付き着陸ブーツ", // AI翻译
+  "item.advancedrocketry.anti_fog_visor": "曇り止めバイザー", // AI翻译
+  "item.advancedrocketry.earthbright_visor": "アースブライトバイザー", // AI翻译
+  "item.advancedrocketry.dataunit": "データストレージユニット", // AI翻译
+  "tooltip.advancedrocketry.dataunit.empty": "空 (0 / %s)", // AI翻译
+  "item.advancedrocketry.asteroidchip": "小惑星チップ", // AI翻译
+  "item.advancedrocketry.spacestation": "宇宙ステーションコンテナ", // AI翻译
+  "item.advancedrocketry.spacestationchip": "宇宙ステーション ID チップ", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "取り付け済みモジュール", // AI翻译
+  "item.advancedrocketry.spacehelmet": "宇宙服ヘルメット", // AI翻译
+  "item.advancedrocketry.spacechestplate": "宇宙服チェストピース", // AI翻译
+  "item.advancedrocketry.spaceleggings": "宇宙服レギンス", // AI翻译
+  "item.advancedrocketry.spaceboots": "宇宙服ブーツ", // AI翻译
+  "item.advancedrocketry.smallairlockdoor": "小型エアロックドア", // AI翻译
+  "item.advancedrocketry.carbonscrubbercartridge": "炭素回収カートリッジ", // AI翻译
+  "item.advancedrocketry.jackhammer": "ジャックハンマー", // AI翻译
+  "item.advancedrocketry.sealdetector": "密閉検出器", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "大気: %s (%s、密度 %s)", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "呼吸可能: %s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "はい", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "いいえ", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "この大気を分析できません。", // AI翻译
+  "atmosphere.pressure.vacuum": "真空", // AI翻译
+  "atmosphere.pressure.normal": "通常気圧", // AI翻译
+  "atmosphere.pressure.low": "低気圧", // AI翻译
+  "atmosphere.pressure.high": "高気圧", // AI翻译
+  "atmosphere.pressure.super_high": "超高気圧", // AI翻译
+  "item.advancedrocketry.atmanalyser": "大気分析器", // AI翻译
+  "item.advancedrocketry.biomechanger": "バイオームチェンジャーリモート", // AI翻译
+  "item.advancedrocketry.basiclasergun": "基本レーザーガン", // AI翻译
+  "item.advancedrocketry.beaconfinder": "ビーコンファインダー", // AI翻译
+  "item.advancedrocketry.thermite": "テルミット", // AI翻译
+  "item.advancedrocketry.hovercraft": "ホバークラフト", // AI翻译
+  "item.advancedrocketry.jetpack": "スーツ用ジェットパック", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "空", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "場所: %s", // AI翻译
+  "item.advancedrocketry.elevatorchip": "宇宙エレベーターチップ", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing": "気密シール", // AI翻译
+  "fluid.advancedrocketry.oxygen": "酸素", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "液体酸素", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "液体酸素", // AI翻译
+  "fluid.advancedrocketry.hydrogen": "水素", // AI翻译
+  "fluid.advancedrocketry.nitrogen": "窒素", // AI翻译
+  "fluid.advancedrocketry.rocket_fuel": "ロケット燃料", // AI翻译
+  "fluid.advancedrocketry.enriched_lava": "濃縮溶岩", // AI翻译
+  "biome.advancedrocketry.space": "宇宙", // AI翻译
+  "biome.advancedrocketry.moon": "レゴリス高地", // AI翻译
+  "biome.advancedrocketry.moondark": "レゴリス低地", // AI翻译
+  "biome.advancedrocketry.alien_forest": "異星の森", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "鉄質レゴリス荒地", // AI翻译
+  "biome.advancedrocketry.stormland": "ストームランド", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "クリスタル峡谷", // AI翻译
+  "biome.advancedrocketry.deepswamp": "深層沼地", // AI翻译
+  "biome.advancedrocketry.marsh": "湿地", // AI翻译
+  "biome.advancedrocketry.oceanspires": "海の尖塔", // AI翻译
+  "biome.advancedrocketry.volcanic": "火山地帯", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "火山低地", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "ライトウッドの木材", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_log": "皮を剥いだライトウッドの原木", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "皮を剥いだライトウッドの木材", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "ライトウッドの階段", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "ライトウッドのハーフブロック", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "ライトウッドのフェンス", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "ライトウッドのフェンスゲート", // AI翻译
+  "block.advancedrocketry.lightwood_door": "ライトウッドのドア", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "ライトウッドのトラップドア", // AI翻译
+  "block.advancedrocketry.lightwood_button": "ライトウッドのボタン", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "ライトウッドの感圧板", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "ライトウッドの看板", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "ライトウッドの壁の看板", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "ライトウッドの吊り看板", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "ライトウッドの壁の吊り看板", // AI翻译
+  "death.attack.advancedrocketry.vacuum": "%1$s の減圧が発生しました", // AI翻译
+  "death.attack.advancedrocketry.vacuum.player": "%1$s の減圧が発生しました", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen": "%1$s は酸素不足で死亡しました", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen.player": "%1$s は酸素不足で死亡しました", // AI翻译
+  "death.attack.advancedrocketry.heat": "%1$s は過熱で死亡しました", // AI翻译
+  "death.attack.advancedrocketry.heat.player": "%1$s は過熱で死亡しました", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity": "%1$s は酸素中毒で死亡しました", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s は酸素中毒で死亡しました", // AI翻译
+  "msg.lowOxygen": "警告: 大気に酸素がありません！", // AI翻译
+  "atmosphere.air": "空気", // AI翻译
+  "atmosphere.PressurizedAir": "加圧空気", // AI翻译
+  "atmosphere.vacuum": "真空", // AI翻译
+  "atmosphere.lowO2": "低酸素", // AI翻译
+  "atmosphere.HighPressure": "高気圧", // AI翻译
+  "atmosphere.SuperHighPressure": "超高気圧", // AI翻译
+  "atmosphere.VeryHot": "非常に高温", // AI翻译
+  "atmosphere.Superheated": "過熱", // AI翻译
+  "atmosphere.NoO2": "酸素なし", // AI翻译
+  "atmosphere.HighPressureNoO2": "高気圧、酸素なし", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "超高気圧、酸素なし", // AI翻译
+  "atmosphere.VeryHotNoO2": "非常に高温、酸素なし", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "過熱、酸素なし", // AI翻译
+  "block.advancedrocketry.airlock_door": "小型エアロックドア", // AI翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "日光なし", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "エネルギーを生成中", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "エネルギーバッファが満杯です", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "生成速度がゼロです", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "日射量データを利用できません", // AI翻译
+  "block.advancedrocketry.rocketfire": "ロケットの炎", // AI翻译
+  "block.advancedrocketry.motor": "マシンモーター", // AI翻译
+  "block.advancedrocketry.structure_block": "マシン構造ブロック", // AI翻译
+  "block.advancedrocketry.item_input_port": "アイテム入力ポート", // AI翻译
+  "block.advancedrocketry.item_output_port": "アイテム出力ポート", // AI翻译
+  "block.advancedrocketry.energy_input_port": "エネルギー入力ポート", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "一時停止", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "再開", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "進行状況: %s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "旋盤を組み立てました", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "旋盤の構造が不完全か利用できません", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "切断機の構造が不完全か利用できません", // AI翻译
+  "item.advancedrocketry.iron_rod": "鉄の棒", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "ロケット燃料", // AI翻译
+  "viewer.advancedrocketry.category.gas": "ガス惑星からの採取", // AI翻译
+  "viewer.advancedrocketry.category.laser": "軌道レーザー採掘", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "小惑星採掘", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "衛星の組み立て", // AI翻译
+  "viewer.advancedrocketry.category.bind": "衛星チップとデバイスの紐付け", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "ブラックホール発電", // AI翻译
+  "viewer.advancedrocketry.category.data": "研究データの転送", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "マイクロ波電力", // AI翻译
+  "viewer.advancedrocketry.category.warp": "ステーションのワープ燃料", // AI翻译
+  "viewer.advancedrocketry.tool": "再利用可能", // AI翻译
+  "viewer.advancedrocketry.press": "レッドストーンパルスでブロックを黒曜石に押し付ける", // AI翻译
+  "viewer.advancedrocketry.gravity": "重力が %s g 未満である必要があります", // AI翻译
+  "viewer.advancedrocketry.seal": "気密加工で装備データを保持", // AI翻译
+  "viewer.advancedrocketry.rolls": "独立抽選 %s 回 · 確率はホバーで表示", // AI翻译
+  "viewer.advancedrocketry.chance": "1回あたり %s · 平均 %s · 最低1回 %s", // AI翻译
+  "viewer.advancedrocketry.missing": "材料、カーソル上のアイテム、インベントリの空きを確認してください", // AI翻译
+  "viewer.advancedrocketry.fill": "アイテム入力スロットを補充", // AI翻译
+  "viewer.advancedrocketry.fluid": "%s を手動で供給 (%s mB)", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "単一推進剤", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "二液式推進剤", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "二液式酸化剤", // AI翻译
+  "viewer.advancedrocketry.nuclear": "核作動流体", // AI翻译
+  "viewer.advancedrocketry.multiplier": "消費量 ×%s · 例: 1 バケツ", // AI翻译
+  "viewer.advancedrocketry.survey": "距離は成功率に、質量と組成は産出量に影響します", // AI翻译
+  "viewer.advancedrocketry.possible": "入手可能な資源、産出量は変動", // AI翻译
+  "viewer.advancedrocketry.data": "1ユニットあたり最大 %s ポイントを入出力", // AI翻译
+  "viewer.advancedrocketry.solar": "チップでローカルの発電衛星を接続", // AI翻译
+  "viewer.advancedrocketry.solar_power": "出力 = 伝送量 × ピーク日射量 × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "ジリチウムジェム1個あたり %s 燃料", // AI翻译
+  "viewer.advancedrocketry.travel": "星系内は距離に応じて消費 · 星間は 500", // AI翻译
+  "viewer.advancedrocketry.burn": "%s ティック、%s FE/t", // AI翻译
+  "viewer.advancedrocketry.black_hole": "ブラックホールの周回軌道が必要です", // AI翻译
+  "viewer.advancedrocketry.other": "その他のアイテムは既定の燃焼時間を使用", // AI翻译
+  "viewer.advancedrocketry.gas": "ガスを1種類選択 · 産出量はタンク容量に依存", // AI翻译
+  "viewer.advancedrocketry.default_loot": "宇宙レーザーの既定の戦利品テーブル", // AI翻译
+  "viewer.advancedrocketry.ore": "鉱石プール内の割合 %s · 採掘時と同じドロップ", // AI翻译
+  "viewer.advancedrocketry.empty": "鉱石プールが空 · 丸石のみ", // AI翻译
+  "viewer.advancedrocketry.laser": "既定の確率 · 丸石 90%%、鉱石 10%%", // AI翻译
+  "viewer.advancedrocketry.loot": "エンチャントなしのダイヤのツルハシ · 戦利品テーブルを適用", // AI翻译
+  "viewer.advancedrocketry.panel": "基本 +4 FE/t · 大型 +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "オプションのバッテリー、または対応する空のデータユニット", // AI翻译
+  "viewer.advancedrocketry.modules": "最大 6 モジュール、うちソーラーパネルを最低 1 枚", // AI翻译
+  "viewer.advancedrocketry.example": "基本ソーラーパネル 1 枚の例", // AI翻译
+  "viewer.advancedrocketry.bound": "選択した衛星にリンク済み", // AI翻译
+  "viewer.advancedrocketry.binding": "所有する衛星を選択", // AI翻译
+  "viewer.advancedrocketry.chip": "衛星 ID をチップに書き込む", // AI翻译
+  "viewer.advancedrocketry.scanner": "鉱物探査衛星が必要です", // AI翻译
+  "viewer.advancedrocketry.biome": "バイオーム改変衛星が必要です", // AI翻译
+  "block.advancedrocketry.enriched_lava": "濃縮溶岩" // AI翻译
+}

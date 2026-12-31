@@ -47,11 +47,35 @@ public final class CreateProjection {
         return BuiltInRegistries.ITEM.get(ResourceLocation.parse("create:schematic")).useOn(context);
     }
 
+    /** Read only the selected projection, without placing it or constructing live machine entities. */
+    public static Map<BlockPos, BlockState> previewBlocks(Level level, ItemStack stack, Mirror mirror) {
+        var tag = ItemProjector.previewData(stack);
+        var registry = level.registryAccess().lookupOrThrow(Registries.BLOCK);
+        var palette = tag.getList("palette", net.minecraft.nbt.Tag.TAG_COMPOUND);
+        var states = new ArrayList<BlockState>();
+        for (int i = 0; i < palette.size(); i++)
+            states.add(net.minecraft.nbt.NbtUtils.readBlockState(registry, palette.getCompound(i)).mirror(mirror));
+        var size = tag.getList("size", net.minecraft.nbt.Tag.TAG_INT);
+        var blocks = tag.getList("blocks", net.minecraft.nbt.Tag.TAG_COMPOUND);
+        var result = new LinkedHashMap<BlockPos, BlockState>();
+        for (int i = 0; i < blocks.size(); i++) {
+            var entry = blocks.getCompound(i);
+            int index = entry.getInt("state");
+            if (index < 0 || index >= states.size() || states.get(index).isAir()) continue;
+            var pos = entry.getList("pos", net.minecraft.nbt.Tag.TAG_INT);
+            int x = pos.getInt(0), y = pos.getInt(1), z = pos.getInt(2);
+            if (mirror == Mirror.FRONT_BACK) x = size.getInt(0) - 1 - x;
+            if (mirror == Mirror.LEFT_RIGHT) z = size.getInt(2) - 1 - z;
+            result.put(new BlockPos(x, y, z), states.get(index));
+        }
+        return result;
+    }
+
     public static StructureTemplate template(Level level, ItemStack stack, SchematicPrinter printer, boolean process) {
         var template = new StructureTemplate();
         var registry = level.registryAccess().lookupOrThrow(Registries.BLOCK);
         if (level.isClientSide) {
-            template.load(registry, ItemProjector.data(stack));
+            template.load(registry, ItemProjector.previewData(stack));
             return template;
         }
         var settings = SchematicItem.getSettings(stack, process);

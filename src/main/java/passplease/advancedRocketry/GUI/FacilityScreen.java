@@ -9,6 +9,7 @@ import net.minecraft.world.entity.player.Inventory;
 import passplease.advancedRocketry.tile.Facility;
 
 public final class FacilityScreen extends AbstractContainerScreen<FacilityMenu> {
+    private boolean binding;
     private static final ResourceLocation BG = ResourceLocation.withDefaultNamespace("textures/gui/container/generic_54.png");
     public FacilityScreen(FacilityMenu menu, Inventory inventory, Component title) {
         super(menu, inventory, title);
@@ -44,7 +45,19 @@ public final class FacilityScreen extends AbstractContainerScreen<FacilityMenu> 
                 row(52, 0, "◀", "▶");
                 row(72, 2, ".scan", ".assemble");
             }
-            case BUILDER -> row(72, 0, ".scan", ".pack");
+            case BUILDER -> {
+                for (int i = 0; i < 2; i++) {
+                    boolean chipPage = i == 1;
+                    var label = Facility.text(chipPage ? "button.chips" : "button.modules");
+                    addRenderableWidget(Button.builder(label, b -> {
+                        binding = chipPage;
+                        minecraft.gameMode.handleInventoryButtonClick(menu.containerId, binding ? 3 : 2);
+                        rebuildWidgets();
+                    }).bounds(leftPos + 8 + i * 102, topPos + 52, 101, 18).build()).active = binding != chipPage;
+                }
+                if (binding) row(72, 4, "◀", "▶", ".bind");
+                else row(72, 0, ".scan", ".pack");
+            }
             case FUEL -> row(72, 1, ".output");
             case MONITOR -> row(72, 0, ".launch", ".input");
             case GUIDANCE -> {
@@ -69,7 +82,7 @@ public final class FacilityScreen extends AbstractContainerScreen<FacilityMenu> 
         g.drawString(font, title, 8, 6, 0x303030, false);
         int yOffset = 19;
         for (var line : font.split(menu.status, 204)) {
-            if (yOffset + font.lineHeight > (menu.kind.transfer() || menu.kind == Facility.Kind.GUIDANCE || menu.kind == Facility.Kind.WARP || menu.kind == Facility.Kind.HOLO ? 52 : 72)) break;
+            if (yOffset + font.lineHeight > (menu.kind.transfer() || menu.kind == Facility.Kind.GUIDANCE || menu.kind == Facility.Kind.WARP || menu.kind == Facility.Kind.HOLO || menu.kind == Facility.Kind.BUILDER ? 52 : 72)) break;
             g.drawString(font, line, 8, yOffset, 0x303030, false);
             yOffset += font.lineHeight;
         }

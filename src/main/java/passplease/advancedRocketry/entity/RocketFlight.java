@@ -2,6 +2,7 @@ package passplease.advancedRocketry.entity;
 
 import net.neoforged.neoforge.common.NeoForge;
 import passplease.advancedRocketry.api.RocketEvent;
+import passplease.advancedRocketry.block.BlockRegister;
 import passplease.advancedRocketry.advancements.ARAdvancements;
 import java.util.UUID;
 import net.minecraft.core.Direction;
@@ -33,6 +34,9 @@ final class RocketFlight {
     private final RocketEntity rocket;
     private Phase phase = Phase.GROUNDED;
     private int countdown;
+    private boolean builderLaunch;
+
+    int builderCountdown() { return builderLaunch ? countdownSeconds() : 0; }
     private UUID operator;
     UUID operator() { return operator; }
     private double velocity, acceleration;
@@ -63,7 +67,17 @@ final class RocketFlight {
             default -> 0;
         };
     }
-    private boolean nuclear() { return rocket.stats().engines().stream().anyMatch(e -> e.fuel() == Fuel.NUCLEAR); }
+    private FlightPlan.Range range() {
+        // Saved creative motors share the monopropellant fuel type. Only count active engine positions.
+        var engines = rocket.stats().engines();
+        for (var part : rocket.parts()) {
+            if (part.state().is(BlockRegister.CREATIVE_ROCKET_MOTOR.get())
+                    && engines.stream().anyMatch(engine -> engine.position().equals(part.pos())))
+                return FlightPlan.Range.UNLIMITED;
+        }
+        return engines.stream().anyMatch(e -> e.fuel() == Fuel.NUCLEAR)
+                ? FlightPlan.Range.STAR_SYSTEM : FlightPlan.Range.PLANET;
+    }
 
     private void phase(Phase next) {
         phase = next;
@@ -101,6 +115,10 @@ final class RocketFlight {
     }
 
     void remoteLaunch(ServerLevel level, ServerPlayer player) {
+        remoteLaunch(level, player, false);
+    }
+
+    void remoteLaunch(ServerLevel level, ServerPlayer player, boolean fromBuilder) {
         if (launching || !rocket.parked()) return;
         var previousOperator = operator;
         operator = player == null ? null : player.getUUID();
@@ -108,10 +126,12 @@ final class RocketFlight {
         try {
             if (!prepare(level)) return;
             var event = NeoForge.EVENT_BUS.post(new RocketEvent.PreLaunch(rocket, player));
-            if (event.isCanceled() || !rocket.parked() || rocket.level() != level) {
+            if (event.isCanceled() || !rocket.parked() || rocket.level() != level
+                    || (fromBuilder && (rocket.isVehicle() || rocket.isPassenger()))) {
                 notifyCrew("cancelled");
                 return;
             }
+            builderLaunch = fromBuilder;
             countdown = 200;
             phase(Phase.COUNTDOWN);
             notifyCrew("countdown", 10);
@@ -205,7 +225,7 @@ final class RocketFlight {
             }
         }
         if (origin == null || target == null && missionPlanet == null && !recovery && !rocket.hasPayload()
-                || target != null && target.resolve(level, rocket.blockPosition(), nuclear()) == null) {
+                || target != null && target.resolve(level, rocket.blockPosition(), range()) == null) {
             notifyCrew("destination");
             return false;
         }
@@ -228,7 +248,7 @@ final class RocketFlight {
     void tick(ServerLevel level) {
         if (parked()) return;
         if (phase == Phase.COUNTDOWN) {
-            if (!rocket.stats().seats().isEmpty() && !rocket.isVehicle()) {
+            if (!builderLaunch && !rocket.stats().seats().isEmpty() && !rocket.isVehicle()) {
                 cancelCountdown(RocketEvent.LaunchCancelled.Reason.PILOT_LEFT);
                 return;
             }
@@ -378,7 +398,7 @@ final class RocketFlight {
             descend();
             return;
         }
-        var destination = target.resolve(level, rocket.blockPosition(), nuclear());
+        var destination = target.resolve(level, rocket.blockPosition(), range());
         var base = destination == null ? null : destination.reserve(rocket.size(), rocket.getUUID(), linkedPad);
         if (base == null) {
             notifyCrew("return");
@@ -450,6 +470,7 @@ final class RocketFlight {
             }
         }
         if (operator != null) tag.putUUID("operator", operator);
+        tag.putBoolean("builderLaunch", builderCountdown() > 0);
         tag.putInt("countdown", countdown);
         tag.putDouble("velocity", velocity);
         tag.putDouble("acceleration", acceleration);
@@ -475,6 +496,7 @@ final class RocketFlight {
             berth = new Vec3(tag.getDouble("berthX"), tag.getDouble("berthY"), tag.getDouble("berthZ"));
         }
         operator = tag.hasUUID("operator") ? tag.getUUID("operator") : null;
+        builderLaunch = tag.getBoolean("builderLaunch");
         countdown = tag.getInt("countdown");
         velocity = tag.getDouble("velocity");
         acceleration = tag.getDouble("acceleration");

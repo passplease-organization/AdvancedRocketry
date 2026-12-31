@@ -28,6 +28,13 @@ public final class ChartMenu extends AbstractContainerMenu {
     final Mode mode;
     final ResourceLocation previous;
     private final BlockEntity source;
+    private final GuidanceComputerMenu.Onboard onboard;
+    private final ItemStack originalChip;
+
+    static boolean openOnboard(ServerPlayer player, GuidanceComputerMenu.Onboard onboard) {
+        if (!onboard.valid(player)) return false;
+        return open(player, null, onboard, onboard.rocket().blockPosition(), Mode.NAVIGATION, null);
+    }
 
     public static boolean open(ServerPlayer player, BlockEntity source) {
         if (source == null || !Container.stillValidBlockEntity(source, player)) return false;
@@ -40,27 +47,34 @@ public final class ChartMenu extends AbstractContainerMenu {
         else if (source instanceof StationControl control && control.kind() == Facility.Kind.WARP) mode = Mode.WARP;
         else if (source instanceof TileHolographicPlanetSelector) mode = Mode.HOLOGRAM;
         else return false;
-        var previous = last;
+        return open(player, source, null, source.getBlockPos(), mode, last);
+    }
+
+    private static boolean open(ServerPlayer player, BlockEntity source, GuidanceComputerMenu.Onboard onboard,
+                                BlockPos pos, Mode mode, ResourceLocation previous) {
         return player.openMenu(new SimpleMenuProvider((id, inv, p) ->
-                new ChartMenu(id, source, source.getBlockPos(), mode, previous), Facility.text("chart")), buf -> {
-            buf.writeBlockPos(source.getBlockPos());
+                new ChartMenu(id, source, onboard, pos, mode, previous), Facility.text("chart")), buf -> {
+            buf.writeBlockPos(pos);
             buf.writeEnum(mode);
             buf.writeNullable(previous, (b, id) -> b.writeResourceLocation(id));
         }).isPresent();
     }
     public ChartMenu(int id, Inventory inv, RegistryFriendlyByteBuf buf) {
-        this(id, null, buf.readBlockPos(), buf.readEnum(Mode.class), buf.readNullable(b -> b.readResourceLocation()));
+        this(id, null, null, buf.readBlockPos(), buf.readEnum(Mode.class), buf.readNullable(b -> b.readResourceLocation()));
     }
-    private ChartMenu(int id, BlockEntity source, BlockPos pos, Mode mode, ResourceLocation previous) {
+    private ChartMenu(int id, BlockEntity source, GuidanceComputerMenu.Onboard onboard,
+                      BlockPos pos, Mode mode, ResourceLocation previous) {
         super(GUIRegister.STAR_CHART.get(), id);
         this.source = source;
+        this.onboard = onboard;
+        this.originalChip = onboard == null ? ItemStack.EMPTY : onboard.rocket().missionChip();
         this.pos = pos;
         this.mode = mode;
         this.previous = previous;
     }
 
     public void choose(ServerPlayer player, ResourceLocation id, int x, int z) {
-        if (source == null || player.containerMenu != this || !stillValid(player) || !player.mayBuild()) return;
+        if (player.containerMenu != this || !stillValid(player) || !player.mayBuild()) return;
         var world = player.serverLevel();
         var manager = DimensionManager.get(world);
         var body = manager.getOrbitable(id).orElse(null);
@@ -72,14 +86,17 @@ public final class ChartMenu extends AbstractContainerMenu {
             case WARP -> station != null && !station.isWarping() && body != station.getOrbitingBody()
                     && (station.getDestination().orElse(null) == body || station.setDestination(body));
             case NAVIGATION -> {
-                var computer = (RocketComputer)source;
-                var chip = computer.chip.getStackInSlot(0);
+                var inventory = onboard == null ? ((RocketComputer)source).chip : onboard.rocket().navigation();
+                if (!(inventory instanceof net.neoforged.neoforge.items.IItemHandlerModifiable slots)) yield false;
+                var chip = slots.getStackInSlot(0).copy();
+                if (onboard != null && !ItemStack.matches(chip, originalChip)) yield false;
                 if (!(body instanceof Planet p) || !manager.canTravelTo(id) || !chip.is(ItemRegister.PLANET_CHIP.get())
                         || Math.abs((long)x) > 29999984 || Math.abs((long)z) > 29999984) yield false;
                 var destination = manager.getDimension(p).map(d -> world.getServer().getLevel(d.levelKey())).orElse(null);
                 if (destination == null || !destination.getWorldBorder().isWithinBounds(new BlockPos(x, 0, z))) yield false;
                 StarChart.write(chip, p, x, z);
-                computer.setChanged();
+                // Replace the stack so the rocket refreshes its cached FlightPlan immediately.
+                slots.setStackInSlot(0, chip);
                 yield true;
             }
         };
@@ -87,6 +104,7 @@ public final class ChartMenu extends AbstractContainerMenu {
         if (accepted) player.closeContainer();
     }
     @Override public boolean stillValid(Player player) {
+        if (onboard != null) return onboard.valid(player) && pos.equals(onboard.rocket().blockPosition());
         return source == null ? player.level().isClientSide : source.getLevel() == player.level()
                 && !source.isRemoved() && Container.stillValidBlockEntity(source, player);
     }

@@ -28,6 +28,13 @@ base {
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+// AI 生成 Ponder 场景的开发工具。仅 runData 加载，不加入 main 或发布构件。
+sourceSets {
+    ponderDatagen {
+        java.srcDir 'tools/ponder'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+    }
+}
 
 runs{
     configureEach {
@@ -51,6 +58,7 @@ runs{
     }
 
     data {
+        modSource project.sourceSets.ponderDatagen
         arguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
     }
 }
@@ -78,6 +86,32 @@ def extractAeronauticsCompileDependency = tasks.register('extractAeronauticsComp
     into aeronauticsCompileDir
 }
 
+// Keep Create's JarJar identifiers, ranges and original archives.
+// NeoForge can then select a single compatible copy across both mods.
+def ponderBundle = tasks.register('preparePonderBundle', Sync) {
+    from({ zipTree(configurations.createCompileBundle.singleFile) }) {
+        include 'META-INF/jarjar/metadata.json', 'META-INF/jarjar/ponder-neoforge-*.jar',
+                'META-INF/jarjar/flywheel-neoforge-*.jar'
+    }
+    into layout.buildDirectory.dir('ponder-bundle')
+    doLast {
+        def metadata = new File(destinationDir, 'META-INF/jarjar/metadata.json')
+        def jars = new groovy.json.JsonSlurper().parse(metadata).jars.findAll {
+            it.identifier.group in ['net.createmod.ponder', 'dev.engine-room.flywheel']
+        }
+        if (jars.size() != 2 || jars.collect { it.identifier.group }.unique().size() != 2 ||
+                !jars.every { new File(destinationDir, it.path).isFile() }) {
+            throw new GradleException('Expected Ponder and Flywheel JarJar entries in Create')
+        }
+        metadata.setText(groovy.json.JsonOutput.toJson([jars: jars]), 'UTF-8')
+    }
+}
+
+tasks.named('jar', Jar) {
+    exclude 'passplease/advancedRocketry/ponder/datagen/**'
+    from ponderBundle
+}
+
 dependencies{
     implementation "net.neoforged:neoforge:${neo_version}"
     implementation "curse.maven:jei-238222:9882346"
@@ -101,6 +135,7 @@ dependencies{
 
 sourceSets.main.resources {
     srcDir 'src/generated/resources'
+    exclude '.cache/**'
     // 仅让本模组已生成的模型和方块状态覆盖同路径的旧资源。其他重复文件仍由 Gradle 报错。
     def legacy = file('src/main/resources')
     def generated = file('src/generated/resources')
@@ -169,6 +204,7 @@ idea {
 
 // Inspect the finished jar without running the mod or adding the verifier to the distribution.
 def compileGameTestVerifier = tasks.register('compileGameTestVerifier', JavaCompile) {
+    javaCompiler = tasks.named('compileJava', JavaCompile).flatMap { it.javaCompiler }
     source = fileTree('tools/gametest') { include '*.java' }
     classpath = sourceSets.main.compileClasspath
     destinationDirectory = layout.buildDirectory.dir('gametest-verifier')

@@ -1,0 +1,1522 @@
+// 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
+// 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
+{
+  "advancedrocketry.ponder.tag.industry": "Przetwórstwo przemysłowe", // AI翻译
+  "advancedrocketry.ponder.tag.industry.description": "Przetwarzaj metale, walcuj płyty i zamieniaj wafery w obwody.", // AI翻译
+  "advancedrocketry.ponder.tag.propellants": "Płyny i materiały pędne", // AI翻译
+  "advancedrocketry.ponder.tag.propellants.description": "Pompuj wodę, rozdzielaj gazy i zasilaj różne silniki rakietowe.", // AI翻译
+  "advancedrocketry.ponder.tag.life_support": "Atmosfery i przetrwanie", // AI翻译
+  "advancedrocketry.ponder.tag.life_support.description": "Uszczelnij kabinę, uzupełnij tlen i przygotuj się na próżnię oraz burze.", // AI翻译
+  "advancedrocketry.ponder.tag.rockets": "Projektowanie i składanie rakiet", // AI翻译
+  "advancedrocketry.ponder.tag.rockets.description": "Wybierz silniki i zbiorniki, zamontuj naprowadzanie i fotele oraz sprawdź wyrzutnię.", // AI翻译
+  "advancedrocketry.ponder.tag.logistics": "Start i logistyka", // AI翻译
+  "advancedrocketry.ponder.tag.logistics.description": "Łącz obiekty startowe, wysyłaj rakiety i przewoź ładunki oraz pasażerów.", // AI翻译
+  "advancedrocketry.ponder.tag.payloads": "Ładunki i misje bezzałogowe", // AI翻译
+  "advancedrocketry.ponder.tag.payloads.description": "Rozmieszczaj satelity i moduły stacji albo wysyłaj jednostki wydobywcze i zbierające gaz.", // AI翻译
+  "advancedrocketry.ponder.tag.stations": "Budowa stacji kosmicznych", // AI翻译
+  "advancedrocketry.ponder.tag.stations.description": "Pakuj i dokuj moduły, a następnie reguluj orbitę, grawitację i obrót.", // AI翻译
+  "advancedrocketry.ponder.tag.navigation": "Mapy gwiazd i napęd warp", // AI翻译
+  "advancedrocketry.ponder.tag.navigation.description": "Odkrywaj ciała niebieskie, wyznaczaj cele i przenoś swoją stację skokiem warp.", // AI翻译
+  "advancedrocketry.ponder.tag.research": "Satelity i badania", // AI翻译
+  "advancedrocketry.ponder.tag.research.description": "Zbieraj i przesyłaj dane badawcze, obsługuj satelity, wydobywaj z orbity i terraformuj planety.", // AI翻译
+  "advancedrocketry.ponder.tag.power": "Wytwarzanie energii", // AI翻译
+  "advancedrocketry.ponder.tag.power.description": "Zasilaj bazę światłem słonecznym, satelitami lub czarną dziurą.", // AI翻译
+  "advancedrocketry.ponder.platepress.header": "Prasowanie pierwszej płyty", // AI翻译
+  "advancedrocketry.ponder.platepress.text_1": "Ułóż jeden na drugim: obsydian, blok aluminium i prasę do płyt.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_2": "Zasil prasę dźwignią: blok pod nią zostanie sprasowany.", // AI翻译
+  "advancedrocketry.ponder.platepress.text_3": "Jeden blok aluminium daje cztery płyty. Jako podstawy użyj obsydianu.", // AI翻译
+  "advancedrocketry.ponder.lathe.header": "Zamiana sztabki żelaza w pręty", // AI翻译
+  "advancedrocketry.ponder.lathe.text_1": "Oba porty są na tym samym końcu. Podawaj górnym portem, a odbieraj dolnym.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_2": "Wsuń sztabkę żelaza od strony wejścia i doprowadź energię.", // AI翻译
+  "advancedrocketry.ponder.lathe.text_3": "Tokarka zużywa sztabkę i wytwarza dwa żelazne pręty.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.header": "Cięcie płyty obwodu", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_1": "W maszynie tnącej cięcie wykonuje brzeszczot piły.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_2": "Wsuń jedną zaawansowaną płytę obwodu do wejścia przedmiotów.", // AI翻译
+  "advancedrocketry.ponder.cuttingmachine.text_3": "Cięcie daje cztery zaawansowane obwody, a nie jeden.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.header": "Wzrost monokryształu krzemu", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_1": "Przygotuj na wejściu zarówno sztabki krzemu, jak i bryłki krzemu.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_2": "Doprowadź energię, trzymając w wejściu jedną sztabkę krzemu i jedną bryłkę krzemu.", // AI翻译
+  "advancedrocketry.ponder.crystallizer.text_3": "Kryształ rośnie, aż na wyjściu pojawi się jeden monokryształ krzemu.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.header": "Rozdzielanie wodoru i tlenu", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_1": "Wprowadź wodę do wejścia płynów z tyłu elektrolizera.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_2": "Doprowadź energię, aby rozdzielić wodę na wodór i tlen.", // AI翻译
+  "advancedrocketry.ponder.electrolyser.text_3": "Zbieraj gazy osobno. Przed podłączeniem rur sprawdź, jaki gaz znajduje się w każdym porcie.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.header": "Walcowanie z udziałem wody", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_1": "Sztabka aluminium wchodzi przez port przedmiotów, gdy port płynów jest pusty.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_2": "Doprowadź wodę do portu płynów. Walcowanie wymaga zarówno wody, jak i sztabki aluminium.", // AI翻译
+  "advancedrocketry.ponder.rollingmachine.text_3": "Woda jest zużywana w miarę powstawania aluminiowej płyty; jeśli proces utknie, sprawdź wskaźnik płynu.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.header": "Znajdowanie soczewki do trawienia", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_1": "Laser na konstrukcji to nie soczewka wymagana w recepturze.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_2": "Przygotuj złotą płytę, proszek redstone i cztery wafery.", // AI翻译
+  "advancedrocketry.ponder.precisionlaseretcher.text_3": "Soczewka dopuszczona przez recepturę trafia do slotu katalizatora i daje dwie podstawowe płyty obwodu.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.header": "Składanie płyty obwodu", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_1": "Potrzebne są trzy materiały: sztabka złota, blok redstone i wafer.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_2": "Do tej receptury użyj całego bloku redstone. Proszek redstone nie zadziała.", // AI翻译
+  "advancedrocketry.ponder.precisionassemblingmachine.text_3": "Składanie daje zaawansowaną płytę obwodu, gotową do maszyny tnącej.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.header": "Wytwarzanie paliwa rakietowego", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_1": "Przygotuj linię wodoru, linię tlenu i pusty zbiornik paliwa.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_2": "Wprowadź oba gazy do ich własnych wejść płynów i zostaw miejsce na wyjście.", // AI翻译
+  "advancedrocketry.ponder.chemicalreactor.text_3": "Każde 10 mB wodoru i 10 mB tlenu daje 20 mB paliwa rakietowego.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.header": "Przetwarzanie wzbogaconej lawy", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_1": "Wprowadź jedno wiadro wzbogaconej lawy do wejścia płynów.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_2": "Każde przetworzone wiadro zwraca wiadro zwykłej lawy przez wyjście płynów.", // AI翻译
+  "advancedrocketry.ponder.centrifuge.text_3": "Domyślna receptura losuje bryłki czterokrotnie. Żelazo jest częstsze niż złoto.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.header": "Wytapianie pierwszej stali", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_1": "Zbuduj skorupę z cegieł wybuchowych. Doprowadź energię od góry i zamontuj porty przedmiotów na wejście i wyjście.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_2": "Wsuń jedną sztabkę żelaza i jeden kawałek węgla drzewnego. Zwykły węgiel tu nie zadziała.", // AI翻译
+  "advancedrocketry.ponder.arcfurnace.text_3": "Odbierz jedną sztabkę stali z wyjścia przedmiotów po zakończeniu wytopu.", // AI翻译
+  "advancedrocketry.ponder.blockpump.header": "Pompowanie płynu ze zbiornika", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_1": "Pompa stoi nad zbiornikiem wody, a w pobliżu znajduje się zbiornik odbiorczy.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_2": "Zasil pompę energią i upewnij się, że bezpośrednio pod nią znajduje się płyn.", // AI翻译
+  "advancedrocketry.ponder.blockpump.text_3": "Płyn jest zasysany w górę, buforowany w pompie i wypychany do zbiornika.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.header": "Napełnianie i opróżnianie zbiornika ciśnieniowego", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_1": "Kliknij zbiornik prawym przyciskiem myszy z pustą dłonią, aby go otworzyć.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_2": "Umieść wiadro wody w górnym slocie. Odbierz puste wiadro poniżej.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_3": "Najedź kursorem na wskaźnik po lewej, aby sprawdzić płyn i jego ilość.", // AI翻译
+  "advancedrocketry.ponder.liquidtank.text_4": "Zamknij menu i kliknij zbiornik prawym przyciskiem myszy z pustym wiadrem, aby nabrać wody.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.header": "Dostarczanie tlenu do uszczelnionej kabiny", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_1": "W uszczelnionej kabinie w próżni w jednej ze ścian osadzony jest otwór tlenowy.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_2": "Doprowadź do otworu energię i tlen, włącz go, a następnie poczekaj na zakończenie sprawdzania przestrzeni.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_supply.text_3": "Podświetlone wewnętrzne komórki powietrza pozostają oddychalne, dopóki otwór działa.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.header": "Znajdowanie wycieku w kabinie", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_1": "Zacznij od tej samej zasilanej kabiny z dużą ilością tlenu.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_2": "Ta ściana styka się z powietrzem kabiny. Jej usunięcie otwiera drogę do próżni.", // AI翻译
+  "advancedrocketry.ponder.oxygenvent_leak.text_3": "Uszczelnij szczelinę i poczekaj na nowe sprawdzenie. Jeśli kabina wciąż jest bez powietrza, sprawdź zasilanie i tlen.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.header": "Konserwacja skrubera", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_1": "Zostaw jedno miejsce obok otworu tlenowego na skruber.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_2": "Ustaw skruber przy otworze i załaduj użyteczną wkładkę węglową.", // AI翻译
+  "advancedrocketry.ponder.oxygenscrubber.text_3": "Wymień zużytą wkładkę; serwer może też wyłączyć wymóg materiału eksploatacyjnego.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.header": "Wyzwalanie redstone przy zmianie atmosfery", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_1": "Detektor obserwuje powietrze wokół siebie i stoi obok lampy redstone.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_2": "Wybierz docelową atmosferę w jego interfejsie; pasujące powietrze zapala lampę.", // AI翻译
+  "advancedrocketry.ponder.oxygendetection.text_3": "Zmień cel ponownie, a lampa podąży za nim, potwierdzając wybrany gaz.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.header": "Uszczelnianie kanału przechodzącego przez ścianę", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_1": "Szkło wskazuje miejsce, w którym rura przechodzi przez ścianę. Zamontuj uszczelki wokół tej komórki.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_2": "Uszczelki rurowe umieszcza się nad, pod, po lewej i po prawej stronie środka, tworząc dwie przeciwległe pary.", // AI翻译
+  "advancedrocketry.ponder.pipesealer.text_3": "Usuń jedną stronę, a środkowa przerwa przestanie być uszczelniona; przywróć ją, aby znowu uszczelnić ścianę.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.header": "Jak uszczelniają się drzwi śluzy po obróceniu", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_1": "Kompletne dwublokowe drzwi śluzy są zamontowane w prostej ścianie.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_2": "Po zamknięciu uszczelnienie sprawdza bloki ściany po lewej i prawej stronie drzwi.", // AI翻译
+  "advancedrocketry.ponder.airlockdoor.text_3": "Po otwarciu sprawdzanie przenosi się na przód i tył; ściany narożne i przesunięte ramy działają inaczej.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.header": "Instalowanie komponentów skafandra", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_1": "Umieść część skafandra w stacji roboczej i sprawdź otwarte sloty komponentów.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_2": "Wsuń komponent pasujący do danej części ciała, a następnie wyjmij skafander.", // AI翻译
+  "advancedrocketry.ponder.suitworkstation.text_3": "Włóż skafander z powrotem: komponenty zostają, a niepasująca część nie ma slotu.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.header": "Ładowanie skafandra na platformie", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Napełnij platformę ładującą tlenem, zanim użyjesz jej do uzupełnienia skafandra.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_2": "Najpierw doprowadź tlen do platformy, a potem stań na niej w ładowalnym ekwipunku.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_3": "Zapas platformy maleje, a tlen w skafandrze rośnie; zejdź, gdy będzie pełny.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.header": "Rozszerzanie pola siłowego", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_1": "Projektor jest skierowany w otwarty korytarz kończący się pełną ścianą.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_2": "Podaj sygnał redstone. Pole rozszerza się do przodu, aż dotrze do ściany.", // AI翻译
+  "advancedrocketry.ponder.forcefieldprojector.text_3": "Wyłącz sygnał, aby pole wycofało się od dalekiego końca.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.header": "Ponowne zapalenie pochodni termitowej", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_1": "Ta stojąca pochodnia termitowa jest zgaszona, więc nie daje światła.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_2": "Użyj krzesiwa na zgaszonej pochodni, a płomień i światło wrócą.", // AI翻译
+  "advancedrocketry.ponder.thermitetorch.text_3": "Krzesiwem możesz też ponownie zapalić pochodnie termitowe montowane na ścianie.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.header": "Burzowe światło elektrycznego grzyba", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_1": "Na gorącym podłożu w burzowym biomie elektryczny grzyb czeka na złą pogodę.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_2": "Obserwuj łuki wokół rośliny; gdy błyskawice rośliny są włączone, wyładowania mogą pojawiać się także podczas deszczu.", // AI翻译
+  "advancedrocketry.ponder.electricmushroom.text_3": "Te błyski uderzają w losowe miejsca w pobliżu grzyba i nie zadają obrażeń.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.header": "Definiowanie obszaru skanowania", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_1": "Wypełnij prostokątną platformę. Umieść składarkę jeden blok nad podłogą, tyłem do platformy.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_2": "Nawet jedna dziura w platformie uniemożliwia prawidłowe skanowanie.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_scan.text_3": "Postaw wieżę obok platformy na poziomie podłogi. Zbuduj ją na co najmniej cztery bloki wysokości. Najwyższa wieża wyznacza sufit skanowania.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.header": "Od skanowania do złożonej rakiety", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_1": "Od dołu do góry zamontuj silnik, zbiornik paliwa, komputer nawigacyjny i fotel.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_2": "Zasil składarkę i zeskanuj. Sprawdź ciąg i pojemność paliwa przed wybraniem Zbuduj.", // AI翻译
+  "advancedrocketry.ponder.rocketbuilder_assemble.text_3": "Wsiądź z pustą dłonią. Nowe skanowanie pokaże statystyki zaparkowanej rakiety. Opróżnij platformę przed ponownym budowaniem.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.header": "Napęd jednoskładnikowy", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_1": "Dysza w dół: połącz silnik z pasującym zbiornikiem paliwa w obszarze skanowania.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_2": "Wymień silnik i zeskanuj ponownie, aby porównać wartości ciągu i paliwa.", // AI翻译
+  "advancedrocketry.ponder.monopropellant.text_3": "Napełnij złożoną rakietę paliwem rakietowym. Pod silnikiem zostaw powietrze lub wyrzutnię.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.header": "Dwa osobne zbiorniki na paliwo dwuskładnikowe", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_1": "Silnik dwuskładnikowy potrzebuje dwóch składników paliwa. Zacznij od zbiornika paliwa na wodór.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_2": "Dodaj osobny zbiornik utleniacza na tlen.", // AI翻译
+  "advancedrocketry.ponder.bipropellant.text_3": "Zaawansowany silnik dwuskładnikowy również potrzebuje obu rodzajów zbiorników.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.header": "Granice ciągu napędu jądrowego", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_1": "Silnik termiczny jądrowy działa na wodorze. Ułóż rdzeń jądrowy bezpośrednio nad silnikiem.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_2": "Rdzeń wnosi wkład tylko wtedy, gdy znajduje się bezpośrednio nad silnikiem lub innym rdzeniem.", // AI翻译
+  "advancedrocketry.ponder.nuclearpropulsion.text_3": "Zamontuj zbiornik jądrowy. Dodatkowe rdzenie pomagają tylko do chwili, gdy silniki osiągną własną granicę ciągu.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.header": "Lot testowy w trybie kreatywnym", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_1": "Na platformie testowej silnik trybu kreatywnego stoi obok zwykłego silnika.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_2": "Wybierz silnik trybu kreatywnego z zakładki Kreatywne i sprawdź zainstalowany model przed skanowaniem.", // AI翻译
+  "advancedrocketry.ponder.creativerocketmotor.text_3": "Jego wiersz skanowania nie pokazuje zużycia paliwa; służy wyłącznie do testów w trybie kreatywnym.", // AI翻译
+  "advancedrocketry.ponder.seat.header": "Zostawianie fotela dla załogi", // AI翻译
+  "advancedrocketry.ponder.seat.text_1": "Na ziemi kliknij fotel prawym przyciskiem myszy, aby spróbować na nim usiąść.", // AI翻译
+  "advancedrocketry.ponder.seat.text_2": "Umieść fotel wewnątrz załogowej rakiety i sprawdź pozycje załogi podczas skanowania.", // AI翻译
+  "advancedrocketry.ponder.seat.text_3": "Kliknij złożoną rakietę prawym przyciskiem myszy z pustą dłonią, aby wejść na pokład. Pierwszy pasażer naciska skok, aby rozpocząć odliczanie.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.header": "Odczyt celu na komputerze nawigacyjnym", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_1": "Komputer nawigacyjny odczytuje cel z chipa. Pusty chip planety nie ma współrzędnych.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_2": "Wsuń chip i odczytaj nazwę celu; wymień chipy, aby ponownie sprawdzić cel.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputer.text_3": "W przypadku dostawy na lokalną orbitę zostaw komputer nawigacyjny i pozostaw pusty slot na chip.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.header": "Ładowanie ładunku do wnęki satelity", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_1": "Przed złożeniem wnęka satelity jest widoczna wewnątrz stosu rakiety.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_2": "Otwórz wnękę i załaduj zbudowanego satelitę; pozostaw jego pasujący chip sterujący na ziemi.", // AI翻译
+  "advancedrocketry.ponder.satellitebay.text_3": "Zwolnij ładunek na orbicie, a następnie wróć do pasującego chipa na ziemi.", // AI翻译
+  "advancedrocketry.ponder.drill.header": "Konfigurowanie pojazdu górniczego asteroid", // AI翻译
+  "advancedrocketry.ponder.drill.text_1": "Wyposaż jednostkę górniczą w wiertło, komputer nawigacyjny i przestrzeń ładunkową.", // AI翻译
+  "advancedrocketry.ponder.drill.text_2": "Zainstaluj wiertło, zostaw miejsce ładunkowe i ustaw komputerowi nawigacyjnemu prawidłowy cel asteroidy.", // AI翻译
+  "advancedrocketry.ponder.drill.text_3": "Sprawdź chip asteroidy i zostaw wystarczającą pojemność ładunkową na drogę powrotną.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.header": "Budowanie ramy rozkładanego zwiadowcy", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_1": "Rozciągnij bloki wieży na boki składarki, aby uzyskać szerokość. Zbuduj pionową kolumnę bezpośrednio nad nią.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_2": "Zbuduj co najmniej trzy bloki w górę. Poprowadź ciągłą belkę co najmniej dwa bloki w tył od szczytu.", // AI翻译
+  "advancedrocketry.ponder.deployablerocketbuilder_frame.text_3": "Boczne ramiona muszą łącznie mieć co najmniej dwa bloki. Zbuduj pojazd za składarką, pod belką.", // AI翻译
+  "advancedrocketry.ponder.gasintake.header": "Wybieranie gazu do zebrania", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_1": "Na orbicie gazowego olbrzyma rama mieści wlot i przestrzeń magazynową.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_2": "Przejrzyj gazy możliwe do zebrania, potwierdź nazwę, a następnie zeskanuj i złóż.", // AI翻译
+  "advancedrocketry.ponder.gasintake.text_3": "Jeśli lista jest pusta, sprawdź, czy stacja krąży wokół gazowego olbrzyma.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.header": "Pakowanie modułu stacji", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_1": "Zbuduj moduł na wyrzutni. Zeskanuj go, aby sprawdzić wymiary i liczbę bloków.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_2": "W przypadku nowej stacji wsuń wnękę satelity i pusty chip stacji. Pozostaw oba sloty wyjściowe puste.", // AI翻译
+  "advancedrocketry.ponder.stationbuilder.text_3": "Pakowanie usuwa konstrukcję z platformy. Załaduj powstały moduł na rakietę do dostarczenia.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.header": "Wysyłanie paliwa do rakiety", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_1": "Złożona rakieta czeka przy stacji paliwowej, w której znajduje się pasujące paliwo.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_2": "Połącz obiekt z rakietą, sprawdź zasilanie i rodzaj paliwa, a następnie rozpocznij tankowanie.", // AI翻译
+  "advancedrocketry.ponder.fuelingstation.text_6": "Obserwuj, jak stacja się opróżnia, a wskaźnik rakiety rośnie; sygnał wyjściowy można skonfigurować.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.header": "Start ze stacji monitorującej", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_1": "Stacja monitorująca jest połączona z rakietą gotową do startu.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_2": "Potwierdź połączoną rakietę, sprawdź ustawienie wejścia redstone i utrzymuj obszar wyrzutni wolny.", // AI翻译
+  "advancedrocketry.ponder.monitoringstation.text_3": "Oczyść strefę startu przed wysłaniem polecenia startu ze stacji monitorującej.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.header": "Kierunki załadunku i rozładunku towarów", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_1": "Skrzynie i beczki na pokładzie rakiety mieszczą ładunek. Wnęka satelity służy do ładunków rozkładanych.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_2": "Ładowarka wciska przedmioty do rakiety, a rozładowywarka je wyciąga.", // AI翻译
+  "advancedrocketry.ponder.rocketcargo.text_3": "Ustaw strony transferu i sprawdź wolne sloty w rakiecie oraz w miejscu docelowym.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.header": "Transportowanie ładunku płynnego", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_1": "Zamontuj na rakiecie zbiornik ciśnieniowy do przewozu ładunku płynnego. Tutaj przewozimy wodę.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_2": "Załaduj ładownię z naziemnego zbiornika, a po przybyciu wyładuj ją do drugiego zbiornika.", // AI翻译
+  "advancedrocketry.ponder.rocketfluidcargo.text_3": "Używaj tych ładowarek do ładunku płynnego. Zbiorniki napędowe napełniaj na stacji paliwowej.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.header": "Automatyczne usuwanie chipów nawigacyjnych", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_1": "Właz dostępu łączy się z komputerem nawigacyjnym obok pojemnika odzysku.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_2": "Wybierz kategorię chipa, sprawdź tryb automatyczny i stronę wyjściową, a potem przetestuj przycisk wysuwania.", // AI翻译
+  "advancedrocketry.ponder.guidancecomputeraccesshatch.text_3": "Umieść pojemnik zbierający na skonfigurowanej stronie, aby odbierać wysunięte chipy.", // AI翻译
+  "advancedrocketry.ponder.landingpad.header": "Nazywanie lądowiska", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_1": "Dwa lądowiska znajdują się na tej samej stacji dla porównania.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_2": "Otwórz interfejs jednego lądowiska i nadaj mu łatwą do rozpoznania nazwę.", // AI翻译
+  "advancedrocketry.ponder.landingpad.text_3": "Nadaj każdemu lądowisku odrębną nazwę, aby rozpoznać je przy wyborze celu.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.header": "Przywoływanie windy kosmicznej", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_1": "Zbuduj kompletny terminal windy na obu końcach: jeden na ziemi, drugi na stacji.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_2": "Sparuj oba końce, sprawdź zasilanie i kanał kabiny, a następnie naciśnij przycisk przywołania.", // AI翻译
+  "advancedrocketry.ponder.spaceelevatorcontroller.text_3": "Poczekaj na przybycie kabiny przed wejściem, a potem podążaj za nią na drugi koniec.", // AI翻译
+  "advancedrocketry.ponder.railgun.header": "Ustawianie warunku startu grupowego", // AI翻译
+  "advancedrocketry.ponder.railgun.text_1": "Połącz nadawcę z odbiorcą, który ma miejsce na przychodzący ładunek.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_2": "Połącz cel, ustaw minimalną partię i warunek redstone.", // AI翻译
+  "advancedrocketry.ponder.railgun.text_3": "Nadawca czeka, aż zbierze się wystarczająco przedmiotów na partię.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.header": "Dokowanie dwóch modułów według numeru", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_1": "Zamontuj port dokowania na nowym module, zanim rozszerzysz stację.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_2": "Zapisz własny numer zamontowanego portu, a następnie wpisz ten numer w polu celu nadchodzącego modułu.", // AI翻译
+  "advancedrocketry.ponder.stationmarker.text_3": "Wyrównaj wzdłuż normalnej portu, aż złącza się zejdą; błędny numer celu odrzuca dokowanie.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.header": "Zmiana wysokości stacji", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_1": "Panel pokazuje początkową wysokość orbity stacji.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_2": "Najpierw reguluj cel małymi krokami, potem użyj większego kroku, aby zwiększyć różnicę.", // AI翻译
+  "advancedrocketry.ponder.altitudecontroller.text_3": "Porównaj wysokość początkową, docelową i rzeczywistą; jedno kliknięcie nie przesuwa stacji natychmiast.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.header": "Regulowanie grawitacji stacji", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_1": "Kontroler grawitacji ustawia grawitację na całej stacji.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_2": "Odczytaj bieżącą wartość, użyj plus i minus, aby ustawić cel, potwierdź tryb i obserwuj odczyt.", // AI翻译
+  "advancedrocketry.ponder.gravitycontroller.text_3": "Obserwuj bieżący odczyt po regulacji. Grawitacja stopniowo zbliża się do celu.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.header": "Regulowanie orientacji stacji", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_1": "Niezakotwiczona stacja może obracać się wokół trzech osi.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_2": "Użyj elementów sterowania każdej osi, aby ustawić obroty na godzinę. Zmień znak, aby odwrócić kierunek.", // AI翻译
+  "advancedrocketry.ponder.orientationcontroller.text_3": "Resetowanie zeruje wszystkie trzy prędkości docelowe. Stacja stopniowo przestaje się obracać.", // AI翻译
+  "advancedrocketry.ponder.warpcore.header": "Tankowanie rdzenia warp", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_1": "Rdzeń warp stacji jest uformowany, ale jego wspólny zapas paliwa nie jest pełny.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_2": "Wsuń dilit zgodny z tagami przez wejście przedmiotów i obserwuj wspólny zapas.", // AI翻译
+  "advancedrocketry.ponder.warpcore.text_3": "Sprawdź przyrost na monitorze; jeśli nie mieści się nawet jedna porcja, wejście zostaje zachowane.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.header": "Wybieranie i potwierdzanie celu skoku warp", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_1": "Stacja ma naładowany rdzeń warp i monitor gotowy do wyboru celu.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_2": "Wybierz znany cel na mapie gwiazd i sprawdź obecne ciało, cel i paliwo.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_jump.text_3": "Potwierdź skok. Sprawdź na monitorze status tranzytu i nową orbitę po przybyciu.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.header": "Wyszukiwanie i poznawanie celów skoku warp", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_1": "Zbierz dane o odległości, masie i składzie, aby szukać nowej planety.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_2": "Wczytaj badania z jednostek danych. Przed rozpoczęciem wyszukiwania wsuń pusty chip planety.", // AI翻译
+  "advancedrocketry.ponder.warpmonitor_learn.text_3": "Masz już chip planety z celem? Użyj Naucz, aby dodać go do znanych celów.", // AI翻译
+  "advancedrocketry.ponder.planetselector.header": "Wybieranie ciała na mapie gwiazd", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_1": "Kliknij prawym przyciskiem myszy, aby otworzyć mapę gwiazd, i przeglądaj planety oraz księżyce.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_2": "Otwórz ciało, sprawdź jego nazwę i wybierz je; wróć wyżej i wskaż inny cel.", // AI翻译
+  "advancedrocketry.ponder.planetselector.text_3": "Wybór celu nie rozpoczyna skoku. Potwierdź skok na monitorze warp.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.header": "Przeglądanie układu holograficznego", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_1": "Kliknij prawym przyciskiem myszy, aby otworzyć sterowanie mapą holograficzną.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_2": "Powiększ widok i przełączaj tryby; użyj wstecz, aby wrócić wyżej, i znajdź gwiazdę na liście.", // AI翻译
+  "advancedrocketry.ponder.planetholoselector.text_3": "Wróć o poziom wyżej, aby wybrać inne ciało niebieskie.", // AI翻译
+  "advancedrocketry.ponder.beacon.header": "Oznaczanie latarni na planecie", // AI翻译
+  "advancedrocketry.ponder.beacon.text_1": "Zbuduj latarnię na prawidłowej planecie, mając pod ręką jej współrzędne.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_2": "Aktywuj latarnię, aby zarejestrować jej pozycję na planecie.", // AI翻译
+  "advancedrocketry.ponder.beacon.text_3": "Wyłączenie latarni usuwa jej zarejestrowaną pozycję.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.header": "Oglądanie obszaru lokalnej grawitacji", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_1": "Użyj maszyny grawitacyjnej, aby utworzyć obszar niskiej grawitacji w pobliżu maszyny.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_2": "Ustaw zasięg i wartość grawitacji, następnie przenieś jeden obiekt do środka, a drugi zostaw na zewnątrz.", // AI翻译
+  "advancedrocketry.ponder.gravitymachine.text_3": "Poza skonfigurowanym obszarem ponownie działa lokalna grawitacja.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.header": "Składanie satelity obserwacyjnego", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_1": "Umieść czujnik optyczny w slocie funkcji, aby wybrać przeznaczenie satelity.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_2": "Dodaj komponenty zasilania, pamięci i danych oraz pozostaw pusty slot wyjściowy.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_build.text_3": "Zbuduj go, a następnie sprawdź podświetlone właściwości i odczytaj typ oraz ID satelity.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.header": "Zapisywanie tożsamości satelity", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_1": "Przygotuj zbudowanego satelitę i odpowiedni pusty nośnik.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_2": "Porównaj ID satelity z listą nośników i użyj funkcji zapisu.", // AI翻译
+  "advancedrocketry.ponder.satellitebuilder_identity.text_3": "Sprawdź tożsamość na obu przedmiotach i przed startem zachowaj nośnik kontroli naziemnej.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.header": "Podłączanie rozmieszczonego satelity", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_1": "Zasilany terminal czeka, gdy w pobliżu znajduje się chip rozmieszczonego satelity.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_2": "Wsuń pasujący chip, połącz się i odczytaj cel oraz jego status.", // AI翻译
+  "advancedrocketry.ponder.satellitecontrolcenter.text_3": "Przygotuj jednostkę danych przed zapisaniem badań. Używaj Zniszcz ostrożnie, ponieważ niszczy to satelitę.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.header": "Znajdowanie miejsca pod obserwatorium", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_1": "Naziemne obserwatorium potrzebuje otwartego nieba. Ten dach zasłania widok nad kontrolerem.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_2": "Oczyść niebo nad urządzeniem i uruchom je w bezdeszczową noc; stacja kosmiczna ma własne warunki.", // AI翻译
+  "advancedrocketry.ponder.observatory_observe.text_3": "Otwarte obserwatorium zbiera dane o odległości, masie i składzie.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.header": "Zapisywanie celu asteroidy na chipie", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_1": "Dane badawcze i pusty chip asteroidy są gotowe.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_2": "Zeskanuj cele kandydujące, przewijaj strzałkami, wybierz jeden i pozostaw wolne wyjście.", // AI翻译
+  "advancedrocketry.ponder.observatory_asteroid.text_3": "Zapisz cel na chipie asteroidy i zanieś go do analizatora planet.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.header": "Uzupełnianie danych badań asteroidy", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_1": "Umieść zapisany chip w głównym slocie, mając przygotowane trzy rodzaje jednostek danych.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_2": "Rozdziel jednostki danych do pasujących kanałów i włączaj każdy kanał po kolei.", // AI翻译
+  "advancedrocketry.ponder.planetanalyser.text_3": "Poczekaj na wypełnienie wszystkich trzech pasków badań, a potem odbierz chip ze slotu wyjściowego.", // AI翻译
+  "advancedrocketry.ponder.databus.header": "Zapisywanie i wczytywanie punktów badań", // AI翻译
+  "advancedrocketry.ponder.databus.text_1": "Magistrala danych i jednostka danych zaczynają z własnymi wartościami punktów badań.", // AI翻译
+  "advancedrocketry.ponder.databus.text_2": "Użyj wczytaj, aby przenieść punkty do magistrali, a potem zapisz, aby zapisać je z powrotem w jednostce.", // AI翻译
+  "advancedrocketry.ponder.databus.text_3": "Jeśli transfer się zatrzyma, sprawdź typ danych i wolną pojemność po stronie odbiorcy.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.header": "Bezprzewodowy transfer danych badawczych", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_1": "Dwa transceivery stoją w tym samym świecie, każdy podłączony do interfejsu badań.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_2": "Sparuj sieć, ustaw źródło na wysyłanie, a cel na odbiór, a następnie włącz oba.", // AI翻译
+  "advancedrocketry.ponder.wirelesstransciever.text_3": "Nadawca pobiera dane z tylnego portu. Odbiorca dostarcza je przez własny port tylny.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.header": "Odczytywanie biomów z orbity", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_1": "Stacja na orbicie planety patrzy w dół przez skaner biomów.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_2": "Utrzymuj kolumnę wolną od czterech bloków poniżej kontrolera. Poczekaj na zakończenie skoku warp przed skanowaniem.", // AI翻译
+  "advancedrocketry.ponder.biomescanner.text_3": "Zablokuj ścieżkę, aby zobaczyć komunikat o przeszkodzie; gazowy olbrzym zgłasza, że skanowanie go nie dotyczy.", // AI翻译
+  "advancedrocketry.ponder.terraformer.header": "Regulowanie atmosfery planety", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_1": "Wybierz planetę pozwalającą na terraformowanie, zasil konstrukcję i przygotuj chip satelity zmieniającego.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_2": "Wsuń pasujący chip zmieniający biom, doprowadź azot i tlen zgodnie z konfiguracją i wybierz podnieś lub obniż.", // AI翻译
+  "advancedrocketry.ponder.terraformer.text_3": "Sprawdzaj ciśnienie po każdym cyklu. Jeśli postęp się zatrzyma, sprawdź dostawę płynów i limit ciśnienia.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.header": "Wznawianie orbity wydobycia laserowego", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_1": "Zbuduj orbity wiertło laserowe na stacji i zostaw miejsce na rudę przy wyjściu.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_2": "Sprawdź cel, zasilanie i miejsce na wyjściu, a następnie usuń przyczynę zatrzymania.", // AI翻译
+  "advancedrocketry.ponder.spacelaser.text_3": "Oczyść zablokowane wyjścia przed zresetowaniem wiertła. Cel określa, jakie rudy są dostępne.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.header": "Ustalić, dlaczego nie jest wytwarzana energia", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_1": "Kamień nad tym generatorem słonecznym blokuje światło słoneczne i uniemożliwia wytwarzanie energii.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_2": "Otwórz panel, aby odczytać stan wytwarzania, następnie odsłoń dach i poczekaj na światło dzienne.", // AI翻译
+  "advancedrocketry.ponder.solargenerator.text_3": "Przy bezchmurnym niebie generator wytwarza energię w ciągu dnia. Zmagazynowana energia pozostaje dostępna w nocy.", // AI翻译
+  "advancedrocketry.ponder.solararray.header": "Liczenie efektywnych paneli macierzy", // AI翻译
+  "advancedrocketry.ponder.solararray.text_1": "Rozszerz panele za kontrolerem. Liczą się tylko panele w obrębie utworzonej macierzy.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_2": "Rozszerz panele w prawidłowym układzie, włącz kontroler i nie zasłaniaj światła słonecznego.", // AI翻译
+  "advancedrocketry.ponder.solararray.text_3": "Jeśli moc jest niska, sprawdź, ile wykryto paneli i czy dociera do nich światło słoneczne.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.header": "Odbiór energii z satelity", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_1": "Przygotuj chip satelity mikrofalowego dla tego ciała niebieskiego i macierzy odbiorników.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_2": "Włóż pasujący chip i włącz odbiornik; utrzymuj obszar odbioru wolny.", // AI翻译
+  "advancedrocketry.ponder.microwavereciever.text_3": "Jeśli energia nie dociera, sprawdź, czy satelita powiązany z chipem krąży wokół tego ciała.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.header": "Wytwarzanie energii na orbicie czarnej dziury", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_1": "Stacja na orbicie czarnej dziury ma jeszcze miejsce do przechowywania wytworzonej energii.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_2": "Dostarcz przedmiot zużywalny na wejście, włącz urządzenie i obserwuj zużycie oraz czas trwania.", // AI翻译
+  "advancedrocketry.ponder.blackholegenerator.text_3": "Na zwykłej orbicie nie ma produkcji; czas spalania zależy od bieżącej konfiguracji.", // AI翻译
+  "item.advancedrocketry.holoprojector": "Holo-Projektor", // AI翻译
+  "gui.advancedrocketry.projector.hint": "Przykucnij i kliknij prawym przyciskiem w powietrze, aby wybrać maszynę", // AI翻译
+  "gui.advancedrocketry.projector.materials": "Materiały", // AI翻译
+  "gui.advancedrocketry.projector.machines": "Maszyny", // AI翻译
+  "gui.advancedrocketry.projector.choice": "Po jednym na slot. Najwyższy poziom najpierw.", // AI翻译
+  "gui.advancedrocketry.projector.missing": "Szablon zawiera niedostępne części", // AI翻译
+  "gui.advancedrocketry.projector.layer": "Warstwa %s / %s", // AI翻译
+  "gui.advancedrocketry.projector.all": "Wszystkie warstwy", // AI翻译
+  "block.advancedrocketry.creativerocketmotor": "Kreatywny silnik rakietowy", // AI翻译
+  "gui.advancedrocketry.builder.scan": "Skanuj", // AI翻译
+  "gui.advancedrocketry.builder.build": "Buduj", // AI翻译
+  "gui.advancedrocketry.builder.size": "Obszar budowy  %s × %s × %s", // AI翻译
+  "gui.advancedrocketry.builder.stats": "Masa %s   Ciąg %s", // AI翻译
+  "gui.advancedrocketry.builder.ready": "Gotowe do złożenia", // AI翻译
+  "gui.advancedrocketry.builder.occupied": "Rakieta na platformie. Przenieś ją, aby zbudować.", // AI翻译
+  "message.advancedrocketry.scan.occupied": "Platforma startowa zajęta. Wyświetlanie statystyk złożonej rakiety.", // AI翻译
+  "gui.advancedrocketry.builder.invalid": "Skanowanie nie powiodło się. Zobacz czat.", // AI翻译
+  "gui.advancedrocketry.builder.idle": "Bezczynny", // AI翻译
+  "gui.advancedrocketry.builder.paused": "Niewystarczająca energia", // AI翻译
+  "gui.advancedrocketry.lathe.speed": "Prędkość ×%s", // AI翻译
+  "commands.advancedrocketry.body.generated": "Utworzono pakiet dla %s. Uruchom ponownie przed dodaniem elementów podrzędnych.", // AI翻译
+  "commands.advancedrocketry.body.restored": "Przywrócono %s. Uruchom ponownie, aby wczytać pakiet.", // AI翻译
+  "commands.advancedrocketry.body.undone": "Anulowano usuwanie %s.", // AI翻译
+  "commands.advancedrocketry.body.purging": "%s zostanie trwale usunięty przy czystym zamknięciu. Użyj delete <id> undo przed zamknięciem, aby anulować. Zmiany mogą wymagać dodatkowego ponownego uruchomienia.", // AI翻译
+  "commands.advancedrocketry.body.scheduled": "%s zostanie zarchiwizowany przy czystym zamknięciu. Użyj delete <id> undo przed zamknięciem, aby anulować. Zmiany mogą wymagać dodatkowego ponownego uruchomienia.", // AI翻译
+  "commands.advancedrocketry.body.error": "Nie można przetworzyć %1$s, ponieważ %2$s", // AI翻译
+  "commands.advancedrocketry.body.unavailable": "Zarządzanie ciałami niebieskimi jest niedostępne.", // AI翻译
+  "commands.advancedrocketry.delete.warn": "Opuść ten wymiar przed usunięciem %s. Po wylogowaniu lub zamknięciu wrócisz do punktu odrodzenia.", // AI翻译
+  "commands.advancedrocketry.delete.purge": "Usunięcie %s wymaże ten świat. Zabierz swoje przedmioty i odejdź. Po wylogowaniu lub zamknięciu wrócisz do punktu odrodzenia.", // AI翻译
+  "commands.advancedrocketry.help.addsolidblockoverride": "/%1$s addsolidblockoverride [allow|deny|reset] — Trzymaj blok w ręce. Domyślnie: wymuś szczelność. Użyj deny, aby wymusić nieszczelność, lub reset, aby przywrócić normalne sprawdzanie. Wszystkie wymiary w tym zapisie współdzielą tę regułę. Otwory wentylacyjne odświeżają się stopniowo, po jednym na tick serwera.", // AI翻译
+  "commands.advancedrocketry.seal.hold": "Trzymaj przedmiot będący blokiem w głównej ręce.", // AI翻译
+  "commands.advancedrocketry.seal.unavailable": "Zasady szczelności dla tego zapisu nie są wczytane.", // AI翻译
+  "commands.advancedrocketry.seal.unchanged": "Brak zmiany zasady tego bloku. Odświeżanie nie jest potrzebne.", // AI翻译
+  "commands.advancedrocketry.seal.allow": "wymuś szczelność", // AI翻译
+  "commands.advancedrocketry.seal.deny": "wymuś nieszczelność", // AI翻译
+  "commands.advancedrocketry.seal.reset": "przywróć normalne sprawdzanie", // AI翻译
+  "commands.advancedrocketry.seal.changed": "Zaktualizowano %1$s we wszystkich wymiarach tego zapisu (%2$s). Szczelne pokoje odświeżają się po jednym na tick serwera. Otwory wentylacyjne w otwartych lub ruchomych przestrzeniach sprawdzają się same.", // AI翻译
+  "commands.advancedrocketry.help.setgravity": "/%1$s setgravity <multiplier> [target] — Domyślnie na siebie. Użyj 0, aby przywrócić grawitację otoczenia.", // AI翻译
+  "commands.advancedrocketry.help.dumpbiomes": "/%1$s dumpbiomes — Nadpisuje BiomeDump.txt w katalogu roboczym serwera posortowanymi ID biomów.", // AI翻译
+  "commands.advancedrocketry.help.filldata": "/%1$s filldata <type> [amount] — Ustawia dane na trzymanej jednostce danych lub chipie asteroidy. Pomiń amount, aby ją wypełnić.\nTypy: %2$s", // AI翻译
+  "commands.advancedrocketry.help.fetch": "/%1$s fetch <player> — Przenosi jednego gracza online do twojego wymiaru i pozycji.", // AI翻译
+  "commands.advancedrocketry.help.goto": "/%1$s goto <dimension ID> — Szuka w górę od twojej obecnej wysokości dwóch bloków powietrza.\n/%1$s goto station <dimension ID> <station ID> — Przejdź do ukończonej stacji w tym wymiarze.", // AI翻译
+  "commands.advancedrocketry.help.givestation": "/%1$s givestation <dimension ID> <station ID> [player] — Daje chip nawigacyjny do ukończonej stacji. Domyślnie sobie.", // AI翻译
+  "commands.advancedrocketry.help.planet": "/%1$s planet list — Pokazuje planety i ich powiązania z wymiarami. Myślnik oznacza brak powiązania.\n/%1$s planet get [planet ID] <property> — Domyślnie planeta powiązana z tym wymiarem.\nWłaściwości tylko do odczytu: %2$s\n/%1$s planet generate <id> <planet|moon|gas> <parent> <name>\n/%1$s planet delete <id> [force [force]] [purge] | undo\n/%1$s planet restore <id>\nWymagany poziom 4. Użyj namespace:path bez ukośników. force obejmuje elementy podrzędne. force force wyłącza także zewnętrzne zależności w tym zapisie. purge trwale usuwa zarządzane dane.", // AI翻译
+  "commands.advancedrocketry.help.star": "/%1$s star list — Pokazuje ID gwiazd, nazwy i liczbę planet.\n/%1$s star get <temp|pos|planets> <star ID> — Pokazuje temperaturę, współrzędne lub planety krążące bezpośrednio.\n/%1$s star generate <star ID> <name> <temperature> <X> <Z> — Nazwy ze spacjami ujmij w cudzysłów. Słońce to 100.\n/%1$s star delete <id> [force [force]] [purge] | undo\n/%1$s star restore <id>\nWymagany poziom 4. Użyj namespace:path bez ukośników. force obejmuje elementy podrzędne. force force wyłącza także zewnętrzne zależności w tym zapisie. purge trwale usuwa zarządzane dane.", // AI翻译
+  "commands.advancedrocketry.star.entry": "%1$s  %2$s  Planety: %3$s", // AI翻译
+  "commands.advancedrocketry.data.empty": "Ten przedmiot nie ma pojemności na dane badawcze", // AI翻译
+  "commands.advancedrocketry.travel.failed": "Teleportacja nie powiodła się", // AI翻译
+  "block.advancedrocketry.unlit_torch": "Zgaszona pochodnia", // AI翻译
+  "block.advancedrocketry.unlit_wall_torch": "Zgaszona pochodnia", // AI翻译
+  "item.advancedrocketry.unlit_torch": "Zgaszona pochodnia", // AI翻译
+  "block.advancedrocketry.unlit_lantern": "Zgaszona latarnia", // AI翻译
+  "commands.advancedrocketry.torch.changed": "Zaktualizowano zasadę tlenu (%1$s) dla %2$s w tym zapisie. Wczytane chunki zostaną sprawdzone partiami.", // AI翻译
+  "commands.advancedrocketry.help.addtorch": "/%1$s addtorch [add|remove|reset] — Ustawia zasadę tlenu dla trzymanego bloku. Domyślnie add, remove aby wyłączyć, reset aby przywrócić tagi i konfigurację.", // AI翻译
+  "commands.advancedrocketry.help": "/%1$s addtorch [add|remove|reset] — Ustawia zasadę tlenu dla trzymanego bloku. Domyślnie add, remove aby wyłączyć, reset aby przywrócić tagi i konfigurację.\n/%1$s addsolidblockoverride [allow|deny|reset] — Ustawia zasadę szczelności trzymanego bloku w tym zapisie\n/%1$s help — Pokaż pomoc\n/%1$s setgravity <multiplier> [target] — Użyj 0, aby przywrócić grawitację otoczenia\n/%1$s filldata <type> [amount] — Domyślnie do pojemności\n/%1$s dumpbiomes — Eksport do BiomeDump.txt\n/%1$s fetch <player> — Sprowadź gracza do siebie\n/%1$s goto <dimension>\n/%1$s goto station <dimension> <station ID>\n/%1$s givestation <dimension> <station ID> [player] — Daj chip nawigacyjny\n/%1$s planet list | get [planet] <property> (zobacz /%1$s planet help)\n/%1$s star list | get <temp|pos|planets> <star>\n/%1$s star help — Generuj, usuwaj i przywracaj ciała", // AI翻译
+  "commands.advancedrocketry.data.hold": "Trzymaj jednostkę danych lub chip asteroidy w głównej ręce", // AI翻译
+  "commands.advancedrocketry.data.incompatible": "Ten przedmiot nie może przechowywać tego typu danych", // AI翻译
+  "commands.advancedrocketry.data.set": "Ustawiono %s na %s", // AI翻译
+  "commands.advancedrocketry.dump.failed": "Nie można zapisać BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.dump.done": "Zapisano %s ID biomów do BiomeDump.txt", // AI翻译
+  "commands.advancedrocketry.planet.missing": "Nieznana planeta lub brak planety powiązanej z tym wymiarem", // AI翻译
+  "commands.advancedrocketry.star.missing": "Nieznana gwiazda", // AI翻译
+  "commands.advancedrocketry.station.missing": "W tym wymiarze nie ma ukończonej stacji o tym ID", // AI翻译
+  "commands.advancedrocketry.station.full": "Ekwipunek odbiorcy jest pełny", // AI翻译
+  "commands.advancedrocketry.station.given": "Dano %s chip do stacji %s (%s)", // AI翻译
+  "commands.advancedrocketry.travel.blocked": "Cel poza granicami lub brak miejsca na teleportację", // AI翻译
+  "commands.advancedrocketry.travel.done": "Zteleportowano %s do %s", // AI翻译
+  "commands.advancedrocketry.gravity.reset": "Przywrócono grawitację otoczenia dla %s", // AI翻译
+  "commands.advancedrocketry.gravity.set": "Ustawiono mnożnik grawitacji dla %s na %s", // AI翻译
+  "item.advancedrocketry.torch": "Pochodnia termitowa", // AI翻译
+  "item.advancedrocketry.oxygen_bucket": "Wiadro z tlenem", // AI翻译
+  "item.advancedrocketry.liquid_oxygen_bucket": "Wiadro z ciekłym tlenem", // AI翻译
+  "item.advancedrocketry.hydrogen_bucket": "Wiadro z wodorem", // AI翻译
+  "item.advancedrocketry.nitrogen_bucket": "Wiadro z azotem", // AI翻译
+  "item.advancedrocketry.rocket_fuel_bucket": "Wiadro z paliwem rakietowym", // AI翻译
+  "item.advancedrocketry.enriched_lava_bucket": "Wiadro ze wzbogaconą lawą", // AI翻译
+  "item.advancedrocketry.iron_dust": "Żelazny pył", // AI翻译
+  "item.advancedrocketry.gold_dust": "Złoty pył", // AI翻译
+  "item.advancedrocketry.silicon_dust": "Krzemowy pył", // AI翻译
+  "item.advancedrocketry.copper_dust": "Miedziany pył", // AI翻译
+  "item.advancedrocketry.copper_nugget": "Samorodek miedzi", // AI翻译
+  "item.advancedrocketry.copper_rod": "Miedziany pręt", // AI翻译
+  "item.advancedrocketry.tin_dust": "Cynowy pył", // AI翻译
+  "item.advancedrocketry.tin_ingot": "Sztaba cyny", // AI翻译
+  "item.advancedrocketry.tin_nugget": "Samorodek cyny", // AI翻译
+  "item.advancedrocketry.steel_dust": "Stalowy pył", // AI翻译
+  "item.advancedrocketry.steel_ingot": "Sztaba stali", // AI翻译
+  "item.advancedrocketry.steel_nugget": "Samorodek stali", // AI翻译
+  "item.advancedrocketry.steel_rod": "Stalowy pręt", // AI翻译
+  "item.advancedrocketry.steel_gear": "Stalowe koło zębate", // AI翻译
+  "item.advancedrocketry.titanium_dust": "Tytanowy pył", // AI翻译
+  "item.advancedrocketry.titanium_ingot": "Sztaba tytanu", // AI翻译
+  "item.advancedrocketry.titanium_nugget": "Samorodek tytanu", // AI翻译
+  "item.advancedrocketry.titanium_rod": "Tytanowy pręt", // AI翻译
+  "item.advancedrocketry.titanium_gear": "Tytanowe koło zębate", // AI翻译
+  "item.advancedrocketry.aluminum_dust": "Aluminiowy pył", // AI翻译
+  "item.advancedrocketry.aluminum_ingot": "Sztaba aluminium", // AI翻译
+  "item.advancedrocketry.aluminum_nugget": "Samorodek aluminium", // AI翻译
+  "item.advancedrocketry.iridium_dust": "Irydowy pył", // AI翻译
+  "item.advancedrocketry.iridium_ingot": "Sztaba irydu", // AI翻译
+  "item.advancedrocketry.iridium_nugget": "Samorodek irydu", // AI翻译
+  "item.advancedrocketry.iridium_rod": "Irydowy pręt", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_dust": "Pył z aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_ingot": "Sztaba aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_nugget": "Samorodek aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_rod": "Pręt z aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_gear": "Koło zębate z aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_iridium_dust": "Pył z tytanu-iryd", // AI翻译
+  "item.advancedrocketry.titanium_iridium_ingot": "Sztaba tytanu-iryd", // AI翻译
+  "item.advancedrocketry.titanium_iridium_nugget": "Samorodek tytanu-iryd", // AI翻译
+  "item.advancedrocketry.titanium_iridium_rod": "Pręt z tytanu-iryd", // AI翻译
+  "item.advancedrocketry.titanium_iridium_gear": "Koło zębate z tytanu-iryd", // AI翻译
+  "block.advancedrocketry.tin_block": "Blok cyny", // AI翻译
+  "block.advancedrocketry.titanium_block": "Blok tytanu", // AI翻译
+  "block.advancedrocketry.aluminum_block": "Blok aluminium", // AI翻译
+  "block.advancedrocketry.iridium_block": "Blok irydu", // AI翻译
+  "block.advancedrocketry.titanium_aluminide_block": "Blok aluminidu tytanu", // AI翻译
+  "block.advancedrocketry.titanium_iridium_block": "Blok tytanu-iryd", // AI翻译
+  "block.advancedrocketry.tin_ore": "Ruda cyny", // AI翻译
+  "block.advancedrocketry.deepslate_tin_ore": "Głębinowa ruda cyny", // AI翻译
+  "block.advancedrocketry.aluminum_ore": "Ruda aluminium", // AI翻译
+  "block.advancedrocketry.deepslate_aluminum_ore": "Głębinowa ruda aluminium", // AI翻译
+  "block.advancedrocketry.iridium_ore": "Ruda irydu", // AI翻译
+  "block.advancedrocketry.deepslate_iridium_ore": "Głębinowa ruda irydu", // AI翻译
+  "block.advancedrocketry.rutile_ore": "Ruda rutylu", // AI翻译
+  "block.advancedrocketry.deepslate_rutile_ore": "Głębinowa ruda rutylu", // AI翻译
+  "block.advancedrocketry.dilithium_ore": "Ruda dility", // AI翻译
+  "block.advancedrocketry.deepslate_dilithium_ore": "Głębinowa ruda dility", // AI翻译
+  "item.advancedrocketry.hovercraft.tooltip": "Długotrwałe źródło zasilania z dility. Prawdopodobnie cię przeżyje.", // AI翻译
+  "entity.advancedrocketry.hovercraft": "Poduszkowiec", // AI翻译
+  "facility.ar.button.power_toggle": "Wł. / wył.", // AI翻译
+  "facility.ar.button.direction": "Wyślij / odbierz", // AI翻译
+  "facility.ar.off": "Wył.", // AI翻译
+  "facility.ar.on": "Wł.", // AI翻译
+  "facility.ar.receive": "Odbierz", // AI翻译
+  "facility.ar.send": "Wyślij", // AI翻译
+  "facility.ar.radio": "Sieć %s  %s  %s\nPort badawczy z tyłu", // AI翻译
+  "facility.ar.bus": "%s / 2000  %s\nWłóż jednostkę danych po lewej i odbierz ją po prawej.", // AI翻译
+  "facility.ar.gas_pad": "%s  %s / 16000 mB\nStań na platformie, aby uzupełnić tlen lub wodór.", // AI翻译
+  "block.advancedrocketry.databus": "Szyna danych", // AI翻译
+  "facility.ar.recover": "Odzyskaj satelitę #%s (wymagana wolna zatoka)", // AI翻译
+  "facility.ar.biome_failed": "Nie można rozpocząć. Sprawdź wybrany biom, naładowanie satelity i aktywne zadanie.", // AI翻译
+  "facility.ar.biome_done": "Rozpoczęto przemianę połączonych biomów. Każdy zastąpiony blok terenu kosztuje 1 FE.", // AI翻译
+  "facility.ar.biome_excluded": "Tego biomu nie można zapisać", // AI翻译
+  "facility.ar.biome_scan": "Zeskanuj biom na wysokości oczu", // AI翻译
+  "facility.ar.biome_link": "Włącz terraformowanie i powiąż lokalnego satelitę biomu w konstruktorze satelitów", // AI翻译
+  "facility.ar.button.satellite": "Sat.", // AI翻译
+  "facility.ar.owner": "Tylko operator może zniszczyć tego satelitę", // AI翻译
+  "facility.ar.confirm_destroy": "Kliknij Zniszcz ponownie w ciągu 3 sekund, aby usunąć satelitę i wyczyścić chip", // AI翻译
+  "facility.ar.empty_buffer": "Najpierw wyeksportuj zapisane badania", // AI翻译
+  "facility.ar.passive": "Użyj specjalnego wyposażenia dla tego satelity", // AI翻译
+  "facility.ar.no_link": "Włóż powiązany chip satelity", // AI翻译
+  "facility.ar.too_far": "  Poza zasięgiem", // AI翻译
+  "facility.ar.power": "  Brak zasilania", // AI翻译
+  "facility.ar.buffer": "Bufor %s / 1000  %s", // AI翻译
+  "facility.ar.research.distance": "Odległość", // AI翻译
+  "facility.ar.research.mass": "Masa", // AI翻译
+  "facility.ar.research.composition": "Skład", // AI翻译
+  "facility.ar.research.atmospheredensity": "Gęstość powietrza", // AI翻译
+  "facility.ar.research.humidity": "Wilgotność", // AI翻译
+  "facility.ar.research.temperature": "Temperatura", // AI翻译
+  "facility.ar.sat.optical": "Optyka", // AI翻译
+  "facility.ar.sat.density": "Gęstość", // AI翻译
+  "facility.ar.sat.composition": "Skład", // AI翻译
+  "facility.ar.sat.mass": "Masa", // AI翻译
+  "facility.ar.sat.solar_energy": "Słoneczny", // AI翻译
+  "facility.ar.sat.ore_scanner": "Mapper rud", // AI翻译
+  "facility.ar.sat.biome_changer": "Zmieniacz biomów", // AI翻译
+  "facility.ar.scanner_link": "Połącz z mapperem rud krążącym wokół tej planety", // AI翻译
+  "facility.ar.bind_scanner": "Powiąż z krążącym mapperem rud w konstruktorze satelitów", // AI翻译
+  "facility.ar.map": "Orbitalne badanie rud", // AI翻译
+  "facility.ar.center": "Wyśrodkuj", // AI翻译
+  "facility.ar.all_ores": "Wszystkie rudy", // AI翻译
+  "facility.ar.scan.0": "Ustaw obszar i naciśnij Skanuj", // AI翻译
+  "facility.ar.scan.1": "Badanie terenu…", // AI翻译
+  "facility.ar.scan.3": "Skanowanie niedostępne. Sprawdź baterię, wczytane chunki, próbkę lub inne aktywne skanowanie.", // AI翻译
+  "facility.ar.sample": "1–9  Filtruj według slotu", // AI翻译
+  "facility.ar.chart": "Mapa gwiazd", // AI翻译
+  "facility.ar.back": "Wstecz", // AI翻译
+  "facility.ar.stars": "Wszystkie gwiazdy", // AI翻译
+  "facility.ar.selected": "Wybrano %s", // AI翻译
+  "facility.ar.rejected": "Nie można wybrać %s. Sprawdź chip i cel.", // AI翻译
+  "facility.ar.choose.NAVIGATION": "Zapisz chip planety", // AI翻译
+  "facility.ar.choose.VIEW": "Wybierz", // AI翻译
+  "facility.ar.choose.HOLOGRAM": "Rzutuj", // AI翻译
+  "facility.ar.choose.WARP": "Ustaw cel warpu", // AI翻译
+  "facility.ar.planet_info": "Grawitacja %s%%   Orbita %s", // AI翻译
+  "facility.ar.chart_help": "Przeciągnij, aby przesunąć · Kółko, aby przybliżyć · Kliknij dwukrotnie, aby wejść", // AI翻译
+  "facility.ar.search": "D %s  M %s  C %s  %s ticków", // AI翻译
+  "facility.ar.search_help": "Najpierw włącz odkrywanie planet. Wyszukiwanie wymaga pustego chipa planety i po 100 każdego typu danych. Nauka wymaga zapisanego chipa.", // AI翻译
+  "facility.ar.projection": "Promień %s  Sygnał %s  Cel %s", // AI翻译
+  "facility.ar.button.chart": "Mapa", // AI翻译
+  "facility.ar.button.load": "Wczytaj", // AI翻译
+  "facility.ar.button.store": "Eksportuj", // AI翻译
+  "facility.ar.button.search": "Szukaj", // AI翻译
+  "facility.ar.button.learn": "Poznaj", // AI翻译
+  "facility.ar.button.connect": "Połącz", // AI翻译
+  "facility.ar.button.destroy": "Zniszcz", // AI翻译
+  "facility.ar.button.back": "Wstecz", // AI翻译
+  "facility.ar.button.stars": "Gwiazdy", // AI翻译
+  "facility.ar.sat_chip": "Powiązany chip satelity", // AI翻译
+  "facility.ar.unit": "Jednostka danych", // AI翻译
+  "facility.ar.unit0": "Jednostka danych odległości", // AI翻译
+  "facility.ar.unit1": "Jednostka danych masy", // AI翻译
+  "facility.ar.unit2": "Jednostka danych składu", // AI翻译
+  "facility.ar.planet_chip": "Włóż chip planety, a następnie otwórz mapę", // AI翻译
+  "facility.ar.artifact": "Artefakt warpu lub odkrycia", // AI翻译
+  "facility.ar.button.assemble": "Złóż", // AI翻译
+  "facility.ar.button.asteroid": "Asteroida", // AI翻译
+  "facility.ar.gas": "Gaz %s", // AI翻译
+  "facility.ar.no_gas": "Okrąż gazowego olbrzyma z możliwymi do zebrania gazami", // AI翻译
+  "facility.ar.frame": "Sprawdź wiszącą ramę", // AI翻译
+  "facility.ar.craft": "Masa %s  Ciąg %s", // AI翻译
+  "facility.ar.asteroidminer": "Górnictwo", // AI翻译
+  "facility.ar.gasmining": "Zbiór gazu", // AI翻译
+  "facility.ar.mission": "%s  %s%%  %s s", // AI翻译
+  "facility.ar.returning": "Oczekiwanie na powrót", // AI翻译
+  "item.advancedrocketry.linker": "Łącznik", // AI翻译
+  "facility.ar.cleared": "Wyczyszczono", // AI翻译
+  "facility.ar.station": "Stacja kosmiczna #%s", // AI翻译
+  "facility.ar.new_station": "Nowa stacja (ID nadawane przy rozmieszczeniu)", // AI翻译
+  "facility.ar.blank": "Pusty chip. Użyj go na pokładzie stacji, aby zapisać jej ID.", // AI翻译
+  "facility.ar.no_station": "Brak stacji kosmicznej", // AI翻译
+  "facility.ar.warping": "Warp, pozostało %s ticków", // AI翻译
+  "facility.ar.altitude": "Wysokość %s km → %s km  %s", // AI翻译
+  "facility.ar.gravity": "Grawitacja %s%% → %s%%  %s", // AI翻译
+  "facility.ar.axis": "%s  %s°  %s → %s obr./h", // AI翻译
+  "facility.ar.mode.0": "Ręczny", // AI翻译
+  "facility.ar.mode.1": "Bezpośredni", // AI翻译
+  "facility.ar.mode.2": "Odwrócony", // AI翻译
+  "facility.ar.warp": "Cel %s  Paliwo %s  Koszt %s  %s", // AI翻译
+  "facility.ar.warp.SUCCESS": "Gotowe", // AI翻译
+  "facility.ar.warp.NOT_SERVER": "Oczekiwanie na serwer", // AI翻译
+  "facility.ar.warp.ANCHORED": "Stacja zakotwiczona", // AI翻译
+  "facility.ar.warp.NO_WARP_CORE": "Brak rdzenia warpu", // AI翻译
+  "facility.ar.warp.ALREADY_WARPING": "Już w warpie", // AI翻译
+  "facility.ar.warp.NO_DESTINATION": "Wybierz cel", // AI翻译
+  "facility.ar.warp.SAME_DESTINATION": "Już na orbicie", // AI翻译
+  "facility.ar.warp.INVALID_DESTINATION": "Nieprawidłowy cel", // AI翻译
+  "facility.ar.warp.UNDISCOVERED": "Nieodkryte", // AI翻译
+  "facility.ar.warp.INSUFFICIENT_FUEL": "Niewystarczające paliwo", // AI翻译
+  "facility.ar.warp.MISSING_ARTIFACTS": "Brak artefaktów", // AI翻译
+  "facility.ar.builder": "Wstaw po lewej bazę satelity i chip stacji. Zostaw oba wyjścia puste.", // AI翻译
+  "facility.ar.pad": "Sprawdź platformę startową, wieżę i wczytane chunki", // AI翻译
+  "facility.ar.invalid": "Pusta struktura lub nieruchome bloki", // AI翻译
+  "facility.ar.scan": "%s × %s × %s, %s bloków", // AI翻译
+  "facility.ar.extension": "Rozbudowa wymaga ważnej stacji poza warpem i portu dokującego", // AI翻译
+  "facility.ar.packed": "Odbierz zapakowany moduł i chip", // AI翻译
+  "facility.ar.bay": "Wstaw satelitę lub zapakowany moduł stacji", // AI翻译
+  "facility.ar.origin": "Zapisano %s", // AI翻译
+  "facility.ar.linked": "Powiązano", // AI翻译
+  "facility.ar.failed": "Sprawdź cel, zasięg i wczytane chunki", // AI翻译
+  "facility.ar.online": "Powiązano", // AI翻译
+  "facility.ar.offline": "Oczekiwanie na rakietę", // AI翻译
+  "facility.ar.out": "  Wyjście %s", // AI翻译
+  "facility.ar.in": "  Wejście %s", // AI翻译
+  "facility.ar.rs.0": "Wył.", // AI翻译
+  "facility.ar.rs.1": "Bezpośredni", // AI翻译
+  "facility.ar.rs.2": "Odwrócony", // AI翻译
+  "facility.ar.filters": " Auto %s Pl %s St %s Ast %s Sat %s", // AI翻译
+  "facility.ar.telemetry": "%s  Y %s m  %s m/t  Paliwo %s mB", // AI翻译
+  "facility.ar.phase.GROUNDED": "Zaparkowany", // AI翻译
+  "facility.ar.phase.COUNTDOWN": "Odliczanie", // AI翻译
+  "facility.ar.phase.ASCENDING": "Wznoszenie", // AI翻译
+  "facility.ar.phase.ORBITING": "Na orbicie", // AI翻译
+  "facility.ar.phase.DESCENDING": "Opadanie", // AI翻译
+  "facility.ar.phase.FALLING": "Spadanie", // AI翻译
+  "facility.ar.button.mode": "Tryb", // AI翻译
+  "facility.ar.button.warp": "Warp", // AI翻译
+  "facility.ar.button.scan": "Skanuj", // AI翻译
+  "facility.ar.button.pack": "Zapakuj", // AI翻译
+  "facility.ar.button.output": "Wyjście", // AI翻译
+  "facility.ar.button.input": "Wejście", // AI翻译
+  "facility.ar.button.launch": "Startuj", // AI翻译
+  "facility.ar.button.eject": "Wyrzuć", // AI翻译
+  "facility.ar.button.auto": "Auto", // AI翻译
+  "facility.ar.button.planet": "Planeta", // AI翻译
+  "facility.ar.button.station": "Stacja", // AI翻译
+  "facility.ar.button.down": "D", // AI翻译
+  "facility.ar.button.up": "U", // AI翻译
+  "facility.ar.button.north": "N", // AI翻译
+  "facility.ar.button.south": "S", // AI翻译
+  "facility.ar.button.west": "W", // AI翻译
+  "facility.ar.button.east": "E", // AI翻译
+  "block.advancedrocketry.satellitebay": "Baza satelity", // AI翻译
+  "block.advancedrocketry.rocketloader": "Ładowacz rakiety", // AI翻译
+  "block.advancedrocketry.rocketunloader": "Wyładowywacz rakiety", // AI翻译
+  "block.advancedrocketry.rocketfluidloader": "Ładowacz płynów rakiety", // AI翻译
+  "block.advancedrocketry.rocketfluidunloader": "Wyładowywacz płynów rakiety", // AI翻译
+  "block.advancedrocketry.guidancecomputeraccesshatch": "Właz dostępu komputera naprowadzania", // AI翻译
+  "msg.spaceElevator.recorded": "Zapisano lokalizację windy", // AI翻译
+  "msg.spaceElevator.cleared": "Wyczyszczono chip windy", // AI翻译
+  "msg.spaceElevator.unavailable": "Sprawdź obie konstrukcje windy i wczytane chunki", // AI翻译
+  "entity.advancedrocketry.elevator_capsule": "Kapsuła windy kosmicznej", // AI翻译
+  "spacelaser.advancedrocketry.reset": "Ponów", // AI翻译
+  "spacelaser.advancedrocketry.active": "Górnictwo", // AI翻译
+  "spacelaser.advancedrocketry.idle": "Bezczynny", // AI翻译
+  "spacelaser.advancedrocketry.jammed": "Wyjście pełne", // AI翻译
+  "gui.advancedrocketry.research.start": "Start", // AI翻译
+  "gui.advancedrocketry.research.stop": "Stop", // AI翻译
+  "gui.advancedrocketry.research.scan": "Szukaj", // AI翻译
+  "gui.advancedrocketry.research.write": "Zapisz", // AI翻译
+  "gui.advancedrocketry.research.ids": "ID", // AI翻译
+  "gui.advancedrocketry.research.build": "Buduj", // AI翻译
+  "gui.advancedrocketry.research.open": "Otwórz %s", // AI翻译
+  "gui.advancedrocketry.research.closed": "Zamknij %s", // AI翻译
+  "gui.advancedrocketry.research.type0": "Odl.", // AI翻译
+  "gui.advancedrocketry.research.type1": "Skład", // AI翻译
+  "gui.advancedrocketry.research.type2": "Masa", // AI翻译
+  "gui.advancedrocketry.research.select": "ID wyświetla listę wysłanych satelitów", // AI翻译
+  "gui.advancedrocketry.research.none": "Brak rozmieszczonych satelitów", // AI翻译
+  "gui.advancedrocketry.research.parts": "Rdzeń · 6 części · Chip ID → wyjście", // AI翻译
+  "gui.advancedrocketry.research.research": "Chip + pasujące jednostki danych", // AI翻译
+  "block.advancedrocketry.advancedmotor": "Zaawansowany silnik", // AI翻译
+  "block.advancedrocketry.enhancedmotor": "Ulepszony silnik", // AI翻译
+  "block.advancedrocketry.elitemotor": "Elitarny silnik", // AI翻译
+  "gui.advancedrocketry.planet_machine.star": "Orbita gwiazdowa, brak biomów", // AI翻译
+  "gui.advancedrocketry.planet_machine.active": "Latarnia aktywna", // AI翻译
+  "gui.advancedrocketry.planet_machine.off": "Wył.", // AI翻译
+  "gui.advancedrocketry.planet_machine.disabled": "Terraformowanie wyłączone", // AI翻译
+  "gui.advancedrocketry.planet_machine.planet": "Brak powiązanej planety", // AI翻译
+  "gui.advancedrocketry.planet_machine.chip": "Sprawdź chip satelity", // AI翻译
+  "gui.advancedrocketry.planet_machine.limit": "Osiągnięto limit ciśnienia", // AI翻译
+  "gui.advancedrocketry.planet_machine.power": "Niewystarczająca energia", // AI翻译
+  "gui.advancedrocketry.planet_machine.fluid": "Niewystarczający gaz", // AI翻译
+  "gui.advancedrocketry.planet_machine.running": "Terraformowanie", // AI翻译
+  "gui.advancedrocketry.planet_machine.increase": "Zwiększ", // AI翻译
+  "gui.advancedrocketry.planet_machine.decrease": "Zmniejsz", // AI翻译
+  "gui.advancedrocketry.planet_machine.pressure": "Ciśnienie %s  ·  %s%%", // AI翻译
+  "gui.advancedrocketry.planet_machine.orbit": "Brak stabilnej orbity", // AI翻译
+  "gui.advancedrocketry.planet_machine.blocked": "Zablokowane poniżej", // AI翻译
+  "gui.advancedrocketry.planet_machine.gas": "Gazowy olbrzym", // AI翻译
+  "gui.advancedrocketry.planet_machine.empty": "Brak biomów", // AI翻译
+  "gui.advancedrocketry.planet_machine.fuel": "Paliwo warpu %s / 1000", // AI翻译
+  "message.advancedrocketry.station_return": "Budzisz się z powrotem na stacji.", // AI翻译
+  "railgun.advancedrocketry.incomplete": "Sprawdź strukturę i porty działa szynowego", // AI翻译
+  "railgun.advancedrocketry.unlink": "Odłącz", // AI翻译
+  "railgun.advancedrocketry.unbound": "Niepowiązane", // AI翻译
+  "railgun.advancedrocketry.minimum": "Min. %s", // AI翻译
+  "railgun.advancedrocketry.send": "Wyślij", // AI翻译
+  "railgun.advancedrocketry.receive": "Odbierz", // AI翻译
+  "gravity.advancedrocketry.incomplete": "Sprawdź strukturę i konfigurację kontrolera grawitacji", // AI翻译
+  "gravity.advancedrocketry.redstone.0": "Ignoruj redstone", // AI翻译
+  "gravity.advancedrocketry.redstone.1": "Wysoki sygnał", // AI翻译
+  "gravity.advancedrocketry.redstone.2": "Niski sygnał", // AI翻译
+  "gravity.advancedrocketry.side": "%s · %s", // AI翻译
+  "gravity.advancedrocketry.mode.0": "Wył.", // AI翻译
+  "gravity.advancedrocketry.mode.1": "Ustaw", // AI翻译
+  "gravity.advancedrocketry.mode.2": "Dodaj", // AI翻译
+  "gravity.advancedrocketry.down": "Dół", // AI翻译
+  "gravity.advancedrocketry.up": "Góra", // AI翻译
+  "gravity.advancedrocketry.north": "Północ", // AI翻译
+  "gravity.advancedrocketry.south": "Południe", // AI翻译
+  "gravity.advancedrocketry.west": "Zachód", // AI翻译
+  "gravity.advancedrocketry.east": "Wschód", // AI翻译
+  "gravity.advancedrocketry.radius": "Promień %s bloków", // AI翻译
+  "gravity.advancedrocketry.power": "Docelowe natężenie %s%%", // AI翻译
+  "gravity.advancedrocketry.current": "Bieżące natężenie %s%%", // AI翻译
+  "message.advancedrocketry.power_producer.incomplete": "Sprawdź strukturę i porty generatora", // AI翻译
+  "item.advancedrocketry.steel_fan": "Stalowy wentylator", // AI翻译
+  "block.advancedrocketry.advanced_structure_block": "Zaawansowany blok struktury", // AI翻译
+  "message.advancedrocketry.centrifuge.incomplete": "Sprawdź strukturę i porty wirówki", // AI翻译
+  "message.advancedrocketry.chemicalreactor.incomplete": "Sprawdź silnik i porty reaktora chemicznego", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.input": "Wejście %s: %s mB", // AI翻译
+  "gui.advancedrocketry.chemicalreactor.output": "Wyjście %s: %s mB", // AI翻译
+  "item.advancedrocketry.user_interface": "Interfejs użytkownika", // AI翻译
+  "item.advancedrocketry.iron_saw_blade": "Żelazne ostrze piły", // AI翻译
+  "item.advancedrocketry.carbon_brick": "Cegła węglowa", // AI翻译
+  "item.advancedrocketry.basic_solar_panel": "Podstawowy panel słoneczny", // AI翻译
+  "item.advancedrocketry.large_solar_panel": "Duży panel słoneczny", // AI翻译
+  "item.advancedrocketry.optical_sensor": "Czujnik optyczny", // AI翻译
+  "item.advancedrocketry.composition_sensor": "Czujnik składu", // AI翻译
+  "item.advancedrocketry.mass_detector": "Detektor masy", // AI翻译
+  "item.advancedrocketry.microwave_transmitter": "Nadajnik mikrofalowy", // AI翻译
+  "item.advancedrocketry.ore_mapper": "Mapper rud", // AI翻译
+  "item.advancedrocketry.biome_changer_satellite": "Zmieniacz biomów", // AI翻译
+  "item.advancedrocketry.advanced_battery": "Zaawansowany akumulator", // AI翻译
+  "item.advancedrocketry.basic_battery": "Podstawowy akumulator", // AI翻译
+  "message.advancedrocketry.arcfurnace.incomplete": "Sprawdź cegły, cewki i porty pieca łukowego", // AI翻译
+  "message.advancedrocketry.precisionassemblingmachine.incomplete": "Sprawdź strukturę, wejście zasilania, wejście przedmiotów i wyjście przedmiotów montownika", // AI翻译
+  "item.advancedrocketry.tracking_circuit": "Układ śledzenia", // AI翻译
+  "item.advancedrocketry.control_io_circuit": "Układ I/O sterowania", // AI翻译
+  "item.advancedrocketry.item_io_circuit": "Układ I/O przedmiotów", // AI翻译
+  "item.advancedrocketry.liquid_io_circuit": "Układ I/O płynów", // AI翻译
+  "message.advancedrocketry.precisionlaseretcher.incomplete": "Struktura precyzyjnej trawiarki laserowej jest niekompletna lub niedostępna", // AI翻译
+  "gui.advancedrocketry.etcher.speed": "Prędkość", // AI翻译
+  "gui.advancedrocketry.etcher.power": "Zasilanie", // AI翻译
+  "item.advancedrocketry.lens": "Soczewka", // AI翻译
+  "item.advancedrocketry.wafer": "Wafer krzemowy", // AI翻译
+  "item.advancedrocketry.basic_circuit_plate": "Podstawowa płyta obwodu", // AI翻译
+  "item.advancedrocketry.advanced_circuit_plate": "Zaawansowana płyta obwodu", // AI翻译
+  "item.advancedrocketry.basic_circuit": "Podstawowy układ", // AI翻译
+  "item.advancedrocketry.advanced_circuit": "Zaawansowany układ", // AI翻译
+  "block.advancedrocketry.steel_block": "Blok stali", // AI翻译
+  "message.advancedrocketry.rollingmachine.incomplete": "Struktura maszyny walcującej jest niekompletna lub niedostępna", // AI翻译
+  "gui.advancedrocketry.rollingmachine.tank": "Płyn %s mB", // AI翻译
+  "item.advancedrocketry.iron_plate": "Żelazna płyta", // AI翻译
+  "item.advancedrocketry.iron_sheet": "Blacha żelazna", // AI翻译
+  "item.advancedrocketry.gold_plate": "Złota płyta", // AI翻译
+  "item.advancedrocketry.silicon_plate": "Krzemowa płyta", // AI翻译
+  "item.advancedrocketry.copper_plate": "Miedziana płyta", // AI翻译
+  "item.advancedrocketry.copper_sheet": "Blacha miedziana", // AI翻译
+  "item.advancedrocketry.tin_plate": "Cynowa płyta", // AI翻译
+  "item.advancedrocketry.steel_plate": "Stalowa płyta", // AI翻译
+  "item.advancedrocketry.steel_sheet": "Blacha stalowa", // AI翻译
+  "item.advancedrocketry.titanium_plate": "Tytanowa płyta", // AI翻译
+  "item.advancedrocketry.titanium_sheet": "Blacha tytanowa", // AI翻译
+  "item.advancedrocketry.aluminum_plate": "Aluminiowa płyta", // AI翻译
+  "item.advancedrocketry.aluminum_sheet": "Blacha aluminiowa", // AI翻译
+  "item.advancedrocketry.iridium_plate": "Irydowa płyta", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_plate": "Płyta z aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_aluminide_sheet": "Blacha z aluminidu tytanu", // AI翻译
+  "item.advancedrocketry.titanium_iridium_plate": "Płyta z tytanu-iryd", // AI翻译
+  "item.advancedrocketry.titanium_iridium_sheet": "Blacha z tytanu-iryd", // AI翻译
+  "message.advancedrocketry.electrolyser.incomplete": "Struktura elektrolizera jest niekompletna lub niedostępna", // AI翻译
+  "block.advancedrocketry.copper_coil": "Miedziana cewka", // AI翻译
+  "block.advancedrocketry.gold_coil": "Złota cewka", // AI翻译
+  "block.advancedrocketry.aluminum_coil": "Aluminiowa cewka", // AI翻译
+  "block.advancedrocketry.titanium_coil": "Tytanowa cewka", // AI翻译
+  "block.advancedrocketry.iridium_coil": "Irydowa cewka", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_0": "Wejście %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_1": "Wyjście 1 %s", // AI翻译
+  "gui.advancedrocketry.electrolyser.tank_2": "Wyjście 2 %s", // AI翻译
+  "item.advancedrocketry.silicon_boule": "Boule krzemu", // AI翻译
+  "item.advancedrocketry.silicon_nugget": "Samorodek krzemu", // AI翻译
+  "item.advancedrocketry.silicon_ingot": "Sztaba krzemu", // AI翻译
+  "item.advancedrocketry.dilithium_gem": "Klejnot dility", // AI翻译
+  "item.advancedrocketry.dilithium_dust": "Pył dility", // AI翻译
+  "gui.advancedrocketry.crystallizer.tanks": "Wejście %s / Wyjście %s mB", // AI翻译
+  "block.advancedrocketry.fluid_input_port": "Port wejścia płynu", // AI翻译
+  "block.advancedrocketry.fluid_output_port": "Port wyjścia płynu", // AI翻译
+  "message.advancedrocketry.crystallizer.incomplete": "Struktura krystalizatora jest niekompletna lub niedostępna", // AI翻译
+  "gui.advancedrocketry.crystallizer.gravity": "Grawitacja zbyt wysoka", // AI翻译
+  "gui.advancedrocketry.crystallizer.unknown": "Nieznana grawitacja wymiaru", // AI翻译
+  "itemGroup.advancedRocketry": "Advanced Rocketry", // AI翻译
+  "itemGroup.advancedRocketryOres": "Advanced Rocketry – Rudy", // AI翻译
+  "death.attack.Vacuum": "%1$s został rozhermetyzowany", // AI翻译
+  "death.attack.Vacuum.player": "%1$s został rozhermetyzowany", // AI翻译
+  "death.attack.OxygenToxicity": "%1$s zmarł z powodu zatrucia tlenem", // AI翻译
+  "death.attack.OxygenToxicity.player": "%1$s zmarł z powodu zatrucia tlenem", // AI翻译
+  "death.attack.LowOxygen": "%1$s zmarł z powodu braku tlenu", // AI翻译
+  "death.attack.LowOxygen.player": "%1$s zmarł z powodu braku tlenu", // AI翻译
+  "death.attack.Heat": "%1$s zmarł z powodu przegrzania", // AI翻译
+  "death.attack.Heat.player": "%1$s zmarł z powodu przegrzania", // AI翻译
+  "entity.advancedRocketry.rocket.name": "Rakieta", // AI翻译
+  "entity.rocket.name": "Rakieta", // AI翻译
+  "entity.hovercraft.name": "Poduszkowiec", // AI翻译
+  "tile.landingPad.name": "Platforma lądowania", // AI翻译
+  "tile.seat.name": "Fotel", // AI翻译
+  "tile.pad.name": "Platforma startowa", // AI翻译
+  "tile.structuretower.name": "Wieża struktury", // AI翻译
+  "tile.rocketAssembler.name": "Maszyna montażowa rakiet", // AI翻译
+  "tile.turf.name": "Księżycowy darń", // AI翻译
+  "tile.turfDark.name": "Ciemny księżycowy darń", // AI翻译
+  "tile.cuttingMachine.name": "Maszyna tnąca", // AI翻译
+  "tile.sawBlade.name": "Zespół ostrza piły", // AI翻译
+  "tile.controlComp.name": "Komputer kontroli misji", // AI翻译
+  "tile.precisionAssemblingMachine.name": "Montownia precyzyjna", // AI翻译
+  "tile.spaceLaser.name": "Orbitalny laserowy świder", // AI翻译
+  "block.advancedrocketry.spacelaser": "Orbitalny laserowy świder", // AI翻译
+  "tile.Crystallizer.name": "Krystalizator", // AI翻译
+  "tile.blastBrick.name": "Cegła żaroodporna", // AI翻译
+  "tile.blastFurnaceController.name": "Kontroler pieca żaroodpornego", // AI翻译
+  "tile.fuelStation.name": "Stacja paliw", // AI翻译
+  "tile.loader.0.name": "Szyna danych", // AI翻译
+  "tile.loader.1.name": "Baza satelity", // AI翻译
+  "tile.loader.2.name": "Wyładowywacz rakiety", // AI翻译
+  "tile.loader.3.name": "Ładowacz rakiety", // AI翻译
+  "tile.loader.4.name": "Wyładowywacz płynów rakiety", // AI翻译
+  "tile.loader.5.name": "Ładowacz płynów rakiety", // AI翻译
+  "tile.loader.6.name": "Właz dostępu komputera naprowadzania", // AI翻译
+  "tile.observatory.name": "Obserwatorium", // AI翻译
+  "tile.satelliteBuilder.name": "Konstruktor satelitów", // AI翻译
+  "tile.rocket.name": "Silnik rakietowy jednoskładnikowy", // AI翻译
+  "tile.bipropellantrocket.name": "Silnik rakietowy dwuskładnikowy", // AI翻译
+  "tile.nuclearrocket.name": "Jądrowy silnik rakietowy", // AI翻译
+  "tile.fuelTank.name": "Zbiornik paliwa jednoskładnikowego", // AI翻译
+  "tile.bipropellantfueltank.name": "Zbiornik paliwa dwuskładnikowego", // AI翻译
+  "tile.oxidizerfueltank.name": "Zbiornik utleniacza", // AI翻译
+  "tile.nuclearfueltank.name": "Zbiornik płynu roboczego reaktora jądrowego", // AI翻译
+  "tile.nuclearcore.name": "Rdzeń rozszczepienia reaktora jądrowego", // AI翻译
+  "tile.monitoringstation.name": "Stacja monitorowania rakiet", // AI翻译
+  "tile.satelliteMonitor.name": "Terminal satelitarny", // AI翻译
+  "tile.lightwoodlog.name": "Drewno Lightwood", // AI翻译
+  "tile.lightwoodsapling.name": "Sadzonka Lightwood", // AI翻译
+  "tile.lightwoodleaves.name": "Liście Lightwood", // AI翻译
+  "tile.lightwoodplanks.name": "Deski Lightwood", // AI翻译
+  "tile.chipStorage.name": "Magazyn ID satelitów", // AI翻译
+  "tile.planetanalyser.name": "Procesor danych ciał niebieskich", // AI翻译
+  "tile.lunaranalyser.name": "Analizator księżycowy", // AI翻译
+  "tile.guidanceComputer.name": "Komputer naprowadzania", // AI翻译
+  "tile.electricArcFurnace.name": "Piec elektryczny łukowy", // AI翻译
+  "tile.hotDryturf.name": "Utleniony piasek żelazowy", // AI翻译
+  "tile.concrete.name": "Beton", // AI翻译
+  "tile.lathe.name": "Tokarka", // AI翻译
+  "tile.rollingMachine.name": "Maszyna walcująca", // AI翻译
+  "tile.planetSelector.name": "Selektor planet", // AI翻译
+  "tile.blockHandPress.name": "Mała prasa do płyt", // AI翻译
+  "tile.placeHolder.name": "Maszyna", // AI翻译
+  "tile.stationAssembler.name": "Montownia stacji kosmicznych", // AI翻译
+  "tile.electrolyser.name": "Elektrolizer", // AI翻译
+  "tile.chemreactor.name": "Reaktor chemiczny", // AI翻译
+  "tile.scrubber.name": "Płuczka CO2", // AI翻译
+  "tile.oxygenVent.name": "Wentyl tlenowy", // AI翻译
+  "tile.liquidHatch.name": "Właz na płyny", // AI翻译
+  "tile.rocketFuelBlock.name": "Paliwo rakietowe", // AI翻译
+  "tile.hydrogenFluidBlock.name": "Wodór", // AI翻译
+  "tile.oxygenFluidBlock.name": "Tlen", // AI翻译
+  "tile.nitrogenFluidBlock.name": "Azot", // AI翻译
+  "tile.oxygenCharger.name": "Platforma ładowania gazu", // AI翻译
+  "tile.dockingPad.name": "Platforma dokująca", // AI翻译
+  "tile.stationmonitor.name": "Kontroler warpu", // AI翻译
+  "tile.warpCore.name": "Rdzeń warpu", // AI翻译
+  "tile.atmosphereDetector.name": "Detektor atmosfery", // AI翻译
+  "tile.unlittorch.name": "Zgaszona pochodnia", // AI翻译
+  "tile.geode.name": "Blok geody", // AI翻译
+  "tile.electricMushroom.name": "Elektryczny grzyb", // AI翻译
+  "tile.charcoallog.name": "Kłoda węgla drzewnego", // AI翻译
+  "tile.vitrifiedSand.name": "Zeszklony piasek", // AI翻译
+  "block.advancedrocketry.crystal": "Blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.ruby": "Czerwony blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.emerald": "Zielony blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.sapphire": "Niebieski blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.citrine": "Żółty blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.wulfentite": "Pomarańczowy blok kryształu", // AI翻译
+  "block.advancedrocketry.crystal.amethyst": "Fioletowy blok kryształu", // AI翻译
+  "tile.gravityControl.name": "Kontroler grawitacji stacji", // AI翻译
+  "tile.drill.name": "Świder", // AI翻译
+  "tile.dataPipe.name": "Kabel danych (przestarzały)", // AI翻译
+  "tile.liquidPipe.name": "Rura na płyny (przestarzała)", // AI翻译
+  "tile.rfOutput.name": "Wtyczka wyjściowa Redstone Flux", // AI翻译
+  "tile.microwaveReciever.name": "Odbiornik mikrofalowy", // AI翻译
+  "tile.solarPanel.name": "Panel słoneczny", // AI翻译
+  "tile.suitWorkStation.name": "Stanowisko pracy skafandra", // AI翻译
+  "tile.orientationControl.name": "Kontroler orientacji", // AI翻译
+  "tile.biomeScanner.name": "Skaner biomów", // AI翻译
+  "tile.atmoshereTerraformer.name": "Terraformer atmosfery", // AI翻译
+  "tile.deployableRocketAssembler.name": "Montownia pojazdów bezzałogowych", // AI翻译
+  "tile.pressurizedTank.name": "Zbiornik ciśnieniowy", // AI翻译
+  "tile.gasIntake.name": "Wlot gazu", // AI翻译
+  "tile.atmosphereTerraformer.name": "Terraformer atmosfery", // AI翻译
+  "tile.circleLight.name": "Światło stacji", // AI翻译
+  "tile.energyPipe.name": "Rura energetyczna (przestarzała)", // AI翻译
+  "tile.solarGenerator.name": "Generator słoneczny", // AI翻译
+  "tile.stationMarker.name": "Port dokujący stacji", // AI翻译
+  "tile.qcrucible.name": "Tygiel kwarcowy", // AI翻译
+  "tile.altitudeController.name": "Kontroler wysokości", // AI翻译
+  "tile.railgun.name": "Działo szynowe", // AI翻译
+  "tile.advRocket.name": "Zaawansowany silnik rakietowy jednoskładnikowy", // AI翻译
+  "tile.advbipropellantRocket.name": "Zaawansowany silnik rakietowy dwuskładnikowy", // AI翻译
+  "tile.planetHoloSelector.name": "Holograficzny selektor planet", // AI翻译
+  "tile.lens.name": "Soczewka", // AI翻译
+  "tile.forceField.name": "Pole siłowe", // AI翻译
+  "tile.forceFieldProjector.name": "Projektor pola siłowego", // AI翻译
+  "tile.vacuumLaser.name": "Wysokiej mocy emiter laserowy z komorą próżniową", // AI翻译
+  "tile.gravityMachine.name": "Obszarowy kontroler grawitacji", // AI翻译
+  "tile.pipeSeal.name": "Uszczelka rury", // AI翻译
+  "tile.spaceElevatorController.name": "Winda kosmiczna", // AI翻译
+  "tile.beacon.name": "Latarnia", // AI翻译
+  "tile.thermiteTorch.name": "Pochodnia termitowa", // AI翻译
+  "tile.wirelessTransciever.name": "Transceiver bezprzewodowy", // AI翻译
+  "tile.blackholegenerator.name": "Generator czarnej dziury", // AI翻译
+  "tile.pump.name": "Pompa płynów", // AI翻译
+  "tile.centrifuge.name": "Wirówka", // AI翻译
+  "tile.precisionlaseretcher.name": "Precyzyjna trawiarka laserowa", // AI翻译
+  "tile.enrichedLavaBlock.name": "Blok wzbogaconej lawy", // AI翻译
+  "tile.landingfloat.name": "Pływak lądowania", // AI翻译
+  "tile.solararray.name": "Macierz słoneczna", // AI翻译
+  "tile.solararraypanel.name": "Panel macierzy słonecznej", // AI翻译
+  "item.lens.0.name": "Podstawowa soczewka", // AI翻译
+  "item.wafer.0.name": "Wafer krzemowy", // AI翻译
+  "item.circuitplate.0.name": "Podstawowa płyta obwodu", // AI翻译
+  "item.circuitplate.1.name": "Zaawansowana płyta obwodu", // AI翻译
+  "item.circuitIC.0.name": "Podstawowy układ", // AI翻译
+  "item.circuitIC.1.name": "Układ śledzenia", // AI翻译
+  "item.circuitIC.2.name": "Zaawansowany układ", // AI翻译
+  "item.circuitIC.3.name": "Płyta obwodu sterowania", // AI翻译
+  "item.circuitIC.4.name": "Płyta obwodu I/O przedmiotów", // AI翻译
+  "item.circuitIC.5.name": "Płyta obwodu I/O płynów", // AI翻译
+  "item.OreScanner.name": "Skaner rud", // AI翻译
+  "item.dataUnit.0.name": "Jednostka przechowywania danych", // AI翻译
+  "item.sawBlade.0.name": "Żelazne ostrze piły", // AI翻译
+  "item.satellite.name": "Satelita", // AI翻译
+  "item.satellitePowerSource.0.name": "Podstawowy panel słoneczny", // AI翻译
+  "item.satellitePowerSource.1.name": "Duży panel słoneczny", // AI翻译
+  "item.satellitePrimaryFunction.0.name": "Czujnik optyczny", // AI翻译
+  "item.satellitePrimaryFunction.1.name": "Czujnik składu", // AI翻译
+  "item.satellitePrimaryFunction.2.name": "Detektor masy", // AI翻译
+  "item.satellitePrimaryFunction.3.name": "Nadajnik mikrofalowy", // AI翻译
+  "item.satellitePrimaryFunction.4.name": "Mapper rud", // AI翻译
+  "item.satellitePrimaryFunction.5.name": "Zmieniacz biomów", // AI翻译
+  "item.satelliteIdChip.name": "Chip ID satelity", // AI翻译
+  "item.planetIdChip.name": "Chip ID planety", // AI翻译
+  "item.asteroidChip.name": "Chip asteroidy", // AI翻译
+  "item.miscpart.0.name": "Interfejs użytkownika", // AI翻译
+  "item.miscpart.1.name": "Cegła węglowa", // AI翻译
+  "item.station.name": "Kontener stacji kosmicznej", // AI翻译
+  "item.stationChip.name": "Chip ID stacji kosmicznej", // AI翻译
+  "item.stationchip.openmenu": "Przykucnij i kliknij prawym przyciskiem, aby otworzyć menu konfiguracji", // AI翻译
+  "item.spaceHelmet.name": "Hełm skafandra kosmicznego", // AI翻译
+  "item.spaceChest.name": "Napierśnik skafandra kosmicznego", // AI翻译
+  "item.spaceLeggings.name": "Nogawice skafandra kosmicznego", // AI翻译
+  "item.spaceBoots.name": "Buty skafandra kosmicznego", // AI翻译
+  "item.smallAirlock.name": "Małe drzwi śluzy", // AI翻译
+  "item.carbonScrubberCartridge.name": "Nabój zbierania węgla", // AI翻译
+  "item.jackhammer.name": "Młot pneumatyczny", // AI翻译
+  "item.sealDetector.name": "Detektor szczelności", // AI翻译
+  "item.itemUpgrade.0.name": "Ulepszenie unoszenia", // AI翻译
+  "item.itemUpgrade.1.name": "Ulepszenie kontroli prędkości lotu", // AI翻译
+  "item.itemUpgrade.2.name": "Ulepszenie bionicznych nóg", // AI翻译
+  "item.itemUpgrade.3.name": "Buty do lądowania z wyściółką", // AI翻译
+  "item.itemUpgrade.4.name": "Osłona przeciwmglowa", // AI翻译
+  "item.itemUpgrade.5.name": "Osłona Earthbright", // AI翻译
+  "item.atmAnalyser.name": "Analizator atmosfery", // AI翻译
+  "item.biomeChanger.name": "Pilot zmieniacza biomów", // AI翻译
+  "item.basicLaserGun.name": "Podstawowy pistolet laserowy", // AI翻译
+  "item.beaconFinder.name": "Wykrywacz latarni", // AI翻译
+  "item.thermite.name": "Termit", // AI翻译
+  "item.hovercraft.name": "Poduszkowiec", // AI翻译
+  "item.hovercraft.tooltip": "Długotrwałe źródło zasilania z dility.  Prawdopodobnie cię przeżyje.", // AI翻译
+  "item.jetPack.name": "Plecak odrzutowy skafandra", // AI翻译
+  "item.pressureTank.0.name": "Zbiornik niskiego ciśnienia", // AI翻译
+  "item.pressureTank.1.name": "Zbiornik ciśnienia", // AI翻译
+  "item.pressureTank.2.name": "Zbiornik wysokiego ciśnienia", // AI翻译
+  "item.pressureTank.3.name": "Zbiornik superwysokiego ciśnienia", // AI翻译
+  "item.elevatorChip.name": "Chip windy kosmicznej", // AI翻译
+  "container.satellite": "Baza satelity", // AI翻译
+  "container.monitoringstation": "Stacja monitorowania", // AI翻译
+  "material.TitaniumAluminide.name": "Aluminid tytanu", // AI翻译
+  "material.TitaniumIridium.name": "Stop tytanu i irydu", // AI翻译
+  "enchantment.spaceBreathing": "Szczelne uszczelnienie", // AI翻译
+  "data.undefined.name": "Jakieś losowe dane", // AI翻译
+  "data.distance.name": "Odległość", // AI翻译
+  "data.humidity.name": "Wilgotność", // AI翻译
+  "data.temperature.name": "Temperatura", // AI翻译
+  "data.composition.name": "Skład", // AI翻译
+  "data.atmospheredensity.name": "Gęstość atmosfery", // AI翻译
+  "data.mass.name": "Masa", // AI翻译
+  "fluid.oxygen": "Tlen", // AI翻译
+  "fluid.hydrogen": "Wodór", // AI翻译
+  "fluid.nitrogen": "Azot", // AI翻译
+  "fluid.rocketFuel": "Paliwo rakietowe", // AI翻译
+  "fluid.enrichedLava": "Wzbogacona lawa", // AI翻译
+  "mission.asteroidmining.name": "Wydobycie asteroid", // AI翻译
+  "mission.gascollection.name": "Zbiór gazu", // AI翻译
+  "error.rocket.cannotGetThere": "Cel nieosiągalny", // AI翻译
+  "error.rocket.destinationNotExist": "Nie można wystartować: cel nie istnieje", // AI翻译
+  "error.rocket.notSameSystem": "Nie można wystartować: cel nie znajduje się w tym samym układzie planetarnym", // AI翻译
+  "advancement.holographic": "Holograficzny", // AI翻译
+  "advancement.holographic.desc": "Wytwórz holo-projektor", // AI翻译
+  "advancement.flattening": "Spłaszczanie", // AI翻译
+  "advancement.flattening.desc": "Wytwórz małą prasę do płyt", // AI翻译
+  "advancement.feelTheHeat": "Poczuj ciepło!", // AI翻译
+  "advancement.feelTheHeat.desc": "Wytwórz piec łukowy", // AI翻译
+  "advancement.electrifying": "Elektryzujące!", // AI翻译
+  "advancement.electrifying.desc": "Wytwórz elektrolizer", // AI翻译
+  "advancement.spinDoctor": "Doktor od wirów", // AI翻译
+  "advancement.spinDoctor.desc": "Wytwórz tokarkę", // AI翻译
+  "advancement.rollin": "Toczymy się!", // AI翻译
+  "advancement.rollin.desc": "Wytwórz maszynę walcującą", // AI翻译
+  "advancement.crystalline": "Krystaliczny", // AI翻译
+  "advancement.crystalline.desc": "Wytwórz krystalizator", // AI翻译
+  "advancement.warp": "Warp", // AI翻译
+  "advancement.warp.desc": "Zbuduj rdzeń warpu", // AI翻译
+  "advancement.moonLanding": "Lądowanie na Księżycu!", // AI翻译
+  "advancement.moonLanding.desc": "Wyląduj na Księżycu", // AI翻译
+  "advancement.oneSmallStep": "Jeden mały krok...", // AI翻译
+  "advancement.oneSmallStep.desc": "Bądź pierwszy, który wyląduje na Księżycu!", // AI翻译
+  "advancement.weReallyWentToTheMoon": "Naprawdę polecieliśmy na Księżyc!", // AI翻译
+  "advancement.weReallyWentToTheMoon.desc": "Znajdź miejsce lądowania Apollo 11 na Księżycu", // AI翻译
+  "advancement.dilithium": "Dilit", // AI翻译
+  "advancement.dilithium.desc": "Znajdź rudę dility", // AI翻译
+  "advancement.givingItAllShesGot": "Dajemy z siebie wszystko!", // AI翻译
+  "advancement.givingItAllShesGot.desc": "Bądź na pokładzie stacji kosmicznej, gdy rozpocznie warp", // AI翻译
+  "advancement.flightOfThePhoenix": "Lot Feniksa", // AI翻译
+  "advancement.flightOfThePhoenix.desc": "Weź udział w pierwszym załogowym warpie stacji w tym świecie", // AI翻译
+  "advancement.beerOnTheSun": "Napoje dla dorosłych na słońcu", // AI翻译
+  "advancement.beerOnTheSun.desc": "Będziesz potrzebować więcej TNT, aby dotrzeć na orbitę", // AI翻译
+  "advancement.suitedUp": "W skafandrze", // AI翻译
+  "advancement.suitedUp.desc": "Załóż pełny skafander kosmiczny", // AI翻译
+  "key.controls.advancedrocketry": "Advanced Rocketry", // AI翻译
+  "key.openRocketUI": "Otwórz interfejs rakiety", // AI翻译
+  "key.toggleJetpack": "Przełącz plecak odrzutowy / zniż się w poduszkowcu", // AI翻译
+  "key.togglercs": "Przełącz RCS", // AI翻译
+  "key.turnRocketLeft": "Obróć pojazd w lewo", // AI翻译
+  "key.turnRocketRight": "Obróć pojazd w prawo", // AI翻译
+  "key.turnRocketUp": "Przenieś pojazd w górę", // AI翻译
+  "key.turnRocketDown": "Przenieś pojazd w dół", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing.desc": "Pozwala części pancerza utworzyć szczelne uszczelnienie", // AI翻译
+  "machine.tooltip.smallplatepress": "Do działania wymaga obsydianu dwa bloki niżej", // AI翻译
+  "msg.crystalliser.gravityTooHigh": "Grawitacja nie jest wystarczająco niska!", // AI翻译
+  "msg.observetory.scan.tooltip": "Skanuje nowe asteroidy, zużywa 100 danych odległości", // AI翻译
+  "msg.observetory.scan.button": "Skanuj!", // AI翻译
+  "msg.observetory.text.asteroids": "Asteroidy", // AI翻译
+  "msg.observetory.text.composition": "Skład", // AI翻译
+  "msg.observetory.text.processdiscovery": "Przetwórz odkrycie", // AI翻译
+  "msg.observetory.text.observabledistance": "Odległość obserwowalna:", // AI翻译
+  "msg.observetory.text.missionTime": "Czas misji:", // AI翻译
+  "msg.tooltip.data": "Dane", // AI翻译
+  "msg.tooltip.asteroidselection": "Wybór asteroidy", // AI翻译
+  "msg.label.name": "Nazwa", // AI翻译
+  "msg.label.clear": "Wyczyść", // AI翻译
+  "msg.label.add": "Dodaj nowy", // AI翻译
+  "msg.label.rename": "Zmień nazwę", // AI翻译
+  "msg.label.delete": "Usuń", // AI翻译
+  "msg.label.noneSelected": "Nie wybrano celu", // AI翻译
+  "msg.label.selectDst": "Wybierz cel", // AI翻译
+  "msg.label.destName": "Nazwa celu", // AI翻译
+  "msg.label.coords": "Współrzędne", // AI翻译
+  "msg.spaceElevator.button.summon": "Przywołaj kapsułę", // AI翻译
+  "msg.spaceElevator.sameDimensionError": "Nie można połączyć dwóch wind na tej samej planecie!", // AI翻译
+  "msg.spaceElevator.linkNotGeostationaryError": "Stacja nie znajduje się na orbicie geostacjonarnej!", // AI翻译
+  "msg.spaceElevator.tetherWouldBreakError": "Stacja musi być pionowa i nieruchoma, aby odebrać linę!", // AI翻译
+  "msg.spaceElevator.linkCannotChangeError": "Liny windy nie mogą zmieniać położenia, gdy są już połączone!", // AI翻译
+  "msg.spaceElevator.newDstAdded": "Lina windy połączona!", // AI翻译
+  "msg.spaceElevator.ascentReady": "Przygotowanie do wznoszenia", // AI翻译
+  "msg.spaceElevator.warning.anchored0": "Ta lina windy ma", // AI翻译
+  "msg.spaceElevator.warning.anchored1": "stację zakotwiczoną!", // AI翻译
+  "msg.spaceElevator.warning.unanchored": "Ta winda nie ma liny", // AI翻译
+  "msg.spaceElevator.turnedOff": "Winda jest wyłączona", // AI翻译
+  "msg.fuelingStation.link": "Programujesz łącznik stacją paliw w", // AI翻译
+  "msg.monitoringStation.missionProgressNA": "Postęp misji: N/D", // AI翻译
+  "msg.monitoringStation.link": "Programujesz łącznik stacją monitorowania w", // AI翻译
+  "msg.monitoringStation.progress": "Postęp:", // AI翻译
+  "msg.guidanceComputerHatch.loadingState": "Stan ładowania:", // AI翻译
+  "msg.guidanceComputerHatch.ejectonlanding": "Automatyczne wyrzucenie po wylądowaniu", // AI翻译
+  "msg.guidanceComputerHatch.ejectonsatlanding": "Zezwalaj na wyrzucanie chipów satelitów", // AI翻译
+  "msg.guidanceComputerHatch.ejectonplanetlanding": "Zezwalaj na wyrzucanie chipów planet", // AI翻译
+  "msg.guidanceComputerHatch.ejectonstationlanding": "Zezwalaj na wyrzucanie chipów stacji", // AI翻译
+  "msg.guidanceComputerHatch.link": "Programujesz łącznik ładowaczem płynów w", // AI翻译
+  "msg.fluidLoader.loadingState": "Stan ładowania:", // AI翻译
+  "msg.fluidLoader.allowLoading": "Zezwalaj na ładowanie:", // AI翻译
+  "msg.fluidLoader.allowredstoneinput": "Zezwalaj na wejście redstone", // AI翻译
+  "msg.fluidLoader.allowredstoneoutput": "Zezwalaj na wyjście redstone", // AI翻译
+  "msg.fluidLoader.none": "Brak", // AI翻译
+  "msg.fluidLoader.link": "Programujesz łącznik ładowaczem płynów w:", // AI翻译
+  "msg.rocketLoader.loadingState": "Stan ładowania:", // AI翻译
+  "msg.rocketLoader.allowLoading": "Zezwalaj na ładowanie:", // AI翻译
+  "msg.rocketLoader.allowredstoneinput": "Zezwalaj na wejście redstone", // AI翻译
+  "msg.rocketLoader.allowredstoneoutput": "Zezwalaj na wyjście redstone", // AI翻译
+  "msg.rocketLoader.none": "Brak", // AI翻译
+  "msg.rocketLoader.link": "Programujesz łącznik ładowaczem rakiety w:", // AI翻译
+  "msg.microwaverec.notgenerating": "Wytwarzanie 0 FE/t", // AI翻译
+  "msg.microwaverec.generating": "Wytwarzanie", // AI翻译
+  "msg.abdp.compositionresearch": "Badania składu", // AI翻译
+  "msg.abdp.distanceresearch": "Badania odległości", // AI翻译
+  "msg.abdp.massresearch": "Badania masy", // AI翻译
+  "msg.terraformer.atminc": "Zwiększ atm.", // AI翻译
+  "msg.terraformer.atmdec": "Zmniejsz atm.", // AI翻译
+  "msg.terraformer.running": "Działa", // AI翻译
+  "msg.terraformer.missingbiome": "Brak połączenia ze zmieniaczem biomów", // AI翻译
+  "msg.terraformer.outofgas": "Przerwano: skończyły się gazy", // AI翻译
+  "msg.terraformer.notrunning": "Nie działa", // AI翻译
+  "msg.terraformer.status": "Status", // AI翻译
+  "msg.terraformer.pressure": "Ciśnienie", // AI翻译
+  "msg.biomescanner.gas": "Ech, gazowo, co nie?", // AI翻译
+  "msg.biomescanner.star": "Gdyby tylko moje czujniki miały osłony przeciwsłoneczne", // AI翻译
+  "msg.gravitycontroller.radius": "Promień:", // AI翻译
+  "msg.gravitycontroller.targetgrav": "Docelowa grawitacja:", // AI翻译
+  "msg.gravitycontroller.none": "Nieustawione", // AI翻译
+  "msg.gravitycontroller.activeset": "Aktywne: ustaw", // AI翻译
+  "msg.gravitycontroller.activeadd": "Aktywne: dodaj", // AI翻译
+  "msg.gravitycontroller.targetdir.1": "Cel->", // AI翻译
+  "msg.gravitycontroller.targetdir.2": "Kierunek", // AI翻译
+  "msg.railgun.transfermin": "Minimalny rozmiar transferu", // AI翻译
+  "msg.spacelaser.reset": "Resetuj", // AI翻译
+  "msg.satctrlcenter.toofar": "Za daleko", // AI翻译
+  "msg.satctrlcenter.nolink": "Brak połączenia...", // AI翻译
+  "msg.satctrlcenter.info": "Informacje:", // AI翻译
+  "msg.satctrlcenter.destroysat": "Zniszcz satelitę", // AI翻译
+  "msg.satctrlcenter.connect": "Połącz!", // AI翻译
+  "msg.satbuilder.writesecondchip": "Zapisz na chipie pomocniczym", // AI翻译
+  "msg.dockingport.target": "ID celu", // AI翻译
+  "msg.dockingport.me": "Moje ID", // AI翻译
+  "msg.planetholo.size": "Rozmiar hologramu:", // AI翻译
+  "msg.stationaltctrl.maxaltrate": "Maks. tempo zmiany wysokości:", // AI翻译
+  "msg.stationaltctrl.tgtalt": "Docelowa wysokość:", // AI翻译
+  "msg.stationaltctrl.alt": "Wysokość:", // AI翻译
+  "msg.stationgravctrl.maxaltrate": "Maks. tempo zmiany grawitacji:", // AI翻译
+  "msg.stationgravctrl.tgtalt": "Docelowa grawitacja:", // AI翻译
+  "msg.stationgravctrl.alt": "Grawitacja sztuczna:", // AI翻译
+  "msg.stationorientctrl.alt": "Prędkość kątowa:", // AI翻译
+  "msg.stationorientctrl.tgtalt": "Docelowa pręd. kątowa:", // AI翻译
+  "msg.warpmon.tab.warp": "Wybór warpu", // AI翻译
+  "msg.warpmon.tab.data": "Dane", // AI翻译
+  "msg.warpmon.tab.tracking": "Śledzenie planet", // AI翻译
+  "msg.warpmon.selectplanet": "Wybierz planetę", // AI翻译
+  "msg.warpmon.corestatus": "Stan rdzenia:", // AI翻译
+  "msg.warpmon.anchored": "Stacja jest zakotwiczona!", // AI翻译
+  "msg.warpmon.nowhere": "Nie ma dokąd iść", // AI翻译
+  "msg.warpmon.missingart": "Brak artefaktu", // AI翻译
+  "msg.warpmon.ready": "Gotowe!", // AI翻译
+  "msg.warpmon.notready": "Nie gotowe", // AI翻译
+  "msg.warpmon.warp": "Warp!", // AI翻译
+  "msg.warpmon.fuelcost": "Koszt paliwa:", // AI翻译
+  "msg.warpmon.fuel": "Paliwo:", // AI翻译
+  "msg.warpmon.dest": "Cel:", // AI翻译
+  "msg.warpmon.na": "N/D", // AI翻译
+  "msg.warpmon.search": "Szukaj planety", // AI翻译
+  "msg.warpmon.chip": "Zaprogramuj z chipa", // AI翻译
+  "msg.warpmon.datareq": "Wymagane po 100 każdego typu danych", // AI翻译
+  "msg.warpmon.artifact": "Artefakty", // AI翻译
+  "msg.rocketbuilder.success": "Gotowe do startu!", // AI翻译
+  "msg.rocketbuilder.nofuel": "Niewystarczająca pojemność paliwa!", // AI翻译
+  "msg.rocketbuilder.noseat": "Brak fotela lub bazy satelity!", // AI翻译
+  "msg.rocketbuilder.noengines": "Nie masz wystarczającego ciągu!", // AI翻译
+  "msg.rocketbuilder.noguidance": "Brak komputera naprowadzania", // AI翻译
+  "msg.rocketbuilder.unscanned": "Rakieta niezeskanowana", // AI翻译
+  "msg.rocketbuilder.success_station": "Gotowe!", // AI翻译
+  "msg.rocketbuilder.empty": "Nic tu nie ma", // AI翻译
+  "msg.rocketbuilder.finished": "Budowa ukończona!", // AI翻译
+  "msg.rocketbuild.invalidblock": "Nieprawidłowy blok!", // AI翻译
+  "msg.rocketbuilder.incompletestructure": "Nieprawidłowa struktura platformy startowej!", // AI翻译
+  "msg.rocketbuilder.nosatellitehatch": "Brak bazy satelity", // AI翻译
+  "msg.rocketbuilder.nosatellitechip": "Brak chipa", // AI翻译
+  "msg.rocketbuilder.outputblocked": "Slot wyjściowy zablokowany", // AI翻译
+  "msg.rocketbuilder.thrust": "Ciąg", // AI翻译
+  "msg.rocketbuilder.weight": "Waga", // AI翻译
+  "msg.rocketbuilder.fuel": "Paliwo", // AI翻译
+  "msg.rocketbuilder.acc": "Przysp.", // AI翻译
+  "msg.rocketbuilder.build": "Buduj", // AI翻译
+  "msg.rocketbuilder.scan": "Skanuj", // AI翻译
+  "msg.rocketbuild.combinedthrust": "Nie można mieszać typów paliwa!", // AI翻译
+  "msg.solar.collectingEnergy": "Zbieranie energii:", // AI翻译
+  "msg.solar.cannotcollectEnergy": "Nie można zebrać energii", // AI翻译
+  "msg.asteroidChip.asteroid": "Asteroida", // AI翻译
+  "msg.atmanal.atmtype": "Typ atmosfery:", // AI翻译
+  "msg.atmanal.canbreathe": "Oddychalna:", // AI翻译
+  "msg.biomechanger.scan": "Zeskanuj biom", // AI翻译
+  "msg.biomechanger.nosat": "Satelita nie został jeszcze wysłany", // AI翻译
+  "msg.biomechanger.selBiome": "Wybrany biom:", // AI翻译
+  "msg.biomechanger.numBiome": "Zeskanowane biomy:", // AI翻译
+  "msg.itemorescanner.nosat": "Satelita nie został jeszcze wysłany", // AI翻译
+  "msg.itemorescanner.maxzoom": "Maks. powiększenie:", // AI翻译
+  "msg.itemorescanner.filter": "Filtrowanie rudy:", // AI翻译
+  "msg.itemorescanner.value": "Wartość:", // AI翻译
+  "msg.itemplanetidchip.planetname": "Nazwa planety:", // AI翻译
+  "msg.itemplanetidchip.stationid": "ID stacji:", // AI翻译
+  "msg.itemplanetidchip.artifacts": "Artefakty:", // AI翻译
+  "msg.vent.trace": "Śledzenie tlenu", // AI翻译
+  "gui.advancedrocketry.oxygenvent.pending": "Dostawa tlenu i śledzenie wycieków nie są jeszcze dostępne", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_high": "Redstone: wysoki", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_ignore": "Redstone: ignoruj", // AI翻译
+  "gui.advancedrocketry.oxygenvent.redstone_low": "Redstone: niski", // AI翻译
+  "gui.advancedrocketry.oxygenvent.energy": "Energia: %s / %s FE", // AI翻译
+  "gui.advancedrocketry.oxygenvent.oxygen": "Tlen: %s / %s mB", // AI翻译
+  "msg.itemsatellite.pwr": "Magazynowanie energii:", // AI翻译
+  "msg.itemsatellite.nopwr": "Brak magazynu energii", // AI翻译
+  "msg.itemsatellite.pwrgen": "Wytwarzanie energii:", // AI翻译
+  "msg.itemsatellite.nopwrgen": "Brak wytwarzania energii!", // AI翻译
+  "msg.itemsatellite.microwavestatus": "Zbieranie energii", // AI翻译
+  "msg.itemsatellite.data": "Przechowywanie danych:", // AI翻译
+  "msg.itemsatellite.nodata": "Brak przechowywania danych!", // AI翻译
+  "msg.itemsatellite.empty": "Puste podwozie", // AI翻译
+  "msg.itemsatchip.id": "ID:", // AI翻译
+  "msg.itemsatchip.planet": "Planeta:", // AI翻译
+  "msg.itemsatchip.planetunk": "Planeta: Nieznana", // AI翻译
+  "msg.itemsatchip.sat": "Satelita:", // AI翻译
+  "msg.itemsatchip.satlost": "Satelita: Utracono kontakt", // AI翻译
+  "msg.sealdetector.unavailable": "Nie można sprawdzić tej pozycji.", // AI翻译
+  "msg.sealdetector.sealed": "Powinno zapewniać dobrą szczelność.", // AI翻译
+  "msg.sealdetector.notsealmat": "Materiał nie utrzyma szczelności.", // AI翻译
+  "msg.sealdetector.notsealblock": "Blok nie utrzyma szczelności.", // AI翻译
+  "msg.sealdetector.notfullblock": "Powietrze będzie przepływać wokół tego bloku.", // AI翻译
+  "msg.sealdetector.fluid": "Powietrze będzie bąbelkować przez ten blok.", // AI翻译
+  "msg.sealdetector.other": "Powietrze będzie przeciekać przez ten blok.", // AI翻译
+  "msg.stationchip.sation": "Stacja", // AI翻译
+  "msg.entity.rocket.descend.1": "Naciśnij spację, aby zniżyć się!", // AI翻译
+  "msg.entity.rocket.descend.2": "Automatyczne zniżanie za", // AI翻译
+  "msg.entity.rocket.ascend.1": "Naciśnij spację, aby wystartować!", // AI翻译
+  "msg.entity.rocket.ascend.2": "Cel:", // AI翻译
+  "msg.entity.rocket.launch": "Start za T-", // AI翻译
+  "msg.entity.rocket.launch2": "Naciśnij [spację], aby przerwać", // AI翻译
+  "msg.entity.rocket.station": "Stacja", // AI翻译
+  "msg.entity.rocket.pad": "Platforma:", // AI翻译
+  "msg.entity.rocket.disass": "Rozłóż", // AI翻译
+  "msg.entity.rocket.seldst": "Wybierz cel", // AI翻译
+  "msg.entity.rocket.clear": "Wyczyść", // AI翻译
+  "msg.entity.rocket.rcs": "Tryb RCS", // AI翻译
+  "msg.entity.rocket.none": "Nie wybrano", // AI翻译
+  "msg.wirelessTransciever.extract": "wydobądź", // AI翻译
+  "msg.powerunit.rfpertick": "FE/t", // AI翻译
+  "msg.linker.error.firstMachine": "To musi być pierwsza maszyna do połączenia!", // AI翻译
+  "msg.linker.program": "Współrzędne zaprogramowane w łączniku", // AI翻译
+  "msg.linker.success": "Połączono pomyślnie", // AI翻译
+  "msg.notenoughpower": "Za mało energii!", // AI翻译
+  "msg.empty": "Puste", // AI翻译
+  "msg.yes": "tak", // AI翻译
+  "msg.no": "nie", // AI翻译
+  "msg.connected": "połączono", // AI翻译
+  "msg.notconnected": "nie połączono", // AI翻译
+  "msg.unprogrammed": "Niezaprogramowany", // AI翻译
+  "msg.programfail": "Programowanie nie powiodło się", // AI翻译
+  "msg.modules": "moduły", // AI翻译
+  "msg.na": "N/D", // AI翻译
+  "msg.entityDeployedRocket.notGasGiant": "Brak gazu", // AI翻译
+  "msg.noOxygen": "Ostrzeżenie: atmosfera nie ma tlenu!", // AI翻译
+  "msg.tooHot": "Ostrzeżenie: atmosfera jest zbyt gorąca!", // AI翻译
+  "msg.tooDense": "Ostrzeżenie: ciśnienie atmosfery jest zbyt wysokie!", // AI翻译
+  "msg.muchTooDense": "Ostrzeżenie: ciśnienie atmosfery krytycznie gęste!", // AI翻译
+  "msg.chat.nostation1": "Budzisz się na stacji kosmicznej z utrzymującym się poczuciem, że twój daleki spacer kosmiczny został źle przyjęty przez jakiegoś prastarego boga-lisa, i że głupotą byłoby próbować ponownie i oczekiwać innych rezultatów", // AI翻译
+  "msg.chat.nostation2": "Może powinieneś pomyśleć, zanim ponownie przekroczysz wyraźnie logiczne i absolutne granice, a potem uznasz, że to był dobry pomysł i że to nie twoja wina, jeśli coś pójdzie nie tak", // AI翻译
+  "msg.chat.nostation3": "Aby przebywać w tym wymiarze, musisz być na stacji kosmicznej, a żadnej jeszcze nie utworzono!", // AI翻译
+  "entity.advancedrocketry.rocket": "Rakieta", // AI翻译
+  "entity.advancedrocketry.arhovercraft": "Poduszkowiec", // AI翻译
+  "block.advancedrocketry.seat": "Fotel", // AI翻译
+  "block.advancedrocketry.launchpad": "Platforma startowa", // AI翻译
+  "block.advancedrocketry.structuretower": "Wieża struktury", // AI翻译
+  "message.advancedrocketry.scan.summary": "Rakieta %s × %s, wysokość %s. Masa %s, ciąg %s, silniki %s, fotele %s, przyspieszenie %s, moc wiercenia %s", // AI翻译
+  "message.advancedrocketry.scan.supply": "%s pojemność %s mB, zużycie %s mB/t, wymagane na orbitę %s mB", // AI翻译
+  "message.advancedrocketry.scan.monopropellant": "Jednoskładnikowe", // AI翻译
+  "message.advancedrocketry.scan.bipropellant": "Dwuskładnikowe", // AI翻译
+  "message.advancedrocketry.scan.oxidizer": "Utleniacz", // AI翻译
+  "message.advancedrocketry.scan.nuclear": "Jądrowy płyn roboczy", // AI翻译
+  "message.advancedrocketry.scan.empty": "Brak rakiety na platformie startowej", // AI翻译
+  "message.advancedrocketry.scan.forbidden": "Pierwszy zabroniony blok na", // AI翻译
+  "message.advancedrocketry.scan.unknown_fuel": "Nierozpoznany typ paliwa silnika lub zbiornika", // AI翻译
+  "message.advancedrocketry.scan.mixed_propulsion": "Mieszane typy napędu lub paliwa", // AI翻译
+  "message.advancedrocketry.scan.no_thrust": "Niewystarczający efektywny ciąg", // AI翻译
+  "message.advancedrocketry.scan.fuel_capacity": "Niewystarczająca pojemność paliwa lub płynu roboczego", // AI翻译
+  "message.advancedrocketry.scan.oxidizer_capacity": "Niewystarczająca pojemność utleniacza", // AI翻译
+  "message.advancedrocketry.scan.no_guidance": "Montaż wymaga komputera nawigacyjnego lub śluzy satelitarnej", // AI翻译
+  "message.advancedrocketry.flight.assembled": "Rakieta zmontowana", // AI翻译
+  "message.advancedrocketry.flight.failed": "Montaż nie powiódł się. Skradaj się i zeskanuj pustą ręką.", // AI翻译
+  "message.advancedrocketry.flight.boarded": "Pilot może nacisnąć skok, aby odpalić lub anulować odliczanie", // AI翻译
+  "message.advancedrocketry.flight.countdown": "Start za %s s", // AI翻译
+  "message.advancedrocketry.flight.cancelled": "Start anulowany", // AI翻译
+  "message.advancedrocketry.flight.destination": "Sprawdź chip nawigacyjny, zasięg lub ładunek", // AI翻译
+  "message.advancedrocketry.flight.thrust": "Niewystarczający ciąg lub nieprawidłowa wysokość startu", // AI翻译
+  "message.advancedrocketry.flight.fuel": "Niewystarczająca ilość paliwa lub utleniacza", // AI翻译
+  "message.advancedrocketry.flight.crashed": "Rakieta rozbiła się", // AI翻译
+  "message.advancedrocketry.flight.landed": "Rakieta wylądowała", // AI翻译
+  "message.advancedrocketry.flight.return": "Cel jest niedostępny. Powrót do miejsca startu.", // AI翻译
+  "message.advancedrocketry.flight.status": "Wysokość %s  Paliwo %s mB  Utleniacz %s mB", // AI翻译
+  "message.advancedrocketry.flight.deployed": "Ładunek rozmieszczony z ID %s", // AI翻译
+  "message.advancedrocketry.flight.retained": "Rozmieszczenie nie powiodło się. Ładunek zachowany.", // AI翻译
+  "message.advancedrocketry.rocket_restore_failed": "Nie można rozebrać. Spuść materiały pędne i sprawdź, czy rakieta stoi w miejscu, teren jest wolny i możesz tu budować.", // AI翻译
+  "message.advancedrocketry.pad_invalid": "Nieprawidłowa lub zajęta platforma startowa", // AI翻译
+  "message.advancedrocketry.pad_unloaded": "Chunki platformy startowej nie są wczytane", // AI翻译
+  "message.advancedrocketry.pad_ready": "Platforma startowa gotowa. Obszar budowy %s × %s, wysokość %s. Skradaj się i kliknij prawym przyciskiem pustą ręką, aby zeskanować", // AI翻译
+  "block.advancedrocketry.rocketbuilder": "Maszyna montażowa rakiet", // AI翻译
+  "block.advancedrocketry.moonturf": "Księżycowy darń", // AI翻译
+  "block.advancedrocketry.moonturf_dark": "Ciemny księżycowy darń", // AI翻译
+  "block.advancedrocketry.cuttingmachine": "Maszyna tnąca", // AI翻译
+  "block.advancedrocketry.sawblade": "Zespół ostrza piły", // AI翻译
+  "block.advancedrocketry.precisionassemblingmachine": "Montownia precyzyjna", // AI翻译
+  "block.advancedrocketry.crystallizer": "Krystalizator", // AI翻译
+  "block.advancedrocketry.blastbrick": "Cegła żaroodporna", // AI翻译
+  "block.advancedrocketry.fuelingstation": "Stacja paliw", // AI翻译
+  "block.advancedrocketry.observatory": "Obserwatorium", // AI翻译
+  "block.advancedrocketry.satellitebuilder": "Konstruktor satelitów", // AI翻译
+  "block.advancedrocketry.rocketmotor": "Silnik rakietowy jednoskładnikowy", // AI翻译
+  "block.advancedrocketry.bipropellantrocketmotor": "Silnik rakietowy dwuskładnikowy", // AI翻译
+  "block.advancedrocketry.nuclearrocketmotor": "Jądrowy silnik rakietowy", // AI翻译
+  "block.advancedrocketry.fueltank": "Zbiornik paliwa jednoskładnikowego", // AI翻译
+  "block.advancedrocketry.bipropellantfueltank": "Zbiornik paliwa dwuskładnikowego", // AI翻译
+  "block.advancedrocketry.oxidizerfueltank": "Zbiornik utleniacza", // AI翻译
+  "block.advancedrocketry.nuclearfueltank": "Zbiornik płynu roboczego reaktora jądrowego", // AI翻译
+  "block.advancedrocketry.nuclearcore": "Rdzeń rozszczepienia reaktora jądrowego", // AI翻译
+  "block.advancedrocketry.monitoringstation": "Stacja monitorowania rakiet", // AI翻译
+  "block.advancedrocketry.satellitecontrolcenter": "Terminal satelitarny", // AI翻译
+  "block.advancedrocketry.alienwood": "Drewno Lightwood", // AI翻译
+  "block.advancedrocketry.aliensapling": "Sadzonka Lightwood", // AI翻译
+  "block.advancedrocketry.alienleaves": "Liście Lightwood", // AI翻译
+  "block.advancedrocketry.planks": "Deski Lightwood", // AI翻译
+  "block.advancedrocketry.planetanalyser": "Procesor danych ciał niebieskich", // AI翻译
+  "block.advancedrocketry.guidancecomputer": "Komputer naprowadzania", // AI翻译
+  "block.advancedrocketry.arcfurnace": "Piec elektryczny łukowy", // AI翻译
+  "block.advancedrocketry.hotturf": "Utleniony piasek żelazowy", // AI翻译
+  "block.advancedrocketry.concrete": "Beton", // AI翻译
+  "block.advancedrocketry.lathe": "Tokarka", // AI翻译
+  "block.advancedrocketry.rollingmachine": "Maszyna walcująca", // AI翻译
+  "block.advancedrocketry.planetselector": "Selektor planet", // AI翻译
+  "block.advancedrocketry.platepress": "Mała prasa do płyt", // AI翻译
+  "block.advancedrocketry.stationbuilder": "Montownia stacji kosmicznych", // AI翻译
+  "block.advancedrocketry.electrolyser": "Elektrolizer", // AI翻译
+  "block.advancedrocketry.chemicalreactor": "Reaktor chemiczny", // AI翻译
+  "block.advancedrocketry.oxygenscrubber": "Płuczka CO2", // AI翻译
+  "block.advancedrocketry.oxygenvent": "Wentyl tlenowy", // AI翻译
+  "block.advancedrocketry.rocketfuel": "Paliwo rakietowe", // AI翻译
+  "block.advancedrocketry.hydrogenfluid": "Wodór", // AI翻译
+  "block.advancedrocketry.oxygenfluid": "Tlen", // AI翻译
+  "block.advancedrocketry.nitrogenfluid": "Azot", // AI翻译
+  "block.advancedrocketry.oxygencharger": "Platforma ładowania gazu", // AI翻译
+  "block.advancedrocketry.landingpad": "Platforma dokująca", // AI翻译
+  "block.advancedrocketry.warpmonitor": "Kontroler warpu", // AI翻译
+  "block.advancedrocketry.warpcore": "Rdzeń warpu", // AI翻译
+  "block.advancedrocketry.oxygendetection": "Detektor atmosfery", // AI翻译
+  "block.advancedrocketry.unlittorch": "Zgaszona pochodnia", // AI翻译
+  "block.advancedrocketry.geode": "Blok geody", // AI翻译
+  "block.advancedrocketry.electricmushroom": "Elektryczny grzyb", // AI翻译
+  "block.advancedrocketry.charcoallog": "Kłoda węgla drzewnego", // AI翻译
+  "block.advancedrocketry.vitrifiedsand": "Zeszklony piasek", // AI翻译
+  "block.advancedrocketry.gravitycontroller": "Kontroler grawitacji stacji", // AI翻译
+  "block.advancedrocketry.drill": "Świder", // AI翻译
+  "block.advancedrocketry.microwavereciever": "Odbiornik mikrofalowy", // AI翻译
+  "block.advancedrocketry.solarpanel": "Panel słoneczny", // AI翻译
+  "block.advancedrocketry.suitworkstation": "Stanowisko pracy skafandra", // AI翻译
+  "block.advancedrocketry.orientationcontroller": "Kontroler orientacji", // AI翻译
+  "block.advancedrocketry.biomescanner": "Skaner biomów", // AI翻译
+  "block.advancedrocketry.deployablerocketbuilder": "Montownia pojazdów bezzałogowych", // AI翻译
+  "block.advancedrocketry.liquidtank": "Zbiornik ciśnieniowy", // AI翻译
+  "block.advancedrocketry.intake": "Wlot gazu", // AI翻译
+  "block.advancedrocketry.terraformer": "Terraformer atmosfery", // AI翻译
+  "block.advancedrocketry.circlelight": "Światło stacji", // AI翻译
+  "block.advancedrocketry.solargenerator": "Generator słoneczny", // AI翻译
+  "block.advancedrocketry.stationmarker": "Port dokujący stacji", // AI翻译
+  "block.advancedrocketry.quartzcrucible": "Tygiel kwarcowy", // AI翻译
+  "block.advancedrocketry.altitudecontroller": "Kontroler wysokości", // AI翻译
+  "block.advancedrocketry.railgun": "Działo szynowe", // AI翻译
+  "block.advancedrocketry.advrocketmotor": "Zaawansowany silnik rakietowy jednoskładnikowy", // AI翻译
+  "block.advancedrocketry.advbipropellantrocketmotor": "Zaawansowany silnik rakietowy dwuskładnikowy", // AI翻译
+  "block.advancedrocketry.planetholoselector": "Holograficzny selektor planet", // AI翻译
+  "block.advancedrocketry.blocklens": "Soczewka", // AI翻译
+  "block.advancedrocketry.forcefield": "Pole siłowe", // AI翻译
+  "block.advancedrocketry.forcefieldprojector": "Projektor pola siłowego", // AI翻译
+  "block.advancedrocketry.vacuumlaser": "Wysokiej mocy emiter laserowy z komorą próżniową", // AI翻译
+  "block.advancedrocketry.gravitymachine": "Obszarowy kontroler grawitacji", // AI翻译
+  "block.advancedrocketry.pipesealer": "Uszczelka rury", // AI翻译
+  "block.advancedrocketry.spaceelevatorcontroller": "Winda kosmiczna", // AI翻译
+  "block.advancedrocketry.beacon": "Latarnia", // AI翻译
+  "block.advancedrocketry.thermitetorch": "Pochodnia termitowa", // AI翻译
+  "block.advancedrocketry.wall_thermite_torch": "Pochodnia termitowa", // AI翻译
+  "block.advancedrocketry.wirelesstransciever": "Transceiver bezprzewodowy", // AI翻译
+  "block.advancedrocketry.blackholegenerator": "Generator czarnej dziury", // AI翻译
+  "block.advancedrocketry.blockpump": "Pompa płynów", // AI翻译
+  "block.advancedrocketry.centrifuge": "Wirówka", // AI翻译
+  "block.advancedrocketry.precisionlaseretcher": "Precyzyjna trawiarka laserowa", // AI翻译
+  "block.advancedrocketry.enrichedlavafluid": "Blok wzbogaconej lawy", // AI翻译
+  "block.advancedrocketry.landingfloat": "Pływak lądowania", // AI翻译
+  "block.advancedrocketry.solararray": "Macierz słoneczna", // AI翻译
+  "block.advancedrocketry.solararraypanel": "Panel macierzy słonecznej", // AI翻译
+  "item.advancedrocketry.orescanner": "Skaner rud", // AI翻译
+  "item.advancedrocketry.satellite": "Satelita", // AI翻译
+  "item.advancedrocketry.satelliteidchip": "Chip ID satelity", // AI翻译
+  "item.advancedrocketry.planetidchip": "Chip ID planety", // AI翻译
+  "tooltip.advancedrocketry.research": "Dane %s: %s / %s", // AI翻译
+  "item.advancedrocketry.low_pressure_tank": "Zbiornik niskiego ciśnienia", // AI翻译
+  "item.advancedrocketry.pressure_tank": "Zbiornik ciśnienia", // AI翻译
+  "item.advancedrocketry.high_pressure_tank": "Zbiornik wysokiego ciśnienia", // AI翻译
+  "item.advancedrocketry.super_high_pressure_tank": "Zbiornik superwysokiego ciśnienia", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.empty": "Puste (0 / %s mB)", // AI翻译
+  "tooltip.advancedrocketry.pressure_tank.contents": "%s: %s / %s mB", // AI翻译
+  "item.advancedrocketry.hover_upgrade": "Ulepszenie unoszenia", // AI翻译
+  "item.advancedrocketry.flight_speed_upgrade": "Ulepszenie kontroli prędkości lotu", // AI翻译
+  "item.advancedrocketry.bionic_legs": "Ulepszenie bionicznych nóg", // AI翻译
+  "item.advancedrocketry.landing_boots": "Buty do lądowania z wyściółką", // AI翻译
+  "item.advancedrocketry.anti_fog_visor": "Osłona przeciwmglowa", // AI翻译
+  "item.advancedrocketry.earthbright_visor": "Osłona Earthbright", // AI翻译
+  "item.advancedrocketry.dataunit": "Jednostka przechowywania danych", // AI翻译
+  "tooltip.advancedrocketry.dataunit.empty": "Puste (0 / %s)", // AI翻译
+  "item.advancedrocketry.asteroidchip": "Chip asteroidy", // AI翻译
+  "item.advancedrocketry.spacestation": "Kontener stacji kosmicznej", // AI翻译
+  "item.advancedrocketry.spacestationchip": "Chip ID stacji kosmicznej", // AI翻译
+  "tooltip.advancedrocketry.suit.modules": "Zainstalowane moduły", // AI翻译
+  "item.advancedrocketry.spacehelmet": "Hełm skafandra kosmicznego", // AI翻译
+  "item.advancedrocketry.spacechestplate": "Napierśnik skafandra kosmicznego", // AI翻译
+  "item.advancedrocketry.spaceleggings": "Nogawice skafandra kosmicznego", // AI翻译
+  "item.advancedrocketry.spaceboots": "Buty skafandra kosmicznego", // AI翻译
+  "item.advancedrocketry.smallairlockdoor": "Małe drzwi śluzy", // AI翻译
+  "item.advancedrocketry.carbonscrubbercartridge": "Nabój zbierania węgla", // AI翻译
+  "item.advancedrocketry.jackhammer": "Młot pneumatyczny", // AI翻译
+  "item.advancedrocketry.sealdetector": "Detektor szczelności", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.environment": "Atmosfera: %s (%s, gęstość %s)", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.breathable": "Oddychalna: %s", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.yes": "Tak", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.no": "Nie", // AI翻译
+  "tooltip.advancedrocketry.atmanalyser.unknown": "Nie można przeanalizować tej atmosfery.", // AI翻译
+  "atmosphere.pressure.vacuum": "Próżnia", // AI翻译
+  "atmosphere.pressure.normal": "Normalne ciśnienie", // AI翻译
+  "atmosphere.pressure.low": "Niskie ciśnienie", // AI翻译
+  "atmosphere.pressure.high": "Wysokie ciśnienie", // AI翻译
+  "atmosphere.pressure.super_high": "Bardzo wysokie ciśnienie", // AI翻译
+  "item.advancedrocketry.atmanalyser": "Analizator atmosfery", // AI翻译
+  "item.advancedrocketry.biomechanger": "Pilot zmieniacza biomów", // AI翻译
+  "item.advancedrocketry.basiclasergun": "Podstawowy pistolet laserowy", // AI翻译
+  "item.advancedrocketry.beaconfinder": "Wykrywacz latarni", // AI翻译
+  "item.advancedrocketry.thermite": "Termit", // AI翻译
+  "item.advancedrocketry.hovercraft": "Poduszkowiec", // AI翻译
+  "item.advancedrocketry.jetpack": "Plecak odrzutowy skafandra", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.empty": "Puste", // AI翻译
+  "tooltip.advancedrocketry.elevatorchip.entries": "Lokalizacje: %s", // AI翻译
+  "item.advancedrocketry.elevatorchip": "Chip windy kosmicznej", // AI翻译
+  "enchantment.advancedrocketry.spacebreathing": "Szczelne uszczelnienie", // AI翻译
+  "fluid.advancedrocketry.oxygen": "Tlen", // AI翻译
+  "fluid.advancedrocketry.liquid_oxygen": "Ciekły tlen", // AI翻译
+  "block.advancedrocketry.liquid_oxygen": "Ciekły tlen", // AI翻译
+  "fluid.advancedrocketry.hydrogen": "Wodór", // AI翻译
+  "fluid.advancedrocketry.nitrogen": "Azot", // AI翻译
+  "fluid.advancedrocketry.rocket_fuel": "Paliwo rakietowe", // AI翻译
+  "fluid.advancedrocketry.enriched_lava": "Wzbogacona lawa", // AI翻译
+  "biome.advancedrocketry.space": "Kosmos", // AI翻译
+  "biome.advancedrocketry.moon": "Wyżyny regolitu", // AI翻译
+  "biome.advancedrocketry.moondark": "Niziny regolitu", // AI翻译
+  "biome.advancedrocketry.alien_forest": "Obcy las", // AI翻译
+  "biome.advancedrocketry.hotdryrock": "Żelaziste pustkowia regolitu", // AI翻译
+  "biome.advancedrocketry.stormland": "Kraina burz", // AI翻译
+  "biome.advancedrocketry.crystalchasms": "Kryształowe czeluście", // AI翻译
+  "biome.advancedrocketry.deepswamp": "Głębokie bagno", // AI翻译
+  "biome.advancedrocketry.marsh": "Moczary", // AI翻译
+  "biome.advancedrocketry.oceanspires": "Oceaniczne iglice", // AI翻译
+  "biome.advancedrocketry.volcanic": "Wulkaniczny", // AI翻译
+  "biome.advancedrocketry.volcanicbarren": "Wulkaniczne niziny", // AI翻译
+  "block.advancedrocketry.lightwood_wood": "Drewno Lightwood", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_log": "Ociosany pień jasnego drewna", // AI翻译
+  "block.advancedrocketry.stripped_lightwood_wood": "Ociosane jasne drewno", // AI翻译
+  "block.advancedrocketry.lightwood_stairs": "Schody z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_slab": "Płyta z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_fence": "Płot z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_fence_gate": "Furtka z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_door": "Drzwi z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_trapdoor": "Klapa z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_button": "Przycisk z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_pressure_plate": "Płyta naciskowa z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_sign": "Tabliczka z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_wall_sign": "Tabliczka na ścianę z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_hanging_sign": "Wisząca tabliczka z jasnego drewna", // AI翻译
+  "block.advancedrocketry.lightwood_wall_hanging_sign": "Wisząca tabliczka na ścianę z jasnego drewna", // AI翻译
+  "death.attack.advancedrocketry.vacuum": "%1$s został rozhermetyzowany", // AI翻译
+  "death.attack.advancedrocketry.vacuum.player": "%1$s został rozhermetyzowany", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen": "%1$s zmarł z powodu braku tlenu", // AI翻译
+  "death.attack.advancedrocketry.low_oxygen.player": "%1$s zmarł z powodu braku tlenu", // AI翻译
+  "death.attack.advancedrocketry.heat": "%1$s zmarł z powodu przegrzania", // AI翻译
+  "death.attack.advancedrocketry.heat.player": "%1$s zmarł z powodu przegrzania", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity": "%1$s zmarł z powodu zatrucia tlenem", // AI翻译
+  "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s zmarł z powodu zatrucia tlenem", // AI翻译
+  "msg.lowOxygen": "Ostrzeżenie: atmosfera nie ma tlenu!", // AI翻译
+  "atmosphere.air": "Powietrze", // AI翻译
+  "atmosphere.PressurizedAir": "Powietrze pod ciśnieniem", // AI翻译
+  "atmosphere.vacuum": "Próżnia", // AI翻译
+  "atmosphere.lowO2": "Niski tlen", // AI翻译
+  "atmosphere.HighPressure": "Wysokie ciśnienie", // AI翻译
+  "atmosphere.SuperHighPressure": "Superwysokie ciśnienie", // AI翻译
+  "atmosphere.VeryHot": "Bardzo gorąco", // AI翻译
+  "atmosphere.Superheated": "Przegrzany", // AI翻译
+  "atmosphere.NoO2": "Brak tlenu", // AI翻译
+  "atmosphere.HighPressureNoO2": "Wysokie ciśnienie, brak tlenu", // AI翻译
+  "atmosphere.SuperHighPressureNoO2": "Superwysokie ciśnienie, brak tlenu", // AI翻译
+  "atmosphere.VeryHotNoO2": "Bardzo gorąco, brak tlenu", // AI翻译
+  "atmosphere.SuperheatedNoOxygen": "Przegrzany, brak tlenu", // AI翻译
+  "block.advancedrocketry.airlock_door": "Małe drzwi śluzy", // AI翻译
+  "gui.advancedrocketry.fluid_tank.amount": "%s / %s mB", // AI翻译
+  "gui.advancedrocketry.solar.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.solar.rate": "%s FE/t", // AI翻译
+  "gui.advancedrocketry.solar.status.no_sunlight": "Brak światła słonecznego", // AI翻译
+  "gui.advancedrocketry.solar.status.generating": "Wytwarzanie energii", // AI翻译
+  "gui.advancedrocketry.solar.status.buffer_full": "Bufor energii pełny", // AI翻译
+  "gui.advancedrocketry.solar.status.disabled": "Współczynnik wytwarzania wynosi zero", // AI翻译
+  "gui.advancedrocketry.solar.status.pending_insolation": "Dane nasłonecznienia niedostępne", // AI翻译
+  "block.advancedrocketry.rocketfire": "Ogień rakiety", // AI翻译
+  "block.advancedrocketry.motor": "Silnik maszyny", // AI翻译
+  "block.advancedrocketry.structure_block": "Blok struktury maszyny", // AI翻译
+  "block.advancedrocketry.item_input_port": "Port wejścia przedmiotów", // AI翻译
+  "block.advancedrocketry.item_output_port": "Port wyjścia przedmiotów", // AI翻译
+  "block.advancedrocketry.energy_input_port": "Port wejścia energii", // AI翻译
+  "gui.advancedrocketry.lathe.pause": "Pauza", // AI翻译
+  "gui.advancedrocketry.lathe.resume": "Wznów", // AI翻译
+  "gui.advancedrocketry.lathe.energy": "%s / %s FE", // AI翻译
+  "gui.advancedrocketry.lathe.progress": "Postęp: %s%%", // AI翻译
+  "message.advancedrocketry.lathe.formed": "Tokarka zmontowana", // AI翻译
+  "message.advancedrocketry.lathe.incomplete": "Struktura tokarki niekompletna lub niedostępna", // AI翻译
+  "message.advancedrocketry.cuttingmachine.incomplete": "Struktura maszyny do cięcia niekompletna lub niedostępna", // AI翻译
+  "item.advancedrocketry.iron_rod": "Żelazny pręt", // AI翻译
+  "viewer.advancedrocketry.category.fuel": "Paliwa rakietowe", // AI翻译
+  "viewer.advancedrocketry.category.gas": "Zbieranie z gazowych olbrzymów", // AI翻译
+  "viewer.advancedrocketry.category.laser": "Orbitalne wydobycie laserowe", // AI翻译
+  "viewer.advancedrocketry.category.asteroid": "Wydobycie asteroid", // AI翻译
+  "viewer.advancedrocketry.category.satellite": "Montaż satelitów", // AI翻译
+  "viewer.advancedrocketry.category.bind": "Powiązanie chipu satelitarnego z urządzeniem", // AI翻译
+  "viewer.advancedrocketry.category.black_hole": "Generowanie czarną dziurą", // AI翻译
+  "viewer.advancedrocketry.category.data": "Transfer danych badawczych", // AI翻译
+  "viewer.advancedrocketry.category.microwave": "Energia mikrofalowa", // AI翻译
+  "viewer.advancedrocketry.category.warp": "Paliwo warp stacji", // AI翻译
+  "viewer.advancedrocketry.tool": "Wielokrotnego użytku", // AI翻译
+  "viewer.advancedrocketry.press": "Dociśnij blok do obsydianu impulsem redstone", // AI翻译
+  "viewer.advancedrocketry.gravity": "Wymaga grawitacji poniżej %s g", // AI翻译
+  "viewer.advancedrocketry.seal": "Uszczelnienie zachowuje dane zbroi", // AI翻译
+  "viewer.advancedrocketry.rolls": "%s niezależnych losowań · najedź, aby zobaczyć szanse", // AI翻译
+  "viewer.advancedrocketry.chance": "%s na losowanie · średnia %s · co najmniej jeden %s", // AI翻译
+  "viewer.advancedrocketry.missing": "Sprawdź składniki, kursor i wolne miejsce w ekwipunku", // AI翻译
+  "viewer.advancedrocketry.fill": "Wypełnij wejścia przedmiotów", // AI翻译
+  "viewer.advancedrocketry.fluid": "Dostarcz %s ręcznie (%s mB)", // AI翻译
+  "viewer.advancedrocketry.monopropellant": "Jednoskładnikowe", // AI翻译
+  "viewer.advancedrocketry.bipropellant": "Paliwo dwuskładnikowe", // AI翻译
+  "viewer.advancedrocketry.oxidizer": "Utleniacz dwuskładnikowy", // AI翻译
+  "viewer.advancedrocketry.nuclear": "Jądrowy płyn roboczy", // AI翻译
+  "viewer.advancedrocketry.multiplier": "Zużycie ×%s · przykład 1 wiadro", // AI翻译
+  "viewer.advancedrocketry.survey": "Odległość wpływa na sukces, masa i skład na wydajność", // AI翻译
+  "viewer.advancedrocketry.possible": "Możliwy zasób, zmienna wydajność", // AI翻译
+  "viewer.advancedrocketry.data": "Importuj lub eksportuj do %s punktów na jednostkę", // AI翻译
+  "viewer.advancedrocketry.solar": "Połącz lokalnego satelitę energetycznego chipem", // AI翻译
+  "viewer.advancedrocketry.solar_power": "Moc = transmisja × szczytowe nasłonecznienie × 2", // AI翻译
+  "viewer.advancedrocketry.warp": "%s paliwa na klejnot dylitu", // AI翻译
+  "viewer.advancedrocketry.travel": "Koszt lokalny zależny od odległości · międzygwiezdny 500", // AI翻译
+  "viewer.advancedrocketry.burn": "%s ticków przy %s FE/t", // AI翻译
+  "viewer.advancedrocketry.black_hole": "Wymaga orbity wokół czarnej dziury", // AI翻译
+  "viewer.advancedrocketry.other": "Inne przedmioty używają domyślnego czasu spalania", // AI翻译
+  "viewer.advancedrocketry.gas": "Wybierz jeden gaz · wydajność zależy od zbiorników", // AI翻译
+  "viewer.advancedrocketry.default_loot": "Domyślna tabela łupów kosmicznego lasera", // AI翻译
+  "viewer.advancedrocketry.ore": "Udział w puli rud %s · wypada jak przy wydobyciu", // AI翻译
+  "viewer.advancedrocketry.empty": "Pusta pula rud · tylko bruk", // AI翻译
+  "viewer.advancedrocketry.laser": "Domyślne szanse · 90%% bruk, 10%% rudy", // AI翻译
+  "viewer.advancedrocketry.loot": "Niezaklęta kilof diamentowy · stosuje się tabela łupów", // AI翻译
+  "viewer.advancedrocketry.panel": "Podstawowy +4 FE/t · duży +40 FE/t", // AI翻译
+  "viewer.advancedrocketry.optional": "Opcjonalna bateria lub zgodna pusta jednostka danych", // AI翻译
+  "viewer.advancedrocketry.modules": "Do 6 modułów, w tym co najmniej 1 panel słoneczny", // AI翻译
+  "viewer.advancedrocketry.example": "Przykład z jednym podstawowym panelem słonecznym", // AI翻译
+  "viewer.advancedrocketry.bound": "Powiązane z wybranym satelitą", // AI翻译
+  "viewer.advancedrocketry.binding": "Wybierz satelitę, którego jesteś właścicielem", // AI翻译
+  "viewer.advancedrocketry.chip": "Zapisz ID satelity na chipie", // AI翻译
+  "viewer.advancedrocketry.scanner": "Wymaga satelity do mapowania złóż", // AI翻译
+  "viewer.advancedrocketry.biome": "Wymaga satelity zmieniającego biomy", // AI翻译
+  "block.advancedrocketry.enriched_lava": "Wzbogacona lawa" // AI翻译
+}
