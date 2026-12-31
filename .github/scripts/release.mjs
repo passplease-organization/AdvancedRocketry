@@ -1,13 +1,14 @@
+import { archive, isRolling, permanentTag, releaseTag } from './rolling.mjs';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { explicitVersion } from './version.mjs';
 
 const recommended = [
-  { name: 'Create', slug: 'create', id: 'LNytGWDc' },
-  { name: 'JEI', slug: 'jei', id: 'u6dRKJwZ' },
-  { name: 'EMI', slug: 'emi', id: 'fRiHVvU7' },
-  { name: 'Create: Aeronautics', slug: 'create-aeronautics', id: 'oWaK0Q19' },
-  { name: 'Mekanism', slug: 'mekanism', id: 'Ce6I4WUE' }
+  { name: 'Create', slug: 'create', cf: '328085', id: 'LNytGWDc' },
+  { name: 'JEI', slug: 'jei', cf: '238222', id: 'u6dRKJwZ' },
+  { name: 'EMI', slug: 'emi', cf: '580555', id: 'fRiHVvU7' },
+  { name: 'Create: Aeronautics', slug: 'create-aeronautics', cf: '676721', id: 'oWaK0Q19' },
+  { name: 'Mekanism', slug: 'mekanism', cf: '268560', id: 'Ce6I4WUE' }
 ];
 
 const start = '<!-- advancedrocketry:generated -->';
@@ -66,7 +67,29 @@ function required(env, key) {
 
 async function request(url, options, parseJson = false) {
   const response = await fetch(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(120000) });
-  if (!response.ok) throw new Error(new URL(url).host + ' returned HTTP ' + response.status);
+  if (!response.ok) {
+    const host = new URL(url).host;
+    const details = [host + ' returned HTTP ' + response.status];
+    if (host === 'api.modrinth.com' && response.status === 401)
+      details.push('Check MODRINTH_TOKEN validity and scopes (VERSION_CREATE for new versions, VERSION_WRITE for replacements, PROJECT_WRITE for descriptions)');
+    if (host === 'minecraft.curseforge.com' && response.status === 403)
+      details.push('Check the author API token, numeric project ID and project upload permissions');
+    if (response.headers.get('cf-mitigated') === 'challenge') details.push('Cloudflare challenge');
+    else if (response.headers.get('content-type')?.includes('text/html')) details.push('HTML response, check gateway restrictions');
+    if (response.status === 400) {
+      const payload = await response.json().catch(() => null);
+      let reason = payload?.errorMessage ?? payload?.message ?? payload?.description ?? payload?.error;
+      if (typeof reason === 'string') {
+        for (const key of ['Authorization', 'X-Api-Token']) {
+          const secret = options.headers?.[key];
+          if (secret) reason = reason.replaceAll(secret, '[redacted]');
+        }
+        details.push(reason.replace(/[\r\n]+/g, ' ').slice(0, 400));
+      }
+      details.push('Endpoint ' + new URL(url).pathname);
+    }
+    throw new Error(details.join(' | '));
+  }
   if (parseJson) return response.json();
 }
 
@@ -163,6 +186,11 @@ export async function syncDescription(platform, env, description, readAsset = pa
     const project = required(env, 'CURSEFORGE_PROJECT_ID');
     if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
     const form = new FormData();
+    if (env.BUILD_SHA) {
+      const root = 'https://raw.githubusercontent.com/' + env.GITHUB_REPOSITORY + '/' + env.BUILD_SHA + '/';
+      description = description.replace(imagePattern, (match, alt, target, suffix) =>
+        target.startsWith('docs/images/') ? '![' + alt + '](' + root + target + suffix + ')' : match);
+    }
     form.append('metadata', JSON.stringify({ description, descriptionType: 'markdown' }));
     await request('https://minecraft.curseforge.com/api/projects/' + project + '/update-project', {
       method: 'POST', headers: { 'X-Api-Token': required(env, 'CURSEFORGE_TOKEN'), 'User-Agent': agent }, body: form
@@ -172,7 +200,90 @@ export async function syncDescription(platform, env, description, readAsset = pa
   }
 }
 
-export async function publish(platform, env, event, properties, readJar) {
+async function publishModrinth(env, agent, info, changelog, file, bytes) {
+  const project = required(env, 'MODRINTH_PROJECT_ID');
+  const headers = { Authorization: required(env, 'MODRINTH_TOKEN'), 'User-Agent': agent };
+  const api = 'https://api.modrinth.com/v2';
+  const versions = await request(api + '/project/' + encodeURIComponent(project) + '/version', { headers }, true);
+  const matches = versions.filter(v => v.version_number === info.version &&
+    v.game_versions.includes(info.mc) && v.loaders.includes('neoforge'));
+  if (matches.length > 1) throw new Error('Multiple matching Modrinth versions. Refusing an ambiguous update.');
+  const metadata = {
+    name: info.title, version_type: info.channel, changelog,
+    dependencies: recommended.map(mod => ({ project_id: mod.id, dependency_type: 'optional' }))
+  };
+  const form = new FormData();
+  const existing = matches[0];
+  if (!existing) {
+    form.append('data', JSON.stringify({
+      ...metadata, project_id: project, version_number: info.version, game_versions: [info.mc],
+      loaders: ['neoforge'], featured: false, file_parts: ['file'], primary_file: 'file'
+    }));
+    form.append('file', file, info.filename);
+    await request(api + '/version', { method: 'POST', headers, body: form });
+    return;
+  }
+  const url = api + '/version/' + encodeURIComponent(existing.id);
+  const hash = createHash('sha512').update(bytes).digest('hex');
+  const found = existing.files.find(f => f.hashes.sha512 === hash);
+  if (!found) {
+    // Keep the previous primary usable until the replacement has uploaded successfully.
+    form.append('data', '{}');
+    form.append('file', file, info.filename.replace(/\.jar$/, '-' + hash.slice(0, 12) + '.jar'));
+    await request(url + '/file', { method: 'POST', headers, body: form });
+  }
+  if (!found?.primary) metadata.primary_file = ['sha512', hash];
+  await request(url, { method: 'PATCH', headers: { ...headers, 'Content-Type': 'application/json' },
+    body: JSON.stringify(metadata) });
+}
+
+const receiptPattern = /<!-- ar-curseforge (\d+) (sha256:[a-f0-9]{64}) (\d+) -->/g;
+
+async function publishCurseForge(env, agent, info, changelog, file, digest, gh, live) {
+  const project = required(env, 'CURSEFORGE_PROJECT_ID');
+  if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
+  const headers = { 'X-Api-Token': required(env, 'CURSEFORGE_TOKEN'), 'User-Agent': agent };
+  const api = 'https://minecraft.curseforge.com/api';
+  const versions = await request(api + '/game/versions', { headers }, true);
+  const gameVersions = [info.mc, 'NeoForge'].map(name => {
+    const match = versions.find(v => v.name.toLowerCase() === name.toLowerCase());
+    if (!Number.isInteger(match?.id)) throw new Error('Unknown CurseForge game version ' + name);
+    return match.id;
+  });
+  // The author upload API returns a file ID but has no file-list endpoint.
+  // Match only receipts backed by the exact uploaded GitHub JAR.
+  let fileID, previousBuild = false;
+  for (let page = 1; !fileID; page++) {
+    const releases = await gh('?per_page=100&page=' + page);
+    for (const r of releases) {
+      const asset = r.assets.find(a => a.name === info.filename);
+      if (!asset) continue;
+      if (asset.digest !== digest) { previousBuild = true; continue; }
+      const receipt = [...(r.body ?? '').matchAll(receiptPattern)].find(m => m[1] === project && m[2] === digest);
+      if (receipt) { fileID = Number(receipt[3]); break; }
+    }
+    if (releases.length < 100) break;
+  }
+  const form = new FormData();
+  form.append('metadata', JSON.stringify({
+    fileID, displayName: info.title, changelog, changelogType: 'markdown',
+    gameVersions, releaseType: info.channel,
+    relations: { projects: recommended.map(mod => ({ slug: mod.slug, projectID: mod.cf, type: 'optionalDependency' })) }
+  }));
+  if (!fileID) form.append('file', file, previousBuild
+    ? info.filename.replace(/\.jar$/, '-' + digest.slice(7,19) + '.jar') : info.filename);
+  const result = await request(api + '/projects/' + project + (fileID ? '/update-file' : '/upload-file'),
+    { method: 'POST', headers, body: form }, !fileID);
+  if (!fileID) {
+    if (!Number.isSafeInteger(result.id)) throw new Error('Missing CurseForge file ID. Verify upload before retrying.');
+    const receipt = '<!-- ar-curseforge ' + project + ' ' + digest + ' ' + result.id + ' -->';
+    console.log('CurseForge file ID', result.id);
+    const latest = await gh('/' + live.id);
+    await gh('/' + live.id, 'PATCH', { body: latest.body + '\n\n' + receipt });
+  }
+}
+
+export async function publish(platform, env, event, properties, readJar, gitApi) {
   const { release } = event;
   if (event.action !== 'published' || !release?.id || release.draft) throw new Error('Expected a published release');
   const explicit = explicitVersion(release);
@@ -191,7 +302,12 @@ export async function publish(platform, env, event, properties, readJar) {
   const path = '/' + release.id;
   const live = await gh(path);
   const alreadyUpdated = live.name === info.title && live.body?.includes(start) && live.body.includes(end);
-  if (live.tag_name !== release.tag_name || live.draft || (live.name !== release.name && !alreadyUpdated))
+  const rolling = isRolling(release.tag_name);
+  const base = permanentTag(version, info.channel);
+  let tag = rolling ? base : release.tag_name;
+  if (rolling && alreadyUpdated && live.tag_name === base + '-r' + release.id) tag = live.tag_name;
+  const expectedTag = alreadyUpdated ? tag : release.tag_name;
+  if (live.tag_name !== expectedTag || live.draft || (live.name !== release.name && !alreadyUpdated))
     throw new Error('Release changed since the event. Check the release before retrying.');
   const bytes = readJar(info.filename);
   const digest = 'sha256:' + createHash('sha256').update(bytes).digest('hex');
@@ -200,7 +316,19 @@ export async function publish(platform, env, event, properties, readJar) {
     throw new Error('Existing GitHub asset differs or is incomplete. Refusing to overwrite ' + info.filename);
 
   if (platform === 'github') {
-    const notes = await gh('/generate-notes', 'POST', { tag_name: live.tag_name });
+    if (rolling && !alreadyUpdated) tag = releaseTag(base, release.id, required(env, 'BUILD_SHA'), gitApi);
+    const channel = rolling ? archive(release.tag_name, tag, required(env, 'BUILD_SHA'), gitApi) : null;
+    if (channel && alreadyUpdated) {
+      if (!asset) throw new Error('Archived release is missing its tested JAR');
+      // Never delete a channel reused by a later publication on a retry.
+      if (channel.original && channel.original === env.GITHUB_SHA)
+        channel.cleanup(release.id, info.filename);
+      return;
+    }
+    if (channel && (!channel.original || (env.GITHUB_SHA && channel.original !== env.GITHUB_SHA)))
+      throw new Error('Channel tag changed during the build');
+    channel?.save();
+    const notes = await gh('/generate-notes', 'POST', { tag_name: tag });
     const body = releaseBody(info, live.body ?? '', notes.body);
     if (!asset) {
       const url = new URL('https://uploads.github.com/repos/' + repo + '/releases' + path + '/assets');
@@ -208,43 +336,17 @@ export async function publish(platform, env, event, properties, readJar) {
       await request(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/java-archive' }, body: bytes });
     }
     const stable = info.channel === 'release';
-    await gh(path, 'PATCH', { name: info.title, body, prerelease: !stable, make_latest: String(stable) });
+    await gh(path, 'PATCH', { tag_name: tag, name: info.title, body, prerelease: !stable, make_latest: String(stable) });
+    channel?.cleanup(release.id, info.filename);
     return;
   }
 
   if (!asset || !live.body?.includes(start)) throw new Error('GitHub release not ready');
-  const changelog = live.body.replace(start, '').replace(end, '').trim();
-  const form = new FormData();
+  const changelog = live.body.replace(receiptPattern, '').replace(start, '').replace(end, '').trim();
   const file = new Blob([bytes], { type: 'application/java-archive' });
-  if (platform === 'modrinth') {
-    const project = required(env, 'MODRINTH_PROJECT_ID');
-    const token = required(env, 'MODRINTH_TOKEN');
-    form.append('data', JSON.stringify({
-      project_id: project, name: info.title, version_number: info.version, version_type: info.channel,
-      game_versions: [info.mc], loaders: ['neoforge'], changelog,
-      dependencies: recommended.map(mod => ({ project_id: mod.id, dependency_type: 'optional' })),
-      featured: false, file_parts: ['file'], primary_file: 'file'
-    }));
-    form.append('file', file, info.filename);
-    await request('https://api.modrinth.com/v2/version', {
-      method: 'POST', headers: { Authorization: token, 'User-Agent': agent }, body: form
-    });
-  } else if (platform === 'curseforge') {
-    const project = required(env, 'CURSEFORGE_PROJECT_ID');
-    if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
-    const token = required(env, 'CURSEFORGE_TOKEN');
-    form.append('metadata', JSON.stringify({
-      displayName: info.title, changelog, changelogType: 'markdown',
-      gameVersionNames: [info.mc, 'NeoForge'], releaseType: info.channel,
-      relations: { projects: recommended.map(mod => ({ slug: mod.slug, type: 'optionalDependency' })) }
-    }));
-    form.append('file', file, info.filename);
-    await request('https://minecraft.curseforge.com/api/projects/' + project + '/upload-file', {
-      method: 'POST', headers: { 'X-Api-Token': token, 'User-Agent': agent }, body: form
-    });
-  } else {
-    throw new Error('Unknown release destination');
-  }
+  if (platform === 'modrinth') return publishModrinth(env, agent, info, changelog, file, bytes);
+  if (platform === 'curseforge') return publishCurseForge(env, agent, info, changelog, file, digest, gh, live);
+  throw new Error('Unknown release destination');
 }
 
 if (import.meta.main && process.argv[3] === '--description') {

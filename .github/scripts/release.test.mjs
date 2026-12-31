@@ -5,6 +5,8 @@ import { readFileSync } from 'node:fs';
 import { buildPlan, dailyVersion, explicitVersion, versionLabel } from './version.mjs';
 import { modInfo, publish, releaseBody, syncDescription } from './release.mjs';
 
+import { prepare, permanentTag, archive, releaseTag } from './rolling.mjs';
+
 const properties = readFileSync('gradle.properties', 'utf8');
 const jar = Buffer.from('test artifact');
 const env = {
@@ -34,6 +36,9 @@ for (const prerelease of [false, true]) {
     });
     t.mock.method(globalThis, 'fetch', async (url, options) => {
       const { hostname, pathname, searchParams } = new URL(url);
+      if (pathname === '/v2/project/myMod/version') return Response.json([]);
+      if (pathname === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+      if (pathname === '/repos/example/mod/releases') return Response.json([release]);
       if (hostname === 'api.github.com') {
         if (pathname.endsWith('/generate-notes')) {
           assert.equal(JSON.parse(options.body).tag_name, release.tag_name);
@@ -66,7 +71,7 @@ for (const prerelease of [false, true]) {
           assert.deepEqual(data.game_versions, [info.mc]);
         } else {
           assert.equal(pathname, '/api/projects/123/upload-file');
-          assert.deepEqual(data.gameVersionNames, [info.mc, 'NeoForge']);
+          assert.deepEqual(data.gameVersions, [11, 22]);
           assert.deepEqual(data.relations.projects.map(p => p.slug), ['create','jei','emi','create-aeronautics','mekanism']);
           assert.ok(data.relations.projects.every(p => p.type === 'optionalDependency'));
         }
@@ -85,6 +90,22 @@ for (const prerelease of [false, true]) {
     await run('modrinth');
     await run('curseforge');
     assert.deepEqual(uploaded, ['uploads.github.com', 'api.modrinth.com', 'minecraft.curseforge.com']);
+    assert.match(release.body, /ar-curseforge 123 sha256:/);
+    const handler = globalThis.fetch.mock;
+    let update;
+    handler.mockImplementation(async (url, options) => {
+      const path = new URL(url).pathname;
+      if (path === '/repos/example/mod/releases/42') return Response.json(release);
+      if (path === '/repos/example/mod/releases') return Response.json([release]);
+      if (path === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+      assert.equal(path, '/api/projects/123/update-file');
+      assert.equal(options.body.has('file'), false);
+      update = JSON.parse(options.body.get('metadata'));
+      return new Response(null, {status:204});
+    });
+    await run('curseforge');
+    assert.equal(update.fileID,1);
+    assert.doesNotMatch(update.changelog,/ar-curseforge/);
     release.name = 'release 2.0.0';
     await assert.rejects(run('github'), /Release changed/);
     release.name = info.title;
@@ -180,6 +201,8 @@ test('sync the shared description, upload Modrinth gallery images and accept emp
   assert.ok(bodies[2].includes('https://cdn.modrinth.com/data/myMod/images/4-liftoff.png'));
   await syncDescription('curseforge', env, text);
   assert.deepEqual(curseforgeBody, { description: text, descriptionType: 'markdown' });
+  await syncDescription('curseforge', {...env,BUILD_SHA:'tested'}, text);
+  assert.ok(curseforgeBody.description.includes('https://raw.githubusercontent.com/example/mod/tested/docs/images/'));
   mock.mock.mockImplementation(async () => new Response(null, { status: 403 }));
   await assert.rejects(syncDescription('modrinth', env, text), /HTTP 403/);
 });
@@ -268,4 +291,148 @@ test('English precedes Chinese in release titles, instructions and changelogs', 
     assert.match(zh, /安装说明.*更新记录.*错误修复.*Fix #7.*完整更新记录/s);
     assert.equal(releaseBody(info, body, notes), body);
   }
+});
+
+
+function repository() {
+  const old = 'a'.repeat(40), sha = 'b'.repeat(40);
+  const refs = new Map([['beta', old], ['release', old]]);
+  const live = { id: 22, tag_name: 'beta', name: '0.0.2', prerelease: true, assets: [] };
+  function call(path, method, data) {
+    if (path.startsWith('git/ref/tags/')) return { object: { type: 'commit', sha: refs.get(path.split('/').pop()) } };
+    if (path.startsWith('git/matching-refs/')) return [...refs].map(([tag, sha]) => ({ref:'refs/tags/'+tag, object:{sha,type:"commit"}}));
+    if (path === 'git/refs') {
+      assert.equal(method, 'POST');
+      const name = data.ref.split('/').pop();
+      assert.ok(!refs.has(name));
+      return refs.set(name, data.sha);
+    }
+    if (path === 'compare/' + old + '...' + sha) return { status:'ahead' };
+    if (path.startsWith('git/refs/tags/')) {
+      assert.equal(method, 'DELETE');
+      return refs.delete(path.split('/').pop());
+    }
+    if (path === 'releases/tags/v0.0.1') return {id:11};
+    if (path === 'releases/tags/beta') return live.tag_name === 'beta' ? live : null;
+    if (path === 'releases/22') return Object.assign(live, data);
+    assert.fail(path);
+  }
+  return { old, sha, refs, live, call };
+}
+
+test('migrate legacy release without moving its JAR or rewriting its commit', () => {
+  const {old,sha,refs,live,call} = repository();
+  live.assets.push({name:'advancedrocketry-0.0.1.jar',state:'uploaded'});
+  prepare('beta',sha,call);
+  assert.equal(live.tag_name,'beta-0.0.1');
+  assert.equal(refs.get(live.tag_name),old);
+  assert.equal(refs.has('beta'),false);
+  assert.equal(live.assets.length,1);
+  prepare('beta',sha,call);
+  assert.equal(refs.has('beta'),false);
+  assert.equal(refs.get('beta-0.0.1'),old);
+  const stable = permanentTag('0.0.1','release');
+  assert.equal(stable,'v0.0.1');
+  refs.set(stable,old);
+  assert.equal(releaseTag(stable,22,sha,call),'v0.0.1-r22');
+  assert.equal(releaseTag(stable,22,old,call),'v0.0.1-r22');
+  assert.throws(() => archive('release',stable,sha,call).save(), /overwrite/);
+  assert.equal(refs.get('release'),old);
+});
+
+test('rolling release pins tag and uploaded bytes across retries and platform jobs', async t => {
+  const {sha,refs,live,call} = repository();
+  const event = {action:'published', release:structuredClone(live)};
+  const config = {...env, BUILD_SHA:sha, MOD_VERSION:'0.0.2'};
+  let uploads = 0;
+  t.mock.method(globalThis,'fetch',async (url, opts) => {
+    const u = new URL(url);
+    if (u.hostname === 'uploads.github.com') {
+      uploads++;
+      live.assets.push({name:u.searchParams.get('name'),state:'uploaded',digest:'sha256:'+createHash('sha256').update(jar).digest('hex')});
+    } else if (u.pathname.endsWith('/generate-notes')) {
+      assert.equal(JSON.parse(opts.body).tag_name,'beta-0.0.2');
+      return Response.json({body:'Notes'});
+    } else if (opts.method === 'PATCH') Object.assign(live,JSON.parse(opts.body));
+    if (u.hostname === 'api.modrinth.com') return new Response(null,{status:401});
+    if (u.hostname === 'minecraft.curseforge.com') return new Response(null,{status:403,headers:{'cf-mitigated':'challenge'}});
+    return Response.json(live);
+  });
+  const run = target => publish(target,config,event,properties,()=>jar,call);
+  await run('github');
+  await run('github');
+  assert.equal(uploads,1);
+  assert.equal(live.tag_name,'beta-0.0.2');
+  assert.equal(refs.get(live.tag_name),sha);
+  assert.equal(refs.has('beta'),false);
+  await assert.rejects(run('modrinth'), /401.*VERSION_CREATE/);
+  await assert.rejects(run('curseforge'), /403.*Cloudflare challenge/);
+});
+
+test('same Modrinth version replaces its primary only after a successful upload', async t => {
+  const info = modInfo(properties, '1.0.0','beta');
+  const release = {id:91, tag_name:'test', name:'1.0.0', assets:[{name:info.filename,state:'uploaded',
+    digest:'sha256:'+createHash('sha256').update(jar).digest('hex')}], body:releaseBody(info,'','Test')};
+  const hash = createHash('sha512').update(jar).digest('hex');
+  const version = { id:'abc',version_number:'1.0.0',game_versions:['1.21.1'],loaders:['neoforge'],files:[] };
+  const writes = [];
+  let fail = true;
+  t.mock.method(globalThis,'fetch',async (url,opts) => {
+    const u = new URL(url);
+    if (u.hostname === 'api.github.com') return Response.json(release);
+    if (u.pathname === '/v2/project/myMod/version') return Response.json([version]);
+    if (u.pathname === '/v2/version/abc/file') {
+      if (fail) return Response.json({errorMessage:'Invalid field test-only'}, {status:400});
+      assert.deepEqual(Buffer.from(await opts.body.get('file').arrayBuffer()),jar);
+      version.files.push({hashes:{sha512:hash},primary:false});
+      writes.push('file');
+    } else {
+      assert.equal(u.pathname,'/v2/version/abc');
+      assert.equal(opts.method,'PATCH');
+      const data = JSON.parse(opts.body);
+      if (!version.files[0].primary) assert.deepEqual(data.primary_file,['sha512',hash]);
+      else assert.equal(data.primary_file,undefined);
+      version.files[0].primary = true;
+      writes.push('patch');
+    }
+    return new Response(null,{status:204});
+  });
+  const run = () => publish('modrinth',env,{action:'published',release},properties,()=>jar);
+  await assert.rejects(run(), /Invalid field \[redacted\]/);
+  assert.deepEqual(writes,[]);
+  fail = false;
+  await run();
+  await run();
+  assert.deepEqual(writes,['file','patch','patch']);
+});
+
+test('cleanup preserves the entry if the release, asset or permanent tag is unverified', () => {
+  const {old,sha,refs,live,call} = repository();
+  const history = archive('beta','beta-1.0.0',sha,call);
+  const cleanup = () => history.cleanup(live.id,'mod.jar');
+  history.save();
+  assert.throws(cleanup,/verification failed/);
+  live.tag_name = 'beta-1.0.0';
+  assert.throws(cleanup,/verification failed/);
+  live.assets.push({name:'mod.jar',state:'uploaded'});
+  refs.set(live.tag_name, old);
+  assert.throws(cleanup,/verification failed/);
+  assert.equal(refs.get('beta'),old);
+  refs.set(live.tag_name,sha);
+  refs.set('beta',sha);
+  assert.throws(cleanup,/Channel changed/);
+  assert.equal(refs.get('beta'),sha);
+  assert.equal(refs.get('release'),old);
+});
+
+test('cleanup never deletes a reused entry attached to another release', () => {
+  const {old,sha,refs,live,call} = repository();
+  const history = archive('release','v1.0.0',sha,(path,...args) =>
+    path === 'releases/tags/release' ? {id:23} : call(path,...args));
+  history.save();
+  live.tag_name = 'v1.0.0';
+  live.assets.push({name:'mod.jar',state:'uploaded'});
+  assert.throws(() => history.cleanup(live.id,'mod.jar'),/still in use/);
+  assert.equal(refs.get('release'),old);
+  assert.equal(refs.get('v1.0.0'),sha);
 });

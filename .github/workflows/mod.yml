@@ -22,6 +22,12 @@ on:
     paths-ignore: *ignored_paths
     types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
+    inputs:
+      prepare:
+        description: '首次迁移旧发布 / Migrate legacy release once'
+        type: choice
+        options: [check, beta, release]
+        default: check
   release:
     types: [published]
 
@@ -34,12 +40,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     outputs:
+      sha: ${{ steps.source.outputs.sha }}
       version: ${{ steps.plan.outputs.version }}
       external: ${{ steps.plan.outputs.external }}
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          ref: ${{ github.event_name == 'release' && (github.event.release.tag_name == 'beta' || github.event.release.tag_name == 'release') && 'refs/heads/1.21.1' || github.sha }}
+      - id: source
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -100,21 +110,45 @@ jobs:
           if-no-files-found: error
           overwrite: true
 
+  prepare-channel:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/1.21.1' && inputs.prepare != 'check'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: publish-${{ inputs.prepare }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: ${{ needs.check.outputs.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node .github/scripts/rolling.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENTRY: ${{ inputs.prepare }}
+          BUILD_SHA: ${{ needs.check.outputs.sha }}
+
   github-release:
     name: 更新 GitHub 发布 / Update GitHub Release
     if: github.event_name == 'release' && github.event.action == 'published'
     needs: check
     env:
       MOD_VERSION: ${{ needs.check.outputs.version }}
+      BUILD_SHA: ${{ needs.check.outputs.sha }}
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    concurrency: release-${{ github.event.release.id }}
+    concurrency: publish-${{ github.event.release.tag_name }}
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          ref: ${{ needs.check.outputs.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -128,22 +162,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/release.mjs github
 
-  platforms:
-    name: 发布至 / Publish to ${{ matrix.platform }}
+  modrinth:
     needs: [check, github-release]
     if: needs.check.outputs.external == 'true'
-    env:
-      MOD_VERSION: ${{ needs.check.outputs.version }}
+    concurrency: publish-modrinth-${{ needs.check.outputs.version }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        platform: [modrinth, curseforge]
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          ref: ${{ needs.check.outputs.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -152,47 +181,57 @@ jobs:
         with:
           name: tested-mod
           path: dist
-      - name: 上传至 Modrinth / Upload to Modrinth
-        if: matrix.platform == 'modrinth'
+      - name: 上传至 modrinth / Upload to modrinth
         env:
+          MOD_VERSION: ${{ needs.check.outputs.version }}
           GH_TOKEN: ${{ github.token }}
           MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
         run: node .github/scripts/release.mjs modrinth
-      - name: 上传至 CurseForge / Upload to CurseForge
-        if: matrix.platform == 'curseforge'
+
+  describe-modrinth:
+    needs: [check, modrinth]
+    uses: ./.github/workflows/description.yml
+    with:
+      platform: modrinth
+      sha: ${{ needs.check.outputs.sha }}
+    secrets:
+      MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+
+  curseforge:
+    needs: [check, github-release]
+    if: needs.check.outputs.external == 'true'
+    concurrency: publish-curseforge-${{ needs.check.outputs.version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: ${{ needs.check.outputs.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: tested-mod
+          path: dist
+      - name: 上传至 curseforge / Upload to curseforge
         env:
+          MOD_VERSION: ${{ needs.check.outputs.version }}
           GH_TOKEN: ${{ github.token }}
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
         run: node .github/scripts/release.mjs curseforge
 
-  descriptions:
-    name: 同步项目介绍 / Sync description to ${{ matrix.platform }}
-    needs: platforms
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    strategy:
-      fail-fast: false
-      matrix:
-        platform: [modrinth, curseforge]
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 24
-          package-manager-cache: false
-      - name: 同步介绍至 Modrinth / Sync description to Modrinth
-        if: matrix.platform == 'modrinth'
-        env:
-          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
-          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
-        run: node .github/scripts/release.mjs modrinth --description
-      - name: 同步介绍至 CurseForge / Sync description to CurseForge
-        if: matrix.platform == 'curseforge'
-        env:
-          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
-          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-        run: node .github/scripts/release.mjs curseforge --description
+  describe-curseforge:
+    needs: [check, curseforge]
+    uses: ./.github/workflows/description.yml
+    with:
+      platform: curseforge
+      sha: ${{ needs.check.outputs.sha }}
+    secrets:
+      CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}

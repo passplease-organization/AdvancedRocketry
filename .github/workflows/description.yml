@@ -1,0 +1,52 @@
+name: 同步项目介绍 / Sync project description
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        type: choice
+        options: [modrinth, curseforge]
+        required: true
+  workflow_call:
+    inputs:
+      platform:
+        type: string
+        required: true
+      sha:
+        type: string
+        required: true
+    secrets:
+      MODRINTH_TOKEN:
+        required: false
+      CURSEFORGE_TOKEN:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: description-${{ inputs.platform }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          ref: ${{ inputs.sha || github.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 同步介绍至 Modrinth / Sync description to Modrinth
+        if: inputs.platform == 'modrinth'
+        env:
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: node .github/scripts/release.mjs modrinth --description
+      - name: 同步介绍至 CurseForge / Sync description to CurseForge
+        if: inputs.platform == 'curseforge'
+        env:
+          BUILD_SHA: ${{ inputs.sha || github.sha }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: node .github/scripts/release.mjs curseforge --description

@@ -14,12 +14,22 @@ Configure these four entries under **Settings → Secrets and variables → Acti
 | --- | --- | --- |
 | Variables | `MODRINTH_PROJECT_ID` | Modrinth 项目 ID / Modrinth project ID |
 | Variables | `CURSEFORGE_PROJECT_ID` | CurseForge 数字项目 ID / Numeric CurseForge project ID |
-| Secrets | `MODRINTH_TOKEN` | 有权创建版本的令牌 / Token with permission to create versions |
+| Secrets | `MODRINTH_TOKEN` | 创建、更新版本和同步介绍 / Create, update and sync · `VERSION_CREATE`, `VERSION_WRITE`, `PROJECT_WRITE` |
 | Secrets | `CURSEFORGE_TOKEN` | 有权上传项目文件的 API 令牌 / API token with project upload access |
 
 此流程需要在发布后添加附件，无法用于锁定发布后附件的不可变 Release。
 
 This workflow adds assets after publication and requires releases that allow new assets at that point.
+
+## 滚动发布 / Rolling releases
+
+首次部署时，若旧 Release 仍占用 `beta` 或 `release`，在 Actions 的构建工作流选择 **Run workflow**，选定 `1.21.1` 分支，分别运行一次 `prepare=beta` 和 `prepare=release`。每次检查通过后，旧发布按原 Jar 版本及预发布状态归档，保留原提交和附件。核实永久标签、发布页和附件后删除临时入口标签。迁移不会向外部平台上传文件。保留默认 `check` 只执行检查。
+
+If legacy releases still occupy the channel tags, use **Run workflow** on `1.21.1` once per occupied channel, selecting `beta` or `release` under `prepare`. After testing, the workflow archives each old release using its original JAR version and prerelease status, preserving its commit and assets. It verifies the permanent tag, release and asset before deleting the temporary tag. Migration skips external uploads. The default `check` only runs checks.
+
+此后每次在 GitHub 新建 Release，选择 **Create new tag**，在 `1.21.1` 上创建 `beta` 或 `release`，在标题中填写版本号。工作流在检出时锁定 `1.21.1` 分支的最新提交。通过测试后，发布页改用永久标签，例如 `beta-0.0.2` 或 `v0.0.2`。确认归档成功后仅删除临时入口标签，下次重新创建同名标签。仓库须允许删除入口标签和编辑发布页。构建或归档失败时保留入口。外部平台上传失败可以直接重跑失败任务。
+
+For each GitHub Release, use **Create new tag** to create `beta` or `release` on `1.21.1` and enter the version in the title. Checkout pins the tip of `1.21.1`. After testing, the release moves to a permanent tag such as `beta-0.0.2` or `v0.0.2`. After verification the workflow deletes only the temporary tag. Recreate it for the next release. Allow channel tag deletion and release edits. Failed builds or archiving keep the temporary tag. External upload jobs can be retried independently.
 
 ## 发布步骤 / Publishing
 
@@ -51,9 +61,9 @@ Enter manual notes only. The workflow replaces the title, preserves text outside
 
 Branch pushes and PRs share the exclusion list in [mod.yml](workflows/mod.yml). Checks run whenever any changed file falls outside the list. Manual runs and releases ignore these filters.
 
-所有目标分支的 PR 在新建、推送更新、重新打开或从草稿转为待审时都会执行全量 GameTest。失败断言可在 Actions 摘要中查看。分支推送、PR 和手动运行只构建和测试。发布也会执行相同检查。构建或 GameTest 失败时，GitHub 发布页面仍然可见，三个平台都不会收到新 Jar。检查 Actions 中的 `gametest-logs`。临时故障解决后选择 **Re-run failed jobs**。重跑沿用原提交，源码修复需要发布包含修复的新提交。
+所有目标分支的 PR 在新建、推送更新、重新打开或从草稿转为待审时都会执行全量 GameTest。失败断言可在 Actions 摘要中查看。分支推送、PR 和默认手动运行只构建和测试。发布也会执行相同检查。构建或 GameTest 失败时，GitHub 发布页面仍然可见，三个平台都不会收到新 Jar。检查 Actions 中的 `gametest-logs`。临时故障解决后选择 **Re-run failed jobs**。重跑上传任务复用已测试的附件。重新运行全部任务会重新检出分支，已归档的版本不能改指新提交。
 
-PRs targeting any branch run the full GameTest suite when opened, updated with new commits, reopened or marked ready for review. The Actions summary shows failed assertions. Branch pushes, PRs and manual runs only build and test. Releases run the same checks. A build or GameTest failure leaves the GitHub release page visible and blocks all three Jar uploads. Inspect `gametest-logs` in Actions. After a transient failure, select **Re-run failed jobs**. Retries use the original commit. Code fixes require a release targeting the corrected commit.
+PRs targeting any branch run the full GameTest suite when opened, updated with new commits, reopened or marked ready for review. The Actions summary shows failed assertions. Branch pushes, PRs and default manual runs only build and test. Releases run the same checks. A build or GameTest failure leaves the GitHub release page visible and blocks all three Jar uploads. Inspect `gametest-logs` in Actions. After a transient failure, select **Re-run failed jobs**. Retrying upload jobs reuses the tested artifact. A full rerun checks out the branch again and cannot replace an archived tag with a different commit.
 
 指定版本的发布在 GitHub 上传成功后，两个外部平台独立上传。缺少配置会导致对应任务失败。若上传超时，先检查平台是否已收到文件，再仅重跑失败任务，避免重复提交。
 
@@ -61,11 +71,21 @@ For explicitly versioned releases, after GitHub succeeds, external uploads run i
 
 参考 / References · [GitHub 触发事件 / Events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release) · [更新记录 / Release notes](https://docs.github.com/en/rest/releases/releases#generate-release-notes-content-for-a-release) · [Modrinth](https://docs.modrinth.com/api/operations/createversion/) · [CurseForge](https://support.curseforge.com/support/solutions/articles/9000197321-curseforge-upload-api)
 
+## 重发相同版本 / Republishing the same version
+
+沿用原版本标题，通过滚动入口新建 Release。若永久标签已被占用，新发布的 GitHub 标签追加 `-r<Release ID>`，JAR 内版本号保持不变。Modrinth 按版本号、Minecraft 版本和加载器匹配，文件相同则更新元数据，内容不同时先上传再切换主文件。旧文件会保留。如匹配到多个版本，工作流停止以防误改。
+
+Use the same version title in a new rolling release. If the permanent tag is occupied, the new GitHub tag gets a `-r<release ID>` suffix without changing the JAR version. Modrinth matches version number, game version and loader. Identical files get metadata updates. Changed files are uploaded before switching the primary file. Older files remain available. Ambiguous matches stop the update.
+
+CurseForge 的文件更新接口只能修改元数据。上传成功后，脚本将项目 ID、文件摘要和文件 ID 保存在 GitHub 发布正文的隐藏注释中。保留此注释以便复用相同文件。内容变化会创建新文件。历史上传或网络中断可能没有记录，重试前请核对作者后台。
+
+CurseForge updates metadata only. After an upload, the workflow records the project ID, digest and file ID in a hidden GitHub release comment. Keep this comment to reuse identical files. Changed content creates a new file. Check the author dashboard before retrying uploads that predate these receipts or failed before a receipt was recorded.
+
 ## 项目介绍 / Project description
 
-两个平台的版本都上传成功后，独立任务使用发布提交中的 [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) 覆盖两个项目的长介绍。仅正式版和指定版本的 Beta 同步。网页手写介绍会被替换，短摘要和版本日志不受影响。请使用绝对链接和公开的图片地址。空白文件不会上传。
+每个平台上传成功后立即独立同步，不等待另一平台。在 Actions → **同步项目介绍 / Sync project description** 中可选择单个平台单独补同步，无需重新发布。使用选定提交中的 [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) 覆盖该项目的长介绍。仅正式版和指定版本的 Beta 同步。网页手写介绍会被替换，短摘要和版本日志不受影响。请使用绝对链接和公开的图片地址。空白文件不会上传。
 
-After both version uploads succeed, separate jobs replace both project descriptions with [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) from the release commit. Only stable releases and explicitly versioned betas trigger this sync. Web edits will be replaced. Short summaries and version changelogs remain unchanged. Use absolute links and public image URLs. Blank files are rejected.
+Each successful upload independently triggers its own description sync. To sync without uploading a version, run **Sync project description** in Actions and select the platform. The workflow replaces the selected project description with [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) from the selected commit. Only stable releases and explicitly versioned betas trigger automatic sync. Web edits will be replaced. Short summaries and version changelogs remain unchanged. Use absolute links and public image URLs. Blank files are rejected.
 
 现有令牌还需允许编辑项目介绍，Modrinth 需要 `PROJECT_WRITE`。同步失败时选择 **Re-run failed jobs**，已成功上传的 Jar 无需重传。
 
