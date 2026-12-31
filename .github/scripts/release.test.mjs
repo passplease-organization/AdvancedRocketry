@@ -80,7 +80,7 @@ for (const prerelease of [false, true]) {
     assert.equal(release.make_latest, String(!prerelease));
     assert.match(release.body, /Create, JEI, EMI, Create: Aeronautics, Mekanism/);
     assert.ok(!release.name.includes(release.tag_name));
-    assert.equal(release.body.match(/PR #7/g).length, 1);
+    assert.deepEqual(release.body.split("## 简体中文").map(section => section.match(/PR #7/g)?.length), [1, 1]);
     await assert.rejects(run('modrinth', { ...env, MODRINTH_TOKEN: '' }), /MODRINTH_TOKEN/);
     await run('modrinth');
     await run('curseforge');
@@ -248,4 +248,18 @@ test('unversioned beta paginates releases, patches GitHub and refuses external u
   for (const platform of ['modrinth','curseforge'])
     await assert.rejects(publish(platform, cfg, event, properties, () => jar), /GitHub-only/);
   assert.equal(mock.mock.callCount(), calls);
+});
+
+test('English precedes Chinese in release titles, instructions and changelogs', () => {
+  for (const channel of ['beta', 'release']) {
+    const info = modInfo(properties, '1.0.0', channel);
+    assert.match(info.title, /^AdvancedRocket.*1\.0\.0 .* \/ 高级火箭/);
+    const notes = "## What's Changed\n### Bug fixes / 错误修复\n* Fix #7\n**Full Changelog**: https://example.com/log";
+    const body = releaseBody(info, '', notes);
+    const [en, zh] = body.split('## 简体中文');
+    assert.match(en, /## English.*Installation.*Bug fixes.*Fix #7.*Full changelog/s);
+    assert.doesNotMatch(en, /错误修复/);
+    assert.match(zh, /安装说明.*更新记录.*错误修复.*Fix #7.*完整更新记录/s);
+    assert.equal(releaseBody(info, body, notes), body);
+  }
 });

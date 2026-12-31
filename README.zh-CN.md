@@ -2,6 +2,11 @@
 
 **Minecraft 1.21.1 · NeoForge · 开发中**　|　[English](README.md) · 简体中文
 
+<p align="center">
+  <img src="LOGO.jpg" alt="高级火箭标志" width="200"><br>
+  <sub>此标志由 AI 生成</sub>
+</p>
+
 一块块搭起火箭，亲自驾驶它飞往月球，再想办法让第一间月球小屋充满氧气。等你在轨道上站稳脚跟，就能扩建空间站，用激光钻机开采脚下的行星，甚至带着整座空间站跃迁到另一个世界。
 
 这是经典模组 Advanced Rocketry 从 Minecraft 1.12.2 向 NeoForge 移植的版本。目前主线已经可以试玩，部分旧版功能仍在迁移，开发版之间的存档格式也可能变化。

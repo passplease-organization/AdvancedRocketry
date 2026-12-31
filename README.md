@@ -2,6 +2,11 @@
 
 **Minecraft 1.21.1 · NeoForge · Active development**　|　English · [简体中文](README.zh-CN.md)
 
+<p align="center">
+  <img src="LOGO.jpg" alt="Advanced Rocketry logo" width="200"><br>
+  <sub>AI-generated logo</sub>
+</p>
+
 Build a rocket block by block, fly it to the Moon, and keep your first outpost pressurized. Once you have a foothold in orbit, you can expand your station, mine the planet below and take the whole station to another world.
 
 This is the NeoForge port of the original Minecraft 1.12.2 mod. The main journey is ready for playtesting. Some features from the original are still being ported, and saves made with development builds can change between versions.

@@ -23,7 +23,7 @@ export function modInfo(properties, version, channel) {
     throw new Error('Missing or invalid mod metadata in gradle.properties');
   if (!['release', 'beta'].includes(channel)) throw new Error('Invalid release channel');
   const prerelease = channel === 'beta';
-  const title = '高级火箭 / ' + name + ' ' + version + (prerelease ? ' · 预发布 / Beta' : ' · 正式版 / Release');
+  const title = name + ' ' + version + (prerelease ? ' Beta / 高级火箭 预发布版' : ' Release / 高级火箭 正式版');
   return { title, version, mc, neo, channel, filename: id + '-' + version + '.jar' };
 }
 
@@ -33,14 +33,29 @@ export function releaseBody(info, current, notes) {
   if ((before >= 0 || after >= 0) && (before < 0 || after < before))
     throw new Error('Incomplete generated release section. Check the release body.');
   const manual = (before < 0 ? current : current.slice(0, before) + current.slice(after + end.length)).trim();
-  const changes = notes.trim() || '本次没有自动生成的条目。 / No automatically generated entries for this release.';
+  const changes = notes.replace(/<!-- Release notes generated using configuration .*?-->/g, '').trim();
+  const localized = (zh) => {
+    if (!changes) return zh ? '本次没有自动生成的更新条目。' : 'No changes were listed automatically.';
+    return changes
+      .replace(/^#{1,3} (.+)$/gm, (_, heading) => {
+        const parts = heading.split(' / ');
+        const label = parts.length === 2 ? parts[zh ? 1 : 0] : heading;
+        const translated = new Map([["What's Changed", '更新内容'], ['New Contributors', '首次贡献者']]);
+        return '#### ' + (zh ? translated.get(label) ?? label : label);
+      })
+      .replace(/^\*\*Full Changelog\*\*:\s*(https:\/\/\S+)$/gm, zh ? '[完整更新记录]($1)' : '[Full changelog]($1)');
+  };
+  const jar = '`' + info.filename + '`';
+  const runtime = 'Minecraft ' + info.mc + ' · NeoForge ' + info.neo + ' · Java 21';
   return [
-    manual, start,
-    '## 安装说明 / Installation',
-    '- 游戏版本 / Minecraft ' + info.mc + '\n- 加载器 / Loader: NeoForge ' + info.neo + ' + Java 21',
-    '下载 `' + info.filename + '`，放入游戏的 `mods` 文件夹。\n\nDownload `' + info.filename + '` and place it in your `mods` folder.',
-    '推荐选装 / Recommended, optional: ' + recommended.map(mod => mod.name).join(', '),
-    '## 更新记录 / Changelog', changes, end
+    start, '## English', '### Installation', runtime,
+    'Download ' + jar + ' and place it in your `mods` folder.',
+    'No additional mods are required. Recommended integrations include ' + recommended.map(mod => mod.name).join(', ') + '.',
+    '### Changelog', localized(false),
+    '---', '## 简体中文', '### 安装说明', runtime,
+    '下载 ' + jar + '，放入游戏的 `mods` 文件夹。',
+    '无需额外安装前置模组。推荐选装机械动力、JEI 或 EMI、机械动力航空学和通用机械（Mekanism）。',
+    '### 更新记录', localized(true), end, manual
   ].filter(Boolean).join('\n\n');
 }
 

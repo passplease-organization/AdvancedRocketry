@@ -3,7 +3,20 @@ name: 构建、测试与发布 / Build, test and release
 on:
   push:
     branches: ['**']
+    paths-ignore: &ignored_paths
+      - '**/*.md'
+      - 'docs/**'
+      - '.github/*.md'
+      - '.github/workflows/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/release.yml'
+      - '.agents/**'
+      - '.claude/**'
+      - '.gitignore'
+      - 'LICENSE'
+      - 'LOGO.jpg'
   pull_request:
+    paths-ignore: *ignored_paths
     types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
   release:
