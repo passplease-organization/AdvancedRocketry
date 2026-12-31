@@ -34,6 +34,10 @@ final class RocketScenes {
         scene.overlay().showOutline(PonderPalette.GREEN, "rocket", util.select().fromTo(6, 2, 5, 6, 5, 5), 70);
         PonderScenes.say(scene, "From bottom to top, fit the motor, fuel tank, guidance computer and seat.");
         PonderScenes.rightClick(scene, util, 3, 2, 5, null, 70);
+        for (int y = 2; y <= 6; y++) {
+            scene.overlay().showOutline(PonderPalette.BLUE, "scan_layer", util.select().fromTo(4, y, 3, 8, y, 7), 10);
+            scene.idle(9);
+        }
         PonderScenes.say(scene, "Power the assembler and scan. Check thrust and fuel capacity before choosing Build.");
         PonderScenes.item(scene, util.vector().centerOf(6, 5, 5), new net.minecraft.world.item.ItemStack(BlockRegister.SEAT.get().asItem()), 65);
         PonderScenes.say(scene, "Board with an empty hand. A new scan shows the parked rocket's stats. Clear the pad before building again.");
@@ -104,6 +108,7 @@ final class RocketScenes {
         PonderScenes.start(scene, util, "seat", "Leaving a seat for the crew", 7, 1f, 4);
         PonderScenes.rightClick(scene, util, 2, 1, 3, null, 65);
         PonderScenes.say(scene, "On the ground, right-click a seat to try sitting in it.");
+        PonderScenes.flow(scene, util, 2, 1, 3, 5, 4, 3);
         PonderScenes.say(scene, "Place a seat inside a crewed rocket and check the crew positions when scanning.");
         PonderScenes.item(scene, util.vector().centerOf(5, 4, 3),
                 new net.minecraft.world.item.ItemStack(BlockRegister.SEAT.get().asItem()), 60);
@@ -131,6 +136,11 @@ final class RocketScenes {
         PonderScenes.say(scene, "Open the bay and load a built satellite; keep its matching control chip on the ground.");
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 3),
                 new net.minecraft.world.item.ItemStack(ItemRegister.SATELLITE_CHIP.get()), 60);
+        var satellite = scene.world().createItemEntity(util.vector().topOf(3, 1, 3), util.vector().of(0, .1, 0),
+                new ItemStack(ItemRegister.SATELLITE.get()));
+        scene.world().modifyEntity(satellite, entity -> entity.setNoGravity(true));
+        scene.idle(28);
+        scene.world().modifyEntity(satellite, entity -> entity.setDeltaMovement(0, 0, 0));
         PonderScenes.say(scene, "Release the payload in orbit, then return to the matching chip on the ground.");
         scene.markAsFinished();
     }

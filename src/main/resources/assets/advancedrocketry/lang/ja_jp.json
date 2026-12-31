@@ -1,6 +1,8 @@
 // 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
 // 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
 {
+  "advancedrocketry.ponder.tag.first_flight": "初めての月面着陸", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "アルミニウム鉱石で全体の流れを確認し、発電、燃料の製造、ロケットの組み立て、酸素の補充、搭乗を順に学びます。", // AI翻译
   "advancedrocketry.ponder.tag.industry": "工業処理", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "金属を加工し、プレートを圧延し、ウェハーを回路に変える。", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "流体と推進剤", // AI翻译
@@ -19,6 +21,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "天体を発見し、目的地を設定し、ステーションをワープさせる。", // AI翻译
   "advancedrocketry.ponder.tag.research": "衛星と研究", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "研究を収集・送信し、衛星を運用し、軌道から採掘し、惑星をテラフォーミングする。", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "ツール", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "建設の計画、機器の接続、気密性の確認、惑星の調査に使う道具です。", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "リンク可能な機器", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "設備をロケット、組立機、着陸場に接続します。無線送受信機は互いに、レールガンは受信側から送信側に接続します。", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "電力が必要な機械", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "単体ブロックはどの面からでもFEを供給できます。マルチブロックではエネルギー入力ポートを使います。", // AI翻译
   "advancedrocketry.ponder.tag.power": "発電", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "太陽光、衛星、またはブラックホールで拠点に電力を供給する。", // AI翻译
   "advancedrocketry.ponder.platepress.header": "最初のプレートをプレスする", // AI翻译
@@ -103,7 +111,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "その部位に対応するコンポーネントを入れ、スーツを再び取り出す。", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "スーツを戻すとコンポーネントは残り、非対応の部位にはスロットが表示されない。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "パッドでスーツを充填する", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "スーツを補充する前に、充填パッドへ酸素を入れておく。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "宇宙服の作業台で、胸当ての最初の2つのスロットのどちらかに空の圧力タンクを取り付けます。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "まずパッドに酸素を供給し、充填可能な装備を着けてその上に立つ。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "パッドの予備が減りスーツの酸素が増える。満タンになったら降りる。", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "フォースフィールドを伸ばす", // AI翻译

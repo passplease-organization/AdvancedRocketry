@@ -83,13 +83,17 @@ public record AiPonderProvider(PackOutput output, ExistingFileHelper files) impl
             // 00 Handheld tools
             scenes.save("holoprojector", multiblock(BlockRegister.LATHE.get()), BlockRegister.LATHE.get());
             scenes.save("holoprojector_manual", multiblock(BlockRegister.LATHE.get()), BlockRegister.LATHE.get());
+            scenes.save("holoprojector_repair", multiblock(BlockRegister.LATHE.get()), BlockRegister.LATHE.get());
             scenes.save("holoprojector_create", projectorCreatePad(), BlockRegister.LATHE.get(), createBlock("schematicannon"));
+            scenes.save("holoprojector_print", projectorCreatePad(), BlockRegister.LATHE.get(), createBlock("schematicannon"));
             scenes.save("sealdetector", cabin(), BlockRegister.OXYGEN_VENT.get());
             scenes.save("atmanalyser", cabin(), BlockRegister.OXYGEN_VENT.get());
             scenes.save("jackhammer", miningWall(), BlockRegister.GEODE.get());
             scenes.save("basiclasergun", miningWall(), BlockRegister.GEODE.get());
             scenes.save("orescanner", satellitePad(true), BlockRegister.SATELLITE_BUILDER.get());
+            scenes.save("orescanner_scan", satellitePad(true), BlockRegister.SATELLITE_BUILDER.get());
             scenes.save("biomechanger", satellitePad(false), BlockRegister.SATELLITE_BUILDER.get());
+            scenes.save("biomechanger_apply", satellitePad(false), BlockRegister.SATELLITE_BUILDER.get());
 
             // 01 Industry
             var aluminumBlock = BlockRegister.MATERIAL_BLOCKS.get("aluminum_block").get();
@@ -208,7 +212,9 @@ public record AiPonderProvider(PackOutput output, ExistingFileHelper files) impl
 
             // 04 Ground
             scenes.save("linker", linkerPad(), BlockRegister.FUELING_STATION.get(), BlockRegister.ROCKET_BUILDER.get(), BlockRegister.LANDING_PAD.get());
+            scenes.save("linker_fixed", linkerPad(), BlockRegister.FUELING_STATION.get(), BlockRegister.ROCKET_BUILDER.get(), BlockRegister.LANDING_PAD.get());
             scenes.save("fuelingstation", fuelingPad(), BlockRegister.FUELING_STATION.get());
+            scenes.save("fuelingstation_checks", fuelingPad(), BlockRegister.FUELING_STATION.get());
             scenes.save("monitoringstation", rocketPad(BlockRegister.MONITORING_STATION.get(), false), BlockRegister.MONITORING_STATION.get());
             scenes.save("rocketcargo", new PonderStructureBuilder().basePlate(9)
                     .block(2, 1, 4, BlockRegister.ROCKET_LOADER.get())
@@ -351,7 +357,7 @@ public record AiPonderProvider(PackOutput output, ExistingFileHelper files) impl
         for (int x = 0; x <= 10; x++) for (int z = 0; z <= 10; z++) {
             int edge = Math.abs(x - 5) + Math.abs(z - 5);
             if (edge > 8) continue;
-            Block block = Blocks.POLISHED_ANDESITE;
+            Block block = Blocks.SNOW_BLOCK;
             if (moon) {
                 int grain = (x * 13 + z * 7 + x * z) % 11;
                 block = grain < 3 ? BlockRegister.DARK_REGOLITH.get() : BlockRegister.REGOLITH.get();

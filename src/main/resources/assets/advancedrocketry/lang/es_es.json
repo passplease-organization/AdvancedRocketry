@@ -193,6 +193,8 @@
   "fluid.advancedrocketry.oxygen": "Oxígeno",
   "fluid.advancedrocketry.hydrogen": "Hidrógeno",
   "fluid.advancedrocketry.rocket_fuel": "Combustible de cohete",
+  "advancedrocketry.ponder.tag.first_flight": "Primer vuelo a la Luna", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Empieza con la mena de aluminio. Aprende a generar energía, fabricar combustible, montar el cohete, cargar oxígeno y embarcar.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Procesamiento industrial", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Procesa metales, lamina placas y convierte obleas en circuitos.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Fluidos y propelentes", // AI翻译
@@ -211,6 +213,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Descubre cuerpos celestes, establece destinos y haz saltar tu estación por distorsión.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satélites e investigación", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Reúne y transmite investigación, opera satélites, mina desde la órbita y terraforma planetas.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Herramientas", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Planifica estructuras, enlaza equipos, comprueba el sellado y explora planetas.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Dispositivos enlazables", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Enlaza instalaciones con cohetes, ensambladoras o plataformas de aterrizaje. Empareja los transceptores entre sí y conecta el cañón receptor al emisor.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Máquinas que necesitan energía", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Los bloques individuales aceptan FE por cualquier cara. En estructuras multibloque, usa la entrada de energía.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Generación de energía", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Alimenta tu base con luz solar, satélites o un agujero negro.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Prensar tu primera placa", // AI翻译
@@ -295,7 +303,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Inserta un componente compatible con esa parte del cuerpo y luego retira el traje.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Vuelve a colocar el traje: los componentes permanecen, mientras que una pieza incompatible no tiene ranura.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Cargar un traje en la plataforma", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Llena la plataforma de carga con oxígeno antes de usarla para recargar un traje.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "En la mesa de trajes, coloca un tanque de presión vacío en una de las dos primeras ranuras de la pechera.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Suministra oxígeno primero a la plataforma y luego colócate encima con equipo recargable.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "La reserva de la plataforma baja mientras sube el oxígeno del traje; bájate cuando esté lleno.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Extender el campo de fuerza", // AI翻译

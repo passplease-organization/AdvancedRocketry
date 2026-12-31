@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/button",
   "textures": {
-    "texture": "minecraft:block/oak_planks"
+    "texture": "advancedrocketry:blocks/lightwood_planks"
   }
 }

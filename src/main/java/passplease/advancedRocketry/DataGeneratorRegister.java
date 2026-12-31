@@ -1745,8 +1745,8 @@ public final class DataGeneratorRegister {
                 texturedCube(BlockRegister.DARK_REGOLITH.get(), "moon_turf_dark", null);
                 texturedCube(BlockRegister.HOT_REGOLITH.get(), "hotdry_turf", null);
                 texturedCube(BlockRegister.LENS.get(), "lens1", "translucent");
-                simpleBlockWithItem(BlockRegister.LIGHTWOOD_PLANKS.get(),
-                        models().cubeAll("planks", mcLoc("block/oak_planks")));
+                var plank = modLoc("blocks/lightwood_planks");
+                simpleBlockWithItem(BlockRegister.LIGHTWOOD_PLANKS.get(), models().cubeAll("planks", plank));
                 texturedCube(BlockRegister.LIGHTWOOD_LEAVES.get(), "leaves_alien", "cutout_mipped");
                 axisBlock(BlockRegister.LIGHTWOOD_LOG.get(), modLoc("blocks/log_blue"), modLoc("blocks/log_blue_top"));
                 simpleBlockItem(BlockRegister.LIGHTWOOD_LOG.get(), models().getExistingFile(modLoc("block/alienwood")));
@@ -1780,12 +1780,11 @@ public final class DataGeneratorRegister {
                 // 上述状态映射覆盖 LIT 的两个取值，继续复用铝热火把外观。
                 itemModels().withExistingParent("torch", mcLoc("item/generated"))
                         .texture("layer0", thermiteTexture);
-                // 木板衍生品按用户选择暂统一使用原版橡木木板纹理。
-                var plank = mcLoc("block/oak_planks");
+                var stripped = modLoc("blocks/stripped_lightwood_log");
                 var bark = modLoc("blocks/log_blue");
                 axisBlock(BlockRegister.LIGHTWOOD_WOOD.get(), bark, bark);
-                axisBlock(BlockRegister.STRIPPED_LIGHTWOOD_LOG.get(), plank, plank);
-                axisBlock(BlockRegister.STRIPPED_LIGHTWOOD_WOOD.get(), plank, plank);
+                axisBlock(BlockRegister.STRIPPED_LIGHTWOOD_LOG.get(), stripped, modLoc("blocks/stripped_lightwood_log_top"));
+                axisBlock(BlockRegister.STRIPPED_LIGHTWOOD_WOOD.get(), stripped, stripped);
                 stairsBlock(BlockRegister.LIGHTWOOD_STAIRS.get(), plank);
                 slabBlock(BlockRegister.LIGHTWOOD_SLAB.get(), modLoc("block/planks"), plank);
                 fenceBlock(BlockRegister.LIGHTWOOD_FENCE.get(), plank);
@@ -1794,8 +1793,9 @@ public final class DataGeneratorRegister {
                         modLoc("blocks/smallairlockdoor_upper"), "cutout");
                 itemModels().withExistingParent("smallairlockdoor", mcLoc("item/generated"))
                         .texture("layer0", modLoc("items/smallairlock"));
-                doorBlockWithRenderType(BlockRegister.LIGHTWOOD_DOOR.get(), plank, plank, "cutout");
-                trapdoorBlockWithRenderType(BlockRegister.LIGHTWOOD_TRAPDOOR.get(), plank, true, "cutout");
+                doorBlockWithRenderType(BlockRegister.LIGHTWOOD_DOOR.get(), modLoc("blocks/lightwood_door_bottom"),
+                        modLoc("blocks/lightwood_door_top"), "cutout");
+                trapdoorBlockWithRenderType(BlockRegister.LIGHTWOOD_TRAPDOOR.get(), modLoc("blocks/lightwood_trapdoor"), true, "cutout");
                 buttonBlock(BlockRegister.LIGHTWOOD_BUTTON.get(), plank);
                 pressurePlateBlock(BlockRegister.LIGHTWOOD_PRESSURE_PLATE.get(), plank);
                 signBlock(BlockRegister.LIGHTWOOD_SIGN.get(), BlockRegister.LIGHTWOOD_WALL_SIGN.get(), plank);
@@ -1810,9 +1810,8 @@ public final class DataGeneratorRegister {
                 simpleBlockItem(BlockRegister.LIGHTWOOD_FENCE.get(), models().fenceInventory("lightwood_fence_inventory", plank));
                 simpleBlockItem(BlockRegister.LIGHTWOOD_BUTTON.get(), models().buttonInventory("lightwood_button_inventory", plank));
                 simpleBlockItem(BlockRegister.LIGHTWOOD_TRAPDOOR.get(), models().getExistingFile(modLoc("block/lightwood_trapdoor_bottom")));
-                // 门与告示牌物品图同样暂用橡木木板纹理；告示牌实体纹理不由此 provider 控制。
                 for (String name : List.of("lightwood_door", "lightwood_sign", "lightwood_hanging_sign"))
-                    itemModels().withExistingParent(name, "item/generated").texture("layer0", plank);
+                    itemModels().withExistingParent(name, "item/generated").texture("layer0", modLoc("items/" + name));
             }
 
             private void texturedCube(Block block, String texture, String renderType) {

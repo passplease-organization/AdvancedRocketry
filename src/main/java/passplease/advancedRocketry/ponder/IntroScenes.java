@@ -160,7 +160,7 @@ final class IntroScenes {
         PonderScenes.item(scene, util.vector().centerOf(3, 3, 5), PonderScenes.bucket("oxygen"), 45);
         PonderScenes.item(scene, util.vector().centerOf(7, 3, 5), PonderScenes.bucket("rocket_fuel"), 45);
         scene.idle(56);
-        caption(scene, 94, "Right-click the seat with an empty hand. Press jump to start the countdown. Next stop, the Moon!");
+        caption(scene, 94, "Right-click the assembled rocket with an empty hand. The first passenger presses jump to start the countdown.");
         PonderScenes.rightClick(scene, util, 5, 5, 5, null, 34);
         scene.idle(40);
         launch(scene, util, booster, cockpit);

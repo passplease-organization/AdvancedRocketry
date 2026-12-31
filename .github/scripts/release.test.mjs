@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { buildPlan, dailyVersion, explicitVersion, versionLabel } from './version.mjs';
-import { modInfo, publish, releaseBody, syncDescription } from './release.mjs';
+import { modInfo, publish, releaseBody, retryCurseForge, syncDescription } from './release.mjs';
 
 import { prepare, permanentTag, archive, releaseTag } from './rolling.mjs';
 
@@ -355,7 +355,16 @@ test('rolling release pins tag and uploaded bytes across retries and platform jo
       return Response.json({body:'Notes'});
     } else if (opts.method === 'PATCH') Object.assign(live,JSON.parse(opts.body));
     if (u.hostname === 'api.modrinth.com') return new Response(null,{status:401});
-    if (u.hostname === 'minecraft.curseforge.com') return new Response(null,{status:403,headers:{'cf-mitigated':'challenge'}});
+    if (u.hostname === 'api.github.com' && u.searchParams.has('per_page')) return Response.json([live]);
+    if (u.hostname === 'minecraft.curseforge.com') {
+      if (u.pathname.endsWith('/upload-file')) {
+        const data = JSON.parse(opts.body.get('metadata'));
+        assert.deepEqual(data.gameVersionNames, ['1.21.1','NeoForge']);
+        assert.ok(!('gameVersions' in data));
+        return Response.json({errorMessage:'Upload validation failed'}, {status:400});
+      }
+      return new Response(null,{status:403,headers:{'cf-mitigated':'challenge'}});
+    }
     return Response.json(live);
   });
   const run = target => publish(target,config,event,properties,()=>jar,call);
@@ -366,7 +375,7 @@ test('rolling release pins tag and uploaded bytes across retries and platform jo
   assert.equal(refs.get(live.tag_name),sha);
   assert.equal(refs.has('beta'),false);
   await assert.rejects(run('modrinth'), /401.*VERSION_CREATE/);
-  await assert.rejects(run('curseforge'), /403.*Cloudflare challenge/);
+  await assert.rejects(run('curseforge'), /400.*Upload validation failed/);
 });
 
 test('same Modrinth version replaces its primary only after a successful upload', async t => {
@@ -435,4 +444,39 @@ test('cleanup never deletes a reused entry attached to another release', () => {
   assert.throws(() => history.cleanup(live.id,'mod.jar'),/still in use/);
   assert.equal(refs.get('release'),old);
   assert.equal(refs.get('v1.0.0'),sha);
+});
+
+test('retry uses the verified legacy asset and exposes sanitized CurseForge validation failures', async t => {
+  const cfg = {...env, RELEASE_ID:'505404076'};
+  const asset = {name:'advancedrocketry-0.0.1.jar',state:'uploaded',digest:'sha256:wrong',
+    browser_download_url:'https://github.com/example/mod/releases/download/beta/example.jar'};
+  const live = {id:505404076,prerelease:true,assets:[asset],body:'<!-- advancedrocketry:generated -->'};
+  let error;
+  t.mock.method(globalThis,'fetch',async (url,opts) => {
+    const u = new URL(url);
+    if (u.hostname === 'api.github.com') return Response.json(u.search ? [live] : live);
+    if (u.hostname === 'github.com') return new Response(jar);
+    assert.equal(u.hostname,'minecraft.curseforge.com');
+    if (u.pathname === '/api/game/versions') return Response.json([{name:'1.21.1',id:11},{name:'NeoForge',id:22}]);
+    assert.equal(u.pathname,'/api/projects/123/upload-file');
+    assert.equal(opts.body.get('file').name,asset.name);
+    return new Response(error,{status:400,headers:{'cf-ray':'trace123'}});
+  });
+  const retry = () => retryCurseForge(cfg,properties);
+  await assert.rejects(retry(),/digest mismatch/);
+  asset.digest = 'sha256:'+createHash('sha256').update(jar).digest('hex');
+  for (const [body,expected] of [
+    ['{"errors":{"gameVersions":["invalid"]},"token":"private"}','gameVersions'],
+    ['invalid field test-only','invalid field [redacted]'],
+    ['<html><script>private</script><p>bad metadata</p></html>','bad metadata'],
+    ['', '[empty body]']
+  ]) {
+    error = body;
+    await assert.rejects(retry(), e => {
+      assert.match(e.message,/400.*POST .*upload-file.*trace123/);
+      assert.ok(e.message.includes(expected));
+      assert.doesNotMatch(e.message,/test-only|private/);
+      return true;
+    });
+  }
 });

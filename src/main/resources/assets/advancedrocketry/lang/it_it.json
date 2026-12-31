@@ -1,6 +1,8 @@
 // 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
 // 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
 {
+  "advancedrocketry.ponder.tag.first_flight": "Primo volo verso la Luna", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Inizia dal minerale di alluminio. Impara a produrre energia e carburante, assemblare il razzo, fare il pieno di ossigeno e salire a bordo.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Lavorazione industriale", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Lavora i metalli, lamina le piastre e trasforma i wafer in circuiti.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Fluidi e propellenti", // AI翻译
@@ -19,6 +21,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Scopri i corpi celesti, imposta le destinazioni e manda la tua stazione in curvatura.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satelliti e ricerca", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Raccogli e trasmetti ricerca, gestisci satelliti, estrai dall'orbita e terraforma pianeti.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Strumenti", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Progetta strutture, collega dispositivi, controlla la tenuta ed esplora i pianeti.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Dispositivi collegabili", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Collega gli impianti a razzi, assemblatori o piattaforme di atterraggio. Abbina i ricetrasmettitori e collega il cannone ricevente a quello trasmittente.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Macchine da alimentare", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "I blocchi singoli accettano FE da ogni lato. Per le strutture multiblocco usa la porta di ingresso dell’energia.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Generazione di energia", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Alimenta la tua base con luce solare, satelliti o un buco nero.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Pressare la prima piastra", // AI翻译
@@ -103,7 +111,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Inserisci un componente compatibile con quella parte del corpo, poi estrai di nuovo la tuta.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Rimetti la tuta: i componenti restano, mentre una parte incompatibile non ha slot.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Ricaricare una tuta sulla piattaforma", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Riempi la piattaforma di ricarica con ossigeno prima di usarla per riempire una tuta.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Alla postazione della tuta, inserisci un serbatoio a pressione vuoto in uno dei primi due slot del pettorale.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Fornisci prima ossigeno alla piattaforma, poi sali sopra con equipaggiamento ricaricabile.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "La riserva della piattaforma cala mentre l'ossigeno della tuta sale; scendi quando è pieno.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Estendere il campo di forza", // AI翻译

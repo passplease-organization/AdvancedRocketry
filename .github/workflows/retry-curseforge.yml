@@ -1,0 +1,32 @@
+name: 单独补发 CurseForge / Retry CurseForge
+on:
+  workflow_dispatch:
+    inputs:
+      release_id:
+        description: 'GitHub Release ID (numeric)'
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  retry:
+    if: github.ref == 'refs/heads/1.21.1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: publish-curseforge
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test .github/scripts/release.test.mjs
+      - name: Verify GitHub JAR and publish to CurseForge
+        env:
+          RELEASE_ID: ${{ inputs.release_id }}
+          GH_TOKEN: ${{ github.token }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: node .github/scripts/release.mjs curseforge --retry

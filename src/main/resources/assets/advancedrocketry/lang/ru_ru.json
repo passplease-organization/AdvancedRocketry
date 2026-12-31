@@ -514,6 +514,8 @@
   "fluid.advancedrocketry.rocket_fuel": "Ракетное топливо",
   "death.attack.advancedrocketry.vacuum": "Вас разгерметизировало",
   "death.attack.advancedrocketry.vacuum.player": "был разгерметизирован",
+  "advancedrocketry.ponder.tag.first_flight": "Первый полёт на Луну", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Начните с алюминиевой руды. Узнайте, как получить энергию и топливо, собрать ракету, запастись кислородом и подняться на борт.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Промышленная переработка", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Обрабатывайте металлы, прокатывайте листы и превращайте пластины в микросхемы.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Жидкости и компоненты топлива", // AI翻译
@@ -532,6 +534,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Открывайте небесные тела, задавайте пункты назначения и перемещайте станцию варпом.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Спутники и исследования", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Собирайте и передавайте исследования, управляйте спутниками, добывайте с орбиты и терраформируйте планеты.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Инструменты", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Планируйте постройки, связывайте устройства, проверяйте герметичность и исследуйте планеты.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Связываемые устройства", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Свяжите оборудование с ракетой, сборщиком или посадочной площадкой. Соедините радиостанции друг с другом, а принимающий рельсотрон с отправляющим.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Машины с электропитанием", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Отдельные блоки принимают FE с любой стороны. В многоблочных конструкциях используйте порт ввода энергии.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Выработка энергии", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Питайте базу солнечным светом, спутниками или чёрной дырой.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Прессование первого листа", // AI翻译
@@ -616,7 +624,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Вставьте компонент, совместимый с этой частью тела, затем достаньте скафандр обратно.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Положите скафандр обратно: компоненты остаются, а для несовместимой части слота нет.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Зарядка скафандра на платформе", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Заполните зарядную платформу кислородом, прежде чем использовать её для заправки скафандра.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "На верстаке для скафандров вставьте пустой баллон в одну из первых двух ячеек нагрудника.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Сначала подайте кислород на платформу, затем встаньте на неё в заряжаемом снаряжении.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "Запас платформы уменьшается, пока растёт кислород в скафандре; сойдите, когда он заполнится.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Расширение силового поля", // AI翻译

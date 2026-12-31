@@ -23,7 +23,7 @@ final class IndustryScenes {
         scene.world().modifyBlock(util.grid().at(2, 3, 2),
                 state -> state.setValue(BlockStateProperties.EXTENDED, true), false);
         scene.idle(10);
-        PonderScenes.say(scene, "Power the press with the lever: the block below is pressed.");
+        PonderScenes.say(scene, "Flip the lever to trigger the press with redstone. It needs no FE.");
         scene.world().destroyBlock(util.grid().at(2, 2, 2));
         scene.world().createItemEntity(util.vector().centerOf(2, 2, 2), util.vector().of(0, -0.05, 0),
                 PonderScenes.material("aluminum", "plate").copyWithCount(4));
@@ -43,6 +43,7 @@ final class IndustryScenes {
         PonderScenes.say(scene, "Both ports are at the same end. Feed the upper port and collect from the lower one.");
         PonderScenes.rightClick(scene, util, 2, 2, 3, new net.minecraft.world.item.ItemStack(Items.IRON_INGOT), 60);
         PonderScenes.say(scene, "Insert an iron ingot from the input side and supply energy.");
+        PonderScenes.flow(scene, util, 2, 2, 3, 2, 1, 3);
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 3), new net.minecraft.world.item.ItemStack(ItemRegister.IRON_ROD.get(), 2), 60);
         PonderScenes.say(scene, "The lathe consumes the ingot and outputs two iron rods.");
         PonderScenes.focus(scene, util, 5, 1, 3);
@@ -58,6 +59,7 @@ final class IndustryScenes {
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 2),
                 new net.minecraft.world.item.ItemStack(ItemRegister.ADVANCED_CIRCUIT_PLATE.get()), 70);
         PonderScenes.say(scene, "Feed one advanced circuit plate into the item input.");
+        PonderScenes.flow(scene, util, 2, 1, 2, 4, 1, 2);
         PonderScenes.item(scene, util.vector().centerOf(4, 1, 2),
                 new net.minecraft.world.item.ItemStack(ItemRegister.ADVANCED_CIRCUIT.get(), 4), 70);
         PonderScenes.say(scene, "The cut finishes into four advanced circuits, not one.");
@@ -75,6 +77,7 @@ final class IndustryScenes {
         PonderScenes.item(scene, util.vector().centerOf(4, 1, 2),
                 new net.minecraft.world.item.ItemStack(ItemRegister.SILICON_NUGGET.get()), 60);
         PonderScenes.say(scene, "Supply power with one silicon ingot and one silicon nugget in the input.");
+        PonderScenes.flow(scene, util, 4, 1, 2, 2, 1, 2);
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 2),
                 new net.minecraft.world.item.ItemStack(ItemRegister.SILICON_BOULE.get()), 70);
         PonderScenes.say(scene, "The crystal grows until one silicon boule appears at the output.");
@@ -88,6 +91,8 @@ final class IndustryScenes {
         PonderScenes.start(scene, util, "electrolyser", "Separating hydrogen and oxygen", 9, 1f, 2);
         PonderScenes.item(scene, util.vector().centerOf(4, 1, 5), Items.WATER_BUCKET.getDefaultInstance(), 65);
         PonderScenes.say(scene, "Feed water into the fluid input at the back of the electrolyser.");
+        PonderScenes.flow(scene, util, 3, 1, 4, 1, 1, 4);
+        PonderScenes.flow(scene, util, 5, 1, 4, 7, 1, 4);
         PonderScenes.item(scene, util.vector().centerOf(7, 1, 4), PonderScenes.bucket("oxygen"), 70);
         PonderScenes.item(scene, util.vector().centerOf(1, 1, 4), PonderScenes.bucket("hydrogen"), 70);
         PonderScenes.say(scene, "Supply power to split water into hydrogen and oxygen.");
@@ -108,6 +113,7 @@ final class IndustryScenes {
         PonderScenes.say(scene, "An aluminum ingot enters through the item port while the fluid port is dry.");
         PonderScenes.item(scene, util.vector().centerOf(5, 1, 5), new net.minecraft.world.item.ItemStack(Items.WATER_BUCKET), 60);
         PonderScenes.say(scene, "Supply water to the fluid port. Rolling requires both water and an aluminum ingot.");
+        PonderScenes.flow(scene, util, 4, 1, 3, 4, 1, 5);
         PonderScenes.item(scene, util.vector().centerOf(4, 1, 5), PonderScenes.material("aluminum", "plate"), 70);
         PonderScenes.say(scene, "Water is consumed as the aluminum plate appears; check the fluid gauge when it stalls.");
         PonderScenes.focus(scene, util, 6, 1, 3);
@@ -127,6 +133,7 @@ final class IndustryScenes {
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 2), new net.minecraft.world.item.ItemStack(ItemRegister.WAFER.get(), 4), 55);
         PonderScenes.say(scene, "Prepare a gold plate, redstone dust and four wafers.");
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 2), new net.minecraft.world.item.ItemStack(ItemRegister.LENS.get()), 70);
+        PonderScenes.flow(scene, util, 2, 1, 2, 2, 1, 3);
         PonderScenes.say(scene, "A recipe-approved lens goes in the catalyst slot, producing two basic circuit plates.");
         scene.overlay().showOutline(PonderPalette.GREEN, "power", util.select().position(4, 1, 3).add(util.select().position(4, 1, 4)), 70);
         PonderScenes.say(scene, "Etching drains FE from the energy input port while the recipe runs; a loaded lens alone is not enough.");
@@ -143,9 +150,15 @@ final class IndustryScenes {
         PonderScenes.item(scene, util.vector().centerOf(4, 1, 2), new net.minecraft.world.item.ItemStack(ItemRegister.WAFER.get()), 55);
         PonderScenes.say(scene, "Three materials are needed: gold ingot, redstone block and wafer.");
         PonderScenes.focus(scene, util, 4, 1, 2);
+        PonderScenes.item(scene, util.vector().centerOf(4, 1, 2), Items.REDSTONE.getDefaultInstance(), 35);
+        scene.overlay().showOutline(PonderPalette.RED, "dust", util.select().position(4, 1, 2), 35);
+        scene.idle(40);
+        PonderScenes.item(scene, util.vector().centerOf(4, 1, 2), Items.REDSTONE_BLOCK.getDefaultInstance(), 50);
+        scene.overlay().showOutline(PonderPalette.GREEN, "block", util.select().position(4, 1, 2), 50);
         PonderScenes.say(scene, "Use a full block of redstone for this recipe. Redstone dust will not work.");
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 2),
                 new net.minecraft.world.item.ItemStack(ItemRegister.ADVANCED_CIRCUIT_PLATE.get()), 70);
+        PonderScenes.flow(scene, util, 4, 1, 2, 3, 1, 2);
         PonderScenes.say(scene, "Assembly yields an advanced circuit plate, ready for the cutting machine.");
         PonderScenes.focus(scene, util, 2, 1, 2);
         PonderScenes.say(scene, "This assembler needs FE at its energy input port; connect a power source to that port before assembling.");
@@ -159,6 +172,8 @@ final class IndustryScenes {
         scene.idle(40);
         PonderScenes.item(scene, util.vector().centerOf(4, 2, 3), PonderScenes.bucket("oxygen"), 60);
         PonderScenes.say(scene, "Prepare a hydrogen line, an oxygen line and an empty fuel tank.");
+        PonderScenes.flow(scene, util, 2, 2, 3, 2, 1, 3);
+        PonderScenes.flow(scene, util, 4, 2, 3, 2, 1, 3);
         PonderScenes.say(scene, "Feed both gases into their own fluid inputs and leave room for the output.");
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 3), PonderScenes.bucket("rocket_fuel"), 70);
         PonderScenes.say(scene, "Each 10 mB of hydrogen and 10 mB of oxygen yields 20 mB of rocket fuel.");
@@ -172,6 +187,7 @@ final class IndustryScenes {
         PonderScenes.start(scene, util, "centrifuge", "Processing enriched lava", 7, 1f, 4);
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 2), PonderScenes.bucket("enriched_lava"), 60);
         PonderScenes.say(scene, "Feed one bucket of enriched lava into the fluid input.");
+        PonderScenes.flow(scene, util, 3, 1, 2, 2, 1, 2);
         PonderScenes.item(scene, util.vector().centerOf(2, 1, 2), Items.LAVA_BUCKET.getDefaultInstance(), 65);
         PonderScenes.say(scene, "Each bucket processed returns a bucket of ordinary lava through the fluid output.");
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 3), Items.IRON_NUGGET.getDefaultInstance(), 35);
@@ -192,6 +208,7 @@ final class IndustryScenes {
         scene.idle(40);
         PonderScenes.item(scene, util.vector().centerOf(5, 2, 2), new net.minecraft.world.item.ItemStack(Items.CHARCOAL), 55);
         PonderScenes.say(scene, "Insert one iron ingot and one piece of charcoal. Coal will not work here.");
+        PonderScenes.flow(scene, util, 5, 2, 2, 3, 2, 2);
         PonderScenes.item(scene, util.vector().centerOf(3, 2, 2), PonderScenes.material("steel", "ingot"), 70);
         PonderScenes.say(scene, "Collect one steel ingot from the item output when smelting finishes.");
         scene.overlay().showOutline(PonderPalette.GREEN, "power",
@@ -208,6 +225,12 @@ final class IndustryScenes {
         PonderScenes.say(scene, "Give the pump power and make sure liquid is directly below it.");
         scene.overlay().showLine(net.createmod.ponder.api.PonderPalette.BLUE,
                 util.vector().centerOf(3, 1, 3), util.vector().centerOf(4, 2, 3), 70);
+        PonderScenes.flow(scene, util, 3, 1, 3, 3, 2, 3);
+        PonderScenes.flow(scene, util, 3, 2, 3, 4, 2, 3);
+        scene.world().setBlock(util.grid().at(3, 1, 3), Blocks.AIR.defaultBlockState(), false);
+        scene.effects().emitParticles(util.vector().topOf(3, 1, 3),
+                scene.effects().simpleParticleEmitter(net.minecraft.core.particles.ParticleTypes.SPLASH,
+                        util.vector().of(0, .08, 0)), .8f, 15);
         PonderScenes.say(scene, "Liquid is drawn upward, buffered in the pump and pushed out to the tank.");
         PonderScenes.focus(scene, util, 3, 2, 3);
         PonderScenes.say(scene, "The pump takes FE directly on any side and spends 100 FE for every 1000 mB it pumps.");

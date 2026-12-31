@@ -495,6 +495,8 @@
   "fluid.advancedrocketry.rocket_fuel": "Raketentreibstoff",
   "death.attack.advancedrocketry.vacuum": "%1$s stand nicht mehr unter Druck",
   "death.attack.advancedrocketry.vacuum.player": "%1$s stand nicht mehr unter Druck",
+  "advancedrocketry.ponder.tag.first_flight": "Erster Mondflug", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Beginne mit Aluminiumerz. Lerne dann, wie du Strom und Treibstoff erzeugst, die Rakete baust, Sauerstoff tankst und einsteigst.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Industrielle Verarbeitung", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Verarbeite Metalle, walze Platten und verwandle Wafer in Schaltkreise.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Flüssigkeiten und Treibstoffe", // AI翻译
@@ -513,6 +515,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Entdecke Himmelskörper, lege Ziele fest und versetze deine Station per Warp.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satelliten und Forschung", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Sammle und übertrage Forschung, betreibe Satelliten, baue im Orbit ab und terraforme Planeten.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Werkzeuge", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Plane Bauten, verbinde Geräte, prüfe die Dichtheit und erkunde Planeten.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Verknüpfbare Geräte", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Verbinde Anlagen mit Raketen, Montageanlagen oder Landeplätzen. Kopple Funkgeräte miteinander und verbinde die Empfangsseite der Railgun mit der Sendeseite.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Maschinen mit Strombedarf", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Einzelblöcke nehmen FE von jeder Seite an. Nutze bei Mehrblockstrukturen den Energieeingang.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Energieerzeugung", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Versorge deine Basis mit Sonnenlicht, Satelliten oder einem Schwarzen Loch mit Energie.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Deine erste Platte pressen", // AI翻译
@@ -597,7 +605,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Führe eine mit diesem Körperteil kompatible Komponente ein und nimm den Anzug dann wieder heraus.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Lege den Anzug wieder ein: Die Komponenten bleiben erhalten, während ein inkompatibles Teil keinen Platz hat.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Einen Anzug auf der Aufladeplatte aufladen", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Fülle die Aufladeplatte mit Sauerstoff, bevor du sie zum Nachfüllen eines Anzugs verwendest.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Setze an der Anzugwerkbank einen leeren Drucktank in einen der ersten beiden Plätze des Brustpanzers ein.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Versorge die Platte zuerst mit Sauerstoff und stelle dich dann mit aufladbarer Ausrüstung darauf.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "Der Vorrat der Platte sinkt, während der Sauerstoff des Anzugs steigt; steig ab, sobald er voll ist.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Das Kraftfeld ausdehnen", // AI翻译

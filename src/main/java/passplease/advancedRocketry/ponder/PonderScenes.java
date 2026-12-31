@@ -18,6 +18,8 @@ final class PonderScenes {
 
     static void start(SceneBuilder scene, SceneBuildingUtil util, String key, String title, int size, float scale, int layers) {
         scene.title(key, title);
+        // Bring small workstations closer without enlarging the taller machines.
+        if (size == 5 && layers <= 2 && scale == 1f) scale = 1.2f;
         if (scale != 1f) scene.scaleSceneView(scale);
         scene.configureBasePlate(0, 0, size);
         scene.showBasePlate();
@@ -25,7 +27,7 @@ final class PonderScenes {
         // Reveal the interior before covering it. Keep the last reveal open to taller variants.
         for (int y = 1; y < layers; y++) {
             scene.world().showSection(util.select().layer(y), Direction.DOWN);
-            scene.idle(10);
+            scene.idle(layers > 6 ? 6 : 10);
         }
         scene.world().showSection(util.select().layersFrom(layers), Direction.DOWN);
         scene.idle(20);
@@ -59,6 +61,18 @@ final class PonderScenes {
                 util.select().position(x, y, z), 70);
     }
 
+
+    // A short moving pulse shows direction even when the endpoints share a colour.
+    static void flow(SceneBuilder scene, SceneBuildingUtil util, int x, int y, int z, int tx, int ty, int tz) {
+        var start = util.vector().centerOf(x, y, z);
+        var end = util.vector().centerOf(tx, ty, tz);
+        for (int step = 0; step < 10; step++) {
+            scene.overlay().showLine(PonderPalette.BLUE, start.lerp(end, step / 10.0),
+                    start.lerp(end, (step + 1) / 10.0), 8);
+            scene.idle(2);
+        }
+        scene.overlay().showOutline(PonderPalette.GREEN, "arrival", util.select().position(tx, ty, tz), 35);
+    }
 
     static ItemStack material(String metal, String form) {
         for (var group : java.util.List.of(ItemRegister.MATERIAL_ITEMS, ItemRegister.ROLLED_METALS)) {

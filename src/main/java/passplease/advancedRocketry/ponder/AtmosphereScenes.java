@@ -25,6 +25,11 @@ final class AtmosphereScenes {
         PonderScenes.say(scene, "A sealed cabin in vacuum has an oxygen vent set into one wall.");
         PonderScenes.item(scene, util.vector().centerOf(4, 2, 6), PonderScenes.bucket("oxygen"), 65);
         PonderScenes.say(scene, "Give the vent power and oxygen, enable it, then let it finish checking the space.");
+        for (int z = 5; z >= 3; z--) {
+            scene.effects().emitParticles(util.vector().centerOf(4, 2, z),
+                    scene.effects().simpleParticleEmitter(ParticleTypes.CLOUD, util.vector().of(0, 0, -.04)), .5f, 12);
+            scene.idle(10);
+        }
         scene.overlay().showOutline(PonderPalette.GREEN, "air", util.select().fromTo(3, 2, 3, 5, 2, 5), 80);
         PonderScenes.say(scene, "The highlighted interior air cells stay breathable while the vent is working.");
         PonderScenes.focus(scene, util, 4, 2, 6);
@@ -37,6 +42,8 @@ final class AtmosphereScenes {
         PonderScenes.start(scene, util, "oxygenvent_leak", "Finding a leak in the cabin", 9, 1f, 3);
         PonderScenes.say(scene, "Start from the same powered cabin with plenty of oxygen.");
         scene.world().destroyBlock(util.grid().at(3, 2, 2));
+        scene.effects().emitParticles(util.vector().centerOf(3, 2, 2),
+                scene.effects().simpleParticleEmitter(ParticleTypes.CLOUD, util.vector().of(0, 0, -.16)), .7f, 55);
         scene.overlay().showOutline(PonderPalette.RED, "leak", util.select().position(3, 2, 2), 70);
         PonderScenes.say(scene, "This wall touches the cabin air. Removing it opens a path to vacuum.");
         scene.world().setBlock(util.grid().at(3, 2, 2), Blocks.IRON_BLOCK.defaultBlockState(), false);
@@ -92,8 +99,14 @@ final class AtmosphereScenes {
     static void airlockdoor(SceneBuilder scene, SceneBuildingUtil util) {
         PonderScenes.start(scene, util, "airlockdoor", "How the airlock door seals when turned", 7, 1f, 4);
         PonderScenes.say(scene, "A complete two-block airlock door is mounted in a straight wall.");
-        setDoorOpen(scene, util, true);
+        scene.overlay().showOutline(PonderPalette.GREEN, "frame",
+                util.select().fromTo(2, 1, 3, 2, 2, 3).add(util.select().fromTo(4, 1, 3, 4, 2, 3)), 80);
         PonderScenes.say(scene, "When closed, the seal checks the wall blocks on the door's left and right.");
+        PonderScenes.rightClick(scene, util, 3, 1, 3, null, 30);
+        scene.idle(12);
+        setDoorOpen(scene, util, true);
+        scene.overlay().showOutline(PonderPalette.RED, "gaps",
+                util.select().fromTo(3, 1, 2, 3, 2, 2).add(util.select().fromTo(3, 1, 4, 3, 2, 4)), 90);
         PonderScenes.say(scene, "Opened, the check moves to the front and back; corner walls and offset frames differ.");
         scene.markAsFinished();
     }
@@ -126,7 +139,9 @@ final class AtmosphereScenes {
     // P021
     static void oxygencharger(SceneBuilder scene, SceneBuildingUtil util) {
         PonderScenes.start(scene, util, "oxygencharger", "Charging a suit on the pad", 7);
-        PonderScenes.say(scene, "Fill the charging pad with oxygen before using it to refill a suit.");
+        PonderScenes.item(scene, util.vector().centerOf(3, 1, 3),
+                new net.minecraft.world.item.ItemStack(ItemRegister.PRESSURE_TANK.get()), 85);
+        PonderScenes.say(scene, "At the suit workstation, fit an empty pressure tank into one of the chestplate’s first two slots.", 100);
         PonderScenes.item(scene, util.vector().centerOf(3, 1, 3),
                 new net.minecraft.world.item.ItemStack(ItemRegister.SPACE_CHESTPLATE.get()), 65);
         PonderScenes.say(scene, "Supply oxygen to the pad first, then stand on it wearing chargeable equipment.");

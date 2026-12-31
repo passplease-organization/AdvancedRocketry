@@ -90,3 +90,9 @@ Each successful upload independently triggers its own description sync. To sync 
 现有令牌还需允许编辑项目介绍，Modrinth 需要 `PROJECT_WRITE`。同步失败时选择 **Re-run failed jobs**，已成功上传的 Jar 无需重传。
 
 Existing tokens also need permission to edit project descriptions, including `PROJECT_WRITE` on Modrinth. Choose **Re-run failed jobs** to retry failed syncs without repeating successful Jar uploads.
+
+## 单独补发 CurseForge / Retry CurseForge
+
+旧标签上的工作流会继续运行旧脚本。请在 Actions 选择 **单独补发 CurseForge / Retry CurseForge**，使用 `1.21.1` 分支，输入 GitHub 发布页对应的数字 Release ID。可通过 `gh api repos/{owner}/{repo}/releases/tags/beta --jq .id` 查询。此任务只补发明确指定版本的 JAR，校验 GitHub 附件的 SHA-256，不重新构建，不调用 Modrinth。补发成功后可另行同步介绍。若旧脚本未留下文件 ID，请先确认作者后台没有相同文件。
+
+For a release created with an older workflow, run **Retry CurseForge** on `1.21.1` with the numeric GitHub release ID. Resolve it with `gh api repos/{owner}/{repo}/releases/tags/beta --jq .id`. The job verifies the published JAR against its GitHub SHA-256 digest and uploads only explicitly versioned builds. It skips rebuilding and Modrinth. Sync the description separately if needed. Check the author dashboard for duplicates if the old workflow left no file ID.

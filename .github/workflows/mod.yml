@@ -61,23 +61,45 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/version.mjs
       - uses: actions/setup-java@v5
+        id: java
         with:
           distribution: temurin
           java-version: '21'
           cache: gradle
+      # setup-java covers ~/.gradle. NeoGradle also stores downloads and generated artifacts in the checkout.
+      - name: 恢复 NeoGradle 项目缓存 / Restore NeoGradle project cache
+        id: neogradle
+        uses: actions/cache/restore@v6
+        with:
+          path: &neogradle_paths |
+            .gradle/caches/minecraft
+            .gradle/configuration/neoForm
+            .gradle/repositories/ng_dummy_ng
+            build/neoForm
+          key: neogradle-v1-${{ runner.os }}-${{ runner.arch }}-jdk21-${{ hashFiles('build.gradle', 'settings.gradle', 'gradle.properties', 'gradle/wrapper/gradle-wrapper.properties', 'gradle/*.versions.toml', 'src/main/resources/META-INF/accesstransformer.cfg') }}
+      - name: 缓存命中情况 / Cache hits
+        run: |
+          echo "Gradle cache hit = ${{ steps.java.outputs.cache-hit || 'false' }}"
+          echo "NeoGradle project cache hit = ${{ steps.neogradle.outputs.cache-hit || 'false' }}"
       - name: 构建并校验模板 / Build and verify templates
         env:
           MOD_VERSION: ${{ steps.plan.outputs.version }}
         run: |
           chmod +x gradlew
-          ./gradlew "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G build
+          ./gradlew --build-cache "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G build
+      - name: 保存 NeoGradle 项目缓存 / Save NeoGradle project cache
+        if: github.ref == 'refs/heads/1.21.1' && steps.neogradle.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: *neogradle_paths
+          key: ${{ steps.neogradle.outputs.cache-primary-key }}
       - name: 全量 GameTest / Run all GameTests
         env:
           MOD_VERSION: ${{ steps.plan.outputs.version }}
         shell: bash
         run: |
           set -eo pipefail
-          ./gradlew "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
+          ./gradlew --build-cache "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
           grep -Eq 'All [1-9][0-9]* required tests passed' gametest.log
       - name: 汇总 GameTest 失败原因 / Summarize GameTest failures
         if: failure() && hashFiles('gametest.log') != ''
@@ -201,7 +223,7 @@ jobs:
   curseforge:
     needs: [check, github-release]
     if: needs.check.outputs.external == 'true'
-    concurrency: publish-curseforge-${{ needs.check.outputs.version }}
+    concurrency: publish-curseforge
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

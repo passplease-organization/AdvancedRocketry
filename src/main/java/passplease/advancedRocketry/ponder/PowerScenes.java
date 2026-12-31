@@ -3,6 +3,7 @@ package passplease.advancedRocketry.ponder;
 import net.createmod.ponder.api.PonderPalette;
 import net.createmod.ponder.api.scene.SceneBuilder;
 import net.createmod.ponder.api.scene.SceneBuildingUtil;
+import net.minecraft.core.Direction;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 import passplease.advancedRocketry.block.BlockRegister;
@@ -28,9 +29,21 @@ final class PowerScenes {
 
     // P069
     static void solararray(SceneBuilder scene, SceneBuildingUtil util) {
-        PonderScenes.start(scene, util, "solararray", "Counting effective array panels", 26, 0.4f, 1);
+        scene.title("solararray", "Counting effective array panels");
+        scene.configureBasePlate(0, 0, 26);
+        scene.scaleSceneView(0.5f);
+        // Keep the camera centered on the original schematic, but frame the three-wide array.
+        scene.world().showSection(util.select().fromTo(8, 0, 0, 16, 0, 25), Direction.UP);
+        scene.idle(10);
+        scene.world().showSection(util.select().fromTo(11, 1, 2, 13, 1, 2), Direction.DOWN);
+        scene.idle(15);
         PonderScenes.focus(scene, util, 12, 1, 2);
         PonderScenes.say(scene, "Extend the panels behind the controller. Only panels within the formed array count.");
+        for (int z = 3; z <= 23; z += 3) {
+            scene.world().showSection(util.select().fromTo(11, 1, z, 13, 1, z + 2), Direction.DOWN);
+            scene.idle(6);
+        }
+        scene.idle(12);
         scene.overlay().showOutline(PonderPalette.GREEN, "array", util.select().fromTo(11, 1, 3, 13, 1, 23), 70);
         PonderScenes.say(scene, "Extend the panels in a valid layout, enable the controller and keep sunlight unobstructed.");
         PonderScenes.say(scene, "If output is low, check how many panels were detected and whether they have sunlight.");

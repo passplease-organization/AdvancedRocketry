@@ -129,6 +129,9 @@ final class ScienceScenes {
         PonderScenes.say(scene, "Pair the network, set the source to send and the target to receive, then enable both.");
         PonderScenes.item(scene, util.vector().centerOf(6, 1, 5),
                 new net.minecraft.world.item.ItemStack(ItemRegister.DATA_UNIT.get()), 55);
+        PonderScenes.flow(scene, util, 2, 1, 5, 2, 1, 4);
+        PonderScenes.flow(scene, util, 2, 1, 4, 6, 1, 4);
+        PonderScenes.flow(scene, util, 6, 1, 4, 6, 1, 5);
         PonderScenes.say(scene, "The sender draws data from its rear port. The receiver delivers it through its own rear port.");
         var linker = new net.minecraft.world.item.ItemStack(ItemRegister.LINKER.get());
         PonderScenes.rightClick(scene, util, 2, 1, 4, linker, 35);
@@ -153,7 +156,7 @@ final class ScienceScenes {
 
     // P066
     static void terraformer(SceneBuilder scene, SceneBuildingUtil util) {
-        PonderScenes.start(scene, util, "terraformer", "Adjusting planetary atmosphere", 21, 0.45f, 6);
+        PonderScenes.start(scene, util, "terraformer", "Adjusting planetary atmosphere", 21, 0.45f, 12);
         PonderScenes.say(scene, "Choose a planet that allows terraforming, power the structure and prepare a changer satellite chip.");
         PonderScenes.item(scene, util.vector().centerOf(10, 5, 9),
                 new net.minecraft.world.item.ItemStack(ItemRegister.SATELLITE_CHIP.get()), 35);

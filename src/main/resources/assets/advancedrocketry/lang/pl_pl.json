@@ -1,6 +1,8 @@
 // 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
 // 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
 {
+  "advancedrocketry.ponder.tag.first_flight": "Pierwszy lot na Księżyc", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Zacznij od rudy aluminium. Naucz się wytwarzać energię i paliwo, składać rakietę, uzupełniać tlen i wsiadać na pokład.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Przetwórstwo przemysłowe", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Przetwarzaj metale, walcuj płyty i zamieniaj wafery w obwody.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Płyny i materiały pędne", // AI翻译
@@ -19,6 +21,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Odkrywaj ciała niebieskie, wyznaczaj cele i przenoś swoją stację skokiem warp.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satelity i badania", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Zbieraj i przesyłaj dane badawcze, obsługuj satelity, wydobywaj z orbity i terraformuj planety.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Narzędzia", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Planuj budowę, łącz urządzenia, sprawdzaj szczelność i badaj planety.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Urządzenia do połączenia", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Połącz instalacje z rakietą, montownią lub lądowiskiem. Sparuj radiostacje ze sobą, a działo odbiorcze połącz z nadawczym.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Maszyny wymagające zasilania", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Pojedyncze bloki przyjmują FE z każdej strony. W konstrukcji wieloblokowej użyj wejścia energii.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Wytwarzanie energii", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Zasilaj bazę światłem słonecznym, satelitami lub czarną dziurą.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Prasowanie pierwszej płyty", // AI翻译
@@ -103,7 +111,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Wsuń komponent pasujący do danej części ciała, a następnie wyjmij skafander.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Włóż skafander z powrotem: komponenty zostają, a niepasująca część nie ma slotu.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Ładowanie skafandra na platformie", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Napełnij platformę ładującą tlenem, zanim użyjesz jej do uzupełnienia skafandra.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Na stanowisku skafandrów włóż pusty zbiornik ciśnieniowy do jednego z dwóch pierwszych gniazd napierśnika.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Najpierw doprowadź tlen do platformy, a potem stań na niej w ładowalnym ekwipunku.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "Zapas platformy maleje, a tlen w skafandrze rośnie; zejdź, gdy będzie pełny.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Rozszerzanie pola siłowego", // AI翻译

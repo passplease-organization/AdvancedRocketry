@@ -65,6 +65,33 @@ function required(env, key) {
   return env[key].trim();
 }
 
+async function errorDetails(response, url, options) {
+  const endpoint = new URL(url);
+  const parts = [options.method ?? 'GET', endpoint.pathname, response.headers.get('content-type') ?? 'unknown content type'];
+  for (const key of ['cf-ray', 'x-request-id', 'x-correlation-id']) {
+    const value = response.headers.get(key);
+    if (value) parts.push(key + '=' + value);
+  }
+  const raw = await response.text().catch(() => '[unreadable response]');
+  let reason = raw;
+  try {
+    reason = JSON.stringify(JSON.parse(raw), (key, value) =>
+      /token|authorization|password|secret|cookie|api[-_]?key/i.test(key) ? '[redacted]' : value);
+  } catch {
+    reason = raw.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' ');
+  }
+  parts.push('Response: ' + (reason.trim() || '[empty body]'));
+  let text = parts.join(' | ');
+  for (const key of ['Authorization', 'X-Api-Token']) {
+    const value = options.headers?.[key]?.replace(/^Bearer /i, '');
+    if (value) {
+      for (const secret of [value, encodeURIComponent(value), JSON.stringify(value).slice(1,-1)])
+        text = text.replaceAll(secret, '[redacted]');
+    }
+  }
+  return text.replace(/[\x00-\x1f\x7f]+/g, ' ').replace(/\s+/g, ' ').slice(0, 2400);
+}
+
 async function request(url, options, parseJson = false) {
   const response = await fetch(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(120000) });
   if (!response.ok) {
@@ -76,19 +103,11 @@ async function request(url, options, parseJson = false) {
       details.push('Check the author API token, numeric project ID and project upload permissions');
     if (response.headers.get('cf-mitigated') === 'challenge') details.push('Cloudflare challenge');
     else if (response.headers.get('content-type')?.includes('text/html')) details.push('HTML response, check gateway restrictions');
-    if (response.status === 400) {
-      const payload = await response.json().catch(() => null);
-      let reason = payload?.errorMessage ?? payload?.message ?? payload?.description ?? payload?.error;
-      if (typeof reason === 'string') {
-        for (const key of ['Authorization', 'X-Api-Token']) {
-          const secret = options.headers?.[key];
-          if (secret) reason = reason.replaceAll(secret, '[redacted]');
-        }
-        details.push(reason.replace(/[\r\n]+/g, ' ').slice(0, 400));
-      }
-      details.push('Endpoint ' + new URL(url).pathname);
-    }
-    throw new Error(details.join(' | '));
+    if (host === 'minecraft.curseforge.com' || response.status === 400)
+      details.push(await errorDetails(response, url, options));
+    const error = new Error(details.join(' | '));
+    error.challenge = response.headers.get('cf-mitigated') === 'challenge';
+    throw error;
   }
   if (parseJson) return response.json();
 }
@@ -244,8 +263,13 @@ async function publishCurseForge(env, agent, info, changelog, file, digest, gh, 
   if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
   const headers = { 'X-Api-Token': required(env, 'CURSEFORGE_TOKEN'), 'User-Agent': agent };
   const api = 'https://minecraft.curseforge.com/api';
-  const versions = await request(api + '/game/versions', { headers }, true);
-  const gameVersions = [info.mc, 'NeoForge'].map(name => {
+  const names = [info.mc, 'NeoForge'];
+  const versions = await request(api + '/game/versions', { headers }, true).catch(error => {
+    if (!error.challenge) throw error;
+    console.warn('CurseForge version lookup received a Cloudflare challenge. Using gameVersionNames.');
+    return null;
+  });
+  const gameVersions = versions && names.map(name => {
     const match = versions.find(v => v.name.toLowerCase() === name.toLowerCase());
     if (!Number.isInteger(match?.id)) throw new Error('Unknown CurseForge game version ' + name);
     return match.id;
@@ -267,11 +291,16 @@ async function publishCurseForge(env, agent, info, changelog, file, digest, gh, 
   const form = new FormData();
   form.append('metadata', JSON.stringify({
     fileID, displayName: info.title, changelog, changelogType: 'markdown',
-    gameVersions, releaseType: info.channel,
+    ...(gameVersions ? { gameVersions } : { gameVersionNames: names }), releaseType: info.channel,
     relations: { projects: recommended.map(mod => ({ slug: mod.slug, projectID: mod.cf, type: 'optionalDependency' })) }
   }));
   if (!fileID) form.append('file', file, previousBuild
     ? info.filename.replace(/\.jar$/, '-' + digest.slice(7,19) + '.jar') : info.filename);
+  const { changelog: notes, ...metadata } = JSON.parse(form.get('metadata'));
+  console.log('CurseForge request', JSON.stringify({
+    operation: fileID ? 'update-file' : 'upload-file', project, metadata,
+    changelogBytes: Buffer.byteLength(notes), filename: form.get('file')?.name, bytes: file.size, digest
+  }));
   const result = await request(api + '/projects/' + project + (fileID ? '/update-file' : '/upload-file'),
     { method: 'POST', headers, body: form }, !fileID);
   if (!fileID) {
@@ -281,6 +310,39 @@ async function publishCurseForge(env, agent, info, changelog, file, digest, gh, 
     const latest = await gh('/' + live.id);
     await gh('/' + live.id, 'PATCH', { body: latest.body + '\n\n' + receipt });
   }
+}
+
+function githubReleases(env) {
+  const repo = required(env, 'GITHUB_REPOSITORY');
+  const api = 'https://api.github.com/repos/' + repo + '/releases';
+  const headers = { Authorization: 'Bearer ' + required(env, 'GH_TOKEN'), 'User-Agent': repo + ' (GitHub Actions)' };
+  return (suffix, method = 'GET', payload) => request(api + suffix, {
+    headers: { ...headers, 'Content-Type': 'application/json' }, method, body: JSON.stringify(payload)
+  }, true);
+}
+
+export async function retryCurseForge(env, properties) {
+  const id = required(env, 'RELEASE_ID');
+  if (!/^[1-9]\d*$/.test(id)) throw new Error('Expected a numeric GitHub release ID');
+  const gh = githubReleases(env);
+  const live = await gh('/' + id);
+  const jars = live.assets.filter(a => a.name.endsWith('.jar') && a.state === 'uploaded');
+  if (live.draft || String(live.id) !== id || jars.length !== 1 || !live.body?.includes(start))
+    throw new Error('Expected a published release with one tested JAR');
+  const asset = jars[0];
+  const version = asset.name.match(/^advancedrocketry-(\d+(?:\.\d+){1,3}(?:[-+][a-zA-Z0-9.+-]+)?)\.jar$/)?.[1];
+  if (!version) throw new Error('Only explicitly versioned Advanced Rocketry JARs can be published externally');
+  const info = modInfo(properties, version, live.prerelease ? 'beta' : 'release');
+  if (asset.name !== info.filename || !asset.digest?.startsWith('sha256:'))
+    throw new Error('Cannot verify release JAR');
+  const download = await fetch(asset.browser_download_url, { signal: AbortSignal.timeout(120000) });
+  if (!download.ok) throw new Error('GitHub JAR download returned HTTP ' + download.status);
+  const bytes = Buffer.from(await download.arrayBuffer());
+  const digest = 'sha256:' + createHash('sha256').update(bytes).digest('hex');
+  if (asset.digest !== digest) throw new Error('GitHub JAR digest mismatch');
+  const changelog = live.body.replace(receiptPattern, '').replace(start, '').replace(end, '').trim();
+  await publishCurseForge(env, env.GITHUB_REPOSITORY + ' (GitHub Actions)', info, changelog,
+    new Blob([bytes], { type: 'application/java-archive' }), digest, gh, live);
 }
 
 export async function publish(platform, env, event, properties, readJar, gitApi) {
@@ -293,12 +355,8 @@ export async function publish(platform, env, event, properties, readJar, gitApi)
   if (!explicit && platform !== 'github') throw new Error('Unnumbered betas are GitHub-only');
   const info = modInfo(properties, version, explicit?.channel ?? 'beta');
   const repo = required(env, 'GITHUB_REPOSITORY');
-  const api = 'https://api.github.com/repos/' + repo + '/releases';
   const agent = repo + ' (GitHub Actions)';
-  const headers = { Authorization: 'Bearer ' + required(env, 'GH_TOKEN'), 'User-Agent': agent };
-  const gh = (suffix, method = 'GET', payload) => request(api + suffix, {
-    headers: { ...headers, 'Content-Type': 'application/json' }, method, body: JSON.stringify(payload)
-  }, true);
+  const gh = githubReleases(env);
   const path = '/' + release.id;
   const live = await gh(path);
   const alreadyUpdated = live.name === info.title && live.body?.includes(start) && live.body.includes(end);
@@ -333,6 +391,7 @@ export async function publish(platform, env, event, properties, readJar, gitApi)
     if (!asset) {
       const url = new URL('https://uploads.github.com/repos/' + repo + '/releases' + path + '/assets');
       url.searchParams.set('name', info.filename);
+      const headers = { Authorization: 'Bearer ' + required(env, 'GH_TOKEN'), 'User-Agent': agent };
       await request(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/java-archive' }, body: bytes });
     }
     const stable = info.channel === 'release';
@@ -349,7 +408,9 @@ export async function publish(platform, env, event, properties, readJar, gitApi)
   throw new Error('Unknown release destination');
 }
 
-if (import.meta.main && process.argv[3] === '--description') {
+if (import.meta.main && process.argv[2] === 'curseforge' && process.argv[3] === '--retry') {
+  await retryCurseForge(process.env, readFileSync('gradle.properties', 'utf8'));
+} else if (import.meta.main && process.argv[3] === '--description') {
   await syncDescription(process.argv[2], process.env, readFileSync('MOD_DESCRIPTION.md', 'utf8'));
 } else if (import.meta.main) {
   const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));

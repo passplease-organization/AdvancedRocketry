@@ -94,6 +94,11 @@ final class SceneCheck {
                 byComponent.computeIfAbsent(item, key -> new ArrayList<>()).add(board.getSchematicLocation());
             }
             var isCreate = create;
+            requireLessons(byComponent, ItemRegister.PROJECTOR.getId(), "holoprojector",
+                    create ? "holoprojector_create" : "holoprojector_manual",
+                    create ? "holoprojector_print" : "holoprojector_repair");
+            if (scripts.containsKey(create ? "holoprojector_repair" : "holoprojector_print"))
+                throw new IllegalStateException("Wrong projector follow-up for create=" + create);
             if (scripts.containsKey("holoprojector_create") != isCreate
                     || scripts.containsKey("holoprojector_manual") == isCreate || !scripts.containsKey("holoprojector"))
                 throw new IllegalStateException("Unexpected projector branch for create=" + isCreate + ": " + scripts.keySet());
@@ -104,6 +109,26 @@ final class SceneCheck {
             for (var topic : List.of("stations", "payloads", "rockets"))
                 requireMember(tags, rl(topic), container, true);
             checkAluminumMainline(byComponent, tags);
+            requireLessons(byComponent, ItemRegister.BIOME_CHANGER_REMOTE.getId(), "biomechanger", "biomechanger_apply");
+            requireLessons(byComponent, ItemRegister.ORE_SCANNER_TOOL.getId(), "orescanner", "orescanner_scan");
+            requireLessons(byComponent, BlockRegister.FUELING_STATION.getId(), "fuelingstation", "fuelingstation_checks");
+            requireLessons(byComponent, ItemRegister.LINKER.getId(), "linker", "linker_fixed");
+            var flight = rl("first_flight");
+            for (var item : List.of(BlockRegister.PLATE_PRESS.getId(), ItemRegister.PROJECTOR.getId(),
+                    BlockRegister.SOLAR_GENERATOR.getId(), BlockRegister.ELECTROLYSER.getId(),
+                    BlockRegister.CHEMICAL_REACTOR.getId(), BlockRegister.ROCKET_BUILDER.getId(),
+                    BlockRegister.ROCKET_MOTOR.getId(), BlockRegister.GUIDANCE_COMPUTER.getId(),
+                    ItemRegister.LINKER.getId(), BlockRegister.FUELING_STATION.getId(),
+                    BlockRegister.SUIT_WORKSTATION.getId(), BlockRegister.OXYGEN_CHARGER.getId(), BlockRegister.SEAT.getId()))
+                requireMember(tags, flight, item, true);
+            for (var part : List.of(BlockRegister.LAUNCHPAD.getId(), BlockRegister.STRUCTURE_TOWER.getId())) {
+                requireMember(tags, linkable, part, false);
+                requireMember(tags, requiresPower, part, false);
+                requireLessons(byComponent, part, "rocketbuilder_scan");
+            }
+            requireLessons(byComponent, ItemRegister.SPACE_CHESTPLATE.getId(), "suitworkstation", "oxygencharger");
+            requireLessons(byComponent, ItemRegister.SATELLITE_CHIP.getId(), "satellitebuilder_identity", "satellitecontrolcenter");
+            requireLessons(byComponent, ItemRegister.ASTEROID_CHIP.getId(), "observatory_asteroid", "planetanalyser", "drill");
             var queue = new ArrayDeque<ResourceLocation>();
             queue.add(items.iterator().next());
             while (!queue.isEmpty()) {
@@ -129,6 +154,7 @@ final class SceneCheck {
         var ores = List.of(BlockRegister.MATERIAL_BLOCKS.get("aluminum_ore").getId(),
                 BlockRegister.MATERIAL_BLOCKS.get("deepslate_aluminum_ore").getId());
         for (var ore : ores) {
+            requireMember(tags, rl("first_flight"), ore, true);
             requireMember(tags, industry, ore, true);
             requireMember(tags, rockets, ore, true);
             requireMember(tags, stations, ore, true);
@@ -147,6 +173,13 @@ final class SceneCheck {
                     throw new IllegalStateException("Aluminum mainline unexpectedly registered on " + entry.getKey());
             }
         }
+    }
+
+    private static void requireLessons(Map<ResourceLocation, List<ResourceLocation>> byComponent,
+                                       ResourceLocation item, String... expected) {
+        var lessons = byComponent.getOrDefault(item, List.of()).stream().map(ResourceLocation::getPath).toList();
+        if (!lessons.containsAll(List.of(expected)) || new HashSet<>(lessons).size() != lessons.size())
+            throw new IllegalStateException("Missing or duplicate Ponder lessons for " + item + ": " + lessons);
     }
 
     private static void requireMember(PonderTagRegistry tags, ResourceLocation tag, ResourceLocation item, boolean expected) {

@@ -18,7 +18,7 @@ final class PonderStructureBuilder {
 
     PonderStructureBuilder basePlate(int side) {
         if (side < 1) throw new IllegalArgumentException("Empty base plate");
-        return fill(BlockPos.ZERO, new BlockPos(side - 1, 0, side - 1), Blocks.SMOOTH_STONE);
+        return fill(BlockPos.ZERO, new BlockPos(side - 1, 0, side - 1), Blocks.SNOW_BLOCK);
     }
 
     PonderStructureBuilder block(int x, int y, int z, Block block) {

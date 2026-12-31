@@ -354,6 +354,8 @@
   "fluid.advancedrocketry.rocket_fuel": "Carburant de fusée",
   "death.attack.advancedrocketry.vacuum": "Accident de décompression",
   "death.attack.advancedrocketry.vacuum.player": "Est mort dans un accident de décompression",
+  "advancedrocketry.ponder.tag.first_flight": "Premier vol vers la Lune", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Commencez par le minerai d’aluminium. Apprenez à produire de l’énergie et du carburant, à assembler la fusée, à faire le plein d’oxygène et à embarquer.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Traitement industriel", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Transformez les métaux, laminez des plaques et transformez des galettes en circuits.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Fluides et propergols", // AI翻译
@@ -372,6 +374,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Découvrez les corps célestes, définissez des destinations et faites sauter votre station en distorsion.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satellites et recherche", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Collectez et transmettez la recherche, exploitez des satellites, minez depuis l'orbite et terraformez des planètes.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Outils", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Planifiez vos constructions, reliez les appareils, vérifiez l’étanchéité et explorez les planètes.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Appareils à relier", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Reliez les installations aux fusées, aux assembleurs ou aux plateformes d’atterrissage. Associez les émetteurs-récepteurs entre eux et reliez le canon récepteur au canon émetteur.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Machines à alimenter", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Un bloc seul accepte les FE sur toutes ses faces. Pour une structure multibloc, utilisez le port d’entrée d’énergie.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Production d'énergie", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Alimentez votre base avec la lumière du soleil, des satellites ou un trou noir.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Presser votre première plaque", // AI翻译
@@ -456,7 +464,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Insérez un composant compatible avec cette partie du corps, puis retirez la combinaison.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Remettez la combinaison : les composants restent, tandis qu'une pièce incompatible n'a pas d'emplacement.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Recharger une combinaison sur la plateforme", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Remplissez la plateforme de recharge en oxygène avant de l'utiliser pour recharger une combinaison.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "À l’établi de combinaison, placez un réservoir sous pression vide dans l’un des deux premiers emplacements du plastron.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Fournissez d'abord de l'oxygène à la plateforme, puis tenez-vous dessus avec un équipement rechargeable.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "La réserve de la plateforme baisse pendant que l'oxygène de la combinaison monte ; descendez une fois plein.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Étendre le champ de force", // AI翻译

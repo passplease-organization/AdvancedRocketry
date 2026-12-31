@@ -597,6 +597,8 @@
   "death.attack.advancedrocketry.heat.player": "%1$s kuoli ylikuumenemiseen",
   "death.attack.advancedrocketry.oxygen_toxicity": "%1$s kuoli happimyrkytykseen",
   "death.attack.advancedrocketry.oxygen_toxicity.player": "%1$s kuoli happimyrkytykseen",
+  "advancedrocketry.ponder.tag.first_flight": "Ensimmäinen kuulento", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "Aloita alumiinimalmista. Opettele tuottamaan sähköä ja polttoainetta, kokoamaan raketti, täyttämään happisäiliö ja nousemaan kyytiin.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "Teollinen käsittely", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "Käsittele metalleja, valssaa levyjä ja muuta kiekot piireiksi.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "Nesteet ja ajoaineet", // AI翻译
@@ -615,6 +617,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "Löydä taivaankappaleita, aseta kohteet ja siirrä asemasi hyperavaruushypyllä.", // AI翻译
   "advancedrocketry.ponder.tag.research": "Satelliitit ja tutkimus", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "Kerää ja lähetä tutkimustietoa, käytä satelliitteja, louhi radalta ja terraformoi planeettoja.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "Työkalut", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "Suunnittele rakennelmia, yhdistä laitteita, tarkista tiiviys ja tutki planeettoja.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "Yhdistettävät laitteet", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "Yhdistä laitteet raketteihin, kokoajiin tai laskeutumisalustoihin. Parita radiolaitteet keskenään ja yhdistä raidetykin vastaanotin lähettimeen.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "Sähköä tarvitsevat koneet", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "Yksittäinen palikka ottaa FE-energiaa miltä tahansa sivulta. Käytä monipalikkarakenteen energiatuloa.", // AI翻译
   "advancedrocketry.ponder.tag.power": "Energiantuotanto", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "Virtasyötä tukikohtasi auringonvalolla, satelliiteilla tai mustalla aukolla.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "Ensimmäisen levyn puristaminen", // AI翻译
@@ -699,7 +707,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "Aseta kyseiselle kehonosalle sopiva komponentti ja ota puku sitten pois.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "Laita puku takaisin: komponentit säilyvät, kun taas yhteensopimattomalle osalle ei ole paikkaa.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "Puvun lataaminen alustalla", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "Täytä latausalusta hapella ennen kuin käytät sitä puvun täyttämiseen.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "Aseta pukutyöpisteellä tyhjä painesäiliö rintapanssarin jompaankumpaan ensimmäiseen paikkaan.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "Syötä alustalle ensin happea ja seiso sitten sen päällä ladattavaa varustetta käyttäen.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "Alustan varasto laskee, kun puvun happi nousee; astu pois, kun se on täynnä.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "Voimakentän laajentaminen", // AI翻译

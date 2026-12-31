@@ -1,6 +1,8 @@
 // 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
 // 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
 {
+  "advancedrocketry.ponder.tag.first_flight": "첫 달 탐사", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "알루미늄 광석에서 전체 과정을 살펴보고 발전, 연료 생산, 로켓 조립, 산소 충전, 탑승을 차례로 배워 보세요.", // AI翻译
   "advancedrocketry.ponder.tag.industry": "산업 가공", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "금속을 가공하고 판을 압연하며 웨이퍼를 회로로 바꿉니다.", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "유체 및 추진제", // AI翻译
@@ -19,6 +21,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "천체를 발견하고 목적지를 설정하며 정거장을 워프시키세요.", // AI翻译
   "advancedrocketry.ponder.tag.research": "위성과 연구", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "연구를 수집·전송하고 위성을 운영하며 궤도에서 채굴하고 행성을 테라포밍합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "도구", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "건설을 계획하고 장비를 연결하며 기밀 상태를 점검하고 행성을 탐사합니다.", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "연결 가능한 장치", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "시설을 로켓, 조립기 또는 착륙장에 연결하세요. 무선 송수신기는 서로 연결하고 레일건은 수신기에서 송신기로 연결하세요.", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "전력이 필요한 기계", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "단일 블록은 어느 면에서나 FE를 받습니다. 멀티블록 구조물은 에너지 입력 포트를 사용하세요.", // AI翻译
   "advancedrocketry.ponder.tag.power": "전력 생산", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "태양광, 위성 또는 블랙홀로 기지에 전력을 공급하세요.", // AI翻译
   "advancedrocketry.ponder.platepress.header": "첫 판 압착하기", // AI翻译
@@ -103,7 +111,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "해당 부위와 호환되는 부품을 넣은 뒤 우주복을 다시 꺼내세요.", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "우주복을 다시 넣으면 부품은 남아 있고, 호환되지 않는 부위에는 슬롯이 없습니다.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "패드에서 우주복 충전하기", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "우주복을 채우기 전에 충전 패드에 산소를 채우세요.", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "우주복 작업대에서 흉갑의 첫 번째 또는 두 번째 슬롯에 빈 압력 탱크를 장착하세요.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "먼저 패드에 산소를 공급한 다음 충전 가능한 장비를 착용하고 그 위에 서세요.", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "패드의 예비량은 줄고 우주복의 산소는 늘어납니다. 가득 차면 내리세요.", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "역장 확장하기", // AI翻译

@@ -1,6 +1,8 @@
 // 本文件全部条目均由 AI 对照 en_us.json 逐条翻译生成，键序与 en_us.json 一致。
 // 行尾标注 // AI翻译；注释仅用于维护说明，不影响游戏加载。
 {
+  "advancedrocketry.ponder.tag.first_flight": "首次登月", // AI翻译
+  "advancedrocketry.ponder.tag.first_flight.description": "先看鋁礦石的兩章總覽，再依序學習供電、製造燃料、組裝火箭、補氧與登乘。", // AI翻译
   "advancedrocketry.ponder.tag.industry": "工業加工", // AI翻译
   "advancedrocketry.ponder.tag.industry.description": "加工金屬、壓延板材，並將晶圓製成電路。", // AI翻译
   "advancedrocketry.ponder.tag.propellants": "流體與推進劑", // AI翻译
@@ -19,6 +21,12 @@
   "advancedrocketry.ponder.tag.navigation.description": "發現天體、設定目的地，並讓太空站進行躍遷。", // AI翻译
   "advancedrocketry.ponder.tag.research": "衛星與研究", // AI翻译
   "advancedrocketry.ponder.tag.research.description": "收集並傳輸研究資料、操作衛星、從軌道採礦並改造行星環境。", // AI翻译
+  "advancedrocketry.ponder.tag.tools": "工具", // AI翻译
+  "advancedrocketry.ponder.tag.tools.description": "用投影儀搭建機器、配對設備、檢查氣密並勘探行星。", // AI翻译
+  "advancedrocketry.ponder.tag.linkable": "可用連接器配對的設備", // AI翻译
+  "advancedrocketry.ponder.tag.linkable.description": "將設施連到火箭、組裝機或降落點。無線收發器互連，軌道炮從接收端連到發射端。", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power": "需要供電的機器", // AI翻译
+  "advancedrocketry.ponder.tag.requires_power.description": "單方塊任一面皆可接入 FE，多方塊結構請接能源輸入口。", // AI翻译
   "advancedrocketry.ponder.tag.power": "發電", // AI翻译
   "advancedrocketry.ponder.tag.power.description": "利用陽光、衛星或黑洞為基地供電。", // AI翻译
   "advancedrocketry.ponder.platepress.header": "壓製第一塊板材", // AI翻译
@@ -103,7 +111,7 @@
   "advancedrocketry.ponder.suitworkstation.text_2": "放入與該部位相容的組件，然後將太空服取出。", // AI翻译
   "advancedrocketry.ponder.suitworkstation.text_3": "將太空服放回：組件會保留，而不相容的部件則沒有對應槽位。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.header": "在充填台上為太空服充氣", // AI翻译
-  "advancedrocketry.ponder.oxygencharger.text_1": "在使用充填台補充太空服前，先將充填台裝滿氧氣。", // AI翻译
+  "advancedrocketry.ponder.oxygencharger.text_1": "在太空服工作站將空壓力罐裝入胸甲前兩個槽位中的任一個。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_2": "先為充填台供應氧氣，再穿著可充填裝備站上去。", // AI翻译
   "advancedrocketry.ponder.oxygencharger.text_3": "充填台的存量下降，太空服的氧氣上升；充滿後請離開。", // AI翻译
   "advancedrocketry.ponder.forcefieldprojector.header": "延伸力場", // AI翻译
