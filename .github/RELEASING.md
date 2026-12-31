@@ -27,15 +27,19 @@ This workflow adds assets after publication and requires releases that allow new
 
 Publish a GitHub Release, including from a draft. Actions sets the build and test version with `-Pmod_version`. The value in `gradle.properties` is a local default. Tag pushes, draft saves and edits do not trigger uploads.
 
-| 标签示例 / Example tag | 构建版本 / Version | 渠道 / Channel | 上传至 / Destinations |
+版本号只取自发布时的 **Release title**。请按下表填写完整标题。显式渠道前缀优先，纯版本号仅在标签恰为 `release` 时发布正式版。标签中的数字一律忽略。
+
+Only the original **Release title** supplies the version. Use a complete title as shown below. An explicit channel prefix takes precedence. A bare version selects stable only with the exact tag `release`. Digits in tags are ignored.
+
+| 发布标题 / Release title | 构建版本 / Version | 渠道 / Channel | 上传至 / Destinations |
 | --- | --- | --- | --- |
-| `release-1.0.0` 或 / or `release/1.0.0` | `1.0.0` | 正式版 / Release · Latest | GitHub, Modrinth, CurseForge |
-| `beta-1.0.1`, `v1.0.1`, `1.0.1` | `1.0.1` | Beta | GitHub, Modrinth, CurseForge |
-| `snapshot-a`（标题也无版本 / no version in title） | `2026-12-31-1` | Beta | GitHub |
+| `release 1.0.0` | `1.0.0` | 正式版 / Release · Latest | GitHub, Modrinth, CurseForge |
+| `beta 1.0.1` | `1.0.1` | Beta | GitHub, Modrinth, CurseForge |
+| 无版本号 / No version | `2026-12-31-1` | Beta | GitHub |
 
-Git 标签不能含空格。优先匹配完整标签，标签不含版本时再匹配完整标题，例如 `release 1.0.0`。每次使用新标签。工作流按上述规则设置预发布状态，无需手动勾选。自动编号按北京时间的发布日期计算，每天从 1 开始。分支、PR 和手动检查使用 `0.0.0-ci.<运行序号>`。
+工作流上传 GitHub 附件后将标题改为统一的英中双语格式。重跑沿用发布事件中的原始标题。自动编号按北京时间的发布日期计算，每天从 1 开始。分支、PR 和手动检查使用 `0.0.0-ci.<运行序号>`。
 
-Git tags cannot contain spaces. Use a fresh tag for each release. A full version tag takes precedence. Otherwise the full title can supply the version, such as `release 1.0.0`. Actions sets the prerelease flag automatically. Daily numbers start at 1 on the publication date in UTC+8. Branch, PR and manual checks use `0.0.0-ci.<run number>`.
+After uploading the GitHub asset, Actions replaces the title with the standard English-first bilingual title. Retries use the original event title. Daily numbers start at 1 on the publication date in UTC+8. Branch, PR and manual checks use `0.0.0-ci.<run number>`.
 
 正文填写手写说明即可。工作流会覆盖标题，保留自动区块之外的说明，并添加双语安装指引和按合并请求标签分类的更新记录。手写说明和 PR 标题保留原文。
 

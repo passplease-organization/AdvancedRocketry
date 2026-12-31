@@ -6,6 +6,9 @@ on:
     paths-ignore: &ignored_paths
       - '**/*.md'
       - 'docs/**'
+      - 'site/**'
+      - '.github/scripts/check-site.mjs'
+      - '.github/scripts/site-changes.mjs'
       - '.github/*.md'
       - '.github/workflows/**'
       - '.github/ISSUE_TEMPLATE/**'

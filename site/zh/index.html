@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Rocketry 文档</title>
+  <meta name="description" content="Advanced Rocketry 文档站：经典 Minecraft 太空模组，已为 Minecraft 1.21.1 与 NeoForge 重建，采用静态线稿风格。">
+  <meta name="theme-color" content="#0c1b28">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="../index.html">
+  <link rel="alternate" hreflang="zh-Hans" href="index.html">
+  <link rel="alternate" hreflang="x-default" href="../index.html">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="brand-kicker">官方文档 · 静态线稿版</p>
+        <h1>Advanced Rocketry 文档</h1>
+      </div>
+      <div class="header-meta" aria-label="项目信息">
+        <span class="meta-chip">MC 1.21.1</span>
+        <span class="meta-chip">NeoForge</span>
+        <span class="meta-chip meta-chip--accent">开发中</span>
+        <nav class="lang-switch" aria-label="语言">
+          <a href="../index.html" hreflang="en" lang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-current" aria-current="true" lang="zh-Hans">中文</span>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="主导航">
+    <ul>
+      <li><a href="#top" aria-current="page">首页</a></li>
+      <li><a href="#overview">概览</a></li>
+      <li><a href="#flight-plan">飞行计划</a></li>
+      <li><a href="#systems">系统</a></li>
+      <li><a href="#versions">版本</a></li>
+      <li><a href="https://github.com/passplease-organization/AdvancedRocketry">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-shell">
+    <aside class="sidebar panel" aria-label="文档导航">
+      <figure class="logo-block">
+        <svg class="line-art logo-svg" viewBox="0 0 260 164" role="img" aria-labelledby="logo-art-title">
+          <title id="logo-art-title">线稿风格的 Advanced Rocketry 徽标：轨道环中的方块火箭与一弯新月</title>
+          <g class="frame">
+            <path d="M14 30V14h18M228 14h18v16M246 134v16h-18M32 150H14v-16"/>
+          </g>
+          <g class="stars">
+            <path d="M42 42h10M47 37v10"/>
+            <path d="M206 122h10M211 117v10"/>
+            <circle cx="68" cy="116" r="1.5"/>
+            <circle cx="190" cy="42" r="1.5"/>
+          </g>
+          <ellipse cx="130" cy="96" rx="98" ry="27" transform="rotate(-11 130 96)" class="dashed soft"/>
+          <g class="orbit-moon">
+            <circle cx="214" cy="48" r="15"/>
+            <path d="M208 39c8 4 10 15 3 21" class="soft"/>
+            <circle cx="219" cy="44" r="2.2" class="soft"/>
+          </g>
+          <g class="rocket">
+            <path d="M130 26l13 30h-26z"/>
+            <rect x="117" y="56" width="26" height="58"/>
+            <rect x="117" y="78" width="26" height="14" class="accent-fill"/>
+            <path d="M117 88h26" class="accent"/>
+            <path d="M115 74L105 54 94 74v42h21z"/>
+            <path d="M94 88h21" class="accent"/>
+            <path d="M145 74l10-20 11 20v42h-21z"/>
+            <path d="M145 88h22" class="accent"/>
+            <path d="M117 114l-17 16h17M143 114l17 16h-17"/>
+            <path d="M123 114h14l5 12h-24z"/>
+            <path d="M99 118h11l3 10H96zM150 118h11l3 10h-17z"/>
+            <path d="M130 129c-4 10 1 18 2 27 4-9 7-16 4-27 5 9 7 18 4 25 5-11 8-19 3-25" class="accent"/>
+            <path d="M124 126c-5 8-4 14-2 20M136 126c5 8 4 14 2 20" class="soft"/>
+            <circle cx="130" cy="64" r="4.5"/>
+            <path d="M117 101h26" class="soft"/>
+          </g>
+          <path d="M40 126v-24M36 126h8M36 102h8" class="soft"/>
+          <text x="25" y="142">01</text>
+          <text x="222" y="142">AR</text>
+        </svg>
+      </figure>
+
+      <div class="sidebar-head">
+        <h2>Advanced Rocketry</h2>
+        <p>Minecraft 1.21.1 · NeoForge</p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="本页目录">
+        <h3>本页目录</h3>
+        <ul>
+          <li><a href="#overview">概览</a></li>
+          <li><a href="#flight-plan">飞行计划</a></li>
+          <li><a href="#systems">系统</a></li>
+          <li><a href="#versions">版本</a></li>
+          <li><a href="#contribute">测试与贡献</a></li>
+        </ul>
+        <h3>其他链接</h3>
+        <ul>
+          <li><a href="http://arwiki.dmodoomsirius.me/AdvancedRocketry/1.12.2/index.html">1.12.2 文档</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/releases">发布版本</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">报告问题</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/pulls">拉取请求</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-stamp" aria-hidden="true">
+        <span>蓝图版</span>
+        <span>静态 · 无追踪</span>
+      </div>
+    </aside>
+
+    <main class="main-panel panel" id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">经典太空模组 · 为 1.21.1 重建</p>
+          <h2 id="hero-title">造一枚火箭。<br>飞向<span class="accent-text">月球</span>。<br>别忘了呼吸。</h2>
+          <p class="lead">还记得 Minecraft 1.12.2 时代的 Advanced Rocketry 吗？方块搭建的火箭工坊如今回到了 NeoForge。装上引擎，配上储罐，写入目的地芯片，然后从发射台把亲手建造的飞船送上太空。</p>
+          <div class="button-row">
+            <a class="btn btn--primary" href="https://github.com/passplease-organization/AdvancedRocketry">在 GitHub 查看</a>
+            <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/releases">发布说明</a>
+          </div>
+          <dl class="spec-list">
+            <div>
+              <dt>平台</dt>
+              <dd>Minecraft 1.21.1</dd>
+            </div>
+            <div>
+              <dt>加载器</dt>
+              <dd>NeoForge</dd>
+            </div>
+            <div>
+              <dt>阶段</dt>
+              <dd>游玩测试</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="diagram-card hero-figure">
+          <svg class="line-art hero-svg" viewBox="0 0 560 480" role="img" aria-labelledby="hero-art-title">
+            <title id="hero-art-title">方块火箭从发射台升空、飞向弯月的蓝图线稿</title>
+            <g class="frame">
+              <path d="M20 48V20h28M512 20h28v28M540 432v28h-28M48 460H20v-28"/>
+            </g>
+            <g class="stars">
+              <path d="M78 82h14M85 75v14"/>
+              <path d="M264 58h10M269 53v10"/>
+              <path d="M326 206h10M331 201v10"/>
+              <path d="M486 286h12M492 280v12"/>
+              <circle cx="302" cy="102" r="1.8"/>
+              <circle cx="504" cy="178" r="1.6"/>
+              <circle cx="56" cy="176" r="1.6"/>
+              <circle cx="232" cy="92" r="1.4"/>
+            </g>
+
+            <g class="moon">
+              <circle cx="438" cy="108" r="42"/>
+              <path d="M420 82c22 9 28 37 11 53" class="soft"/>
+              <circle cx="452" cy="96" r="5"/>
+              <circle cx="424" cy="122" r="3.6"/>
+              <circle cx="456" cy="128" r="2.6"/>
+              <ellipse cx="438" cy="108" rx="96" ry="34" transform="rotate(-18 438 108)" class="dashed soft"/>
+            </g>
+
+            <path d="M210 232C274 206 342 154 438 140" class="dashed accent"/>
+            <path d="M438 140l-12-2 6-8" class="accent"/>
+            <path d="M288 196l-34 14" class="soft"/>
+            <text x="292" y="194">上升矢量</text>
+
+            <g class="pad">
+              <path d="M42 408h478"/>
+              <path d="M108 408v18M236 408v18"/>
+              <rect x="104" y="392" width="140" height="16"/>
+              <path d="M112 392l8-7M236 392l-8-7"/>
+              <path d="M104 392V206h18v186"/>
+              <path d="M122 238h16M122 270h16M122 302h16M122 334h16"/>
+              <path d="M113 260h7M113 294h7M113 328h7M113 362h7" class="soft"/>
+              <path d="M122 238l-12 8M138 270l-12 8M122 302l-12 8M138 334l-12 8" class="soft"/>
+              <text x="156" y="446">发射台 · 05×05</text>
+            </g>
+
+            <g class="rocket">
+              <path d="M173 102l18 60h-36z"/>
+              <rect x="155" y="162" width="36" height="138"/>
+              <rect x="155" y="212" width="36" height="30" class="accent-fill"/>
+              <path d="M155 242h36" class="accent"/>
+              <path d="M155 180h36M155 266h36M155 288h36" class="soft"/>
+              <circle cx="173" cy="194" r="6"/>
+              <path d="M169 194h8" class="soft"/>
+
+              <path d="M132 238l11-26 11 26v70h-22z"/>
+              <path d="M132 274h22" class="accent"/>
+              <path d="M192 238l11-26 11 26v70h-22z"/>
+              <path d="M192 274h22" class="accent"/>
+
+              <path d="M155 300l-21 22h21M191 300l21 22h-21"/>
+              <path d="M160 300h26l6 20h-38z"/>
+              <path d="M135 308h16l4 14h-24zM195 308h16l4 14h-24z"/>
+
+              <path d="M173 322c-4 14 3 22 7 35 3-11 8-16 8-27 4 12 8 22 7 38 6-21 13-34 6-46z" class="accent"/>
+              <path d="M173 330c-4 13 1 24 2 34 4-11 6-22 2-34z" class="soft"/>
+              <path d="M143 324c-3 10 1 18 3 25 3-9 5-17 3-25zM203 324c-3 10 1 18 3 25 3-9 5-17 3-25z" class="soft"/>
+
+              <path d="M191 202h84" class="leader"/>
+              <circle cx="191" cy="202" r="2.5" class="accent-fill"/>
+              <text x="280" y="199">导航</text>
+              <text x="280" y="212" class="soft">计算机</text>
+
+              <path d="M132 262H66" class="leader"/>
+              <circle cx="132" cy="262" r="2.5" class="accent-fill"/>
+              <text x="24" y="250">燃料</text>
+              <text x="24" y="263" class="soft">储罐</text>
+            </g>
+
+            <path d="M80 102v306M74 102h12M74 408h12M80 180h-8M80 244h-8M80 306h-8M80 370h-8" class="soft"/>
+            <text x="22" y="36">AR-01 / ML-05</text>
+            <text x="538" y="36" text-anchor="end">蓝图 1:100</text>
+          </svg>
+          <figcaption>图 01 — 发射剖面：方块火箭、装配发射台与入轨流程。</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="overview" aria-labelledby="overview-title">
+        <div class="section-head">
+          <span class="section-no">01</span>
+          <h2 id="overview-title">关于项目</h2>
+        </div>
+        <div class="overview-grid">
+          <div>
+            <p class="dropcap">欢迎来到 Advanced Rocketry 文档页面！现在处于 Beta 阶段，并且会准时发布……开玩笑的，它很快（TM）就会稳定。</p>
+            <p>Advanced Rocketry 是一款 Minecraft 模组，核心玩法是用方块搭建火箭，并驾驶它们抵达行星、卫星、小行星与空间站。每个天体都有各自的大气密度、成分、温度以及与太阳的距离，而你的第一次旅行只是整条工程链的起点。</p>
+            <p>本文件站沿用经典 1.12.2 百科的布局，并换上全新的静态线稿外观。当前代码库是由 <a href="https://github.com/passplease-organization/AdvancedRocketry">passplease</a> 维护的 Minecraft 1.21.1 NeoForge 移植版；原版的部分内容仍在陆续回归。</p>
+          </div>
+          <blockquote class="quote">
+            <p>“你在发射台上逐块搭建的火箭，就是最终带你飞向月球的那一艘。”</p>
+            <footer>— Advanced Rocketry 1.21.1 说明</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section" id="flight-plan" aria-labelledby="flight-title">
+        <div class="section-head">
+          <span class="section-no">02</span>
+          <h2 id="flight-title">飞行计划</h2>
+        </div>
+        <p class="section-intro">一次发射会跨越多个系统。跟着同一枚火箭从发射台一路飞到轨道，看看每个决策是在哪一步做出的。</p>
+
+        <ol class="timeline">
+          <li>
+            <span class="timeline-num">01</span>
+            <div>
+              <h3>搭建</h3>
+              <p>在发射台上放置引擎、燃料储罐、导航计算机与载荷。火箭装配机会扫描整个结构，在你确认飞行之前计算质量、推力、座位数与燃料需求。</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">02</span>
+            <div>
+              <h3>加注与发射</h3>
+              <p>选择单推进剂、双推进剂或核热推进方案，加满储罐并插入目的地芯片。当你坐上驾驶位按下跳跃键时，倒计时便开始了。</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">03</span>
+            <div>
+              <h3>部署</h3>
+              <p>在地面打包卫星或空间站模块，将其发射入轨并在行星上方展开。重力控制与轨道激光采矿钻能把一个立足点变成基础设施。</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">04</span>
+            <div>
+              <h3>探索与跃迁</h3>
+              <p>收集距离、质量与成分数据来发现新的天体。当跃迁引擎准备就绪，带着整座空间站一起前往下一个目的地。</p>
+            </div>
+          </li>
+        </ol>
+
+        <figure class="diagram-card trajectory-figure">
+          <svg class="line-art trajectory-svg" viewBox="0 0 900 250" role="img" aria-labelledby="trajectory-art-title">
+            <title id="trajectory-art-title">从发射台到月球前哨、轨道空间站与跃迁目的地的飞行路径线稿图</title>
+            <g class="frame">
+              <path d="M18 34V18h24M858 18h24v16M882 216v16h-24M42 232H18v-16"/>
+            </g>
+            <g class="stars">
+              <path d="M270 58h10M275 53v10"/>
+              <path d="M492 66h12M498 60v12"/>
+              <path d="M690 146h10M695 141v10"/>
+              <circle cx="234" cy="188" r="1.6"/>
+              <circle cx="648" cy="48" r="1.6"/>
+              <circle cx="764" cy="164" r="1.4"/>
+            </g>
+
+            <g class="earth">
+              <path d="M-60 250A170 170 0 0 1 280 250"/>
+              <path d="M16 150c20 10 30 32 16 50M92 108c26 6 44 30 34 54-8 20-30 28-52 24M142 190c24-6 42 10 44 32" class="soft"/>
+              <path d="M0 128A190 190 0 0 1 292 196" class="dashed soft"/>
+            </g>
+
+            <path d="M86 128C176 104 260 142 356 124S520 158 586 132S724 100 814 108" class="dashed accent"/>
+            <path d="M814 108l-12-2 6-8" class="accent"/>
+            <path d="M86 128l10-6-2 10" class="accent"/>
+
+            <g class="launch-marker">
+              <path d="M76 116l10-24 10 24v22h-20z"/>
+              <path d="M86 96v38" class="accent"/>
+              <path d="M64 138h44M68 144v12M104 144v12"/>
+              <path d="M51 166h70" class="soft"/>
+              <text x="48" y="188">01 / 发射</text>
+            </g>
+
+            <g class="moon-node">
+              <circle cx="370" cy="92" r="40"/>
+              <path d="M353 68c21 8 27 35 10 50" class="soft"/>
+              <circle cx="384" cy="80" r="4.5"/>
+              <circle cx="357" cy="104" r="3.2"/>
+              <path d="M370 132v32" class="soft"/>
+              <text x="328" y="188">02 / 月球前哨</text>
+              <path d="M348 196h44" class="soft"/>
+            </g>
+
+            <g class="station-node">
+              <ellipse cx="586" cy="148" rx="102" ry="32" transform="rotate(-10 586 148)" class="dashed soft"/>
+              <rect x="566" y="104" width="40" height="30"/>
+              <path d="M586 104v30M566 119h40" class="soft"/>
+              <rect x="520" y="111" width="36" height="16"/>
+              <path d="M532 111v16M544 111v16" class="soft"/>
+              <rect x="616" y="111" width="36" height="16"/>
+              <path d="M628 111v16M640 111v16" class="soft"/>
+              <path d="M520 119h46M616 119h36" class="soft"/>
+              <path d="M586 134v16" class="soft"/>
+              <path d="M578 150h16l6 12h-28z"/>
+              <path d="M566 162h40" class="soft"/>
+              <path d="M604 198h56" class="soft"/>
+              <text x="548" y="216">03 / 轨道空间站</text>
+            </g>
+
+            <g class="warp-node">
+              <circle cx="820" cy="86" r="34"/>
+              <ellipse cx="820" cy="86" rx="58" ry="14" transform="rotate(-16 820 86)" class="accent"/>
+              <path d="M800 62c20 8 25 33 9 47" class="soft"/>
+              <circle cx="832" cy="74" r="4"/>
+              <path d="M790 122v28" class="soft"/>
+              <text x="754" y="172">04 / 跃迁</text>
+              <path d="M800 180h78" class="soft"/>
+            </g>
+          </svg>
+          <figcaption>图 02 — 任务链：发射、月球前哨、轨道空间站、跃迁。</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="systems" aria-labelledby="systems-title">
+        <div class="section-head">
+          <span class="section-no">03</span>
+          <h2 id="systems-title">接下来登场</h2>
+        </div>
+        <p class="section-intro">本次移植保留了原版的工厂与火箭循环，同时为现代 NeoForge 重写了氧气与行星系统。</p>
+
+        <div class="system-grid">
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 8l8 15H24z"/>
+              <rect x="24" y="23" width="16" height="22"/>
+              <path d="M24 31h16v6H24z" class="accent-fill"/>
+              <path d="M24 37h16" class="accent"/>
+              <path d="M18 32l-6 13h6M46 32l6 13h-6"/>
+              <path d="M28 45h8l3 8h-14z"/>
+              <path d="M32 53c-3 5 1 8 2 10 2-4 4-7 3-10" class="accent"/>
+              <path d="M8 18h8M8 18v12M8 24h4" class="soft"/>
+              <path d="M50 14h6v10" class="soft"/>
+              <path d="M52 54h6M52 50v8M16 54h6" class="soft"/>
+            </svg>
+            <div>
+              <h3>火箭工坊</h3>
+              <p>用方块组装飞船，每次更换储罐或引擎后重新扫描，确认重量、推力与燃料。单推进剂、双推进剂与核热推进方案都可选择。</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="8" y="26" width="24" height="22"/>
+              <path d="M8 34h24M16 26v22" class="soft"/>
+              <circle cx="42" cy="35" r="10"/>
+              <circle cx="42" cy="35" r="3.5"/>
+              <path d="M42 23v5M42 42v5M30 35h5M49 35h5M34 27l3 4M51 43l-3-4M50 27l-3 4M37 43l3-4" class="soft"/>
+              <path d="M32 41h-4v-6" class="accent"/>
+              <path d="M14 54h34" class="soft"/>
+              <path d="M52 16l4-6 4 6" class="soft"/>
+              <path d="M56 10v12" class="soft"/>
+            </svg>
+            <div>
+              <h3>地面工厂</h3>
+              <p>在电弧炉中冶炼金属，在车床上加工零件，在化学反应器中调配火箭燃料。全息投影仪可显示多方块结构内部，Create 的蓝图加农炮能根据蓝图完成建造。</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M8 48c0-17 10-31 24-31s24 14 24 31"/>
+              <path d="M22 48V34c0-6 4-10 10-10s10 4 10 10v14"/>
+              <rect x="27" y="34" width="10" height="14"/>
+              <path d="M24 25c4-9 13-13 20-8" class="soft"/>
+              <circle cx="42" cy="24" r="4.5"/>
+              <path d="M42 16v-4M48 20l3-3" class="soft"/>
+              <path d="M4 48h56M12 53h40"/>
+              <path d="M50 42h6v6h-6z" class="accent"/>
+              <path d="M53 42v-5M53 48v5" class="accent"/>
+              <path d="M14 22h4M16 20v4" class="soft"/>
+            </svg>
+            <div>
+              <h3>可以行走的月球</h3>
+              <p>真空环境会熄灭火把。为你的第一座月球前哨装上气闸、供能与供氧，然后在摘下头盔前查看大气检测仪。阿波罗着陆点仍在等待被发现。</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="24" class="dashed soft"/>
+              <rect x="25" y="24" width="14" height="16"/>
+              <path d="M25 28h14v8H25z" class="accent"/>
+              <rect x="8" y="26" width="13" height="12"/>
+              <rect x="43" y="26" width="13" height="12"/>
+              <path d="M14 26v12M18 26v12M48 26v12M52 26v12" class="soft"/>
+              <path d="M21 32h4M39 32h4" class="soft"/>
+              <path d="M32 24V14M27 14h10" class="soft"/>
+              <path d="M32 40v10" class="soft"/>
+              <path d="M26 44h12" class="accent"/>
+              <path d="M12 14h4M14 12v4M50 48h4M52 46v4" class="soft"/>
+            </svg>
+            <div>
+              <h3>轨道、空间站与更远处</h3>
+              <p>发射卫星从高空勘探矿物，打包空间站模块并在轨道上展开，或者让轨道激光采矿钻为下方行星工作。收集天体数据，并带着整座空间站进行跃迁。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="integration-strip">
+          <span class="strip-label">推荐联动</span>
+          <span>Create</span>
+          <span>JEI / EMI</span>
+          <span>Create: Aeronautics <small>（目前仅使用其氧气系统）</small></span>
+          <span>Mekanism</span>
+          <span class="strip-note">无需安装额外模组。</span>
+        </div>
+      </section>
+
+      <section class="section" id="versions" aria-labelledby="versions-title">
+        <div class="section-head">
+          <span class="section-no">04</span>
+          <h2 id="versions-title">版本与文档</h2>
+        </div>
+
+        <div class="version-grid">
+          <article class="version-card version-card--active">
+            <div class="version-heading">
+              <p class="version-kicker">当前移植版</p>
+              <h3>1.21.1 · NeoForge</h3>
+              <p class="status-line"><span class="status-dot" aria-hidden="true"></span>积极开发中 · 游玩测试构建</p>
+            </div>
+            <dl class="kv">
+              <dt>核心体验</dt>
+              <dd>火箭建造、飞行、月球前哨、空间站与卫星已可进行游玩测试。</dd>
+              <dt>重写系统</dt>
+              <dd>氧气与行星系统已针对 1.21.1 重写；部分旧版内容仍在移植中。</dd>
+              <dt>美术</dt>
+              <dd>贴图、界面与 Ponder 场景为使用 AI 制作的初稿，欢迎参与美术贡献。</dd>
+            </dl>
+            <div class="button-row">
+              <a class="btn btn--primary" href="https://github.com/passplease-organization/AdvancedRocketry">仓库</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/releases">发布版本</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">报告 Bug</a>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-heading">
+              <p class="version-kicker">归档</p>
+              <h3>1.12.2 · 经典版</h3>
+              <p class="status-line status-line--muted">原始文档站</p>
+            </div>
+            <p>原始百科仍在线，包含经典 1.12.2 版本的指南、机器页面与进度说明，本页面布局即以其为蓝本。</p>
+            <ul class="link-list">
+              <li><a href="http://arwiki.dmodoomsirius.me/AdvancedRocketry/1.12.2/index.html">打开 1.12.2 文档</a></li>
+              <li><a href="https://github.com/passplease-organization/AdvancedRocketry/tree/1.12">浏览 1.12 源代码分支</a></li>
+              <li><a href="https://github.com/passplease-organization/AdvancedRocketry/tree/1.12/src/main/java/passplease/advancedRocketry/api">附加组件 API 参考</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contribute" aria-labelledby="contribute-title">
+        <div class="section-head">
+          <span class="section-no">05</span>
+          <h2 id="contribute-title">测试与贡献</h2>
+        </div>
+        <div class="contribute-grid">
+          <div>
+            <h3>帮忙找出粗糙的边缘</h3>
+            <p>在全新世界里试飞一次，并告诉我们你在哪里卡住了。令人困惑的说明、没有反馈的机器以及生存模式中的阻碍都值得报告，即使游戏从未崩溃。欢迎使用英文或中文提交反馈。</p>
+            <div class="button-row">
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">提交问题</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/pulls">发送拉取请求</a>
+            </div>
+          </div>
+          <div class="note-box">
+            <p class="note-title">实用报告清单</p>
+            <ul>
+              <li>Mod、Minecraft 与 NeoForge 版本</li>
+              <li>创造或生存模式、单人还是服务器</li>
+              <li>复现步骤、预期结果与实际结果</li>
+              <li>崩溃时请附上 <code>logs/latest.log</code> 与崩溃报告，并移除隐私信息</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Advanced Rocketry · 由 passplease 维护的 NeoForge 移植版 · 静态线稿文档。</p>
+        <p class="footer-note">非 Minecraft 官方产品，与 Mojang 或 Microsoft 无关。本站不使用 Cookie、统计或外部脚本。</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { explicitVersion, versionLabel } from './version.mjs';
+import { explicitVersion } from './version.mjs';
 
 const recommended = [
   { name: 'Create', slug: 'create', id: 'LNytGWDc' },
@@ -190,7 +190,8 @@ export async function publish(platform, env, event, properties, readJar) {
   }, true);
   const path = '/' + release.id;
   const live = await gh(path);
-  if (live.tag_name !== release.tag_name || live.draft || (!versionLabel(release.tag_name) && !live.body?.includes(start) && live.name !== release.name))
+  const alreadyUpdated = live.name === info.title && live.body?.includes(start) && live.body.includes(end);
+  if (live.tag_name !== release.tag_name || live.draft || (live.name !== release.name && !alreadyUpdated))
     throw new Error('Release changed since the event. Check the release before retrying.');
   const bytes = readJar(info.filename);
   const digest = 'sha256:' + createHash('sha256').update(bytes).digest('hex');

@@ -23,8 +23,8 @@ test('preserve hand-written text without repeating the generated section', () =>
 });
 
 for (const prerelease of [false, true]) {
-  test('tag overrides the GitHub checkbox and publishes identical bytes, beta=' + prerelease, async t => {
-    const release = { id: 42, tag_name: prerelease ? 'beta-1.0.0' : 'release-1.0.0', prerelease: !prerelease, body: '手写 / Manual', assets: [] };
+  test('title overrides the GitHub checkbox and publishes identical bytes, beta=' + prerelease, async t => {
+    const release = { id: 42, tag_name: 'v9.9.9', name: prerelease ? 'beta 1.0.0' : 'release 1.0.0', prerelease: !prerelease, body: '手写 / Manual', assets: [] };
     const event = { action: 'published', release: structuredClone(release) };
     const info = modInfo(properties, env.MOD_VERSION, prerelease ? 'beta' : 'release');
     const uploaded = [];
@@ -85,6 +85,9 @@ for (const prerelease of [false, true]) {
     await run('modrinth');
     await run('curseforge');
     assert.deepEqual(uploaded, ['uploads.github.com', 'api.modrinth.com', 'minecraft.curseforge.com']);
+    release.name = 'release 2.0.0';
+    await assert.rejects(run('github'), /Release changed/);
+    release.name = info.title;
     release.assets[0].digest = 'sha256:wrong';
     await assert.rejects(run('github'), /Refusing to overwrite/);
     release.draft = true;
@@ -181,7 +184,7 @@ test('sync the shared description, upload Modrinth gallery images and accept emp
   await assert.rejects(syncDescription('modrinth', env, text), /HTTP 403/);
 });
 
-test('only an explicit release prefix selects stable. A numbered tag wins over a title', () => {
+test('only the original title supplies a version', () => {
   for (const tag of ['release 1.0.0', 'Release-v1.0.0', 'release/1.0.0', 'release_1.0.0'])
     assert.deepEqual(versionLabel(tag), { version: '1.0.0', channel: 'release' });
   for (const tag of ['1.0.0','v1.0.0','beta-1.0.0','beta 1.0.0'])
@@ -189,7 +192,9 @@ test('only an explicit release prefix selects stable. A numbered tag wins over a
   assert.equal(versionLabel('v2.3.1-beta.2').version, '2.3.1-beta.2');
   assert.deepEqual(explicitVersion({ tag_name: 'release', name: '1.0.0' }), { version: '1.0.0', channel: 'release' });
   assert.equal(explicitVersion({ tag_name: 'snapshot', name: 'release 1.0.0' }).channel, 'release');
-  assert.equal(explicitVersion({ tag_name: 'v1.0.0', name: 'release 2.0.0' }).channel, 'beta');
+  assert.deepEqual(explicitVersion({ tag_name: 'v1.0.0', name: 'release 2.0.0' }), { version: '2.0.0', channel: 'release' });
+  assert.equal(explicitVersion({ tag_name: 'release', name: 'beta 1.0.0' }).channel, 'beta');
+  assert.equal(explicitVersion({ tag_name: 'release-1.0.0', name: '' }), null);
   for (const tag of ['beta', 'test/$(echo hi)', 'testing-1.0.0', '../1.0.0', 'release-1.2.3\nextra=1'])
     assert.equal(versionLabel(tag), null);
 });
@@ -202,7 +207,7 @@ test('CI has its own workflow version and never publishes', async () => {
 
 test('numbered releases use no history and enable both platforms', async () => {
   for (const channel of ['release','beta']) {
-    const event = { action: 'published', release: { id: 3, tag_name: channel + '-1.0.0' } };
+    const event = { action: 'published', release: { id: 3, tag_name: channel, name: '1.0.0' } };
     const plan = await buildPlan(event, { GITHUB_EVENT_NAME: 'release' }, 'advancedrocketry');
     assert.deepEqual(plan, { version: '1.0.0', channel, external: true });
     assert.equal(modInfo(properties, plan.version, channel).filename, 'advancedrocketry-1.0.0.jar');
@@ -214,7 +219,7 @@ test('automatic numbers reset at midnight in China and survive retries, gaps and
   const number = rows => dailyVersion(current, rows, 'advancedrocketry');
   const asset = n => [{ name: 'advancedrocketry-2027-01-01-' + n + '.jar' }];
   assert.equal(number([]), '2027-01-01-1');
-  assert.equal(number([{...current,id:1,published_at:'2026-12-31T15:59:59Z'}, {...current,id:2,tag_name:'1.0.0'},
+  assert.equal(number([{...current,id:1,published_at:'2026-12-31T15:59:59Z'}, {...current,id:2,name:'1.0.0'},
     {...current,id:3}, current, {...current,id:5}, {...current,id:6,draft:true}]), '2027-01-01-2');
   assert.equal(number([{...current,id:2,assets:asset(4)}]), '2027-01-01-5');
   assert.equal(number([{...current,id:3}, {...current,id:2,assets:asset(4)}]), '2027-01-01-6');
@@ -222,7 +227,7 @@ test('automatic numbers reset at midnight in China and survive retries, gaps and
 });
 
 test('unversioned beta paginates releases, patches GitHub and refuses external uploads', async t => {
-  const live = { id: 52, tag_name: 'test-build', published_at: '2026-06-01T01:02:03Z', assets: [], prerelease: false };
+  const live = { id: 52, tag_name: 'v9.9.9', published_at: '2026-06-01T01:02:03Z', assets: [], prerelease: false };
   const event = { action: 'published', release: structuredClone(live) };
   const cfg = { ...env, GITHUB_EVENT_NAME:'release' };
   const mock = t.mock.method(globalThis, 'fetch', async (url, opts) => {
@@ -242,6 +247,7 @@ test('unversioned beta paginates releases, patches GitHub and refuses external u
   assert.deepEqual(plan, {version:'2026-06-01-2',channel:'beta',external:false});
   cfg.MOD_VERSION = plan.version;
   await publish('github', cfg, event, properties, () => jar);
+  assert.equal(live.name, modInfo(properties, plan.version, 'beta').title);
   assert.equal(live.make_latest, 'false');
   assert.equal(live.prerelease, true);
   const calls = mock.mock.callCount();

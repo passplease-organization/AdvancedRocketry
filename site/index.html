@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Rocketry Documentation</title>
+  <meta name="description" content="Line-art documentation site for Advanced Rocketry, the classic Minecraft space mod rebuilt for Minecraft 1.21.1 and NeoForge.">
+  <meta name="theme-color" content="#0c1b28">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-Hans" href="zh/index.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="brand-kicker">Official Documentation · Static Line-Art Edition</p>
+        <h1>Advanced Rocketry Documentation</h1>
+      </div>
+      <div class="header-meta" aria-label="Project information">
+        <span class="meta-chip">MC 1.21.1</span>
+        <span class="meta-chip">NeoForge</span>
+        <span class="meta-chip meta-chip--accent">In Development</span>
+        <nav class="lang-switch" aria-label="Language">
+          <span class="lang-current" aria-current="true" lang="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="zh/index.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Primary">
+    <ul>
+      <li><a href="#top" aria-current="page">Home</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#flight-plan">Flight Plan</a></li>
+      <li><a href="#systems">Systems</a></li>
+      <li><a href="#versions">Versions</a></li>
+      <li><a href="https://github.com/passplease-organization/AdvancedRocketry">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-shell">
+    <aside class="sidebar panel" aria-label="Documentation navigation">
+      <figure class="logo-block">
+        <svg class="line-art logo-svg" viewBox="0 0 260 164" role="img" aria-labelledby="logo-art-title">
+          <title id="logo-art-title">Line-art Advanced Rocketry emblem: a block rocket inside an orbital ring beside a crescent moon</title>
+          <g class="frame">
+            <path d="M14 30V14h18M228 14h18v16M246 134v16h-18M32 150H14v-16"/>
+          </g>
+          <g class="stars">
+            <path d="M42 42h10M47 37v10"/>
+            <path d="M206 122h10M211 117v10"/>
+            <circle cx="68" cy="116" r="1.5"/>
+            <circle cx="190" cy="42" r="1.5"/>
+          </g>
+          <ellipse cx="130" cy="96" rx="98" ry="27" transform="rotate(-11 130 96)" class="dashed soft"/>
+          <g class="orbit-moon">
+            <circle cx="214" cy="48" r="15"/>
+            <path d="M208 39c8 4 10 15 3 21" class="soft"/>
+            <circle cx="219" cy="44" r="2.2" class="soft"/>
+          </g>
+          <g class="rocket">
+            <path d="M130 26l13 30h-26z"/>
+            <rect x="117" y="56" width="26" height="58"/>
+            <rect x="117" y="78" width="26" height="14" class="accent-fill"/>
+            <path d="M117 88h26" class="accent"/>
+            <path d="M115 74L105 54 94 74v42h21z"/>
+            <path d="M94 88h21" class="accent"/>
+            <path d="M145 74l10-20 11 20v42h-21z"/>
+            <path d="M145 88h22" class="accent"/>
+            <path d="M117 114l-17 16h17M143 114l17 16h-17"/>
+            <path d="M123 114h14l5 12h-24z"/>
+            <path d="M99 118h11l3 10H96zM150 118h11l3 10h-17z"/>
+            <path d="M130 129c-4 10 1 18 2 27 4-9 7-16 4-27 5 9 7 18 4 25 5-11 8-19 3-25" class="accent"/>
+            <path d="M124 126c-5 8-4 14-2 20M136 126c5 8 4 14 2 20" class="soft"/>
+            <circle cx="130" cy="64" r="4.5"/>
+            <path d="M117 101h26" class="soft"/>
+          </g>
+          <path d="M40 126v-24M36 126h8M36 102h8" class="soft"/>
+          <text x="25" y="142">01</text>
+          <text x="222" y="142">AR</text>
+        </svg>
+      </figure>
+
+      <div class="sidebar-head">
+        <h2>Advanced Rocketry</h2>
+        <p>Minecraft 1.21.1 · NeoForge</p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="On this page">
+        <h3>On this page</h3>
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#flight-plan">Flight plan</a></li>
+          <li><a href="#systems">Systems</a></li>
+          <li><a href="#versions">Versions</a></li>
+          <li><a href="#contribute">Test &amp; contribute</a></li>
+        </ul>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="http://arwiki.dmodoomsirius.me/AdvancedRocketry/1.12.2/index.html">1.12.2 Documentation</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/releases">Releases</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">Report an issue</a></li>
+          <li><a href="https://github.com/passplease-organization/AdvancedRocketry/pulls">Pull requests</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-stamp" aria-hidden="true">
+        <span>Blueprint Edition</span>
+        <span>Static · No tracking</span>
+      </div>
+    </aside>
+
+    <main class="main-panel panel" id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Classic space mod · rebuilt for 1.21.1</p>
+          <h2 id="hero-title">Build a rocket.<br>Fly to the <span class="accent-text">Moon.</span><br>Keep breathing.</h2>
+          <p class="lead">Remember Advanced Rocketry from the Minecraft 1.12.2 days? The block-by-block rocket workshop is back on NeoForge. Mount engines, fit tanks, program a destination chip, and launch the very same ship you built on the pad.</p>
+          <div class="button-row">
+            <a class="btn btn--primary" href="https://github.com/passplease-organization/AdvancedRocketry">View on GitHub</a>
+            <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/releases">Release notes</a>
+          </div>
+          <dl class="spec-list">
+            <div>
+              <dt>Platform</dt>
+              <dd>Minecraft 1.21.1</dd>
+            </div>
+            <div>
+              <dt>Loader</dt>
+              <dd>NeoForge</dd>
+            </div>
+            <div>
+              <dt>Stage</dt>
+              <dd>Playtesting</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="diagram-card hero-figure">
+          <svg class="line-art hero-svg" viewBox="0 0 560 480" role="img" aria-labelledby="hero-art-title">
+            <title id="hero-art-title">Blueprint line drawing of a block-built rocket lifting off from a launch pad toward a crescent moon</title>
+            <g class="frame">
+              <path d="M20 48V20h28M512 20h28v28M540 432v28h-28M48 460H20v-28"/>
+            </g>
+            <g class="stars">
+              <path d="M78 82h14M85 75v14"/>
+              <path d="M264 58h10M269 53v10"/>
+              <path d="M326 206h10M331 201v10"/>
+              <path d="M486 286h12M492 280v12"/>
+              <circle cx="302" cy="102" r="1.8"/>
+              <circle cx="504" cy="178" r="1.6"/>
+              <circle cx="56" cy="176" r="1.6"/>
+              <circle cx="232" cy="92" r="1.4"/>
+            </g>
+
+            <g class="moon">
+              <circle cx="438" cy="108" r="42"/>
+              <path d="M420 82c22 9 28 37 11 53" class="soft"/>
+              <circle cx="452" cy="96" r="5"/>
+              <circle cx="424" cy="122" r="3.6"/>
+              <circle cx="456" cy="128" r="2.6"/>
+              <ellipse cx="438" cy="108" rx="96" ry="34" transform="rotate(-18 438 108)" class="dashed soft"/>
+            </g>
+
+            <path d="M210 232C274 206 342 154 438 140" class="dashed accent"/>
+            <path d="M438 140l-12-2 6-8" class="accent"/>
+            <path d="M288 196l-34 14" class="soft"/>
+            <text x="292" y="194">ASCENT VECTOR</text>
+
+            <g class="pad">
+              <path d="M42 408h478"/>
+              <path d="M108 408v18M236 408v18"/>
+              <rect x="104" y="392" width="140" height="16"/>
+              <path d="M112 392l8-7M236 392l-8-7"/>
+              <path d="M104 392V206h18v186"/>
+              <path d="M122 238h16M122 270h16M122 302h16M122 334h16"/>
+              <path d="M113 260h7M113 294h7M113 328h7M113 362h7" class="soft"/>
+              <path d="M122 238l-12 8M138 270l-12 8M122 302l-12 8M138 334l-12 8" class="soft"/>
+              <text x="156" y="446">LAUNCH PAD · 05×05</text>
+            </g>
+
+            <g class="rocket">
+              <path d="M173 102l18 60h-36z"/>
+              <rect x="155" y="162" width="36" height="138"/>
+              <rect x="155" y="212" width="36" height="30" class="accent-fill"/>
+              <path d="M155 242h36" class="accent"/>
+              <path d="M155 180h36M155 266h36M155 288h36" class="soft"/>
+              <circle cx="173" cy="194" r="6"/>
+              <path d="M169 194h8" class="soft"/>
+
+              <path d="M132 238l11-26 11 26v70h-22z"/>
+              <path d="M132 274h22" class="accent"/>
+              <path d="M192 238l11-26 11 26v70h-22z"/>
+              <path d="M192 274h22" class="accent"/>
+
+              <path d="M155 300l-21 22h21M191 300l21 22h-21"/>
+              <path d="M160 300h26l6 20h-38z"/>
+              <path d="M135 308h16l4 14h-24zM195 308h16l4 14h-24z"/>
+
+              <path d="M173 322c-4 14 3 22 7 35 3-11 8-16 8-27 4 12 8 22 7 38 6-21 13-34 6-46z" class="accent"/>
+              <path d="M173 330c-4 13 1 24 2 34 4-11 6-22 2-34z" class="soft"/>
+              <path d="M143 324c-3 10 1 18 3 25 3-9 5-17 3-25zM203 324c-3 10 1 18 3 25 3-9 5-17 3-25z" class="soft"/>
+
+              <path d="M191 202h84" class="leader"/>
+              <circle cx="191" cy="202" r="2.5" class="accent-fill"/>
+              <text x="280" y="199">GUIDANCE</text>
+              <text x="280" y="212" class="soft">COMPUTER</text>
+
+              <path d="M132 262H66" class="leader"/>
+              <circle cx="132" cy="262" r="2.5" class="accent-fill"/>
+              <text x="24" y="250">FUEL</text>
+              <text x="24" y="263" class="soft">TANKS</text>
+            </g>
+
+            <path d="M80 102v306M74 102h12M74 408h12M80 180h-8M80 244h-8M80 306h-8M80 370h-8" class="soft"/>
+            <text x="22" y="36">AR-01 / ML-05</text>
+            <text x="538" y="36" text-anchor="end">BLUEPRINT 1:100</text>
+          </svg>
+          <figcaption>FIG. 01 — Launch profile: block-built rocket, assembly pad, orbital insertion.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="overview" aria-labelledby="overview-title">
+        <div class="section-head">
+          <span class="section-no">01</span>
+          <h2 id="overview-title">About the project</h2>
+        </div>
+        <div class="overview-grid">
+          <div>
+            <p class="dropcap">Welcome to the documentation page for Advanced Rocketry! Now in Beta and releasing on time… who am I kidding, it will be stable soon(TM).</p>
+            <p>Advanced Rocketry is a Minecraft mod about building rockets from blocks and using them to reach planets, moons, asteroids and space stations. Each world has its own atmosphere density, composition, temperature and distance from the sun, and your first trip is only the start of the engineering chain.</p>
+            <p>This documentation site follows the classic 1.12.2 wiki layout with a fresh static, line-art finish. The current codebase is the Minecraft 1.21.1 NeoForge port maintained by <a href="https://github.com/passplease-organization/AdvancedRocketry">passplease</a>; some features from the original are still on their way back.</p>
+          </div>
+          <blockquote class="quote">
+            <p>“The rocket you build block by block on the launch pad is the very same one that will carry you to the Moon.”</p>
+            <footer>— Advanced Rocketry 1.21.1 notes</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section" id="flight-plan" aria-labelledby="flight-title">
+        <div class="section-head">
+          <span class="section-no">02</span>
+          <h2 id="flight-title">Flight plan</h2>
+        </div>
+        <p class="section-intro">One launch crosses several systems. Follow the same rocket from the launch pad to orbit and see where each decision is made.</p>
+
+        <ol class="timeline">
+          <li>
+            <span class="timeline-num">01</span>
+            <div>
+              <h3>Assemble</h3>
+              <p>Place an engine, fuel tanks, a guidance computer and a payload on the pad. The rocket assembler scans the structure and works out mass, thrust, seats and fuel requirements before you commit to flight.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">02</span>
+            <div>
+              <h3>Fuel &amp; launch</h3>
+              <p>Choose a single fuel, bipropellant or nuclear thermal design, fill the tanks and insert a destination chip. The countdown begins when you press jump in the pilot seat.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">03</span>
+            <div>
+              <h3>Deploy</h3>
+              <p>Pack a satellite or a station module on the ground, launch it into orbit and expand it above the planet. Gravity control and orbital laser drills turn a foothold into infrastructure.</p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-num">04</span>
+            <div>
+              <h3>Explore &amp; warp</h3>
+              <p>Gather distance, mass and composition data to discover new celestial bodies. When the warp drive is ready, take the whole station with you to the next destination.</p>
+            </div>
+          </li>
+        </ol>
+
+        <figure class="diagram-card trajectory-figure">
+          <svg class="line-art trajectory-svg" viewBox="0 0 900 250" role="img" aria-labelledby="trajectory-art-title">
+            <title id="trajectory-art-title">Line diagram of the flight path from launch pad to lunar outpost, orbital station and warp destination</title>
+            <g class="frame">
+              <path d="M18 34V18h24M858 18h24v16M882 216v16h-24M42 232H18v-16"/>
+            </g>
+            <g class="stars">
+              <path d="M270 58h10M275 53v10"/>
+              <path d="M492 66h12M498 60v12"/>
+              <path d="M690 146h10M695 141v10"/>
+              <circle cx="234" cy="188" r="1.6"/>
+              <circle cx="648" cy="48" r="1.6"/>
+              <circle cx="764" cy="164" r="1.4"/>
+            </g>
+
+            <g class="earth">
+              <path d="M-60 250A170 170 0 0 1 280 250"/>
+              <path d="M16 150c20 10 30 32 16 50M92 108c26 6 44 30 34 54-8 20-30 28-52 24M142 190c24-6 42 10 44 32" class="soft"/>
+              <path d="M0 128A190 190 0 0 1 292 196" class="dashed soft"/>
+            </g>
+
+            <path d="M86 128C176 104 260 142 356 124S520 158 586 132S724 100 814 108" class="dashed accent"/>
+            <path d="M814 108l-12-2 6-8" class="accent"/>
+            <path d="M86 128l10-6-2 10" class="accent"/>
+
+            <g class="launch-marker">
+              <path d="M76 116l10-24 10 24v22h-20z"/>
+              <path d="M86 96v38" class="accent"/>
+              <path d="M64 138h44M68 144v12M104 144v12"/>
+              <path d="M51 166h70" class="soft"/>
+              <text x="48" y="188">01 / LAUNCH</text>
+            </g>
+
+            <g class="moon-node">
+              <circle cx="370" cy="92" r="40"/>
+              <path d="M353 68c21 8 27 35 10 50" class="soft"/>
+              <circle cx="384" cy="80" r="4.5"/>
+              <circle cx="357" cy="104" r="3.2"/>
+              <path d="M370 132v32" class="soft"/>
+              <text x="328" y="188">02 / LUNAR OUTPOST</text>
+              <path d="M348 196h44" class="soft"/>
+            </g>
+
+            <g class="station-node">
+              <ellipse cx="586" cy="148" rx="102" ry="32" transform="rotate(-10 586 148)" class="dashed soft"/>
+              <rect x="566" y="104" width="40" height="30"/>
+              <path d="M586 104v30M566 119h40" class="soft"/>
+              <rect x="520" y="111" width="36" height="16"/>
+              <path d="M532 111v16M544 111v16" class="soft"/>
+              <rect x="616" y="111" width="36" height="16"/>
+              <path d="M628 111v16M640 111v16" class="soft"/>
+              <path d="M520 119h46M616 119h36" class="soft"/>
+              <path d="M586 134v16" class="soft"/>
+              <path d="M578 150h16l6 12h-28z"/>
+              <path d="M566 162h40" class="soft"/>
+              <path d="M604 198h56" class="soft"/>
+              <text x="548" y="216">03 / ORBITAL STATION</text>
+            </g>
+
+            <g class="warp-node">
+              <circle cx="820" cy="86" r="34"/>
+              <ellipse cx="820" cy="86" rx="58" ry="14" transform="rotate(-16 820 86)" class="accent"/>
+              <path d="M800 62c20 8 25 33 9 47" class="soft"/>
+              <circle cx="832" cy="74" r="4"/>
+              <path d="M790 122v28" class="soft"/>
+              <text x="754" y="172">04 / WARP JUMP</text>
+              <path d="M800 180h78" class="soft"/>
+            </g>
+          </svg>
+          <figcaption>FIG. 02 — Mission chain: launch, lunar outpost, orbital station, warp jump.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="systems" aria-labelledby="systems-title">
+        <div class="section-head">
+          <span class="section-no">03</span>
+          <h2 id="systems-title">What goes up next</h2>
+        </div>
+        <p class="section-intro">The port keeps the original factory-and-rocket loop while rewriting the oxygen and planetary systems for modern NeoForge.</p>
+
+        <div class="system-grid">
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 8l8 15H24z"/>
+              <rect x="24" y="23" width="16" height="22"/>
+              <path d="M24 31h16v6H24z" class="accent-fill"/>
+              <path d="M24 37h16" class="accent"/>
+              <path d="M18 32l-6 13h6M46 32l6 13h-6"/>
+              <path d="M28 45h8l3 8h-14z"/>
+              <path d="M32 53c-3 5 1 8 2 10 2-4 4-7 3-10" class="accent"/>
+              <path d="M8 18h8M8 18v12M8 24h4" class="soft"/>
+              <path d="M50 14h6v10" class="soft"/>
+              <path d="M52 54h6M52 50v8M16 54h6" class="soft"/>
+            </svg>
+            <div>
+              <h3>Rocket workshop</h3>
+              <p>Assemble ships from blocks, then rescan after every tank or engine swap to check weight, thrust and fuel. Monopropellant, bipropellant and nuclear thermal designs are all on the table.</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="8" y="26" width="24" height="22"/>
+              <path d="M8 34h24M16 26v22" class="soft"/>
+              <circle cx="42" cy="35" r="10"/>
+              <circle cx="42" cy="35" r="3.5"/>
+              <path d="M42 23v5M42 42v5M30 35h5M49 35h5M34 27l3 4M51 43l-3-4M50 27l-3 4M37 43l3-4" class="soft"/>
+              <path d="M32 41h-4v-6" class="accent"/>
+              <path d="M14 54h34" class="soft"/>
+              <path d="M52 16l4-6 4 6" class="soft"/>
+              <path d="M56 10v12" class="soft"/>
+            </svg>
+            <div>
+              <h3>Factories on the ground</h3>
+              <p>Smelt metals in the electric arc furnace, machine parts on the lathe and mix rocket fuel in the chemical reactor. The holographic projector shows multiblock interiors, and Create's Schematicannon can build them from blueprints.</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M8 48c0-17 10-31 24-31s24 14 24 31"/>
+              <path d="M22 48V34c0-6 4-10 10-10s10 4 10 10v14"/>
+              <rect x="27" y="34" width="10" height="14"/>
+              <path d="M24 25c4-9 13-13 20-8" class="soft"/>
+              <circle cx="42" cy="24" r="4.5"/>
+              <path d="M42 16v-4M48 20l3-3" class="soft"/>
+              <path d="M4 48h56M12 53h40"/>
+              <path d="M50 42h6v6h-6z" class="accent"/>
+              <path d="M53 42v-5M53 48v5" class="accent"/>
+              <path d="M14 22h4M16 20v4" class="soft"/>
+            </svg>
+            <div>
+              <h3>A Moon you can walk on</h3>
+              <p>Vacuum puts out torches. Seal your first lunar outpost with an airlock, power and oxygen, then check the atmosphere detector before taking your helmet off. The Apollo landing site is still waiting to be found.</p>
+            </div>
+          </article>
+
+          <article class="system-card">
+            <svg class="line-art icon-svg" viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="32" r="24" class="dashed soft"/>
+              <rect x="25" y="24" width="14" height="16"/>
+              <path d="M25 28h14v8H25z" class="accent"/>
+              <rect x="8" y="26" width="13" height="12"/>
+              <rect x="43" y="26" width="13" height="12"/>
+              <path d="M14 26v12M18 26v12M48 26v12M52 26v12" class="soft"/>
+              <path d="M21 32h4M39 32h4" class="soft"/>
+              <path d="M32 24V14M27 14h10" class="soft"/>
+              <path d="M32 40v10" class="soft"/>
+              <path d="M26 44h12" class="accent"/>
+              <path d="M12 14h4M14 12v4M50 48h4M52 46v4" class="soft"/>
+            </svg>
+            <div>
+              <h3>Orbit, stations and beyond</h3>
+              <p>Launch satellites to survey ore from above, pack station modules and expand them in orbit, or put an orbital laser drill to work on the planet below. Collect celestial data and take the whole station through warp.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="integration-strip">
+          <span class="strip-label">Recommended integrations</span>
+          <span>Create</span>
+          <span>JEI / EMI</span>
+          <span>Create: Aeronautics <small>(oxygen system for now)</small></span>
+          <span>Mekanism</span>
+          <span class="strip-note">No additional mods are required.</span>
+        </div>
+      </section>
+
+      <section class="section" id="versions" aria-labelledby="versions-title">
+        <div class="section-head">
+          <span class="section-no">04</span>
+          <h2 id="versions-title">Versions &amp; documentation</h2>
+        </div>
+
+        <div class="version-grid">
+          <article class="version-card version-card--active">
+            <div class="version-heading">
+              <p class="version-kicker">Current port</p>
+              <h3>1.21.1 · NeoForge</h3>
+              <p class="status-line"><span class="status-dot" aria-hidden="true"></span>Active development · playtesting builds</p>
+            </div>
+            <dl class="kv">
+              <dt>Core journey</dt>
+              <dd>Rocket building, flights, lunar outposts, stations and satellites are ready for playtesting.</dd>
+              <dt>Rewritten systems</dt>
+              <dd>Oxygen and planetary systems were rebuilt for 1.21.1; some legacy content is still being ported.</dd>
+              <dt>Artwork</dt>
+              <dd>Textures, interfaces and Ponder scenes are first drafts made with AI. Art contributions are welcome.</dd>
+            </dl>
+            <div class="button-row">
+              <a class="btn btn--primary" href="https://github.com/passplease-organization/AdvancedRocketry">Repository</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/releases">Releases</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">Report a bug</a>
+            </div>
+          </article>
+
+          <article class="version-card">
+            <div class="version-heading">
+              <p class="version-kicker">Archive</p>
+              <h3>1.12.2 · Classic</h3>
+              <p class="status-line status-line--muted">Original documentation site</p>
+            </div>
+            <p>The original wiki is still online with guides, machine pages and progression notes for the classic 1.12.2 release. It is the site this layout is modelled on.</p>
+            <ul class="link-list">
+              <li><a href="http://arwiki.dmodoomsirius.me/AdvancedRocketry/1.12.2/index.html">Open the 1.12.2 documentation</a></li>
+              <li><a href="https://github.com/passplease-organization/AdvancedRocketry/tree/1.12">Browse the 1.12 source branch</a></li>
+              <li><a href="https://github.com/passplease-organization/AdvancedRocketry/tree/1.12/src/main/java/passplease/advancedRocketry/api">Add-on API reference</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contribute" aria-labelledby="contribute-title">
+        <div class="section-head">
+          <span class="section-no">05</span>
+          <h2 id="contribute-title">Test &amp; contribute</h2>
+        </div>
+        <div class="contribute-grid">
+          <div>
+            <h3>Help find the rough edges</h3>
+            <p>Try one flight in a fresh world and tell us where you got stuck. Confusing instructions, silent machines and survival blockers are all worth reporting, even when the game never crashes. Reports in English and Chinese are welcome.</p>
+            <div class="button-row">
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose">Open an issue</a>
+              <a class="btn" href="https://github.com/passplease-organization/AdvancedRocketry/pulls">Send a pull request</a>
+            </div>
+          </div>
+          <div class="note-box">
+            <p class="note-title">Useful report checklist</p>
+            <ul>
+              <li>Mod, Minecraft and NeoForge versions</li>
+              <li>Creative or survival, single-player or server</li>
+              <li>Steps to reproduce, expected result and actual result</li>
+              <li>For crashes: <code>logs/latest.log</code> and the crash report, with private details removed</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Advanced Rocketry · NeoForge port maintained by passplease · Static line-art documentation.</p>
+        <p class="footer-note">Not an official Minecraft product. Not affiliated with Mojang or Microsoft. No cookies, analytics or external scripts on this site.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

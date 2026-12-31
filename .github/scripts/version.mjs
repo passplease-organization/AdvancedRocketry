@@ -1,6 +1,6 @@
 import { appendFileSync, readFileSync } from 'node:fs';
 
-// A whole tag or title must match. Never infer a version from a branch name or changelog.
+// Only the original published title supplies a version, including on workflow retries.
 export function versionLabel(label) {
   const match = /^(?:(release|beta)[\s/_-]*)?v?(\d+(?:\.\d+){1,3}(?:-[a-z0-9]+(?:[.-][a-z0-9]+)*)?(?:\+[a-z0-9]+(?:[.-][a-z0-9]+)*)?)$/i.exec(label?.trim() ?? '');
   if (!match) return null;
@@ -8,10 +8,8 @@ export function versionLabel(label) {
 }
 
 export function explicitVersion(release) {
-  const tag = versionLabel(release.tag_name);
-  if (tag) return tag;
   const title = versionLabel(release.name);
-  if (title && /^release$/i.test(release.tag_name)) return { ...title, channel: 'release' };
+  if (title && /^release$/i.test(release.tag_name) && !/^beta/i.test(release.name.trim())) return { ...title, channel: 'release' };
   return title;
 }
 

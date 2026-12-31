@@ -1,0 +1,109 @@
+name: 网站检查与部署 / Website check and deploy
+
+on:
+  push:
+    branches: ['1.21.1']
+    paths: &website_paths
+      - 'site/**'
+      - '.github/workflows/site.yml'
+      - '.github/scripts/check-site.mjs'
+      - '.github/scripts/site-changes.mjs'
+  pull_request:
+    paths: *website_paths
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  changes:
+    name: 网站白名单检查 / Website whitelist check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      site: ${{ steps.detect.outputs.site }}
+      check: ${{ steps.detect.outputs.check }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 检测网站路径变更 / Detect website changes
+        id: detect
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            node .github/scripts/site-changes.mjs --force
+            exit 0
+          fi
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+            head="${{ github.event.pull_request.head.sha }}"
+            if git cat-file -e "${base}^{commit}" 2>/dev/null && git cat-file -e "${head}^{commit}" 2>/dev/null; then
+              git diff --name-only "${base}...${head}" > changed-files.txt
+            else
+              echo "Base or head commit is unavailable; treating the pull request as a website change." >&2
+              echo "site/__force__" > changed-files.txt
+            fi
+          else
+            before="${{ github.event.before }}"
+            head="${{ github.sha }}"
+            if [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${before}^{commit}" 2>/dev/null; then
+              git show --pretty="" --name-only "${head}" > changed-files.txt
+            else
+              git diff --name-only "${before}" "${head}" > changed-files.txt
+            fi
+          fi
+          node .github/scripts/site-changes.mjs changed-files.txt
+
+  validate:
+    name: 网站 PR 检查 / Validate website
+    needs: changes
+    if: needs.changes.outputs.check == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 校验静态页面与资源 / Validate static page and assets
+        run: node .github/scripts/check-site.mjs site
+
+  deploy:
+    name: 部署 GitHub Pages / Deploy GitHub Pages
+    needs: [changes, validate]
+    if: needs.changes.outputs.site == 'true' && needs.validate.result == 'success' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+      - name: 打包网站目录 / Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: 部署到 GitHub Pages / Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
