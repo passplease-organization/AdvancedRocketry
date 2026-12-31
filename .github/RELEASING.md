@@ -96,3 +96,9 @@ Existing tokens also need permission to edit project descriptions, including `PR
 旧标签上的工作流会继续运行旧脚本。请在 Actions 选择 **单独补发 CurseForge / Retry CurseForge**，使用 `1.21.1` 分支，输入 GitHub 发布页对应的数字 Release ID。可通过 `gh api repos/{owner}/{repo}/releases/tags/beta --jq .id` 查询。此任务只补发明确指定版本的 JAR，校验 GitHub 附件的 SHA-256，不重新构建，不调用 Modrinth。补发成功后可另行同步介绍。若旧脚本未留下文件 ID，请先确认作者后台没有相同文件。
 
 For a release created with an older workflow, run **Retry CurseForge** on `1.21.1` with the numeric GitHub release ID. Resolve it with `gh api repos/{owner}/{repo}/releases/tags/beta --jq .id`. The job verifies the published JAR against its GitHub SHA-256 digest and uploads only explicitly versioned builds. It skips rebuilding and Modrinth. Sync the description separately if needed. Check the author dashboard for duplicates if the old workflow left no file ID.
+
+### 修复旧版 Modrinth 更新日志 / Reformat legacy Modrinth notes
+
+在 **Sync project description** 中选择 `modrinth`，填写 Modrinth 版本 ID（不是版本号）。此模式仅更新指定版本的标题和旧模板日志，保留手写说明及附件，英文在前、简体中文在后。留空则同步项目长介绍。私有项目需要令牌能读取项目版本，修改日志需要 `VERSION_WRITE`。
+
+Select `modrinth` in **Sync project description** and enter the Modrinth version ID, not the version number. This mode updates only the selected title and legacy changelog, placing English before Simplified Chinese. It preserves manual notes and files. Leave the ID empty to sync the project description. Private projects require access to list versions, and updating notes requires `VERSION_WRITE`.

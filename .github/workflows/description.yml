@@ -6,6 +6,10 @@ on:
         type: choice
         options: [modrinth, curseforge]
         required: true
+      version_id:
+        description: 'Modrinth version ID · 仅修复旧版双语日志，留空同步项目介绍'
+        type: string
+        required: false
   workflow_call:
     inputs:
       platform:
@@ -38,11 +42,18 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - name: 同步介绍至 Modrinth / Sync description to Modrinth
-        if: inputs.platform == 'modrinth'
+        if: inputs.platform == 'modrinth' && !inputs.version_id
         env:
           MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
         run: node .github/scripts/release.mjs modrinth --description
+      - name: 修复旧版日志 / Reformat legacy Modrinth notes
+        if: inputs.platform == 'modrinth' && inputs.version_id
+        env:
+          VERSION_ID: ${{ inputs.version_id }}
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: node .github/scripts/modrinth-notes.mjs
       - name: 同步介绍至 CurseForge / Sync description to CurseForge
         if: inputs.platform == 'curseforge'
         env:

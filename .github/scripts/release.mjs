@@ -4,11 +4,11 @@ import { readFileSync } from 'node:fs';
 import { explicitVersion } from './version.mjs';
 
 const recommended = [
-  { name: 'Create', slug: 'create', cf: '328085', id: 'LNytGWDc' },
-  { name: 'JEI', slug: 'jei', cf: '238222', id: 'u6dRKJwZ' },
-  { name: 'EMI', slug: 'emi', cf: '580555', id: 'fRiHVvU7' },
-  { name: 'Create: Aeronautics', slug: 'create-aeronautics', cf: '676721', id: 'oWaK0Q19' },
-  { name: 'Mekanism', slug: 'mekanism', cf: '268560', id: 'Ce6I4WUE' }
+  { name: 'Create', slug: 'create', cf: 328085, id: 'LNytGWDc' },
+  { name: 'JEI', slug: 'jei', cf: 238222, id: 'u6dRKJwZ' },
+  { name: 'EMI', slug: 'emi', cf: 580555, id: 'fRiHVvU7' },
+  { name: 'Create: Aeronautics', slug: 'create-aeronautics', cf: 676721, id: 'oWaK0Q19' },
+  { name: 'Mekanism', slug: 'mekanism', cf: 268560, id: 'Ce6I4WUE' }
 ];
 
 const start = '<!-- advancedrocketry:generated -->';
@@ -142,6 +142,9 @@ function imageType(path) {
   return { ext, mime, name };
 }
 
+// Gallery previews can be resized or converted. Compare and embed the original when available.
+const galleryImage = item => item.raw_url || item.url;
+
 async function syncModrinthDescription(env, description, readAsset) {
   const project = encodeURIComponent(required(env, 'MODRINTH_PROJECT_ID'));
   const token = required(env, 'MODRINTH_TOKEN');
@@ -163,7 +166,7 @@ async function syncModrinthDescription(env, description, readAsset) {
       if (bytes.length > 5 * 1024 * 1024) throw new Error('Description image exceeds 5 MiB: ' + path);
       let item = known.get(path);
       if (item) {
-        const response = await fetch(item.url, { signal: AbortSignal.timeout(120000) });
+        const response = await fetch(galleryImage(item), { signal: AbortSignal.timeout(120000) });
         if (!response.ok) throw new Error('Cannot verify existing Modrinth gallery image: HTTP ' + response.status);
         if (Buffer.from(await response.arrayBuffer()).equals(bytes)) continue;
         await request(url + '/gallery?' + new URLSearchParams({ url: item.url }), { method: 'DELETE', headers });
@@ -177,13 +180,13 @@ async function syncModrinthDescription(env, description, readAsset) {
         method: 'POST', headers: { ...headers, 'Content-Type': mime }, body: bytes
       });
     }
-    let links = new Map([...known].map(([path, item]) => [path, item.url]));
+    let links = new Map([...known].map(([path, item]) => [path, galleryImage(item)]));
     if (changed) {
       const updated = await request(url, { headers }, true);
       links = new Map((updated.gallery ?? []).filter(item => item.description)
-        .map(item => [item.description, item.url]));
+        .map(item => [item.description, galleryImage(item)]));
     }
-    body = description.replace(imagePattern, (match, alt, target, suffix) => {
+    body = description.replace(imagePattern, (match, alt, target, suffix = '') => {
       if (/^[a-z][a-z0-9+.-]*:/i.test(target) || target.startsWith('//')) return match;
       const link = links.get(decodeURIComponent(target));
       if (!link) throw new Error('Modrinth gallery did not return an image for ' + target);
@@ -207,7 +210,7 @@ export async function syncDescription(platform, env, description, readAsset = pa
     const form = new FormData();
     if (env.BUILD_SHA) {
       const root = 'https://raw.githubusercontent.com/' + env.GITHUB_REPOSITORY + '/' + env.BUILD_SHA + '/';
-      description = description.replace(imagePattern, (match, alt, target, suffix) =>
+      description = description.replace(imagePattern, (match, alt, target, suffix = '') =>
         target.startsWith('docs/images/') ? '![' + alt + '](' + root + target + suffix + ')' : match);
     }
     form.append('metadata', JSON.stringify({ description, descriptionType: 'markdown' }));

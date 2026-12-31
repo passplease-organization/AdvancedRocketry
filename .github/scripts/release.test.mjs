@@ -1,3 +1,4 @@
+import { legacyNotes, updateNotes } from './modrinth-notes.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -73,6 +74,7 @@ for (const prerelease of [false, true]) {
           assert.equal(pathname, '/api/projects/123/upload-file');
           assert.deepEqual(data.gameVersions, [11, 22]);
           assert.deepEqual(data.relations.projects.map(p => p.slug), ['create','jei','emi','create-aeronautics','mekanism']);
+          assert.deepEqual(data.relations.projects.map(p => p.projectID), [328085, 238222, 580555, 676721, 268560]);
           assert.ok(data.relations.projects.every(p => p.type === 'optionalDependency'));
         }
       }
@@ -105,6 +107,7 @@ for (const prerelease of [false, true]) {
     });
     await run('curseforge');
     assert.equal(update.fileID,1);
+    assert.deepEqual(update.relations.projects.map(p => p.projectID), [328085, 238222, 580555, 676721, 268560]);
     assert.doesNotMatch(update.changelog,/ar-curseforge/);
     release.name = 'release 2.0.0';
     await assert.rejects(run('github'), /Release changed/);
@@ -186,6 +189,12 @@ test('sync the shared description, upload Modrinth gallery images and accept emp
   ]);
   assert.equal((bodies[0].match(/https:\/\/cdn\.modrinth\.com\/data\/myMod\/images\//g) ?? []).length, 8);
   assert.ok(!bodies[0].includes('docs/images/advanced-rocketry/'));
+  assert.doesNotMatch(bodies[0], /undefined/);
+  const lathe = gallery[1];
+  lathe.raw_url = lathe.url;
+  lathe.url = 'https://cdn.modrinth.com/data/myMod/images/lathe_350.webp';
+  files.set(lathe.url, Buffer.from('resized'));
+  assert.equal(bodies[0].split('](' + lathe.raw_url + ')').length - 1, 2);
   await syncDescription('modrinth', env, text);
   assert.equal(uploads, 4);
   assert.equal(deletes, 0);
@@ -203,6 +212,12 @@ test('sync the shared description, upload Modrinth gallery images and accept emp
   assert.deepEqual(curseforgeBody, { description: text, descriptionType: 'markdown' });
   await syncDescription('curseforge', {...env,BUILD_SHA:'tested'}, text);
   assert.ok(curseforgeBody.description.includes('https://raw.githubusercontent.com/example/mod/tested/docs/images/'));
+  assert.doesNotMatch(curseforgeBody.description, /undefined/);
+  const sample = '![Lathe](docs/images/advanced-rocketry/lathe.png "Machine")';
+  await syncDescription('modrinth', env, sample);
+  assert.equal(bodies.at(-1), '![Lathe](' + lathe.raw_url + ' "Machine")');
+  await syncDescription('curseforge', {...env,BUILD_SHA:'tested'}, sample);
+  assert.ok(curseforgeBody.description.endsWith('lathe.png "Machine")'));
   mock.mock.mockImplementation(async () => new Response(null, { status: 403 }));
   await assert.rejects(syncDescription('modrinth', env, text), /HTTP 403/);
 });
@@ -479,4 +494,34 @@ test('retry uses the verified legacy asset and exposes sanitized CurseForge vali
       return true;
     });
   }
+});
+
+test('reformat only the selected old Modrinth title and notes, keeping manual text and files', async t => {
+  const version = {id:'v123',version_number:'0.0.1',version_type:'beta',loaders:['neoforge'],game_versions:['1.21.1'],
+    changelog:[
+      'Handwritten notes', '## 安装说明 / Installation',
+      '- 游戏版本 / Minecraft 1.21.1\n- 加载器 / Loader: NeoForge 21.1.252 + Java 21',
+      '下载 `advancedrocketry-0.0.1.jar`，放入游戏的 `mods` 文件夹。',
+      'Download `advancedrocketry-0.0.1.jar` and place it in your `mods` folder.',
+      '推荐选装 / Recommended, optional: Create, JEI, EMI, Create: Aeronautics, Mekanism',
+      '## 更新记录 / Changelog', '### 错误修复 / Bug fixes', '* #7'
+    ].join('\n\n')};
+  assert.throws(() => legacyNotes({...version,changelog:version.changelog.replace('下载','Custom 下载')},properties),/Unrecognized/);
+  let writes = 0;
+  t.mock.method(globalThis,'fetch',async (url,opts)=>{
+    if (url.endsWith('/project/myMod/version')) return Response.json([version]);
+    assert.equal(url,'https://api.modrinth.com/v2/version/v123');
+    assert.equal(opts.method,'PATCH');
+    const patch = JSON.parse(opts.body);
+    assert.deepEqual(Object.keys(patch).sort(),['changelog','name']);
+    assert.match(patch.name,/^AdvancedRocket 0.0.1 Beta/);
+    assert.match(patch.changelog,/^## English.*Bug fixes.*---.*## 简体中文.*错误修复.*Handwritten notes/s);
+    Object.assign(version,patch);
+    writes++;
+    return new Response(null,{status:204});
+  });
+  await assert.rejects(updateNotes({...env,VERSION_ID:'other'},properties),/does not belong/);
+  await updateNotes({...env,VERSION_ID:'v123'},properties);
+  await updateNotes({...env,VERSION_ID:'v123'},properties);
+  assert.equal(writes,1);
 });
