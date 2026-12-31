@@ -373,6 +373,7 @@ public class StationFacilityGameTests {
         placePad(level, builder, BlockRegister.STATION_BUILDER.get());
         BlockPos chest = rocketBase(builder);
         level.setBlock(chest, Blocks.CHEST.defaultBlockState(), 3);
+        level.setBlock(chest.east(), BlockRegister.LANDING_PAD.get().defaultBlockState(), 3);
         ((ChestBlockEntity) level.getBlockEntity(chest)).setItem(0, new ItemStack(Items.STONE, 3));
         TileStationAssembler assembler = (TileStationAssembler) level.getBlockEntity(builder);
         assembler.items().setStackInSlot(0, new ItemStack(BlockRegister.SATELLITE_BAY.get()));

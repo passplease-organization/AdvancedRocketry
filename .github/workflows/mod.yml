@@ -16,6 +16,9 @@ jobs:
     name: 构建与全量测试 / Build and full GameTest
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      version: ${{ steps.plan.outputs.version }}
+      external: ${{ steps.plan.outputs.external }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -25,20 +28,29 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - run: node --test .github/scripts/release.test.mjs
+      - name: 确定构建版本 / Resolve build version
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/version.mjs
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
           cache: gradle
       - name: 构建并校验模板 / Build and verify templates
+        env:
+          MOD_VERSION: ${{ steps.plan.outputs.version }}
         run: |
           chmod +x gradlew
-          ./gradlew --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G build
+          ./gradlew "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G build
       - name: 全量 GameTest / Run all GameTests
+        env:
+          MOD_VERSION: ${{ steps.plan.outputs.version }}
         shell: bash
         run: |
           set -eo pipefail
-          ./gradlew --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
+          ./gradlew "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
           grep -Eq 'All [1-9][0-9]* required tests passed' gametest.log
       - name: 保存测试日志 / Save test logs
         if: always()
@@ -65,6 +77,8 @@ jobs:
     name: 更新 GitHub 发布 / Update GitHub Release
     if: github.event_name == 'release' && github.event.action == 'published'
     needs: check
+    env:
+      MOD_VERSION: ${{ needs.check.outputs.version }}
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -89,7 +103,10 @@ jobs:
 
   platforms:
     name: 发布至 / Publish to ${{ matrix.platform }}
-    needs: github-release
+    needs: [check, github-release]
+    if: needs.check.outputs.external == 'true'
+    env:
+      MOD_VERSION: ${{ needs.check.outputs.version }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:

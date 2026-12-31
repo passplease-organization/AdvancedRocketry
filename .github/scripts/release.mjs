@@ -1,18 +1,28 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import { explicitVersion, versionLabel } from './version.mjs';
+
+const recommended = [
+  { name: 'Create', slug: 'create', id: 'LNytGWDc' },
+  { name: 'JEI', slug: 'jei', id: 'u6dRKJwZ' },
+  { name: 'EMI', slug: 'emi', id: 'fRiHVvU7' },
+  { name: 'Create: Aeronautics', slug: 'create-aeronautics', id: 'oWaK0Q19' },
+  { name: 'Mekanism', slug: 'mekanism', id: 'Ce6I4WUE' }
+];
 
 const start = '<!-- advancedrocketry:generated -->';
 const end = '<!-- /advancedrocketry:generated -->';
 
-export function modInfo(properties, prerelease) {
+export function modInfo(properties, version, channel) {
   const fields = Object.fromEntries(properties.split(/\r?\n/).flatMap(line => {
     const match = /^\s*(\w+)\s*=\s*(.*?)\s*$/.exec(line);
     return match ? [[match[1], match[2]]] : [];
   }));
-  const { mod_id: id, mod_name: name, mod_version: version, minecraft_version: mc, neo_version: neo } = fields;
+  const { mod_id: id, mod_name: name, minecraft_version: mc, neo_version: neo } = fields;
   if (!name || ![id, version, mc, neo].every(v => v && /^[a-zA-Z0-9_.+-]+$/.test(v)))
     throw new Error('Missing or invalid mod metadata in gradle.properties');
-  const channel = prerelease ? 'beta' : 'release';
+  if (!['release', 'beta'].includes(channel)) throw new Error('Invalid release channel');
+  const prerelease = channel === 'beta';
   const title = '高级火箭 / ' + name + ' ' + version + (prerelease ? ' · 预发布 / Beta' : ' · 正式版 / Release');
   return { title, version, mc, neo, channel, filename: id + '-' + version + '.jar' };
 }
@@ -29,6 +39,7 @@ export function releaseBody(info, current, notes) {
     '## 安装说明 / Installation',
     '- 游戏版本 / Minecraft ' + info.mc + '\n- 加载器 / Loader: NeoForge ' + info.neo + ' + Java 21',
     '下载 `' + info.filename + '`，放入游戏的 `mods` 文件夹。\n\nDownload `' + info.filename + '` and place it in your `mods` folder.',
+    '推荐选装 / Recommended, optional: ' + recommended.map(mod => mod.name).join(', '),
     '## 更新记录 / Changelog', changes, end
   ].filter(Boolean).join('\n\n');
 }
@@ -44,16 +55,95 @@ async function request(url, options, parseJson = false) {
   if (parseJson) return response.json();
 }
 
-export async function syncDescription(platform, env, description) {
+const imageTypes = {
+  png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', bmp: 'image/bmp',
+  gif: 'image/gif', webp: 'image/webp', svg: 'image/svg+xml', svgz: 'image/svg+xml', rgb: 'image/x-rgb'
+};
+const imagePattern = /!\[([^\]]*)\]\(([^)\s]+)(\s+"[^"]*")?\)/g;
+
+function descriptionImages(description) {
+  const paths = [];
+  for (const match of description.matchAll(imagePattern)) {
+    const target = match[2];
+    if (/^[a-z][a-z0-9+.-]*:/i.test(target) || target.startsWith('//')) continue;
+    let path;
+    try { path = decodeURIComponent(target); } catch { throw new Error('Invalid description image path: ' + target); }
+    if (path.startsWith('/') || path.includes('\\') || path.split('/').includes('..'))
+      throw new Error('Invalid description image path: ' + target);
+    if (!paths.includes(path)) paths.push(path);
+  }
+  return paths;
+}
+
+function imageType(path) {
+  const slash = path.lastIndexOf('/');
+  const name = path.slice(slash + 1);
+  const dot = name.lastIndexOf('.');
+  const ext = dot < 0 ? '' : name.slice(dot + 1).toLowerCase();
+  const mime = imageTypes[ext];
+  if (!mime) throw new Error('Unsupported description image type: ' + path);
+  return { ext, mime, name };
+}
+
+async function syncModrinthDescription(env, description, readAsset) {
+  const project = encodeURIComponent(required(env, 'MODRINTH_PROJECT_ID'));
+  const token = required(env, 'MODRINTH_TOKEN');
+  const agent = required(env, 'GITHUB_REPOSITORY') + ' (GitHub Actions)';
+  const url = 'https://api.modrinth.com/v2/project/' + project;
+  const headers = { Authorization: token, 'User-Agent': agent };
+  const images = descriptionImages(description);
+  let body = description;
+  if (images.length) {
+    const listed = await request(url, { headers }, true);
+    const gallery = Array.isArray(listed.gallery) ? listed.gallery : [];
+    const known = new Map(gallery.filter(item => item.description).map(item => [item.description, item]));
+    let changed = false;
+    for (let ordering = 0; ordering < images.length; ordering++) {
+      const path = images[ordering];
+      const { ext, mime, name } = imageType(path);
+      const bytes = readAsset(path);
+      if (!bytes?.length) throw new Error('Empty description image: ' + path);
+      if (bytes.length > 5 * 1024 * 1024) throw new Error('Description image exceeds 5 MiB: ' + path);
+      let item = known.get(path);
+      if (item) {
+        const response = await fetch(item.url, { signal: AbortSignal.timeout(120000) });
+        if (!response.ok) throw new Error('Cannot verify existing Modrinth gallery image: HTTP ' + response.status);
+        if (Buffer.from(await response.arrayBuffer()).equals(bytes)) continue;
+        await request(url + '/gallery?' + new URLSearchParams({ url: item.url }), { method: 'DELETE', headers });
+        known.delete(path);
+        changed = true;
+      } else changed = true;
+      const query = new URLSearchParams({
+        ext, featured: 'false', title: name, description: path, ordering: String(ordering)
+      });
+      await request(url + '/gallery?' + query, {
+        method: 'POST', headers: { ...headers, 'Content-Type': mime }, body: bytes
+      });
+    }
+    let links = new Map([...known].map(([path, item]) => [path, item.url]));
+    if (changed) {
+      const updated = await request(url, { headers }, true);
+      links = new Map((updated.gallery ?? []).filter(item => item.description)
+        .map(item => [item.description, item.url]));
+    }
+    body = description.replace(imagePattern, (match, alt, target, suffix) => {
+      if (/^[a-z][a-z0-9+.-]*:/i.test(target) || target.startsWith('//')) return match;
+      const link = links.get(decodeURIComponent(target));
+      if (!link) throw new Error('Modrinth gallery did not return an image for ' + target);
+      return '![' + alt + '](' + link + suffix + ')';
+    });
+  }
+  await request(url, {
+    method: 'PATCH', headers: { ...headers, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ body })
+  });
+}
+
+export async function syncDescription(platform, env, description, readAsset = path => readFileSync(path)) {
   if (!description.trim()) throw new Error('Refusing to publish an empty project description');
   const agent = required(env, 'GITHUB_REPOSITORY') + ' (GitHub Actions)';
   if (platform === 'modrinth') {
-    const project = encodeURIComponent(required(env, 'MODRINTH_PROJECT_ID'));
-    await request('https://api.modrinth.com/v2/project/' + project, {
-      method: 'PATCH', headers: { Authorization: required(env, 'MODRINTH_TOKEN'),
-        'Content-Type': 'application/json', 'User-Agent': agent },
-      body: JSON.stringify({ body: description })
-    });
+    await syncModrinthDescription(env, description, readAsset);
   } else if (platform === 'curseforge') {
     const project = required(env, 'CURSEFORGE_PROJECT_ID');
     if (!/^\d+$/.test(project)) throw new Error('CURSEFORGE_PROJECT_ID must be numeric');
@@ -70,6 +160,12 @@ export async function syncDescription(platform, env, description) {
 export async function publish(platform, env, event, properties, readJar) {
   const { release } = event;
   if (event.action !== 'published' || !release?.id || release.draft) throw new Error('Expected a published release');
+  const explicit = explicitVersion(release);
+  const version = required(env, 'MOD_VERSION');
+  if (explicit ? version !== explicit.version : !/^\d{4}-\d{2}-\d{2}-[1-9]\d*$/.test(version))
+    throw new Error('Workflow version does not match the release');
+  if (!explicit && platform !== 'github') throw new Error('Unnumbered betas are GitHub-only');
+  const info = modInfo(properties, version, explicit?.channel ?? 'beta');
   const repo = required(env, 'GITHUB_REPOSITORY');
   const api = 'https://api.github.com/repos/' + repo + '/releases';
   const agent = repo + ' (GitHub Actions)';
@@ -79,9 +175,8 @@ export async function publish(platform, env, event, properties, readJar) {
   }, true);
   const path = '/' + release.id;
   const live = await gh(path);
-  if (live.tag_name !== release.tag_name || live.draft || live.prerelease !== release.prerelease)
+  if (live.tag_name !== release.tag_name || live.draft || (!versionLabel(release.tag_name) && !live.body?.includes(start) && live.name !== release.name))
     throw new Error('Release changed since the event. Check the release before retrying.');
-  const info = modInfo(properties, live.prerelease);
   const bytes = readJar(info.filename);
   const digest = 'sha256:' + createHash('sha256').update(bytes).digest('hex');
   const asset = live.assets.find(a => a.name === info.filename);
@@ -96,7 +191,8 @@ export async function publish(platform, env, event, properties, readJar) {
       url.searchParams.set('name', info.filename);
       await request(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/java-archive' }, body: bytes });
     }
-    await gh(path, 'PATCH', { name: info.title, body });
+    const stable = info.channel === 'release';
+    await gh(path, 'PATCH', { name: info.title, body, prerelease: !stable, make_latest: String(stable) });
     return;
   }
 
@@ -109,7 +205,8 @@ export async function publish(platform, env, event, properties, readJar) {
     const token = required(env, 'MODRINTH_TOKEN');
     form.append('data', JSON.stringify({
       project_id: project, name: info.title, version_number: info.version, version_type: info.channel,
-      game_versions: [info.mc], loaders: ['neoforge'], changelog, dependencies: [],
+      game_versions: [info.mc], loaders: ['neoforge'], changelog,
+      dependencies: recommended.map(mod => ({ project_id: mod.id, dependency_type: 'optional' })),
       featured: false, file_parts: ['file'], primary_file: 'file'
     }));
     form.append('file', file, info.filename);
@@ -122,7 +219,8 @@ export async function publish(platform, env, event, properties, readJar) {
     const token = required(env, 'CURSEFORGE_TOKEN');
     form.append('metadata', JSON.stringify({
       displayName: info.title, changelog, changelogType: 'markdown',
-      gameVersionNames: [info.mc, 'NeoForge'], releaseType: info.channel
+      gameVersionNames: [info.mc, 'NeoForge'], releaseType: info.channel,
+      relations: { projects: recommended.map(mod => ({ slug: mod.slug, type: 'optionalDependency' })) }
     }));
     form.append('file', file, info.filename);
     await request('https://minecraft.curseforge.com/api/projects/' + project + '/upload-file', {

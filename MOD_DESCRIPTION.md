@@ -42,6 +42,8 @@ When you're ready for a longer walk, see if you can find the Apollo landing site
 
 ## Integrations
 
+No additional mods are required. Recommended integrations include Create, JEI or EMI, Create: Aeronautics and Mekanism.
+
 - Create support comes with in-game Ponder tutorials to walk you through the machines. 🎁
 - Let Create's Schematicannon print multiblock machines straight from a blueprint. 😀
 - Follow the in-game guides through Ponder, from your first rocket to your first warp jump.
@@ -70,8 +72,6 @@ Most content from the old version can be ported, though the oxygen and planetary
 
 ![夕阳下，同一枚火箭在工厂旁等待点火和离台升空的对照](docs/images/advanced-rocketry/liftoff.png)
 
-<!-- 配图 1：同一枚自制火箭在发射台上和点火升空时的对照图，保留地面工厂作为尺度参照。 -->
-
 ## 第一枚火箭，你打算怎么造？
 
 想尽快上天？试试只用一种火箭燃料的小型飞船。已经能稳定生产氢和氧了？给下一枚火箭换上氢氧发动机。你还可以试试以氢为推进剂的核热发动机。
@@ -81,8 +81,6 @@ Most content from the old version can be ported, though the oxygen and planetary
 喜欢搭工厂的话，发射台旁边很快就会热闹起来。用电弧炉冶炼金属，用车床加工零件，再把燃料送到发射台。装了机械动力？用全息投影仪看看多方块机器内部怎么搭，也可以让蓝图大炮帮你施工。
 
 ![车床与全息投影并排展示，后方是火箭发射台](docs/images/advanced-rocketry/lathe.png)
-
-<!-- 配图 2：车床的全息投影与建成后的生产线，画面远处能看到发射台。 -->
 
 ## 到了月球，先别摘头盔
 
@@ -94,8 +92,6 @@ Most content from the old version can be ported, though the oxygen and planetary
 
 ![从充氧基地的舷窗望向月面](docs/images/advanced-rocketry/moon.png)
 
-<!-- 配图 3：从充氧的月球基地透过窗户看向月面，避免直接剧透遗址位置。 -->
-
 ## 下一趟，把什么送上轨道？
 
 - **一颗卫星。** 在卫星组装机里装好载荷，送上轨道。想知道下一座矿场该建在哪儿？先从天上看看矿藏分布。
@@ -104,9 +100,9 @@ Most content from the old version can be ported, though the oxygen and planetary
 
 ![空间站的太阳能阵列下，轨道激光钻机向行星发射光束](docs/images/advanced-rocketry/orbit.png)
 
-<!-- 配图 4：空间站全景，行星弧面和正在工作的轨道激光钻机同框。 -->
-
 ## 联动
+
+无需额外安装前置模组。推荐选装机械动力、JEI 或 EMI、机械动力航空学和通用机械（Mekanism）。
 - 支持机械动力，并自带思索，包教包会！🎁
 - 多方块不必搭建，完全支持机械动力蓝图大炮，直接打印😀
 - 基于思索的全内部指导

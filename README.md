@@ -6,6 +6,8 @@ Build a rocket block by block, fly it to the Moon, and keep your first outpost p
 
 This is the NeoForge port of the original Minecraft 1.12.2 mod. The main journey is ready for playtesting. Some features from the original are still being ported, and saves made with development builds can change between versions.
 
+No additional mods are required. Recommended integrations include Create, JEI or EMI, Create: Aeronautics and Mekanism.
+
 **Please help us test.** Try one flight in a fresh world and [tell me what happened](https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose). A confusing instruction, a machine that gives no feedback or a recipe that blocks survival progression is worth reporting even when the game never crashes. Reports in English and Chinese are welcome.
 
 ![The same rocket before ignition and lifting off beside the factory](docs/images/advanced-rocketry/liftoff.png)
@@ -18,7 +20,7 @@ Start with the **Ponder guide on aluminum ore**. Its two chapters cover the firs
 
 **What have I tested?** While working on the port with Codex, I wrote GameTests to check how the mod behaves. I've also tried launching rockets and deploying space stations myself. I'm maintaining this project on my own, and there's only so much I can test. If anything goes wrong, please [open an issue](https://github.com/passplease-organization/AdvancedRocketry/issues/new/choose).
 
-**Want to improve the artwork?** The current interfaces, textures and Ponder scenes were all designed and made with AI. I have no art background, and honestly, I trust the AI's eye more than my own. I don't have a style guide or a list of requirements. If you have a better design in mind, please send the change as a [pull request](https://github.com/passplease-organization/AdvancedRocketry/pulls). I can't turn art suggestions into finished assets myself, so I'm only taking hands-on contributions for visual changes.
+**Want to improve the artwork?** The current interfaces, textures, LOGO and Ponder scenes were all designed and made with AI. I have no art background, and honestly, I trust the AI's eye more than my own. I don't have a style guide or a list of requirements. If you have a better design in mind, please send the change as a [pull request](https://github.com/passplease-organization/AdvancedRocketry/pulls). I can't turn art suggestions into finished assets myself, so I'm only taking hands-on contributions for visual changes.
 
 ### Sending useful feedback
 

@@ -2,6 +2,10 @@
 
 从 [TODO.md](TODO.md) 移入已实际验证通过的条目，保留测试类与方法名、验证环境及结果。
 
+## 2026-12-31 空间站打包
+
+- [x] `StationFacilityGameTests.stationPackCreatesModuleAndReturnsChip` 在箱子旁放置露天降落台，插入卫星舱和空白芯片后打包。验证箱子被收走、空白芯片退回、模块没有站号且未提前注册空间站。NeoForge 21.1.252 离线 GameTest 服务端使用 `-Pmod_version=1.0.0`，运行时未加载航空学，1149 项必测用例全部通过。
+
 ## 2026-12-31 火箭拆解确认
 
 NeoForge 21.1.252 独立副本定向运行 18 项，全部通过。下列方法是副本内 RocketEventGameTests 的临时验证，未加入正式测试源。通过服务端潜行空手交互验证，未检查客户端提示画面。

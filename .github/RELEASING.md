@@ -23,12 +23,23 @@ This workflow adds assets after publication and requires releases that allow new
 
 ## 发布步骤 / Publishing
 
-1. 提交前更新 `gradle.properties` 的 `mod_version`。每次发布使用新版本号。
-   Update `mod_version` in `gradle.properties` before committing. Use a new version for each release.
-2. 在 GitHub 发布 Release，可从草稿发布。任意合法标签均可。勾选预发布会在两个外部平台选择 Beta。仅推送标签、保存草稿或编辑正文不会触发上传。
-   Publish a GitHub Release, including from a draft, with any valid tag. A prerelease selects Beta on both external platforms. Tag pushes, draft saves and edits do not trigger uploads.
-3. 正文填写手写说明即可。工作流会覆盖标题，保留自动区块之外的说明，并添加双语安装指引和按合并请求标签分类的更新记录。手写说明和 PR 标题保留原文。
-   Enter manual notes only. The workflow replaces the title, preserves text outside the generated block and adds bilingual installation instructions and changes grouped by PR labels. Manual text and PR titles retain their original language.
+在 GitHub 发布 Release（也可从草稿发布）。工作流用 `-Pmod_version` 指定构建和测试版本，`gradle.properties` 仅提供本地默认值。仅推送标签、保存草稿或编辑正文不会触发上传。
+
+Publish a GitHub Release, including from a draft. Actions sets the build and test version with `-Pmod_version`. The value in `gradle.properties` is a local default. Tag pushes, draft saves and edits do not trigger uploads.
+
+| 标签示例 / Example tag | 构建版本 / Version | 渠道 / Channel | 上传至 / Destinations |
+| --- | --- | --- | --- |
+| `release-1.0.0` 或 / or `release/1.0.0` | `1.0.0` | 正式版 / Release · Latest | GitHub, Modrinth, CurseForge |
+| `beta-1.0.1`, `v1.0.1`, `1.0.1` | `1.0.1` | Beta | GitHub, Modrinth, CurseForge |
+| `snapshot-a`（标题也无版本 / no version in title） | `2026-12-31-1` | Beta | GitHub |
+
+Git 标签不能含空格。优先匹配完整标签，标签不含版本时再匹配完整标题，例如 `release 1.0.0`。每次使用新标签。工作流按上述规则设置预发布状态，无需手动勾选。自动编号按北京时间的发布日期计算，每天从 1 开始。分支、PR 和手动检查使用 `0.0.0-ci.<运行序号>`。
+
+Git tags cannot contain spaces. Use a fresh tag for each release. A full version tag takes precedence. Otherwise the full title can supply the version, such as `release 1.0.0`. Actions sets the prerelease flag automatically. Daily numbers start at 1 on the publication date in UTC+8. Branch, PR and manual checks use `0.0.0-ci.<run number>`.
+
+正文填写手写说明即可。工作流会覆盖标题，保留自动区块之外的说明，并添加双语安装指引和按合并请求标签分类的更新记录。手写说明和 PR 标题保留原文。
+
+Enter manual notes only. The workflow replaces the title, preserves text outside the generated block and adds bilingual installation instructions and changes grouped by PR labels. Manual text and PR titles retain their original language.
 
 ## 测试与重试 / Checks and retries
 
@@ -36,17 +47,17 @@ This workflow adds assets after publication and requires releases that allow new
 
 Branch pushes, PRs and manual runs only build and test. Releases run the same checks. A build or GameTest failure leaves the GitHub release page visible and blocks all three Jar uploads. Inspect `gametest-logs` in Actions. After a transient failure, select **Re-run failed jobs**. Retries use the original commit. Code fixes require a release targeting the corrected commit.
 
-GitHub 上传成功后，两个外部平台独立上传。缺少配置会导致对应任务失败。若上传超时，先检查平台是否已收到文件，再仅重跑失败任务，避免重复提交。
+指定版本的发布在 GitHub 上传成功后，两个外部平台独立上传。缺少配置会导致对应任务失败。若上传超时，先检查平台是否已收到文件，再仅重跑失败任务，避免重复提交。
 
-After GitHub succeeds, external uploads run independently. Missing configuration fails the affected job. After a timeout, check whether the platform received the file before retrying only failed jobs to avoid duplicate uploads.
+For explicitly versioned releases, after GitHub succeeds, external uploads run independently. Missing configuration fails the affected job. After a timeout, check whether the platform received the file before retrying only failed jobs to avoid duplicate uploads.
 
 参考 / References · [GitHub 触发事件 / Events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release) · [更新记录 / Release notes](https://docs.github.com/en/rest/releases/releases#generate-release-notes-content-for-a-release) · [Modrinth](https://docs.modrinth.com/api/operations/createversion/) · [CurseForge](https://support.curseforge.com/support/solutions/articles/9000197321-curseforge-upload-api)
 
 ## 项目介绍 / Project description
 
-两个平台的版本都上传成功后，独立任务使用发布提交中的 [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) 覆盖两个项目的长介绍。正式版和预发布版都会同步。网页手写介绍会被替换，短摘要和版本日志不受影响。请使用绝对链接和公开的图片地址。空白文件不会上传。
+两个平台的版本都上传成功后，独立任务使用发布提交中的 [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) 覆盖两个项目的长介绍。仅正式版和指定版本的 Beta 同步。网页手写介绍会被替换，短摘要和版本日志不受影响。请使用绝对链接和公开的图片地址。空白文件不会上传。
 
-After both version uploads succeed, separate jobs replace both project descriptions with [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) from the release commit. This includes prereleases. Web edits will be replaced. Short summaries and version changelogs remain unchanged. Use absolute links and public image URLs. Blank files are rejected.
+After both version uploads succeed, separate jobs replace both project descriptions with [MOD_DESCRIPTION.md](../MOD_DESCRIPTION.md) from the release commit. Only stable releases and explicitly versioned betas trigger this sync. Web edits will be replaced. Short summaries and version changelogs remain unchanged. Use absolute links and public image URLs. Blank files are rejected.
 
 现有令牌还需允许编辑项目介绍，Modrinth 需要 `PROJECT_WRITE`。同步失败时选择 **Re-run failed jobs**，已成功上传的 Jar 无需重传。
 
