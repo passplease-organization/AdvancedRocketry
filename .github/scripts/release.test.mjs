@@ -70,6 +70,7 @@ for (const prerelease of [false, true]) {
         assert.match(data.changelog, /PR #7/);
         if (mr) {
           assert.equal(data.version_number, info.version);
+          assert.equal(data.environment, 'client_and_server');
           assert.deepEqual(data.dependencies.map(d => d.project_id), ['LNytGWDc','u6dRKJwZ','fRiHVvU7','oWaK0Q19','Ce6I4WUE']);
           assert.ok(data.dependencies.every(d => d.dependency_type === 'optional'));
           assert.deepEqual(data.loaders, ['neoforge']);
@@ -150,7 +151,10 @@ test('sync the shared description, upload Modrinth gallery images and accept emp
       }
       if (options.method === 'PATCH') {
         assert.equal(options.headers['Content-Type'], 'application/json');
-        bodies.push(JSON.parse(options.body).body);
+        const data = JSON.parse(options.body);
+        assert.equal(data.client_side, 'required');
+        assert.equal(data.server_side, 'required');
+        bodies.push(data.body);
         return new Response(null, { status: 204 });
       }
       if (options.method === 'DELETE') {
@@ -531,7 +535,7 @@ test('reformat only the selected old Modrinth title and notes, keeping manual te
   assert.equal(writes,1);
 });
 
-test('only a script-only branch push republishes the latest numbered release, including beta', async t => {
+test('manual runs and eligible release script pushes republish the latest numbered release, including beta', async t => {
   const cfg = {...env, GITHUB_EVENT_NAME:'push',GITHUB_SHA:'new'};
   const event = {before:'old',after:'new',ref:'refs/heads/1.21.1'};
   const files = [{filename:'.github/scripts/release.mjs'}];
@@ -555,6 +559,16 @@ test('only a script-only branch push republishes the latest numbered release, in
   });
   const plan = await selectRetry(event,cfg);
   assert.deepEqual(plan,{id:42,version:'0.0.1',digest});
+  const manual = {...cfg,GITHUB_EVENT_NAME:'workflow_dispatch',GITHUB_REF:event.ref};
+  assert.deepEqual(await selectRetry({},manual),plan);
+  assert.equal(await selectRetry({},{...manual,GITHUB_REF:'refs/heads/test'}),null);
+  files.push({filename:'.github/workflows/release-tests.yml'}, {filename:'.github/workflows/retry-curseforge.yml'});
+  assert.deepEqual(await selectRetry(event,cfg),plan);
+  const script = files.shift();
+  assert.equal(await selectRetry(event,cfg),null);
+  files.unshift({...script,previous_filename:'src/main/renamed.java'});
+  assert.equal(await selectRetry(event,cfg),null);
+  files[0] = script;
   for (const override of [{forced:true},{created:true},{ref:'refs/heads/test'}])
     assert.equal(await selectRetry({...event,...override},cfg),null);
   assert.equal(await selectRetry(event,{...cfg,GITHUB_EVENT_NAME:'pull_request'}),null);

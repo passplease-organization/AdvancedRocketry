@@ -195,7 +195,8 @@ async function syncModrinthDescription(env, description, readAsset) {
   }
   await request(url, {
     method: 'PATCH', headers: { ...headers, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ body })
+    // The v2 project endpoint applies these sides to existing versions as well.
+    body: JSON.stringify({ body, client_side: 'required', server_side: 'required' })
   });
 }
 
@@ -239,7 +240,7 @@ async function publishModrinth(env, agent, info, changelog, file, bytes) {
   if (!existing) {
     form.append('data', JSON.stringify({
       ...metadata, project_id: project, version_number: info.version, game_versions: [info.mc],
-      loaders: ['neoforge'], featured: false, file_parts: ['file'], primary_file: 'file'
+      loaders: ['neoforge'], environment: 'client_and_server', featured: false, file_parts: ['file'], primary_file: 'file'
     }));
     form.append('file', file, info.filename);
     await request(api + '/version', { method: 'POST', headers, body: form });
@@ -324,15 +325,23 @@ function githubReleases(env) {
   }, true);
 }
 
-export async function selectRetry(event, env) {
+async function isRetryPush(event, env) {
   if (env.GITHUB_EVENT_NAME !== 'push' || event.ref !== 'refs/heads/1.21.1' ||
-      event.created || event.deleted || event.forced || event.after !== env.GITHUB_SHA) return null;
+      event.created || event.deleted || event.forced || event.after !== env.GITHUB_SHA) return false;
   const repo = required(env, 'GITHUB_REPOSITORY');
   const diff = await request('https://api.github.com/repos/' + repo + '/compare/' + event.before + '...' + event.after,
     {headers: {Authorization: 'Bearer ' + required(env, 'GH_TOKEN'), 'User-Agent': repo}}, true);
   const script = path => /^\.github\/scripts\/(?:release|release\.test|rolling|version|modrinth-notes|curseforge-local\.test)\.mjs$/.test(path);
-  if (diff.status !== 'ahead' || !diff.files?.length || diff.files.length >= 300 ||
-      !diff.files.every(f => script(f.filename) && (!f.previous_filename || script(f.previous_filename)))) return null;
+  const allowed = path => script(path) || /^\.github\/workflows\/(?:release-tests|retry-curseforge)\.yml$/.test(path);
+  const files = diff.files ?? [];
+  return diff.status === 'ahead' && files.length < 300 && files.some(f => script(f.filename)) &&
+    files.every(f => allowed(f.filename) && (!f.previous_filename || allowed(f.previous_filename)));
+}
+
+export async function selectRetry(event, env) {
+  if (env.GITHUB_EVENT_NAME === 'workflow_dispatch') {
+    if (env.GITHUB_REF !== 'refs/heads/1.21.1') return null;
+  } else if (!await isRetryPush(event, env)) return null;
 
   // GitHub's /latest omits prereleases. Select once for both platform jobs.
   const gh = githubReleases(env);
@@ -458,7 +467,9 @@ if (import.meta.main && process.argv[2] === '--select-retry') {
   if (plan) {
     console.log('Reusing tested GitHub release', plan.id, plan.version, plan.digest);
     for (const [key,value] of Object.entries(plan)) appendFileSync(process.env.GITHUB_OUTPUT, key + '=' + value + '\n');
-  } else console.log('No eligible script-only push and versioned release. Skipping publication.');
+  } else if (process.env.GITHUB_EVENT_NAME === 'workflow_dispatch') {
+    throw new Error('Manual retry requires branch 1.21.1 and a verified, explicitly versioned latest release');
+  } else console.log('No eligible release changes or versioned release. Skipping publication.');
 } else if (import.meta.main && process.argv[3] === '--retry') {
   await retryRelease(process.argv[2], process.env, readFileSync('gradle.properties', 'utf8'));
 } else if (import.meta.main && process.argv[3] === '--description') {

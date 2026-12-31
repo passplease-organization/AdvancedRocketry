@@ -1,5 +1,6 @@
 name: 发布脚本测试与补发 / Test and republish
 on:
+  workflow_dispatch:
   push:
     branches: ['**']
     paths: &scripts
@@ -12,6 +13,7 @@ permissions:
   contents: read
 jobs:
   test:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/1.21.1'
     outputs:
       id: ${{ steps.plan.outputs.id }}
       version: ${{ steps.plan.outputs.version }}
@@ -28,13 +30,13 @@ jobs:
           package-manager-cache: false
       - run: node --test .github/scripts/*.test.mjs
       - id: plan
-        if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1'
+        if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/1.21.1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/release.mjs --select-retry
 
   modrinth:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -56,7 +58,7 @@ jobs:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
 
   curseforge:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -78,3 +80,25 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+
+  describe-curseforge:
+    needs: curseforge
+    permissions:
+      contents: read
+    uses: ./.github/workflows/description.yml
+    with:
+      platform: curseforge
+      sha: ${{ github.sha }}
+    secrets:
+      CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+
+  describe-modrinth:
+    needs: modrinth
+    permissions:
+      contents: read
+    uses: ./.github/workflows/description.yml
+    with:
+      platform: modrinth
+      sha: ${{ github.sha }}
+    secrets:
+      MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}

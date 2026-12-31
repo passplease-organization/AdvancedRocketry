@@ -30,3 +30,14 @@ jobs:
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
         run: node .github/scripts/release.mjs curseforge --retry
+
+  describe-curseforge:
+    needs: retry
+    permissions:
+      contents: read
+    uses: ./.github/workflows/description.yml
+    with:
+      platform: curseforge
+      sha: ${{ github.sha }}
+    secrets:
+      CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
