@@ -1,0 +1,154 @@
+name: 构建、测试与发布 / Build, test and release
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 构建与全量测试 / Build and full GameTest
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test .github/scripts/release.test.mjs
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - name: 构建并校验模板 / Build and verify templates
+        run: |
+          chmod +x gradlew
+          ./gradlew --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G build
+      - name: 全量 GameTest / Run all GameTests
+        shell: bash
+        run: |
+          set -eo pipefail
+          ./gradlew --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
+          grep -Eq 'All [1-9][0-9]* required tests passed' gametest.log
+      - name: 保存测试日志 / Save test logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: gametest-logs
+          path: |
+            gametest.log
+            runs/**/logs/latest.log
+            runs/**/crash-reports/*.txt
+            build/reports/tests/
+          if-no-files-found: ignore
+          retention-days: 14
+          overwrite: true
+      - name: 保存通过测试的模组 / Save tested mod
+        uses: actions/upload-artifact@v7
+        with:
+          name: tested-mod
+          path: build/libs/*.jar
+          if-no-files-found: error
+          overwrite: true
+
+  github-release:
+    name: 更新 GitHub 发布 / Update GitHub Release
+    if: github.event_name == 'release' && github.event.action == 'published'
+    needs: check
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: release-${{ github.event.release.id }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: tested-mod
+          path: dist
+      - name: 上传 Jar 并更新标题和正文 / Upload Jar and update release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/release.mjs github
+
+  platforms:
+    name: 发布至 / Publish to ${{ matrix.platform }}
+    needs: github-release
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [modrinth, curseforge]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: tested-mod
+          path: dist
+      - name: 上传至 Modrinth / Upload to Modrinth
+        if: matrix.platform == 'modrinth'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: node .github/scripts/release.mjs modrinth
+      - name: 上传至 CurseForge / Upload to CurseForge
+        if: matrix.platform == 'curseforge'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: node .github/scripts/release.mjs curseforge
+
+  descriptions:
+    name: 同步项目介绍 / Sync description to ${{ matrix.platform }}
+    needs: platforms
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [modrinth, curseforge]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 同步介绍至 Modrinth / Sync description to Modrinth
+        if: matrix.platform == 'modrinth'
+        env:
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+        run: node .github/scripts/release.mjs modrinth --description
+      - name: 同步介绍至 CurseForge / Sync description to CurseForge
+        if: matrix.platform == 'curseforge'
+        env:
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: node .github/scripts/release.mjs curseforge --description

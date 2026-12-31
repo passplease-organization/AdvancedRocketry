@@ -1,0 +1,24 @@
+name: 改进建议 Improvement
+description: 提出功能或玩法改进 / Suggest a feature or gameplay improvement.
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: 涉及其他模组联动时，请选择“模组适配”。 / For integration with another mod, use the Mod integration form.
+  - type: textarea
+    id: change
+    attributes:
+      label: 具体改进内容 / Proposed change
+      description: 当前哪里不方便？希望在什么场景下得到怎样的结果？ / What is difficult now? Describe the intended behavior and where it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: 实现想法 / Implementation ideas
+      description: |
+        越具体越好。可说明方块、配方、交互步骤、限制条件和成功标准，无需写代码。
+        Be as specific as possible about blocks, recipes, interactions, constraints and success criteria. No code required.
+    validations:
+      required: true

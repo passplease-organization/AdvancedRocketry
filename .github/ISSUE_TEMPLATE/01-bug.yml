@@ -1,0 +1,59 @@
+name: 错误报告 Bug report
+description: 报告崩溃、异常行为或兼容性故障 / Report a crash, unexpected behavior or compatibility bug.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 请用中文或英文填写。 / Please respond in Chinese or English.
+  - type: textarea
+    id: summary
+    attributes:
+      label: 简短描述 / Summary
+      description: 你做了什么？预期和实际结果分别是什么？ / What did you do, what did you expect, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: 高级火箭版本 / Advanced Rocketry version
+      placeholder: "1.21.1-0.1"
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: 游戏版本 / Minecraft version
+      placeholder: "1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: 加载器及完整版本 / Loader and exact version
+      placeholder: NeoForge 21.1.252
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: 加载模组情况 / Installed mods
+      description: |
+        列出模组及版本，或附整合包版本和模组清单。仅安装高级火箭时请注明。
+        List mods and versions or attach the modpack version and mod list. State if only Advanced Rocketry is installed.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / Logs
+      description: |
+        请上传 logs/latest.log 或提供链接，崩溃时请附 crash-reports 中的报告。公开前请移除令牌、IP 和个人信息。
+        Attach logs/latest.log or link it. Include the crash report if applicable. Redact tokens, IPs and personal details first.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 标明单人或多人环境及触发顺序。 / Include singleplayer or multiplayer and the sequence of actions.

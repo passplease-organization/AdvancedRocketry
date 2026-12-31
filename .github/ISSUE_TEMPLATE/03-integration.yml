@@ -1,0 +1,40 @@
+name: 模组适配 Mod integration
+description: 建议与其他模组联动 / Request integration with another mod.
+title: "[Integration] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: 目标模组链接 / Other mod project URL
+      description: 请提供官方项目页或源码链接。 / Link to the official project or repository.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 目标模组版本 / Other mod version
+      description: 包含游戏和加载器版本。 / Include Minecraft and loader versions.
+    validations:
+      required: true
+  - type: textarea
+    id: functionality
+    attributes:
+      label: 目标模组的具体功能 / Relevant features of the other mod
+      description: 介绍相关机制、输入输出与使用流程。 / Explain the relevant mechanics, inputs, outputs and workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 具体适配内容 / Proposed integration
+      description: 希望两个模组如何交互？ / How should the two mods interact?
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: 实现想法 / Implementation ideas
+      description: 越具体越好，可附 API、标签、配方示例和边界情况。 / Be specific about APIs, tags, example recipes and edge cases.
+    validations:
+      required: true
