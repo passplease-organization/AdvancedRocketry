@@ -1,6 +1,6 @@
 import { archive, isRolling, permanentTag, releaseTag } from './rolling.mjs';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { appendFileSync, readFileSync } from 'node:fs';
 import { explicitVersion } from './version.mjs';
 
 const recommended = [
@@ -324,7 +324,43 @@ function githubReleases(env) {
   }, true);
 }
 
-export async function retryCurseForge(env, properties) {
+export async function selectRetry(event, env) {
+  if (env.GITHUB_EVENT_NAME !== 'push' || event.ref !== 'refs/heads/1.21.1' ||
+      event.created || event.deleted || event.forced || event.after !== env.GITHUB_SHA) return null;
+  const repo = required(env, 'GITHUB_REPOSITORY');
+  const diff = await request('https://api.github.com/repos/' + repo + '/compare/' + event.before + '...' + event.after,
+    {headers: {Authorization: 'Bearer ' + required(env, 'GH_TOKEN'), 'User-Agent': repo}}, true);
+  const script = path => /^\.github\/scripts\/(?:release|release\.test|rolling|version|modrinth-notes|curseforge-local\.test)\.mjs$/.test(path);
+  if (diff.status !== 'ahead' || !diff.files?.length || diff.files.length >= 300 ||
+      !diff.files.every(f => script(f.filename) && (!f.previous_filename || script(f.previous_filename)))) return null;
+
+  // GitHub's /latest omits prereleases. Select once for both platform jobs.
+  const gh = githubReleases(env);
+  let latest;
+  for (let page = 1; ; page++) {
+    const releases = await gh('?per_page=100&page=' + page);
+    for (const r of releases) {
+      if (r.draft || !r.published_at) continue;
+      if (!latest || r.published_at > latest.published_at ||
+          (r.published_at === latest.published_at && r.id > latest.id)) latest = r;
+    }
+    if (releases.length < 100) break;
+  }
+  if (!latest?.body?.includes(start)) return null;
+  const jars = latest.assets.filter(a => a.name.endsWith('.jar'));
+  const asset = jars[0];
+  if (jars.length !== 1 || asset.state !== 'uploaded' || asset.uploader?.login !== 'github-actions[bot]' ||
+      !/^sha256:[a-f0-9]{64}$/.test(asset.digest)) return null;
+  const version = jarVersion(asset);
+  return version ? {id:latest.id, version, digest:asset.digest} : null;
+}
+
+function jarVersion(asset) {
+  return asset.name.match(/^advancedrocketry-(\d+(?:\.\d+){1,3}(?:[-+][a-zA-Z0-9.+-]+)?)\.jar$/)?.[1];
+}
+
+export async function retryRelease(platform, env, properties) {
+  if (!['modrinth','curseforge'].includes(platform)) throw new Error('Unknown retry destination');
   const id = required(env, 'RELEASE_ID');
   if (!/^[1-9]\d*$/.test(id)) throw new Error('Expected a numeric GitHub release ID');
   const gh = githubReleases(env);
@@ -333,7 +369,9 @@ export async function retryCurseForge(env, properties) {
   if (live.draft || String(live.id) !== id || jars.length !== 1 || !live.body?.includes(start))
     throw new Error('Expected a published release with one tested JAR');
   const asset = jars[0];
-  const version = asset.name.match(/^advancedrocketry-(\d+(?:\.\d+){1,3}(?:[-+][a-zA-Z0-9.+-]+)?)\.jar$/)?.[1];
+  if (env.EXPECTED_DIGEST && env.EXPECTED_DIGEST !== asset.digest)
+    throw new Error('Release attachment changed after selection');
+  const version = jarVersion(asset);
   if (!version) throw new Error('Only explicitly versioned Advanced Rocketry JARs can be published externally');
   const info = modInfo(properties, version, live.prerelease ? 'beta' : 'release');
   if (asset.name !== info.filename || !asset.digest?.startsWith('sha256:'))
@@ -344,8 +382,10 @@ export async function retryCurseForge(env, properties) {
   const digest = 'sha256:' + createHash('sha256').update(bytes).digest('hex');
   if (asset.digest !== digest) throw new Error('GitHub JAR digest mismatch');
   const changelog = live.body.replace(receiptPattern, '').replace(start, '').replace(end, '').trim();
-  await publishCurseForge(env, env.GITHUB_REPOSITORY + ' (GitHub Actions)', info, changelog,
-    new Blob([bytes], { type: 'application/java-archive' }), digest, gh, live);
+  const file = new Blob([bytes], { type: 'application/java-archive' });
+  const agent = env.GITHUB_REPOSITORY + ' (GitHub Actions)';
+  if (platform === 'modrinth') return publishModrinth(env, agent, info, changelog, file, bytes);
+  return publishCurseForge(env, agent, info, changelog, file, digest, gh, live);
 }
 
 export async function publish(platform, env, event, properties, readJar, gitApi) {
@@ -411,8 +451,16 @@ export async function publish(platform, env, event, properties, readJar, gitApi)
   throw new Error('Unknown release destination');
 }
 
-if (import.meta.main && process.argv[2] === 'curseforge' && process.argv[3] === '--retry') {
-  await retryCurseForge(process.env, readFileSync('gradle.properties', 'utf8'));
+export const retryCurseForge = (env, properties) => retryRelease('curseforge', env, properties);
+
+if (import.meta.main && process.argv[2] === '--select-retry') {
+  const plan = await selectRetry(JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')), process.env);
+  if (plan) {
+    console.log('Reusing tested GitHub release', plan.id, plan.version, plan.digest);
+    for (const [key,value] of Object.entries(plan)) appendFileSync(process.env.GITHUB_OUTPUT, key + '=' + value + '\n');
+  } else console.log('No eligible script-only push and versioned release. Skipping publication.');
+} else if (import.meta.main && process.argv[3] === '--retry') {
+  await retryRelease(process.argv[2], process.env, readFileSync('gradle.properties', 'utf8'));
 } else if (import.meta.main && process.argv[3] === '--description') {
   await syncDescription(process.argv[2], process.env, readFileSync('MOD_DESCRIPTION.md', 'utf8'));
 } else if (import.meta.main) {

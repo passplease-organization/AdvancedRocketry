@@ -57,13 +57,17 @@ Enter manual notes only. The workflow replaces the title, preserves text outside
 
 ## 测试与重试 / Checks and retries
 
-分支推送与 PR 共用 [mod.yml](workflows/mod.yml) 中的排除清单。仅修改文档、工作流等清单内文件时跳过检查。只要有一个文件未被排除，就会运行检查。手动运行和发布不受影响。
+[Test and republish](workflows/release-tests.yml) runs Node tests for release scripts. A normal push to `1.21.1` changing only known release scripts or their tests republishes the most recently published GitHub Release (including betas) to Modrinth and CurseForge after tests pass. Both jobs verify the same JAR against its SHA-256. If that release lacks an eligible explicitly versioned JAR, both skip publication. PRs, forced pushes and mixed changes never trigger automatic republication.
 
-Branch pushes and PRs share the exclusion list in [mod.yml](workflows/mod.yml). Checks run whenever any changed file falls outside the list. Manual runs and releases ignore these filters.
+[发布脚本测试与补发](workflows/release-tests.yml) 对发布脚本运行 Node 测试。普通推送到 `1.21.1` 且只修改已识别的发布脚本或其测试时，测试通过后自动向 Modrinth 和 CurseForge 补发最近发布的 GitHub Release（含 Beta）。两个任务分别校验同一份 JAR 的 SHA-256。如果该 Release 没有符合要求且明确指定版本号的附件，则跳过补发。PR、强制推送和混合改动均不会自动补发。
 
-所有目标分支的 PR 在新建、推送更新、重新打开或从草稿转为待审时都会执行全量 GameTest。失败断言可在 Actions 摘要中查看。分支推送、PR 和默认手动运行只构建和测试。发布也会执行相同检查。构建或 GameTest 失败时，GitHub 发布页面仍然可见，三个平台都不会收到新 Jar。检查 Actions 中的 `gametest-logs`。临时故障解决后选择 **Re-run failed jobs**。重跑上传任务复用已测试的附件。重新运行全部任务会重新检出分支，已归档的版本不能改指新提交。
+分支推送与 PR 共用 [mod.yml](workflows/mod.yml) 中的排除清单。仅修改文档、脚本等清单内文件时跳过 Gradle 构建和 GameTest。工作流 YAML 修改会触发完整检查。只要有一个文件未被排除，就会运行检查。手动运行和发布不受影响。
 
-PRs targeting any branch run the full GameTest suite when opened, updated with new commits, reopened or marked ready for review. The Actions summary shows failed assertions. Branch pushes, PRs and default manual runs only build and test. Releases run the same checks. A build or GameTest failure leaves the GitHub release page visible and blocks all three Jar uploads. Inspect `gametest-logs` in Actions. After a transient failure, select **Re-run failed jobs**. Retrying upload jobs reuses the tested artifact. A full rerun checks out the branch again and cannot replace an archived tag with a different commit.
+Branch pushes and PRs share the exclusion list in [mod.yml](workflows/mod.yml). Workflow YAML changes trigger the full build and GameTest suite. These checks run whenever any changed file falls outside the list. Manual runs and releases ignore these filters.
+
+通过路径筛选的 PR 在新建、推送更新、重新打开或从草稿转为待审时都会执行全量 GameTest。失败断言可在 Actions 摘要中查看。此工作流在分支推送、PR 和默认手动运行时只构建和测试。发布也会执行相同检查。构建或 GameTest 失败时，GitHub 发布页面仍然可见，三个平台都不会收到新 Jar。检查 Actions 中的 `gametest-logs`。临时故障解决后选择 **Re-run failed jobs**。重跑上传任务复用已测试的附件。重新运行全部任务会重新检出分支，已归档的版本不能改指新提交。
+
+PRs that pass the path filters run the full GameTest suite when opened, updated with new commits, reopened or marked ready for review. The Actions summary shows failed assertions. In this workflow, branch pushes, PRs and default manual runs only build and test. Releases run the same checks. A build or GameTest failure leaves the GitHub release page visible and blocks all three Jar uploads. Inspect `gametest-logs` in Actions. After a transient failure, select **Re-run failed jobs**. Retrying upload jobs reuses the tested artifact. A full rerun checks out the branch again and cannot replace an archived tag with a different commit.
 
 指定版本的发布在 GitHub 上传成功后，两个外部平台独立上传。缺少配置会导致对应任务失败。若上传超时，先检查平台是否已收到文件，再仅重跑失败任务，避免重复提交。
 

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { buildPlan, dailyVersion, explicitVersion, versionLabel } from './version.mjs';
-import { modInfo, publish, releaseBody, retryCurseForge, syncDescription } from './release.mjs';
+import { selectRetry, retryRelease, modInfo, publish, releaseBody, retryCurseForge, syncDescription } from './release.mjs';
 
 import { prepare, permanentTag, archive, releaseTag } from './rolling.mjs';
 
@@ -529,4 +529,45 @@ test('reformat only the selected old Modrinth title and notes, keeping manual te
   await updateNotes({...env,VERSION_ID:'v123'},properties);
   await updateNotes({...env,VERSION_ID:'v123'},properties);
   assert.equal(writes,1);
+});
+
+test('only a script-only branch push republishes the latest numbered release, including beta', async t => {
+  const cfg = {...env, GITHUB_EVENT_NAME:'push',GITHUB_SHA:'new'};
+  const event = {before:'old',after:'new',ref:'refs/heads/1.21.1'};
+  const files = [{filename:'.github/scripts/release.mjs'}];
+  const digest = 'sha256:' + createHash('sha256').update(jar).digest('hex');
+  const asset = {name:'advancedrocketry-0.0.1.jar',state:'uploaded',digest,uploader:{login:'github-actions[bot]'},
+    browser_download_url:'https://github.com/example/mod/test.jar'};
+  const live = {id:42,prerelease:true,published_at:'2026-12-31T10:00:00Z',assets:[asset],body:'<!-- advancedrocketry:generated -->'};
+  let uploads = 0;
+  t.mock.method(globalThis,'fetch',async (url,opts)=>{
+    const u = new URL(url);
+    if (u.pathname.endsWith('/compare/old...new')) return Response.json({status:'ahead',files});
+    if (u.pathname.endsWith('/releases')) return Response.json([
+      {...live,id:3,prerelease:false,published_at:'2026-12-30T10:00:00Z'},live,{...live,id:44,draft:true}]);
+    if (u.pathname.endsWith('/releases/42')) return Response.json(live);
+    if (url === asset.browser_download_url) return new Response(jar);
+    if (u.pathname.endsWith('/project/myMod/version')) return Response.json([]);
+    assert.equal(u.hostname,'api.modrinth.com');
+    assert.deepEqual(Buffer.from(await opts.body.get('file').arrayBuffer()),jar);
+    uploads++;
+    return Response.json({id:1});
+  });
+  const plan = await selectRetry(event,cfg);
+  assert.deepEqual(plan,{id:42,version:'0.0.1',digest});
+  for (const override of [{forced:true},{created:true},{ref:'refs/heads/test'}])
+    assert.equal(await selectRetry({...event,...override},cfg),null);
+  assert.equal(await selectRetry(event,{...cfg,GITHUB_EVENT_NAME:'pull_request'}),null);
+  for (const filename of ['build.gradle','src/main/java/Mod.java','.github/workflows/mod.yml','README.md']){
+    files.push({filename});
+    assert.equal(await selectRetry(event,cfg),null);
+    files.pop();
+  }
+  const run = () => retryRelease('modrinth',{...env,RELEASE_ID:String(plan.id),EXPECTED_DIGEST:plan.digest},properties);
+  await run();
+  asset.name='advancedrocketry-2026-12-31-1.jar';
+  assert.equal(await selectRetry(event,cfg),null);
+  asset.digest = 'sha256:wrong';
+  await assert.rejects(run(), /attachment changed/);
+  assert.equal(uploads,1);
 });

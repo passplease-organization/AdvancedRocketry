@@ -7,10 +7,8 @@ on:
       - '**/*.md'
       - 'docs/**'
       - 'site/**'
-      - '.github/scripts/check-site.mjs'
-      - '.github/scripts/site-changes.mjs'
+      - '.github/scripts/**'
       - '.github/*.md'
-      - '.github/workflows/**'
       - '.github/ISSUE_TEMPLATE/**'
       - '.github/release.yml'
       - '.agents/**'
@@ -54,7 +52,7 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - run: node --test .github/scripts/release.test.mjs
+      - run: node --test .github/scripts/*.test.mjs
       - name: 确定构建版本 / Resolve build version
         id: plan
         env:

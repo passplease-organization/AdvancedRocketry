@@ -1,0 +1,80 @@
+name: 发布脚本测试与补发 / Test and republish
+on:
+  push:
+    branches: ['**']
+    paths: &scripts
+      - '.github/scripts/**'
+      - '!.github/scripts/check-site.mjs'
+      - '!.github/scripts/site-changes.mjs'
+  pull_request:
+    paths: *scripts
+permissions:
+  contents: read
+jobs:
+  test:
+    outputs:
+      id: ${{ steps.plan.outputs.id }}
+      version: ${{ steps.plan.outputs.version }}
+      digest: ${{ steps.plan.outputs.digest }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test .github/scripts/*.test.mjs
+      - id: plan
+        if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/release.mjs --select-retry
+
+  modrinth:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: publish-modrinth-${{ needs.test.outputs.version }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node .github/scripts/release.mjs modrinth --retry
+        env:
+          RELEASE_ID: ${{ needs.test.outputs.id }}
+          EXPECTED_DIGEST: ${{ needs.test.outputs.digest }}
+          GH_TOKEN: ${{ github.token }}
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+
+  curseforge:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/1.21.1' && needs.test.outputs.id != ''
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: publish-curseforge
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node .github/scripts/release.mjs curseforge --retry
+        env:
+          RELEASE_ID: ${{ needs.test.outputs.id }}
+          EXPECTED_DIGEST: ${{ needs.test.outputs.digest }}
+          GH_TOKEN: ${{ github.token }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
