@@ -4,6 +4,7 @@ on:
   push:
     branches: ['**']
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
   release:
     types: [published]
@@ -52,6 +53,16 @@ jobs:
           set -eo pipefail
           ./gradlew "-Pmod_version=$MOD_VERSION" --console=plain --stacktrace --max-workers=2 -Dorg.gradle.jvmargs=-Xmx4G runGameTestServer 2>&1 | tee gametest.log
           grep -Eq 'All [1-9][0-9]* required tests passed' gametest.log
+      - name: 汇总 GameTest 失败原因 / Summarize GameTest failures
+        if: failure() && hashFiles('gametest.log') != ''
+        shell: bash
+        run: |
+          {
+            echo '### GameTest 失败 / GameTest failures'
+            echo
+            awk '/LogTestReporter.*failed at/ { print "    " $0; found=1 }
+                 END { if (!found) print "请查看 gametest-logs / See gametest-logs" }' gametest.log
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: 保存测试日志 / Save test logs
         if: always()
         uses: actions/upload-artifact@v7

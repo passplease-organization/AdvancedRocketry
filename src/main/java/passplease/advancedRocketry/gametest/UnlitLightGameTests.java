@@ -174,7 +174,7 @@ public class UnlitLightGameTests {
         });
     }
 
-    private static void assertSingleDrop(GameTestHelper helper, ServerLevel level, BlockPos relativePos,
+    private static void assertAndDiscardSingleDrop(GameTestHelper helper, ServerLevel level, BlockPos relativePos,
                                          Item expected, Item forbidden) {
         BlockPos absolute = helper.absolutePos(relativePos);
         List<ItemEntity> drops = dropsNear(level, absolute);
@@ -186,6 +186,8 @@ public class UnlitLightGameTests {
             helper.assertTrue(itemCount(drops, forbidden) == 0,
                     "forbidden drop " + forbidden + " at " + relativePos + ", got " + drops);
         }
+        // Nearby drops can drift into the next assertion's search area.
+        drops.forEach(ItemEntity::discard);
     }
 
     @GameTest(batch = "standingTorchNotifiesObserverOnOxygenRevoke", template = "lab", timeoutTicks = 80)
@@ -343,8 +345,8 @@ public class UnlitLightGameTests {
         player.gameMode.destroyBlock(helper.absolutePos(standingFalse));
         player.gameMode.destroyBlock(helper.absolutePos(wallFalse));
         helper.runAfterDelay(2, () -> {
-            assertSingleDrop(helper, level, standingFalse, Items.TORCH, BlockRegister.TORCH.get());
-            assertSingleDrop(helper, level, wallFalse, Items.TORCH, BlockRegister.TORCH.get());
+            assertAndDiscardSingleDrop(helper, level, standingFalse, Items.TORCH, BlockRegister.TORCH.get());
+            assertAndDiscardSingleDrop(helper, level, wallFalse, Items.TORCH, BlockRegister.TORCH.get());
 
             config.dropExTorches = true;
             helper.setBlock(standingTrue, BlockRegister.UNLIT_TORCH.get().defaultBlockState());
@@ -354,9 +356,9 @@ public class UnlitLightGameTests {
             player.gameMode.destroyBlock(helper.absolutePos(standingTrue));
             player.gameMode.destroyBlock(helper.absolutePos(wallTrue));
             helper.startSequence().thenExecuteAfter(2, () -> {
-                assertSingleDrop(helper, level, standingTrue, BlockRegister.UNLIT_TORCH_ITEM.get(),
+                assertAndDiscardSingleDrop(helper, level, standingTrue, BlockRegister.UNLIT_TORCH_ITEM.get(),
                         BlockRegister.TORCH.get());
-                assertSingleDrop(helper, level, wallTrue, BlockRegister.UNLIT_TORCH_ITEM.get(),
+                assertAndDiscardSingleDrop(helper, level, wallTrue, BlockRegister.UNLIT_TORCH_ITEM.get(),
                         BlockRegister.TORCH.get());
                 helper.succeed();
             });
@@ -405,10 +407,10 @@ public class UnlitLightGameTests {
             player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.DIAMOND_PICKAXE));
             player.gameMode.destroyBlock(standingAbs);
             helper.startSequence().thenExecuteAfter(2, () -> {
-                assertSingleDrop(helper, level, standing, Items.LANTERN, null);
+                assertAndDiscardSingleDrop(helper, level, standing, Items.LANTERN, null);
                 player.gameMode.destroyBlock(hangingAbs);
                 helper.startSequence().thenExecuteAfter(2, () -> {
-                    assertSingleDrop(helper, level, hanging, Items.LANTERN, null);
+                    assertAndDiscardSingleDrop(helper, level, hanging, Items.LANTERN, null);
                     helper.succeed();
                 });
             });
